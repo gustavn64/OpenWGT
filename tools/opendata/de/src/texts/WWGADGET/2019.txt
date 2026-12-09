@@ -1,0 +1,1 @@
+Der Dividierer teilt die Zahl von links durch die Zahl von oben und sendet den Quotienten aus. Teilen durch 0 ergibt ein rotes X.

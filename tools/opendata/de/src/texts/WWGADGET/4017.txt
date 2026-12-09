@@ -1,0 +1,2 @@
+Bautipp:
+Die Reihenfolge zählt: Der Subtrahierer zieht die obere Zahl von der seitlichen ab. Lege 10 an die Seite und 3 nach oben, dann kommt 7 heraus; vertausche die Kabel, und du bekommst -3.

@@ -1,0 +1,1 @@
+Wähle einen der neun Planeten im Sonnensystem, und das Bauteil sendet Fakten über diesen Planeten als Zahlen aus, etwa seine Größe, die Länge seines Tages und seines Jahres oder seine Entfernung von der Sonne.

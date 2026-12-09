@@ -1,0 +1,1 @@
+Dieses Bauteil misst in Zentimetern, wie weit sich die Maus bewegt, während du eine Maustaste gedrückt hältst. Schließe es an die zehnstellige Anzeige an, dann siehst du auch die Bruchteile eines Zentimeters.

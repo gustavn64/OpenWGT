@@ -1,0 +1,2 @@
+Bautipp:
+Was hineingeht, kommt unverändert aus jedem Ausgang heraus – schickst du 7 hinein, gibt jeder Ausgang 7 aus. Nimm ihn immer dann, wenn ein Signal mehr als ein Bauteil erreichen muss.

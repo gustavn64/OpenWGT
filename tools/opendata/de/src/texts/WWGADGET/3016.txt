@@ -1,0 +1,2 @@
+Bautipp:
+Baue aus einer Reihe Glühbirnen eine Messanzeige: Schicke einen Schieberegler über Verteiler an mehrere Vergleicher, die jeweils auf größer als eine andere Zahl prüfen, und gib jedem Vergleicher seine eigene Glühbirne. Je weiter du schiebst, desto mehr Birnen leuchten.

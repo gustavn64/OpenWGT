@@ -1,0 +1,2 @@
+Bautipp:
+Schließe einen Schieberegler an, wähle Kugelvolumen und sieh, was passiert, wenn du den Radius verdoppelst: Das Volumen wird achtmal so groß. Die Fläche eines Quadrats oder Kreises wird viermal so groß.

@@ -1,0 +1,1 @@
+Das XOR-Gatter (Exklusiv-ODER) hat zwei Eingänge und einen Ausgang. Der Ausgang sagt JA (1), wenn genau ein Eingang JA ist. Sind beide JA oder beide NEIN, sagt er NEIN (0). Jede Zahl außer 0 zählt als JA.

@@ -12,6 +12,19 @@ gadget's numbers, 1022 combo-box strings.
 from __future__ import annotations
 
 import struct
+from pathlib import Path
+
+
+def languages(here: Path) -> list[str]:
+    """The languages besides English that the tool folder `here` has, by
+    code: its folders named by a language code (ISO 639-1, or 639-3 where
+    there's none) with a `src/` in them. Every build script takes its
+    languages from here, so a new language is just its folders."""
+    return sorted(
+        p.name for p in here.iterdir()
+        if p.is_dir() and p.name != "src" and 2 <= len(p.name) <= 3
+        and p.name.isascii() and p.name.isalpha() and p.name.islower() and (p / "src").is_dir()
+    )
 
 # ---------------------------------------------------------------------------
 # Little helpers

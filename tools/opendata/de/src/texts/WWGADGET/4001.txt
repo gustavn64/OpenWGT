@@ -1,0 +1,2 @@
+Bautipp:
+Auf Maximum oder Minimum eingestellt, merkt sich der Summierer den höchsten oder niedrigsten Wert, den ein Bauteil erreicht hat – etwa die größte Zahl, die ein Zufallszahlengenerator bisher ausgesucht hat. Mit einem Zweifachverteiler können zwei Summierer dasselbe Bauteil beobachten.
