@@ -1,0 +1,733 @@
+title: Hjælp til OpenWGT
+
+= Indhold {#contents}
+keywords: indhold, hjælp, hjælpeemner, emner
+
+Velkommen til værkstedet i OpenWGT! Vælg et emne herunder, eller tryk på **Indeks** for at slå et ord op.
+
+## Kom godt i gang
+- [Velkommen til OpenWGT](#welcome)
+- [Din første opfindelse: en kontakt og en lampe](#first-widget)
+- [Sådan bruger du hjælpen](#using-help)
+
+## Byg opfindelser
+- [Værkstedet i korte træk](#editor)
+- [Kontrolpanelet: START, STOP, lys og lyd](#control-box)
+- [Byggekassen](#tray)
+- [De tre værktøjer: markøren, saksen og hånden](#tools)
+- [Arbejdsfladen](#worksheet)
+- [Stik og ledninger](#wires)
+- [Knudepunkter på ledninger](#joints)
+- [Hvad der løber gennem en ledning](#values)
+- [Sæt en opfindelse i gang](#running)
+- [Ændr en dels indstillinger](#settings)
+
+## Delene
+- [Alle delene](#parts)
+- [Visningsdele](#display-parts)
+- [Tidsdele](#timer-parts)
+- [Lyddele](#sound-parts)
+- [Taldele](#number-parts)
+- [Kontaktdele](#switch-parts)
+- [Tekstdele](#text-parts)
+- [Superdele](#super-parts)
+- [Oscilloskopet](#oscilloscope)
+- [Sender og modtager](#network-parts)
+
+## Gåder
+- [Løs gåder](#puzzles)
+- [Vind/tab-tjekkeren](#win-lose)
+- [Lav dine egne gåder](#make-puzzles)
+
+## Filer og deling
+- [Gem og åbn opfindelser](#files)
+- [Eksempelopfindelserne](#samples)
+- [Links til opfindelser](#links)
+- [Selvstændige opfindelser](#standalone)
+- [Optag dine egne lyde](#recording)
+
+## Menuer, taster og indstillinger
+- [Menuerne](#menus)
+- [Genvejstaster](#keys)
+- [Vinduet Indstillinger](#openwgt-settings)
+- [Spil med eller uden cd'en](#cd)
+- [Gode råd og fejlfinding](#tips)
+- [Om OpenWGT](#about)
+
+= Velkommen til OpenWGT {#welcome}
+keywords: velkommen, introduktion, opfindelse, hvad er
+
+OpenWGT er et værksted for opfindelser. Du tager dele fra en byggekasse – kontakter, lamper, ure, talbokse, højttalere, en kanon og meget mere – lægger dem på en stor, tom arbejdsflade og forbinder dem med ledninger. Så trykker du på **START**, og din *opfindelse* vågner til live.
+
+En opfindelse kan være så enkel som en kontakt, der tænder en lampe, eller så snedig som en quiz, et reaktionsspil eller et videnskabeligt forsøg, der taber en elefant på månen. Der er ingen forkert måde at bygge på: prøv dig frem, tryk på START, og se, hvad der sker.
+
+Når du vil have en udfordring, kan du indlæse en af [gåderne](#puzzles): hver af dem er en halvfærdig opfindelse, som du skal gøre færdig.
+
+Ny her? Begynd med [din første opfindelse](#first-widget).
+
+= Din første opfindelse {#first-widget}
+keywords: første opfindelse, gennemgang, kom i gang, lampe, kontakt, begynder
+
+Lad os bygge en lampe, som du kan tænde og slukke. Det tager omkring et minut.
+
+## 1. Hent en kontakt
+I [byggekassen](#tray) foroven klikker du på fanen med den lille kontakt (**Kontaktdele**). Tryk museknappen ned på **lyskontakten**, hold den nede, og træk kontakten ned på den hvide arbejdsflade. Slip, hvor du har lyst.
+
+## 2. Hent en lampe
+Klik på fanen med skærmen (**Visningsdele**). Træk **elpæren** ud på arbejdsfladen, et lille stykke til højre for kontakten.
+
+## 3. Forbind dem
+Se godt efter på kontakten: den har en lille prik på kanten. Prikken er et *stik*, hvor ledninger bliver sat i. Peg på prikken (markøren bliver til en hånd, der holder et stik), tryk museknappen ned, og træk. En ledning følger med markøren. Før den hen over elpæren: når den bliver grøn, har den fundet pærens stik. Slip, så bliver ledningen siddende. Læs mere i [Stik og ledninger](#wires).
+
+## 4. Tryk på START
+Klik på den grønne **START**-knap til venstre (eller tryk på Enter). Byggekassen forsvinder, og din opfindelse kører. Klik på kontakten: pæren lyser! Klik igen, og pæren slukker.
+
+## 5. Tryk på STOP
+Klik på **STOP** (eller tryk på Esc) for at komme tilbage til byggeriet. Alt bliver stillet tilbage, som det var fra starten.
+
+Prøv nu at lave om på tingene: sæt en [IKKE-gate](#number-parts) ind mellem kontakten og pæren, eller forbind kontakten med en [lyddel](#sound-parts) og en højttaler. Når du har lavet noget, du kan lide, kan du [gemme det](#files).
+
+= Værkstedet i korte træk {#editor}
+keywords: værksted, skærm, vindue, opbygning, værktøjslinje
+
+OpenWGT-vinduet har fire dele:
+
+- **Menulinjen** helt øverst, med Filer, Rediger, Valg og Hjælp. Se [Menuerne](#menus).
+- **Kontrolpanelet**, det lille panel øverst til venstre, med START, STOP og knapperne til lys og lyd. Se [Kontrolpanelet](#control-box).
+- **Byggekassen**, det brede panel ved siden af, med værktøjerne, fanerne og selve delene. Se [Byggekassen](#tray) og [De tre værktøjer](#tools).
+- **Arbejdsfladen**, det store område, der fylder resten af vinduet, og hvor du bygger. Se [Arbejdsfladen](#worksheet).
+
+Kontrolpanelet og byggekassen svæver over arbejdsfladen. Hvis du vil flytte en af dem af vejen, trækker du i den mørke bjælke langs dens øverste kant.
+
+Når du peger på en knap eller en del i byggekassen, står dens navn i feltet øverst i byggekassen.
+
+= Kontrolpanelet {#control-box}
+keywords: kontrolpanel, START, STOP, lys, lyd, lydløs, mørke
+
+Kontrolpanelet er det lille panel i øverste venstre hjørne.
+
+- **START** sætter din opfindelse i gang. Byggekassen forsvinder, mens den kører. Enter gør det samme. Se [Sæt en opfindelse i gang](#running).
+- **STOP** standser den og stiller hver del tilbage, som den var, før du trykkede på START. Esc gør det samme.
+- **Lys** (knappen med pæren) slukker og tænder lyset i dit værksted. Når lyset er slukket, bliver arbejdsfladen mørk, og delene viser, hvordan de ser ud om natten – helt perfekt til et lysshow.
+- **Lyd** (knappen med højttaleren) slår al lyd fra og til: både opfindelsens egne lyde og værkstedets klik og sus.
+
+Du kan trække kontrolpanelet hen, hvor du vil, i den mørke bjælke øverst.
+
+= Byggekassen {#tray}
+keywords: byggekasse, fane, side, pile, tag dele
+
+Byggekassen rummer alle de dele, du kan bygge med, sorteret i syv faner. Klik på en fane langs byggekassens øverste kant for at åbne den:
+
+- skærmen: [Visningsdele](#display-parts)
+- stopuret: [Tidsdele](#timer-parts)
+- øret: [Lyddele](#sound-parts)
+- 1-2-3: [Taldele](#number-parts)
+- kontakten: [Kontaktdele](#switch-parts)
+- bogstavet A: [Tekstdele](#text-parts)
+- planeten: [Superdele](#super-parts)
+
+De fleste faner har mere end én side. Pilene helt ude til højre i byggekassen bladrer til forrige eller næste side, og tallet mellem dem viser, hvilken side du er på.
+
+## Tag en del
+Tryk museknappen ned på en del i byggekassen, og træk delen ud på arbejdsfladen, mens du holder knappen nede. Slip, hvor du vil have den. Hvis du fortryder, slipper du den bare tilbage i byggekassen.
+
+## Tal og grå dele
+I en almindelig opfindelse kan du tage så mange af hver del, som du vil. I en [gåde](#puzzles) deler byggekassen måske kun nogle få ud: et lille tal på en del viser, hvor mange der er tilbage, og en grå del er brugt op. Når du sletter en del fra arbejdsfladen, kommer den tilbage i byggekassen.
+
+## Hele fanen på én gang
+Når **Forbedringer** er slået til i [Valg > Indstillinger](#openwgt-settings), viser byggekassen alle en fanes sider på én gang, under hinanden, så der ikke er brug for sidepile.
+
+= De tre værktøjer {#tools}
+keywords: værktøjer, markør, handske, saks, klippe, flytte, hånd, panorere
+
+De tre knapper helt ude til venstre i [byggekassen](#tray) bestemmer, hvad musen gør på arbejdsfladen.
+
+## Markøren (handsken)
+Den store knap. Det er det værktøj, du kommer til at bruge mest. Med det kan du:
+
+- trække dele rundt på arbejdsfladen,
+- trække fra et stik for at lave en ledning (se [Stik og ledninger](#wires)),
+- klikke på en ledning for at lave et knudepunkt på den (se [Knudepunkter på ledninger](#joints)),
+- dobbeltklikke på en del for at åbne dens [indstillinger](#settings).
+
+## Saksen
+Klik på en del, en ledning eller et knudepunkt med saksen for at fjerne det. En del ryger tilbage i byggekassen, og ledningerne, der sidder i den, forsvinder også. Hold **Skift** nede for at bruge saksen et øjeblik; slip, og du har dit værktøj igen.
+
+## Hånden (den åbne hånd)
+Træk et vilkårligt sted med hånden for at skubbe *hele* opfindelsen hen over arbejdsfladen – alle dele, ledninger og knudepunkter flytter sig sammen. Den kan ikke skubbe din opfindelse helt ud af skærmen. Hold **Ctrl** nede for at bruge hånden et øjeblik; det virker også, mens opfindelsen kører.
+
+Når du tager en del fra byggekassen, trykker på START eller åbner en fil, skifter du automatisk tilbage til markøren.
+
+= Arbejdsfladen {#worksheet}
+keywords: arbejdsflade, arbejdsområde, baggrund, markere, fremhæve, slette, fortryde
+
+Arbejdsfladen er det store område, hvor du bygger. Der er intet gitter: delene lander præcis der, hvor du slipper dem, og de må gerne ligge oven på hinanden. En del, du klikker på, kommer forrest.
+
+## Det, der er under markøren
+Du behøver ikke klikke for at vælge noget. Det, der er under markøren – en del, en ledning eller et knudepunkt – bliver fremhævet, og det er det, som **Delete**-tasten og saksen virker på. En del får en grøn ramme, og en ledning bliver tykkere.
+
+## Fortryd
+**Rediger > Fortryd** (Ctrl+Z) tager det sidste, du gjorde, tilbage: at flytte, forbinde, slette, ændre en indstilling og så videre. Du kan fortryde ét trin; vælger du Fortryd en gang til, kommer ændringen tilbage.
+
+## Ryd op
+- **Rediger > Ryd arbejdsfladen** fjerner alle dele og ledninger.
+- **Rediger > Fjern alle ledninger** fjerner hver eneste ledning, men beholder delene.
+- **Rediger > Fjern alle knudepunkter** retter alle ledninger ud.
+- **Rediger > Tilpas arbejdsfladen...** flytter delene tættere sammen, så din opfindelse kan være på en mindre skærm. Du vælger selv skærmstørrelsen.
+
+I en [gåde](#puzzles) bliver de låste dele og ledninger liggende, uanset hvad du vælger her.
+
+## Baggrunde
+Menuen **Valg** har fire baggrunde til arbejdsfladen: Ensfarvet baggrund, Metalbølger, Støj og Stål. De mønstrede har en ramme af rør hele vejen rundt langs kanten. Baggrunden bliver gemt sammen med din opfindelse.
+
+= Stik og ledninger {#wires}
+keywords: stik, ledning, forbinde, indgang, udgang, forbindelse, fordeler
+
+Delene snakker sammen gennem ledninger. Hver ledning går mellem to *stik*, de små prikker på delenes kanter.
+
+## Indgange og udgange
+Hvert stik er enten en **udgang**, hvor en del sender noget ud, eller en **indgang**, hvor en del tager imod noget. En ledning går altid fra en udgang til en indgang. En lyskontakt har for eksempel én udgang, og en elpære har én indgang. I en dels [indstillingsvindue](#settings) kan du se dens billede med stikkene markeret.
+
+## Lav en ledning
+Peg med markøren på et ledigt stik: markøren bliver til en hånd, der holder et stik. Tryk museknappen ned, og træk. Den nye ledning er rød, mens den løse ende hænger i luften. Før markøren hen over en anden del: ledningen hopper til delens nærmeste ledige stik af den rigtige slags og bliver grøn. Slip for at sætte den i. Slipper du et tomt sted, forsvinder ledningen.
+
+## Én ledning pr. stik
+Hvert stik kan kun have én ledning. Hvis du vil sende én udgang hen til to eller flere steder, bruger du en [fordeler](#switch-parts): den kopierer det, der kommer ind, til hver af sine udgange.
+
+## Flyt en ledning
+Trykker du på et stik, der allerede har en ledning, samler du den ende af ledningen op. Slip den på et andet ledigt stik for at sætte den i dér. Slipper du den et andet sted, smutter den tilbage.
+
+## Fjern en ledning
+Klik på den med saksen, eller peg på den, og tryk på **Delete**. **Rediger > Fjern alle ledninger** fjerner dem alle. Når du sletter en del, forsvinder de ledninger, der sidder i den.
+
+Du kan også lave [knudepunkter](#joints) på en ledning, så din opfindelse ser pæn og ryddelig ud. Hvad en ledning fører med sig, kan du læse om i [Hvad der løber gennem en ledning](#values).
+
+= Knudepunkter på ledninger {#joints}
+keywords: knudepunkt, knæk, hjørne, rette ud
+
+En ledning behøver ikke være en lige streg. Klik et vilkårligt sted på en ledning med markøren, så dukker der et *knudepunkt* (en lille mørk firkant) op dér; hold knappen nede, og træk det derhen, hvor du vil have hjørnet. Hvert klik på en ledning tilføjer endnu et knudepunkt.
+
+- Træk i et knudepunkt for at flytte det.
+- Klik på det med saksen, eller peg på det, og tryk på **Delete** for at fjerne det.
+- Vælg **Rediger > Fjern alle knudepunkter** for at rette alle ledninger ud på én gang.
+
+Knudepunkterne bliver, hvor du satte dem, når du flytter en del, så når du har flyttet rundt på delene, vil du måske også rydde op i knudepunkterne. Hånden og Tilpas arbejdsfladen flytter dem med sammen med alt det andet.
+
+= Hvad der løber gennem en ledning {#values}
+keywords: værdier, signal, til, fra, ja, nej, sand, falsk, tal, lyd
+
+Tre slags ting løber gennem ledningerne.
+
+## Til og fra
+Kontakter, taster, gates og mange andre dele sender et enkelt **TIL eller FRA** ud. Du vil også se det kaldt JA og NEJ eller SAND og FALSK: det er det samme. Når der skal bruges et tal, tæller TIL som 1 og FRA som 0.
+
+## Tal
+Taldele, skydere, ure og videnskabsdele sender **tal** ud, også negative tal og decimaltal. Når en del vil have TIL eller FRA, tæller alle tal undtagen 0 som TIL, og 0 tæller som FRA. Du kan altså forbinde et tal direkte med en elpære: den lyser for alt andet end 0.
+
+## Lyde
+Lyddele som dyrelydene eller optageren sender en **lyd** ud. En lyd kan kun høres, når den når frem til en [højttaler](#sound-parts). På vejen kan den løbe gennem en fordeler, en omskifter eller en lydforvandler.
+
+## Hvornår tingene sker
+Delene holder hele tiden øje med deres indgange, mens opfindelsen kører, så en ændring breder sig gennem opfindelsen næsten med det samme. Nogle få dele, som plusmaskinen, skal bruge et øjeblik på at regne svaret ud.
+
+= Sæt en opfindelse i gang {#running}
+keywords: køre, START, STOP, kør, start, stop, spil
+
+Tryk på **START** (eller Enter) for at sætte din opfindelse i gang, og på **STOP** (eller Esc) for at standse den.
+
+## Mens den kører
+- Byggekassen er skjult, og du kan ikke flytte, forbinde eller slette dele.
+- Du kan *bruge* delene: klikke på kontakter, taster og knapper, trække i skyderens knop, taste på taltastaturet, klikke på pilene på det trecifrede tal og så videre.
+- Ure tikker, metronomer slår takten, lyde spiller, og videnskabsdelene laver deres forsøg.
+- Hold **Ctrl** nede, og træk for at skubbe hele opfindelsen rundt.
+- De fleste menupunkter er grå, indtil du stopper.
+
+## Når den stopper
+STOP stiller hver del tilbage, som den var før START: tællere går tilbage til 0, kontakter til deres startstilling, og kurver bliver visket ud. Din opfindelse er klar til at køre igen.
+
+En [vind/tab-tjekker](#win-lose) kan selv standse en opfindelse.
+
+= Ændr en dels indstillinger {#settings}
+keywords: indstillinger, dialogboks, dobbeltklik, valgmuligheder, Doc, byggetip, egenskaber
+
+De fleste dele kan indstilles til at opføre sig på forskellige måder: en metronoms tempo, hvilket dyr dyrelydene lyder som, ordene på en opslagstavle.
+
+## Åbn indstillingerne
+Mens opfindelsen ikke kører, **dobbeltklikker** du på delen med markøren. Så åbner dens indstillingsvindue. (Dobbeltklik på selve delen, ikke på en ledning, der går hen over den.) På en berøringsskærm holder du i stedet fingeren stille på delen et øjeblik.
+
+Vinduet viser:
+
+- delens billede med stikkene, og hvad den sender ud,
+- en taleboble, der fortæller, hvad delen gør,
+- delens egne valg: knapper, lister og felter at skrive i.
+
+Klik på **OK** for at beholde dine ændringer, eller på **Annuller** for at lade delen være, som den var.
+
+## Doc-knappen
+I boblens hjørne sidder værkstedets videnskabsmand, Doc. Klik på ham for at se et *byggetip*: en idé til noget, du kan bygge med delen. Klik på ham igen for at læse beskrivelsen en gang til.
+
+= Alle delene {#parts}
+keywords: dele, apparater, liste over dele
+
+Her er de syv faner i [byggekassen](#tray), og hvad der er i dem:
+
+- [Visningsdele](#display-parts): elpære, farveblander, kurveskriver, billedprojektor, trecifret display, ticifret display og, når forbedringerne er slået til, [oscilloskopet](#oscilloscope).
+- [Tidsdele](#timer-parts): digitalur, stopur, metronom.
+- [Lyddele](#sound-parts): lydkontakt, dyrelyde, blandede lyde, højttaler, stemmegaffel, optager, lydforvandler.
+- [Taldele](#number-parts): taltastatur, trecifret tal, tæller, lille trecifret tal, skyder, plusmaskine, minusmaskine, gangemaskine, delemaskine, plat eller krone, tilfældighedsgenerator, sumtæller, sammenligner, regnefunktioner, areal/rumfang, omregner samt OG-gate, ELLER-gate, XELLER-gate og IKKE-gate.
+- [Kontaktdele](#switch-parts): lyskontakt, tastetryk, museknap, musafstandsmåler, dynamitudløser, omskifter samt to-, tre- og firevejsfordeler.
+- [Tekstdele](#text-parts): etiket, beskedliste, opslagstavle og ti klistermærker.
+- [Superdele](#super-parts): vind/tab-tjekker, pendul, tyngdekammer, kanon, hjerte, solsystemet og, når forbedringerne er slået til, [senderen og modtageren](#network-parts).
+
+Hver del forklarer også sig selv: dobbeltklik på den på arbejdsfladen, og læs dens [indstillingsvindue](#settings).
+
+= Visningsdele {#display-parts}
+keywords: visning, elpære, lampe, farveblander, farve, kurveskriver, graf, billedprojektor, billede, trecifret display, ticifret display, oscilloskop
+
+Fanen med skærmen. Disse dele viser, hvad din opfindelse laver.
+
+## Side 1
+- **Elpære** – lyser, når dens indgang er TIL eller et hvilket som helst andet tal end 0.
+- **Farveblander** – én stor farvet plet. Send tal fra 0 til 100 ind i dens røde, grønne og blå indgang for at blande næsten enhver farve.
+- **Kurveskriver** – tegner en kurve over et tal, mens tiden går. Du vælger talområdet, og hvor længe kurven varer; et TIL på dens anden indgang visker den ren.
+- **Billedprojektor** – viser billeder fra et af seks billedsæt. Send et billedes nummer ind for at vise det.
+
+## Side 2
+- **Trecifret display** – viser hele tal fra -99 til 999. Et rødt X betyder, at tallet ikke kan være der.
+- **Ticifret display** – viser store tal og decimaltal med op til ti tegn.
+- **Oscilloskop** – når [forbedringerne](#openwgt-settings) er slået til: tegner to indgange som streger, der hele tiden bevæger sig videre. Se [Oscilloskopet](#oscilloscope).
+
+Tip: mens du bygger, kan du forbinde et display med en hvilken som helst udgang for at se, hvad den del sender. Se også [Taldele](#number-parts) og [Tekstdele](#text-parts).
+
+= Tidsdele {#timer-parts}
+keywords: tid, timer, ur, digitalur, stopur, metronom, takt
+
+Fanen med stopuret.
+
+- **Digitalur** – viser tiden fra din computers ur, i 12- eller 24-timersformat. Det kan sende sekunderne, minutterne eller timerne ud.
+- **Stopur** – tager tid. Det har en indgang til at starte og en til at stoppe på siden og en indgang til at nulstille ovenpå. Det kan sende sekunder, minutter eller bare TIL ud, mens det kører.
+- **Metronom** – sender en kort TIL-puls ud på hvert slag, fra 1 til 120 slag i minuttet. Forbind den med en tæller for at tælle sekunder, eller med en lyddel for at få en trommerytme.
+
+Se også [Taldele](#number-parts) om tælleren, og [Lyddele](#sound-parts).
+
+= Lyddele {#sound-parts}
+keywords: lyd, højttaler, larm, dyrelyde, blandede lyde, stemmegaffel, optager, lydforvandler, lydkontakt, mikrofon, klap
+
+Fanen med øret. Husk: lyde kan kun høres, når de når frem til en **højttaler**.
+
+## Side 1
+- **Lydkontakt** – slår TIL, når den hører en høj lyd gennem din mikrofon, for eksempel et klap, og bliver ved med det, indtil opfindelsen stopper. Du kan indstille, hvor følsom den er.
+- **Dyrelyde** – når dens indgang slår til, sender den en hund, en kat, en hane eller en ko ud.
+- **Blandede lyde** – det samme, men med ti lyde at vælge imellem, for eksempel en summer, et klokkespil, et klap eller en gøg.
+- **Højttaler** – spiller alle lyde, der når frem til den. Send den et tal i stedet, så spiller den en tone på så mange hertz (440 er det A, som musikere stemmer efter).
+
+## Side 2
+- **Stemmegaffel** – sender en kort, ren tone ud, hver gang dens indgang slår til. Du vælger tonen.
+- **Optager** – afspiller en lyd, som du selv har optaget eller indlæst fra en .WAV-fil. Se [Optag dine egne lyde](#recording).
+- **Lydforvandler** – laver om på en lyd, der løber igennem den: lysere, dybere eller baglæns.
+
+Højttalerens lyd og værkstedets egne lyde kan slås fra med lydknappen på [kontrolpanelet](#control-box). Se også [Hvad der løber gennem en ledning](#values).
+
+= Taldele {#number-parts}
+keywords: tal, matematik, regning, taltastatur, trecifret tal, tæller, skyder, plusmaskine, minusmaskine, gangemaskine, delemaskine, plat eller krone, tilfældig, sumtæller, sammenligner, regnefunktioner, areal, rumfang, omregning, omregner, logiske gates, OG-gate, ELLER-gate, XELLER-gate, IKKE-gate
+
+Fanen med 1-2-3. Det er den største fane, med fem sider.
+
+## Side 1: tal ind
+- **Taltastatur** – tast et tal ind, mens opfindelsen kører, ligesom på en lommeregner. Det kan skjule tallet, så du kan lave hemmelige koder.
+- **Trecifret tal** – sender et tal fra 0 til 999 ud. Klik på pilene over og under cifrene for at ændre det, også mens opfindelsen kører.
+- **Tæller** – tæller én op, hver gang dens indgang ændrer sig, og sender antallet ud.
+- **Lille trecifret tal** – en lille del, der altid sender det samme tal, fra 0 til 999. Du indstiller tallet i delens indstillinger.
+- **Skyder** – træk i knoppen, eller klik på pilene, for at sende et tal ud fra et område, du selv vælger.
+
+## Side 2: regning
+- **Plusmaskine** – lægger sine to indgange sammen.
+- **Minusmaskine** – trækker tallet, der kommer ind foroven, fra det, der kommer ind fra siden.
+- **Gangemaskine** – ganger sine to indgange med hinanden.
+- **Delemaskine** – dividerer tallet, der kommer ind fra siden, med det, der kommer ind foroven. Division med 0 får den til at give op.
+
+## Side 3: tilfældighed og sammenligning
+- **Plat eller krone** – slår plat og krone, når dens indgang er TIL: 1 for krone, 0 for plat.
+- **Tilfældighedsgenerator** – vælger tal, som ingen kan gætte, fra et område, du selv vælger.
+- **Sumtæller** – holder øje med hvert tal, den får, og giver summen, gennemsnittet, det største eller det mindste.
+- **Sammenligner** – sammenligner tallet fra siden med tallet foroven (lig med, ikke lig med, større end, mindre end osv.) og sender JA eller NEJ ud.
+
+## Side 4: matematik og naturvidenskab
+- **Regnefunktioner** – kvadratrod, kvadrat, fakultet, sinus, cosinus, tangens eller afrunding nedad til et helt tal.
+- **Areal/rumfang** – arealet af et kvadrat eller en cirkel eller rumfanget af en terning eller en kugle ud fra en side eller en radius.
+- **Omregner** – regner Fahrenheit om til Celsius, fod til meter, pund til kilogram og tilbage igen.
+
+## Side 5: logiske gates
+Gates arbejder med JA og NEJ (TIL og FRA). Alle tal undtagen 0 tæller som JA.
+
+- **OG-gate** – JA kun, når begge indgange er JA.
+- **ELLER-gate** – JA, når mindst én indgang er JA.
+- **XELLER-gate** – JA, når præcis én indgang er JA.
+- **IKKE-gate** – laver JA om til NEJ og NEJ om til JA.
+
+Se også [Visningsdele](#display-parts), hvis du vil vise dine svar, og [Kontaktdele](#switch-parts).
+
+= Kontaktdele {#switch-parts}
+keywords: kontakt, lyskontakt, tastetryk, tast, tastatur, museknap, musafstand, dynamitudløser, omskifter, fordeler
+
+Fanen med kontakten. Det er de dele, du styrer din opfindelse med, plus de dele, der leder ledningerne den rigtige vej.
+
+## Side 1: betjening
+- **Lyskontakt** – klik på den for at skifte mellem TIL og FRA. Du vælger, om den starter som TIL eller FRA.
+- **Tastetryk** – TIL, mens dets tast på tastaturet bliver holdt nede. Du vælger bogstavet eller cifferet; du kan også klikke på det med musen.
+- **Museknap** – TIL, mens en museknap bliver holdt nede, hvor som helst i vinduet.
+- **Musafstandsmåler** – måler i centimeter, hvor langt musen bevæger sig, mens du holder en knap nede.
+- **Dynamitudløser** – tryk den ned én gang, så slår den TIL og bliver ved med det, indtil opfindelsen stopper.
+
+## Side 2: styring
+- **Omskifter** – to dataindgange, én udgang. Normalt slipper den øverste indgang igennem; send TIL til indgangen foroven, så slipper den nederste igennem i stedet.
+- **Tovejsfordeler**, **Trevejsfordeler**, **Firevejsfordeler** – kopierer det, der kommer ind (TIL/FRA, et tal eller en lyd), til hver udgang. Da hvert [stik kun kan have én ledning](#wires), er det med dem, at én del kan forsyne flere andre.
+
+= Tekstdele {#text-parts}
+keywords: tekst, etiket, beskedliste, opslagstavle, klistermærke, ord, titel, pynt
+
+Fanen med bogstavet A.
+
+## Side 1
+- **Etiket** – et navn eller en note på din opfindelse, med lille eller stor skrift. Den har ingen stik.
+- **Beskedliste** – rummer fire beskeder. Send 1, 2, 3 eller 4 ind for at vise den besked, eller 0 for ikke at vise nogen.
+- **Opslagstavle** – viser en længere besked, som du selv har skrevet, mens dens indgang er TIL.
+
+## Side 2 til 4
+- **Klistermærker** – ti billeder, der bare får din opfindelse til at se flot ud. De kan ikke forbindes med noget.
+
+Gåder bruger etiketter og opslagstavler til at give dig deres instruktioner. Se [Løs gåder](#puzzles).
+
+= Superdele {#super-parts}
+keywords: superdele, naturvidenskab, vind, tab, tjekker, pendul, tyngdekammer, kanon, hjerte, solsystemet, planet, forsøg
+
+Fanen med planeten: videnskabslaboratoriet og den del, der afslutter spil.
+
+## Side 1
+- **Vind/tab-tjekker** – venter på, at dens indgang når et mål, og spiller så en vinder- eller taberlyd og standser opfindelsen. Se [Vind/tab-tjekkeren](#win-lose).
+- **Pendul** – begynder at svinge, når dets indgang slår til. Lav om på længden og tyngdekraften for at se, hvordan svingningen ændrer sig; det kan sende ud, hvor lang tid én svingning tager, eller TIL, hver gang det passerer midten.
+- **Tyngdekammer** – når dets indgang slår til, taber det en fjer, en elefant eller en baseball fra en højde, du vælger, på den planet, du vælger, og slår TIL, når tingen lander.
+- **Kanon** – affyrer en kugle, når dens indgang slår til. Den kan sende afstanden, højden eller farten ud, eller TIL, når kuglen lander. Den regner i meter og kilometer i timen.
+
+## Side 2
+- **Hjerte** – slår som hjertet i et dyr, du vælger, fra en ørkenrotte til en elefant. Det sender TIL ved hvert slag, eller pulsen eller hjertets vægt.
+- **Solsystemet** – vælg en planet, så sender det en oplysning om den ud som et tal: dens størrelse, hvor lang dens dag eller dens år er, dens afstand til solen og meget mere.
+
+## Side 3
+Når [forbedringerne](#openwgt-settings) er slået til, har en sidste side to dele, som er OpenWGT's egne: **senderen** og **modtageren**, der lader opfindelser snakke sammen over internettet. Se [Sender og modtager](#network-parts).
+
+Tip: en [omregner](#number-parts) laver kanonens meter om til fod.
+
+= Oscilloskopet {#oscilloscope}
+keywords: oscilloskop, skop, graf, spor, streg, bølge, firkantbølge, signal, frys, hold, tidsskala, talområde
+
+En del, som er OpenWGT's egen, ikke originalens: den tegner det, der kommer ind i dens to indgange, som to streger, der hele tiden bevæger sig videre, mens opfindelsen kører, ligesom skærmen på et rigtigt oscilloskop. Den er den sidste af [visningsdelene](#display-parts), når [forbedringerne](#openwgt-settings) er slået til.
+
+- **A** (gul) og **B** (blå) – forbind tal eller TIL/FRA-signaler med dem. Tal går op og ned; et TIL/FRA-signal bliver tegnet som en firkantbølge, A's over B's.
+- **Den nederste indgang** – et TIL holder billedet stille, så du kan kigge på det; FRA lader det køre videre.
+- **Udgangen** – sender det ud, der kommer ind i A, så du kan sætte oscilloskopet midt på en ledning.
+
+I modsætning til [kurveskriveren](#display-parts) bliver det aldrig fuldt: når stregen når højre side, glider billedet mod venstre, og den ældste del forsvinder ud af skærmen. Tryk på START igen for at få en tom skærm.
+
+## Indstillinger
+- **Talområde** – **Automatisk** tilpasser skærmen til tallene (skærmen viser det øverste og det nederste tal i sine hjørner). Vælg **Fra**, og skriv to tal for at holde området fast; tal uden for det bliver ved kanten.
+- **Tidsskala** – hvor hurtigt stregerne bevæger sig: ved **1×** flytter billedet sig én prik for hvert tik (60 i sekundet), ved **8×** én prik for hvert ottende tik, så det viser otte gange så lang tid.
+- **Kun prikker** – tegner en prik for hvert øjeblik i stedet for sammenhængende streger.
+
+Tip: forbind en metronom med B og en tilfældighedsgenerator med A, og se tallene skifte på hvert slag.
+
+= Sender og modtager {#network-parts}
+keywords: sender, modtager, netværk, internet, online, kanal, kanalnavn, ven, langt væk, relæ, optaget, lampe, privatliv
+
+To dele, som er OpenWGT's egne, ikke originalens: de lader opfindelser snakke sammen over internettet, fra én computer til en anden. De ligger på den sidste side af [superdelene](#super-parts), når [forbedringerne](#openwgt-settings) er slået til.
+
+- **Sender** – sender det, der er forbundet til den – et TIL/FRA-signal, et tal eller et billede – til alle modtagere med det samme kanalnavn. Den sender, når du trykker på START, og derefter hver gang dens indgang ændrer sig. En lyd sender ingenting.
+- **Modtager** – sender det ud, som dens sender sender. Indtil der kommer noget, og efter at senderen er gået, sender den FRA og 0.
+
+## Kanalnavne
+Hver ny sender eller modtager får et kanalnavn af tre tilfældige ord, som *cat-sun-oak*, der står på dens display. Dobbeltklik på delen for at se eller ændre det, eller klik på **Tilfældig** for at få et nyt. Fortæl navnet til en ven: en modtager med det navn i vennens opfindelse får det, din sender sender. Et navn har op til 20 bogstaver (a til z, uden æ, ø og å), cifre og bindestreger; store bogstaver bliver til små, og mellemrum bliver til bindestreger.
+
+## Lampen
+- grå: ikke forbundet (intet internet, eller prøver igen);
+- rød: forbundet, men der er ingen i den anden ende;
+- gul: den anden ende er der, men dens opfindelse står stille;
+- grøn: opfindelsen i den anden ende kører.
+
+En senders lampe viser dens modtagere: grøn, så snart en af dem kører. Én sender kan snakke med mange modtagere, men en kanal har kun én sender ad gangen: en sender nummer to viser **OPTAGET** og tager over, når den første går.
+
+## Godt at vide
+- Delene forbinder sig, så snart opfindelsen er åben, og slipper igen, når den bliver lukket, når delen bliver slettet, eller når dens kanalnavn ændres.
+- Det, der går over internettet: kanalnavnet, om hver opfindelse kører, og senderens værdier. Intet andet om dig eller din opfindelse, og relæet midt imellem gemmer ingenting.
+- Alle, der kender et kanalnavn, kan sende til det eller lytte med, så send ikke hemmeligheder, og vælg et nyt navn med **Tilfældig**, hvis fremmede dukker op.
+- Det originale Widget Workshop kender ikke disse dele: det åbner en opfindelse, der har dem, men uden dem.
+
+= Løs gåder {#puzzles}
+keywords: gåde, gåder, indlæs gåde, udfordring, løst, låst
+
+En gåde er en opfindelse, der ikke er helt færdig. Din opgave er at gøre den færdig.
+
+## Indlæs en gåde
+Vælg **Filer > Hent gåde...**. Vælg en gåde på listen, og klik på **OK** (eller dobbeltklik på den). Gåder, du allerede har løst, har et **+** foran navnet. **Glem løste gåder** fjerner alle mærkerne, så du kan begynde helt forfra.
+
+## Sådan fungerer en gåde
+- **Instruktionerne står på arbejdsfladen**, skrevet på etiketter og opslagstavler. Læs dem først!
+- **Nogle dele og ledninger er låst.** De bliver ikke fremhævet under markøren, og du kan ikke flytte dem, klippe dem over eller forbinde dem på en ny måde. De hører til gåden.
+- **Byggekassen kan være begrænset.** Et lille tal på en del i byggekassen viser, hvor mange du må tage endnu; grå dele kan slet ikke bruges. Sletter du en del, får du den tilbage.
+- **En vind/tab-tjekker afgør det.** Når din opfindelse gør det, gåden beder om, spiller [vind/tab-tjekkeren](#win-lose) sin vinderlyd, standser opfindelsen og mærker gåden som løst.
+
+## Begynd forfra
+**Filer > Gendan** stiller gåden tilbage, som den var, da du indlæste den.
+
+## Gem dit arbejde
+**Filer > Gem som...** gemmer din løsning som en almindelig opfindelse: låsene og byggekassens grænser forsvinder, og den er ikke længere en gåde. Vil du lave dine egne gåder? Se [Lav dine egne gåder](#make-puzzles).
+
+= Vind/tab-tjekkeren {#win-lose}
+keywords: vind, tab, tjekker, stopper, spillet slut, slut, mål
+
+Vind/tab-tjekkeren på fanen [Superdele](#super-parts) lader en opfindelse slutte af sig selv. Den har én indgang.
+
+I dens indstillinger vælger du, hvad den venter på:
+
+- **Vind når den er: Sand eller Falsk** – den venter på, at dens indgang bliver TIL (eller FRA).
+- **Vind/tab når den er:** lig med, ikke lig med, større end, mindre end, større end eller lig med eller mindre end eller lig med **tallet**, du skriver,
+
+og hvad den spiller:
+
+- **Vinderlyd** – en glad slutning. I en gåde mærker den gåden som løst.
+- **Taberlyd** – en trist slutning, når tiden eller forsøgene er brugt op.
+
+Så snart dens indgang passer, spiller tjekkeren sin animation og lyd og standser opfindelsen.
+
+Du kan sætte mere end én ind i en opfindelse: én med vinderlyden, der holder øje med det rigtige svar, og én med taberlyden, der holder øje med et stopur, så du får et spil mod uret.
+
+= Lav dine egne gåder {#make-puzzles}
+keywords: lav gåde, forfatter, lås, begrænsning, antal i byggekassen, numerisk tastatur
+
+Enhver opfindelse kan blive til en gåde for en ven. Byg de dele af opfindelsen, der skal være givet på forhånd, skriv instruktionerne på etiketter eller en opslagstavle, og tilføj en [vind/tab-tjekker](#win-lose), der opdager, når gåden er løst. Derefter:
+
+- **Lås dele og ledninger.** Peg på en del eller en ledning, og tryk på **L**. Så er den låst: den kan ikke længere flyttes, klippes over eller forbindes på en ny måde. (Rediger > Fortryd tager en lås tilbage.)
+- **Begræns byggekassen.** Peg på en del i byggekassen eller på en af samme slags på arbejdsfladen, og tryk på **+** eller **-** på det numeriske tastatur. Det første + på en ubegrænset del sætter den til 0 (ingen at tage); hvert + derefter giver én mere. Trykker du - under 0, bliver den ubegrænset igen.
+- **Gem den** med Filer > Gem som... Låsene og begrænsningerne bliver gemt med, og de kommer tilbage, når din ven åbner filen.
+
+En opfindelse, der er åbnet fra en fil, tæller ikke som en af de indbyggede gåder, så dens vinderlyd sætter ikke et + på gådelisten – men tjekkeren afslutter stadig spillet.
+
+= Gem og åbn opfindelser {#files}
+keywords: gem, åbn, ny, gendan, fil, wgt, indlæs, slip
+
+Opfindelser bliver gemt som **.wgt**-filer, den samme slags, som det originale Widget Workshop laver, så opfindelser kan rejse begge veje.
+
+- **Filer > Ny** giver dig en tom arbejdsflade.
+- **Filer > Åbn...** åbner en gemt opfindelse.
+- **Filer > Gem** gemmer din opfindelse igen under dens navn. Første gang spørger den efter et.
+- **Filer > Gem som...** gemmer den under et nyt navn.
+- **Filer > Gendan** går tilbage til den udgave, du gemte sidst.
+
+Hvis din opfindelse er for spredt ud til en lille skærm, tilbyder OpenWGT måske, når du gemmer, at flytte delene tættere sammen, så venner med Macintosh-udgaven af Widget Workshop også kan åbne den. Du kan sætte flueben i feltet for at beholde dit svar.
+
+## Slip en fil
+Du kan også trække en .wgt-fil fra din computer hen på OpenWGT-vinduet for at åbne den.
+
+## I en webbrowser
+I browseren arbejder Åbn og Gem med browserens eget lager. **Filer > Gem til hentning** giver dig din opfindelse som en fil, du kan beholde, og med **Filer > Hent en opfindelse...** kan du vælge en opfindelse, der er gemt i browseren, og hente den som en fil. Hvis du vil have en fil ind, slipper du den på siden.
+
+Før OpenWGT erstatter en opfindelse, du har ændret, bliver du spurgt, om du vil gemme den først. Se også [Eksempelopfindelserne](#samples) og [Links til opfindelser](#links).
+
+= Eksempelopfindelserne {#samples}
+keywords: eksempler, eksempelopfindelser, funwidge, idéer
+
+OpenWGT har færdige opfindelser, som du kan lege med, skille ad og lære af.
+
+Vælg **Filer > Åbn...**, og åbn listen **Søg i** øverst i vinduet. Under **OpenWGT-eksempler** finder du mappen **FUNWIDGE** med eksemplerne. Åbn et, tryk på START, og se, hvad det gør; tryk så på STOP, og se, hvordan det er forbundet. Dobbeltklik på en del for at se, hvordan den er indstillet.
+
+Du må ændre et eksempel lige så meget, du vil. Hvis du vil beholde dine ændringer, gemmer du det med **Gem som...** i en mappe for dig selv.
+
+Uden cd'en er eksemplerne OpenWGT's egne; med cd'en er de originalens, under **Widget Workshop-cd'en**.
+
+= Links til opfindelser {#links}
+keywords: link, deling, udklipsholder, kopiér link, åbn link, URL, web
+
+En opfindelse kan være i et weblink, så du kan dele den i en besked eller en e-mail.
+
+- **Filer > Kopiér link til opfindelsen** lægger et link til din opfindelse i Udklipsholder. Sæt det ind, hvor du vil. Alle, der åbner det, får din opfindelse i OpenWGT i deres webbrowser.
+- **Filer > Åbn link til opfindelse** (Ctrl+V) åbner den opfindelse, hvis link ligger i Udklipsholder.
+
+Links til opfindelser med mange dele bliver længere, og hver optager gør et link meget længere, fordi den har hele sin optagelse med. Nogle chatprogrammer klipper lange beskeder af.
+
+Et link er ikke en gemt fil: brug også [Filer > Gem](#files) for at beholde din opfindelse. Kopiér link til opfindelsen kan ikke vælges, mens en gåde er indlæst.
+
+= Selvstændige opfindelser {#standalone}
+keywords: selvstændig, exe, kører selv, importér
+
+Det originale Widget Workshop kunne gemme en opfindelse i et program for sig selv, en *selvstændig opfindelse*, der kører uden værkstedet.
+
+- **Filer > Importér selvstændig opfindelse...** åbner sådan et program og tager opfindelsen ud af det, så du kan kigge på den og ændre den.
+- **Filer > Gem som selvstændig opfindelse** findes ikke i OpenWGT; punktet forbliver gråt. Del i stedet dine opfindelser som [.wgt-filer](#files) eller [links](#links).
+
+= Optag dine egne lyde {#recording}
+keywords: optag, optager, mikrofon, wav, lydfil, stemme
+
+**Optageren** på fanen [Lyddele](#sound-parts) kan rumme en lyd, du selv har lavet, på op til omkring tre et halvt sekund.
+
+## Optag
+- Læg en optager på arbejdsfladen, og dobbeltklik på den.
+- Klik på **Optag lyd**, og tal (eller syng eller klap) ind i din mikrofon. Bjælken viser, hvor meget tid der er tilbage.
+- Klik på OK.
+
+## Hent en .WAV-fil
+Klik i stedet på **Hent en .WAV-fil**, og vælg en lydfil på din computer. Korte, enkle lyde virker bedst.
+
+## Afspil den
+Forbind noget med optagerens indgang, for eksempel et tastetryk eller en lyskontakt, og forbind dens udgang med en **højttaler**. Mens dens indgang er TIL, spiller optageren. Du kan også sende lyden gennem en lydforvandler først for at gøre den lysere, dybere eller baglæns.
+
+Optagelsen bliver gemt inde i din opfindelse. En ny optagelse havner i delen med det samme, så hvis du klikker på Annuller bagefter, kommer den gamle lyd ikke tilbage.
+
+**Lydkontakten** lytter også til din mikrofon, så den kan slå til ved et klap eller et råb. Begge skal bruge en mikrofon, og din computer eller browser spørger måske, om OpenWGT må bruge den.
+
+= Menuerne {#menus}
+keywords: menu, menuer, Filer-menuen, Rediger-menuen, Valg-menuen, Hjælp-menuen, udskriv
+
+## Filer
+- **Ny**, **Åbn...**, **Gem**, **Gem som...**, **Gendan** – se [Gem og åbn opfindelser](#files).
+- **Hent gåde...** – se [Løs gåder](#puzzles).
+- **Importér selvstændig opfindelse...**, **Gem som selvstændig opfindelse** – se [Selvstændige opfindelser](#standalone).
+- **Gem til hentning**, **Hent en opfindelse...** – kun i webbrowseren.
+- **Åbn link til opfindelse**, **Kopiér link til opfindelsen** – se [Links til opfindelser](#links).
+- **Vis udskrift**, **Indstil printer...**, **Udskriv** – med fra originalen, men OpenWGT udskriver ikke.
+- **Afslut** – lukker OpenWGT og spørger først, om du vil gemme din opfindelse.
+
+## Rediger
+- **Fortryd** – tager den sidste ændring tilbage; vælg det igen for at få ændringen tilbage.
+- **Ryd arbejdsfladen**, **Fjern alle ledninger**, **Fjern alle knudepunkter**, **Tilpas arbejdsfladen...** – se [Arbejdsfladen](#worksheet).
+
+## Valg
+- **Ensfarvet baggrund**, **Metalbølger**, **Støj**, **Stål** – arbejdsfladens baggrund.
+- **Indstillinger...** – skaleringen, forbedringerne, fuld skærm, sproget og cd'en. Se [Vinduet Indstillinger](#openwgt-settings).
+
+## Hjælp
+- **Om OpenWGT...** – titlen, versionen og listen over medvirkende. Klik, eller tryk på mellemrumstasten for at lukke det.
+- **Indhold** – denne hjælp (F1).
+
+Mens en opfindelse kører, er de fleste menupunkter grå. Tryk på STOP først.
+
+= Genvejstaster {#keys}
+keywords: tastatur, taster, genveje, genvejstaster, hurtigtaster
+
+## Når du bygger
+- **Enter** – START: sæt opfindelsen i gang.
+- **Delete** – fjern delen, ledningen eller knudepunktet under markøren.
+- **Skift** (holdt nede) – saksen, indtil du slipper.
+- **Ctrl** (holdt nede) – hånden, indtil du slipper.
+- **L** – lås delen eller ledningen under markøren (se [Lav dine egne gåder](#make-puzzles)).
+- **+** og **-** på det numeriske tastatur – ændr, hvor mange af en del byggekassen deler ud.
+
+## Når opfindelsen kører
+- **Esc** – STOP.
+- **Ctrl** (holdt nede) – træk for at skubbe hele opfindelsen.
+- Enhver tast, som et [tastetryk](#switch-parts) lytter efter.
+
+## Menuer
+- **Ctrl+N** – Ny
+- **Ctrl+O** – Åbn
+- **Ctrl+S** – Gem
+- **Ctrl+Z** eller **Alt+Backspace** – Fortryd
+- **Ctrl+V** eller **Skift+Insert** – Åbn link til opfindelse
+- **F1** – Hjælpens indhold
+- **Alt** eller **F10** – gå til menulinjen; derefter piletasterne, Enter og Esc. Alt sammen med et understreget bogstav åbner den menu.
+
+= Vinduet Indstillinger {#openwgt-settings}
+keywords: indstillinger, valgmuligheder, skalering, skala, zoom, størrelse, forbedringer, fuld skærm, sprog, engelsk, svensk, fransk, skift cd, uden cd'en, præferencer
+
+**Valg > Indstillinger...** åbner OpenWGT's eget vindue Indstillinger. Skaleringen, forbedringerne, fuld skærm og sproget skifter med det samme, og OpenWGT husker det hele til næste gang.
+
+## Skalering
+Hvor stort alting bliver tegnet. **Automatisk** følger din skærms egen indstilling; på en berøringsskærm bliver værktøjslinjerne lige så brede som skærmen. Fjern fluebenet, og brug **-** og **+** til at vælge en størrelse fra 1x til 4x i trin på en kvart.
+
+## Forbedringer
+Et par ændringer, der gør OpenWGT lidt lettere at bruge end originalen:
+
+- byggekassen viser en hel fane på én gang, med siderne under hinanden og uden sidepile;
+- værktøjslinjerne, indstillingsvinduerne og beskedboksene flytter sig i ét stykke, når du trækker i dem, ikke bare som et omrids;
+- visningsdelene får [oscilloskopet](#oscilloscope) til sidst;
+- superdelene får en sidste side med [senderen og modtageren](#network-parts).
+
+Forbedringerne er slået til fra starten. Fjern fluebenet ved **Forbedringer** for at gøre alting præcis som i originalen.
+
+## Fuld skærm
+Lader OpenWGT fylde hele skærmen, eller går tilbage til et vindue. **F11** og **Alt+Enter** gør det samme.
+
+## Sprog
+Hvert klik på sprogknappen skifter OpenWGT med det samme til det næste sprog: engelsk (English), svensk (svenska) eller fransk (français). Din opfindelse bliver liggende på arbejdsfladen, som den er; en gåde bliver indlæst igen på det nye sprog (Rediger > Fortryd giver dig det tilbage, du havde lavet). Med en cd er knappen grå: så er det cd'en, der bestemmer sproget.
+
+## Skift cd...
+Vælger et cd-billede af Widget Workshop (en .iso-fil), som OpenWGT skal bruge, og starter så værkstedet igen med det. Først bliver du spurgt, om du vil gemme din opfindelse. Hvis din computer ikke har en filvælger til det, beder OpenWGT dig om at slippe cd-billedet på vinduet i stedet; i webbrowseren beder siden om det. Se [Spil med eller uden cd'en](#cd).
+
+## Spil uden cd'en
+Med en cd starter OpenWGT i stedet igen med sine egne billeder, lyde og tekster, når det har spurgt, om du vil gemme din opfindelse. Det fortsætter uden cd'en, også de næste gange det starter, indtil **Skift cd...** vælger en. Teksterne kommer på det sprog, som sprogknappen valgte før, ellers på din computers sprog, og knappen vælger det igen.
+
+= Spil med eller uden cd'en {#cd}
+keywords: cd, iso, ingen cd, uden cd, OpenWGFX, OpenWSFX, OpenWDATA, data, original, sprog, Uppfinnarverkstan, Eurêka
+
+Du behøver ikke Widget Workshop-cd'en for at spille. OpenWGT har alt, hvad det skal bruge, selv:
+
+- **OpenWGFX** – sine egne billeder af hver del, knap og markør;
+- **OpenWSFX** – sine egne lyde;
+- **OpenWDATA** – sine egne tekster, indstillingsvinduer, menuer, gåder, eksempelopfindelser og denne hjælp på engelsk, svensk og fransk.
+
+Hver del beholder originalens størrelse, stik og opgave, så opfindelser, der er lavet med det originale Widget Workshop, åbner og virker på samme måde i OpenWGT, og omvendt.
+
+## Brug din cd
+Hvis du har den originale cd (pc/Mac-cd'en, den svenske udgave Uppfinnarverkstan, den franske udgave Eurêka, le Laboratoire du savant fou, eller cd'en til OS/2 Warp), kan OpenWGT bruge dens billeder, lyde, gåder, eksempler og hjælp i stedet og taler cd'ens sprog. Vælg den med **Skift cd...** i [Valg > Indstillinger](#openwgt-settings). OpenWGT husker dit valg. En .iso-fil i den mappe, OpenWGT starter i, bliver også fundet helt af sig selv. **Spil uden cd'en** i samme vindue går tilbage til OpenWGT's egne, indtil du vælger en cd igen.
+
+= Sådan bruger du hjælpen {#using-help}
+keywords: hjælp, indeks, tilbage, indhold, F1, søg
+
+Åbn hjælpen når som helst med **Hjælp > Indhold** eller **F1**. Hjælpevinduet svæver over værkstedet; du kan blive ved med at bygge, mens det er åbent.
+
+- Klik på et understreget ord for at hoppe til det emne.
+- **Indhold** bringer dig tilbage til listen over emner.
+- **Indeks** viser de ord, du kan slå op. Skriv de første bogstaver i et ord, vælg det på listen, og klik på **Vis**.
+- **Tilbage** går tilbage til det emne, du læste før.
+- **<<** og **>>** går gennem emnerne i rækkefølge.
+
+= Gode råd og fejlfinding {#tips}
+keywords: gode råd, tips, fejlfinding, problemer, hjælp, der sker ingenting, ingen lyd, rødt X, telefon, tablet, berøringsskærm
+
+## Min ledning vil ikke sætte sig fast
+Hvert stik kan kun have én ledning, og ledninger går kun fra en udgang til en indgang. Hvis det stik, du vil bruge, er optaget, så flyt eller fjern den gamle ledning først, eller brug en [fordeler](#switch-parts).
+
+## Jeg kan ikke høre noget
+Er der forbundet en **højttaler** for enden af dine lyddele? Er lydknappen på [kontrolpanelet](#control-box) slået til? Nogle dele, som dyrelydene, spiller kun, når deres indgang slår til.
+
+## Der sker ingenting, når jeg klikker på en del
+Delene reagerer kun, mens opfindelsen kører: tryk på START først. Hvis en del ikke vil flytte sig eller blive fremhævet, mens du bygger, er den måske låst af en [gåde](#puzzles).
+
+## Et display viser et rødt X
+Tallet kan ikke være der, eller en del kunne ikke regne et svar ud (for eksempel ved division med 0). Prøv det ticifrede display til store tal.
+
+## Jeg kan ikke se min opfindelse mere
+Brug hånden (eller hold Ctrl nede) til at skubbe den tilbage, så du kan se den, eller vælg **Rediger > Tilpas arbejdsfladen...**.
+
+## Ups!
+**Rediger > Fortryd** (Ctrl+Z) tager den sidste ændring tilbage.
+
+## Byg trin for trin
+Tilføj en eller to dele ad gangen, tryk på START, tjek, at de virker, og tilføj så flere. Forbind et trecifret display med en udgang for at se, hvad en del sender.
+
+## På en telefon eller tablet
+Et tryk er et klik, og en finger, der holdes stille på en del, åbner dens indstillinger, ligesom et dobbeltklik gør. I webbrowseren kommer tastaturet frem, når du trykker på et felt, du kan skrive i. Vend telefonen om på siden for at få et større værksted, og slå **Fuld skærm** til i [Valg > Indstillinger](#openwgt-settings).
+
+= Om OpenWGT {#about}
+keywords: om, medvirkende, tak, licens, AGPL, Maxis, Doridian, ophavsret, copyright, version, LGPL, OFL, skrifttyper
+
+**OpenWGT** er en spilmotor med åben kildekode til **Widget Workshop: A Mad Scientist's Laboratory**, det opfinderlegetøj, som Maxis udgav i 1995 (på svensk Uppfinnarverkstan, på fransk Eurêka, le Laboratoire du savant fou). Den genskaber værkstedet helt fra bunden til nutidens computere – Linux, Windows, macOS og webbrowseren – så originalens opfindelser og gåder bliver ved med at virke.
+
+## Medvirkende
+OpenWGT er en forgrening af Doridians port af Widget Workshop (github.com/Doridian/GadgetGenerator), som genskabte, hvordan spillet virker. Denne forgrening tilføjer sine egne billeder (OpenWGFX), lyde (OpenWSFX) og data (OpenWDATA: teksterne, indstillingsvinduerne, gåderne, eksempelopfindelserne og denne hjælp), så den kører uden den originale cd, sammen med rettelser og nye funktioner som links til opfindelser og vinduet Indstillinger.
+
+## Licens
+OpenWGT er fri software under GNU Affero General Public License, version 3 eller senere (AGPL-3.0-or-later). Dets egne billeder, lyde og data har samme licens. Du må bruge, studere, dele og ændre det på de betingelser, licensen giver. Skrifttyperne, der følger med, har deres egne licenser: MS Sans Serif og Small Fonts fra Wine har GNU Lesser General Public License, version 2.1 eller senere, og Widget Sans, der er lavet ud fra Liberation Sans, har SIL Open Font License 1.1.
+
+## Widget Workshop
+Widget Workshop er (c) Maxis, og navnet er et varemærke, der tilhører dets ejere. OpenWGT er et uofficielt projekt, som hverken er lavet, godkendt eller støttet af Maxis eller Electronic Arts, og det indeholder ingen af det originale spils data. For at bruge originalens billeder og lyde skal du have din egen kopi af cd'en.
+
+Tak til alle, der lavede det originale legetøj, og til alle, der holder det i live.
