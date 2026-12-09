@@ -72,7 +72,7 @@ label t1 0 "Trúcche LÓUF, tánne R"
 part t2 TxLb 16 329
 label t2 0 "(álde chlápho dén R-chnóph),"
 part t3 TxLb 16 346
-label t3 0 "sô wírfest tû dîa wúrfela."
+label t3 0 "sô wírfest tû dîe wúrfela."
 part t4 TxLb 16 370
 label t4 0 "Wírf 7, sô lóbônt sîe dih!"
 part t5 TxLb 16 387
