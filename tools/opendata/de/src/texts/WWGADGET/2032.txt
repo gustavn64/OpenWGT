@@ -1,0 +1,1 @@
+Mit diesem Bauteil steuert die Maustaste deine Erfindung: Es ist an, solange eine Maustaste gedrückt ist.

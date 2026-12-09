@@ -1,0 +1,590 @@
+{
+ "1000": [
+  [
+   107,
+   "8 848 m (Mount Everest)"
+  ],
+  [
+   107,
+   "1 280 m (Vesuv)"
+  ],
+  [
+   107,
+   "448 m (Empire State Building)"
+  ],
+  [
+   107,
+   "300 m (Eiffelturm)"
+  ],
+  [
+   107,
+   "6 m (T. rex)"
+  ],
+  [
+   107,
+   "1,8 m (großer Mensch)"
+  ],
+  [
+   109,
+   "Sonne (28 g)"
+  ],
+  [
+   109,
+   "Jupiter (2,36 g)"
+  ],
+  [
+   109,
+   "Erde (1 g)"
+  ],
+  [
+   109,
+   "Mond (0,17 g)"
+  ],
+  [
+   111,
+   "Planet Erde (5,99E+24 kg)"
+  ],
+  [
+   111,
+   "Großer Elefant (5 900 kg)"
+  ],
+  [
+   111,
+   "Erwachsener (79 kg)"
+  ],
+  [
+   111,
+   "Stubenfliege (0,00014 kg)"
+  ]
+ ],
+ "1001": [
+  [
+   107,
+   "Sonne (28 g)"
+  ],
+  [
+   107,
+   "Jupiter (2,36 g)"
+  ],
+  [
+   107,
+   "Erde (1 g)"
+  ],
+  [
+   107,
+   "Mond (0,17 g)"
+  ],
+  [
+   109,
+   "8 848 m (Mount Everest)"
+  ],
+  [
+   109,
+   "1 280 m (Vesuv)"
+  ],
+  [
+   109,
+   "448 m (Empire State Building)"
+  ],
+  [
+   109,
+   "300 m (Eiffelturm)"
+  ],
+  [
+   109,
+   "6 m (T. rex)"
+  ],
+  [
+   109,
+   "1,8 m (großer Mensch)"
+  ],
+  [
+   111,
+   "Feder"
+  ],
+  [
+   111,
+   "Elefant"
+  ],
+  [
+   111,
+   "Baseball"
+  ]
+ ],
+ "1002": [
+  [
+   107,
+   "Apollo 10 (27 200 km/h)"
+  ],
+  [
+   107,
+   "Gewehrkugel (1 100 km/h)"
+  ],
+  [
+   107,
+   "Düsenflugzeug (600 km/h)"
+  ],
+  [
+   107,
+   "Schneller Wurf (100 km/h)"
+  ],
+  [
+   107,
+   "Keine"
+  ],
+  [
+   109,
+   "Sonne (28 g)"
+  ],
+  [
+   109,
+   "Jupiter (2,36 g)"
+  ],
+  [
+   109,
+   "Erde (1 g)"
+  ],
+  [
+   109,
+   "Mond (0,17 g)"
+  ],
+  [
+   111,
+   "8 848 m (Mount Everest)"
+  ],
+  [
+   111,
+   "1 280 m (Vesuv)"
+  ],
+  [
+   111,
+   "448 m (Empire State Building)"
+  ],
+  [
+   111,
+   "300 m (Eiffelturm)"
+  ],
+  [
+   111,
+   "6 m (T. rex)"
+  ],
+  [
+   111,
+   "1,8 m (großer Mensch)"
+  ]
+ ],
+ "1003": [
+  [
+   107,
+   "Hund"
+  ],
+  [
+   107,
+   "Katze"
+  ],
+  [
+   107,
+   "Hahn"
+  ],
+  [
+   107,
+   "Kuh"
+  ]
+ ],
+ "1007": [
+  [
+   108,
+   "1-10"
+  ],
+  [
+   108,
+   "1-100"
+  ]
+ ],
+ "1008": [
+  [
+   109,
+   "A (440 Hz)"
+  ],
+  [
+   109,
+   "Gis (415,30 Hz)"
+  ],
+  [
+   109,
+   "G (392 Hz)"
+  ],
+  [
+   109,
+   "Fis (369,99 Hz)"
+  ],
+  [
+   109,
+   "F (349,23 Hz)"
+  ],
+  [
+   109,
+   "E (329,63 Hz)"
+  ],
+  [
+   109,
+   "Dis (311,13 Hz)"
+  ],
+  [
+   109,
+   "D (293,66 Hz)"
+  ],
+  [
+   109,
+   "Cis (277,18 Hz)"
+  ],
+  [
+   109,
+   "C (261,63 Hz)"
+  ],
+  [
+   109,
+   "H (246,94 Hz)"
+  ],
+  [
+   109,
+   "Ais (233,08 Hz)"
+  ],
+  [
+   109,
+   "A (220 Hz)"
+  ]
+ ],
+ "1009": [],
+ "1010": [],
+ "1011": [
+  [
+   107,
+   "1   /  60 Sek."
+  ],
+  [
+   107,
+   "2   /  30 Sek."
+  ],
+  [
+   107,
+   "5   /  12 Sek."
+  ],
+  [
+   107,
+   "10  /   6 Sek."
+  ],
+  [
+   107,
+   "30  /   2 Sek."
+  ],
+  [
+   107,
+   "60  /   1 Sek."
+  ],
+  [
+   107,
+   "120 / 0,5 Sek."
+  ]
+ ],
+ "1015": [
+  [
+   108,
+   "0-10"
+  ],
+  [
+   108,
+   "0-100"
+  ]
+ ],
+ "1017": [
+  [
+   107,
+   "Erwachsener Mensch"
+  ],
+  [
+   107,
+   "Baby"
+  ],
+  [
+   107,
+   "Kaninchen"
+  ],
+  [
+   107,
+   "Schildkröte"
+  ],
+  [
+   107,
+   "Elefant"
+  ],
+  [
+   107,
+   "Katze"
+  ],
+  [
+   107,
+   "Hund"
+  ],
+  [
+   107,
+   "Rennmaus"
+  ]
+ ],
+ "2000": [
+  [
+   107,
+   "Merkur"
+  ],
+  [
+   107,
+   "Venus"
+  ],
+  [
+   107,
+   "Erde"
+  ],
+  [
+   107,
+   "Mars"
+  ],
+  [
+   107,
+   "Jupiter"
+  ],
+  [
+   107,
+   "Saturn"
+  ],
+  [
+   107,
+   "Uranus"
+  ],
+  [
+   107,
+   "Neptun"
+  ],
+  [
+   107,
+   "Pluto"
+  ],
+  [
+   109,
+   "Durchmesser (km)"
+  ],
+  [
+   109,
+   "Tageslänge (Erdstunden)"
+  ],
+  [
+   109,
+   "Jahreslänge (Erdtage)"
+  ],
+  [
+   109,
+   "Abstand zur Sonne (Mio. km)"
+  ],
+  [
+   109,
+   "Masse (x 1 000 000 000 000 Gigatonnen)"
+  ],
+  [
+   109,
+   "Dichte (Wasser = 1)"
+  ],
+  [
+   109,
+   "Schwerkraft (Erde = 1)"
+  ],
+  [
+   109,
+   "Bahntempo (x 1 000 km/h)"
+  ]
+ ],
+ "2005": [
+  [
+   107,
+   "Quadratwurzel"
+  ],
+  [
+   107,
+   "Quadrat"
+  ],
+  [
+   107,
+   "Fakultät"
+  ],
+  [
+   107,
+   "Sin"
+  ],
+  [
+   107,
+   "Cos"
+  ],
+  [
+   107,
+   "Tan"
+  ],
+  [
+   107,
+   "Ganzzahl"
+  ]
+ ],
+ "2020": [
+  [
+   107,
+   "°Celsius in °Fahrenheit"
+  ],
+  [
+   107,
+   "°Fahrenheit in °Celsius"
+  ],
+  [
+   107,
+   "Meter in Fuß"
+  ],
+  [
+   107,
+   "Fuß in Meter"
+  ],
+  [
+   107,
+   "Kilogramm in Pfund"
+  ],
+  [
+   107,
+   "Pfund in Kilogramm"
+  ]
+ ],
+ "2035": [
+  [
+   107,
+   "Mondphasen"
+  ],
+  [
+   107,
+   "Gedankenlesekarten"
+  ],
+  [
+   107,
+   "Sternzeichen"
+  ],
+  [
+   107,
+   "Wahrsagerin"
+  ],
+  [
+   107,
+   "Zahlen"
+  ],
+  [
+   107,
+   "Rockstar"
+  ]
+ ],
+ "2038": [
+  [
+   109,
+   "Eine Terz höher"
+  ],
+  [
+   109,
+   "Eine Quinte höher"
+  ],
+  [
+   109,
+   "Eine Oktave höher"
+  ],
+  [
+   109,
+   "Eine Terz tiefer"
+  ],
+  [
+   109,
+   "Eine Quinte tiefer"
+  ],
+  [
+   109,
+   "Eine Oktave tiefer"
+  ]
+ ],
+ "2040": [
+  [
+   107,
+   "Hund"
+  ],
+  [
+   107,
+   "Katze"
+  ],
+  [
+   107,
+   "Hahn"
+  ],
+  [
+   107,
+   "Kuh"
+  ]
+ ],
+ "2041": [
+  [
+   107,
+   "Summer"
+  ],
+  [
+   107,
+   "Alarm"
+  ],
+  [
+   107,
+   "Glockenspiel"
+  ],
+  [
+   107,
+   "Klatschen"
+  ],
+  [
+   107,
+   "Atem"
+  ],
+  [
+   107,
+   "Lachen"
+  ],
+  [
+   107,
+   "Kuckuck"
+  ],
+  [
+   107,
+   "Seltsam"
+  ],
+  [
+   107,
+   "Gruselig"
+  ],
+  [
+   107,
+   "Akkord\u0000"
+  ]
+ ],
+ "2044": [
+  [
+   113,
+   "10 Sekunden"
+  ],
+  [
+   113,
+   "1 Minute"
+  ],
+  [
+   113,
+   "10 Minuten"
+  ],
+  [
+   113,
+   "1 Stunde"
+  ]
+ ]
+}

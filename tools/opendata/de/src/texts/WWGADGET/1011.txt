@@ -1,0 +1,1 @@
+Das Metronom hält einen gleichmäßigen Takt und sendet bei jedem Schlag einen kurzen EIN-Impuls aus. Du bestimmst, wie viele Schläge es pro Minute macht.

@@ -1,6 +1,6 @@
 //! The network parts' own pictures, dialogs, texts and tables, built into
 //! the port from `crates/engine/opennet` (`tools/opennet`), with their
-//! words in Swedish and French in `opennet-sv` and `opennet-fr`: the
+//! words in each language in `opennet-<code>` (`opennet-sv` ...): the
 //! layout of OpenWGFX's pictures (`crate::opengfx`) and OpenWDATA's
 //! resources (`crate::opendata`) in one folder.
 //!
@@ -19,8 +19,7 @@ use crate::assets::{Embedded, Source};
 use crate::lang::Lang;
 
 include!(concat!(env!("OUT_DIR"), "/opennet_files.rs"));
-include!(concat!(env!("OUT_DIR"), "/opennet-sv_files.rs"));
-include!(concat!(env!("OUT_DIR"), "/opennet-fr_files.rs"));
+include!(concat!(env!("OUT_DIR"), "/opennet_langs.rs"));
 
 /// The random channel names' words, in the pack.
 pub const WORDS_FILE: &str = "words.txt";
@@ -35,7 +34,7 @@ pub fn builtin() -> Embedded {
 /// pictures, dialogs and texts.
 #[must_use]
 pub fn builtin_for(lang: Lang) -> Box<dyn Source> {
-    crate::port_parts::embedded(BUILTIN, BUILTIN_SV, BUILTIN_FR, lang)
+    crate::port_parts::embedded(BUILTIN, BUILTIN_LANGS, lang)
 }
 
 /// The words random channel names are made of (`tools/opennet/src/words.txt`):
@@ -63,23 +62,21 @@ mod tests {
     use crate::gfx::Pictures;
     use formats::tables::KnotKind;
 
-    /// The words each language's pack has, and its CD's string 2564 (the
-    /// Text Label's name, the last of block 161 the game has).
-    fn words(lang: Lang) -> (&'static str, &'static str, &'static str, &'static str) {
-        match lang {
-            Lang::En => ("Sender", "Receiver", "BUSY", "Channel name:"),
-            Lang::Sv => ("Sändare", "Mottagare", "UPPTAGEN", "Kanalnamn:"),
-            Lang::Fr => ("Émetteur", "Récepteur", "OCCUPÉ", "Nom du canal\u{a0}:"),
-        }
+    /// The words each language's pack has, as its sources have them: the
+    /// Sender's, the Receiver's and BUSY, and the channel's label.
+    fn words(lang: Lang) -> (String, String, String, String) {
+        let w = |id| crate::l10n_tests::string("opennet", lang, id).unwrap();
+        let channel = crate::l10n_tests::dialog_text("opennet", lang, 2900, 105).unwrap();
+        (w(2565), w(2566), w(super::super::parts::BUSY_STRING), channel)
     }
 
     /// What the parts need, in `lang`, whatever the rest of `a` is.
     fn check(a: &Assets, lang: Lang) {
         let (send, recv, busy, channel) = words(lang);
         assert!(a.pack_problems.is_empty(), "{:?}", a.pack_problems);
-        assert_eq!(a.string(2565).as_deref(), Some(send));
-        assert_eq!(a.string(2566).as_deref(), Some(recv));
-        assert_eq!(a.string(super::super::parts::BUSY_STRING).as_deref(), Some(busy));
+        assert_eq!(a.string(2565).as_ref(), Some(&send));
+        assert_eq!(a.string(2566).as_ref(), Some(&recv));
+        assert_eq!(a.string(super::super::parts::BUSY_STRING).as_ref(), Some(&busy));
         let knots = |t| crate::gadget::knots(a, t);
         let s = knots(1900);
         let r = knots(1901);
@@ -102,12 +99,12 @@ mod tests {
         for k in [&s[0], &r[0]] {
             assert!((0..88).contains(&k.def.at.h) && (0..50).contains(&k.def.at.v));
         }
-        for (id, title) in [(2900u16, send), (2901, recv)] {
+        for (id, title) in [(2900u16, &send), (2901, &recv)] {
             let d = formats::dialog::Dialog::parse(a.get(Module::Exe, formats::pe::RT_DIALOG, u32::from(id)).unwrap())
                 .unwrap();
-            assert_eq!(d.title, title);
+            assert_eq!(&d.title, title);
             let text = |i: u16| d.items.iter().find(|c| c.id == i).map(|c| c.title.clone());
-            assert_eq!(text(105), Some(formats::dialog::Field::Text(channel.into())));
+            assert_eq!(text(105), Some(formats::dialog::Field::Text(channel.clone())));
             assert!(text(102).is_some() && text(103).is_some() && text(106).is_some() && text(107).is_some());
             let info = formats::tables::gadget_info(a.get(Module::Gadget, rt::INFO, u32::from(id)).unwrap()).unwrap();
             assert_eq!((info.id, info.dialog, info.doc), (id, id, id + 2000));
@@ -148,7 +145,9 @@ mod tests {
             l.resources.remove(&(Module::Gadget, rt::PICTURES, 1900)).unwrap()
         };
         let en = frame(Lang::En);
-        assert!(frame(Lang::Sv) != en && frame(Lang::Fr) != en);
+        for lang in Lang::ALL.into_iter().filter(|&l| l != Lang::En) {
+            assert!(frame(lang) != en, "{lang:?}");
+        }
     }
 
     #[test]

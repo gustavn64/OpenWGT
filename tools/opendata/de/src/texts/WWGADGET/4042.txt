@@ -1,0 +1,2 @@
+Bautipp:
+Ein Lautsprecher kann auch eine Zahl spielen: Verbinde ihn direkt mit einem Schieberegler oder einer dreistelligen Zahl, dann spielt er einen Ton mit so vielen Hertz (440 ist das A, nach dem Musiker stimmen). Ein JA-Signal gibt ein tiefes Brummen, solange es an ist.
