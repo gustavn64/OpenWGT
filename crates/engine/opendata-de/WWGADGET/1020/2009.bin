@@ -1,0 +1,1 @@
+Das ODER-Gatter hat zwei Eingänge und einen Ausgang. Wenn mindestens ein Eingang JA ist, sagt der Ausgang JA (1); nur wenn beide Eingänge NEIN sind, sagt er NEIN (0). Jede Zahl außer 0 zählt als JA.

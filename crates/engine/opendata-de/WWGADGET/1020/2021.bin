@@ -1,0 +1,1 @@
+Der Vergleicher prüft die Zahl von links (die erste) gegen die Zahl von oben (die zweite). Du wählst den Test: gleich, ungleich, größer als, kleiner als, größer oder gleich oder kleiner oder gleich. Stimmt der Test, sendet er WAHR (1) aus, sonst FALSCH (0).

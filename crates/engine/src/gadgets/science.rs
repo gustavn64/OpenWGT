@@ -1259,6 +1259,8 @@ mod tests {
         assert_eq!(local_number("8 848 m (Mount Everest)", Lang::Sv), (8848.0, 0));
         assert_eq!(local_number("1,83 m (grande personne)", Lang::Fr), (1.83, 2));
         assert_eq!(local_number("(39 889 km/h)", Lang::Fr), (39_889.0, 0));
+        assert_eq!(local_number("8\u{a0}848 m (Mount Everest)", Lang::De), (8848.0, 0));
+        assert_eq!(local_number("Mond (0,17 g)", Lang::De), (0.17, 2));
     }
 
     /// The presets are read by their place in the list, not their text

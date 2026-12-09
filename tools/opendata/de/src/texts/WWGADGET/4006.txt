@@ -1,0 +1,2 @@
+Bautipp:
+Lass die Münze mit einem Lichtschalter immer weiter werfen und schicke das Ergebnis in einen Summierer, eingestellt auf Durchschnitt: Je mehr Würfe, desto näher kommt der Durchschnitt an 0,5 – halb Kopf, halb Zahl.

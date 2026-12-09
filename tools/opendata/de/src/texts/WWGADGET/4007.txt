@@ -1,0 +1,2 @@
+Bautipp:
+Kreuze Zahl verbergen an, und du hast ein geheimes Zahlenschloss: Vergleiche die Zehnertastatur mit einer kleinen dreistelligen Zahl, die den Code enthält, über einen Vergleicher auf gleich, und schicke das Ergebnis an einen Gewinnprüfer. Die Tastatur gibt erst etwas heraus, wenn ENTER gedrückt wird.

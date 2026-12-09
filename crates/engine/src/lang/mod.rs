@@ -98,7 +98,7 @@ languages! {
     Sv => sv { code: "sv", name: "svenska", langid: Some(0x1d), cancel: Some("Avbryt") },
     Fr => fr { code: "fr", name: "français", langid: Some(0x0c), cancel: Some("Annuler") },
 
-    // De => de { code: "de", name: "Deutsch", langid: Some(0x07), numbers: ('\u{a0}', ',') },
+    De => de { code: "de", name: "Deutsch", langid: Some(0x07), numbers: ('\u{a0}', ',') },
 
     // Is => is { code: "is", name: "íslenska", langid: Some(0x0f), numbers: ('.', ',') },
 
@@ -265,18 +265,20 @@ mod tests {
         assert_eq!(Lang::from_code("sv_SE.UTF-8"), Some(Lang::Sv));
         assert_eq!(Lang::from_code("EN"), Some(Lang::En));
         assert_eq!(Lang::from_code("fr-CA"), Some(Lang::Fr));
+        assert_eq!(Lang::from_code("de_AT.UTF-8"), Some(Lang::De));
         assert_eq!(Lang::from_code("xx"), None);
         assert_eq!(Lang::from_code(""), None);
         assert_eq!(Lang::from_langid(0x040c), Lang::Fr);
         assert_eq!(Lang::from_langid(0x041d), Lang::Sv);
+        assert_eq!(Lang::from_langid(0x0407), Lang::De);
         assert_eq!(Lang::from_langid(0x0409), Lang::En);
         assert_eq!(Lang::from_langid(0x0411), Lang::En);
         assert_eq!(sv::words("Cancel"), Some("Avbryt"));
         assert_eq!(sv::words("no such words"), None);
         assert_eq!(fr::words("Cancel"), Some("Annuler"));
-        set(Lang::Sv);
-        assert_eq!(current(), Lang::Sv);
-        assert_eq!(tr("Cancel"), "Avbryt");
+        set(Lang::De);
+        assert_eq!(current(), Lang::De);
+        assert_eq!(tr("Cancel"), "Abbrechen");
         set(Lang::En);
         assert_eq!(tr("Cancel"), "Cancel");
     }

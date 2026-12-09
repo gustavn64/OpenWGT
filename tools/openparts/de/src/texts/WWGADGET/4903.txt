@@ -1,0 +1,2 @@
+Bautipp:
+Schalte die Debug-Werkzeuge ein (Einstellungen), wähle das Bauteil aus und lass eine .js-Datei mit deinem definePart auf das Fenster fallen. Geht im Skript etwas schief, ist das Bauteil kaputt, bis du STOPP drückst; die Konsole sagt dir, warum.

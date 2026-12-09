@@ -1,0 +1,1 @@
+Der Empfänger sendet aus, was der Sender mit demselben Kanalnamen schickt – ein EIN/AUS-Signal, eine Zahl oder ein Bild –, aus einer anderen Erfindung, sogar auf einem anderen Computer. Bis etwas ankommt, sendet er AUS und 0. Seine Lampe: grau, nicht verbunden; rot, kein Sender; gelb, der Sender ist angehalten; grün, er läuft.

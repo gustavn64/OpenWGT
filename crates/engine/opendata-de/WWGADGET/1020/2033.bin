@@ -1,0 +1,1 @@
+Der Zähler zählt jedes Mal eins weiter, wenn sich sein Eingang ändert, und sendet den Zählerstand aus.

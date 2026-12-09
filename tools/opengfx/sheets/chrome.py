@@ -338,6 +338,8 @@ TINY_FONT = {
     # the French pack's E (entrée) and S (sortie)
     "E": ["###", "#..", "##.", "#..", "###"],
     "S": [".##", "#..", ".#.", "..#", "##."],
+    # the German pack's E (Eingang) and A (Ausgang)
+    "A": [".#.", "#.#", "###", "#.#", "#.#"],
 }
 
 

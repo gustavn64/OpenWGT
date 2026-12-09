@@ -140,7 +140,7 @@ if (storage(() => localStorage.getItem(NO_CD)) !== null && !/[?&]open(&|$)/.test
   history.replaceState(null, "", `${withoutCd(lang)}${location.hash}`);
 }
 
-// The start form's words in Swedish and French, for a browser in either.
+// The start form's words in the port's languages, for a browser in one.
 // French puts a no-break space ( ) before ":".
 const SV = {
   "t-cd": "Spelets skivavbildning (.iso)",
@@ -185,15 +185,49 @@ const FR = {
     "fais glisser. Décoche la case pour que tout soit exactement comme dans l'original ; " +
     "Options ▸ Paramètres le change aussi plus tard.",
 };
-const WORDS = { sv: SV, fr: FR };
+const DE = {
+  "t-cd": "Das CD-Abbild des Spiels (.iso)",
+  "t-kept": "Gespeichert seit dem letzten Mal:",
+  "t-kept2": ". Wähle ein anderes, um es zu ersetzen.",
+  "t-note":
+    "Widget Workshop: A Mad Scientist's Laboratory (die Mac/PC-CD), die schwedische Ausgabe " +
+    "Uppfinnarverkstan oder die französische, Eurêka, le Laboratoire du savant fou. Das Abbild bleibt " +
+    "in diesem Browser und wird nirgendwohin geschickt, genau wie die Erfindungen, die du speicherst. " +
+    "Erfindungen, die du auf das Spiel ziehst, werden geöffnet, und Datei ▸ Zum Herunterladen speichern " +
+    "und Erfindung herunterladen geben sie dir wieder. Datei ▸ Link zur Erfindung kopieren macht einen " +
+    "Link, der die Erfindung für alle öffnet, die die CD haben.",
+  "play-open": "Ohne CD spielen",
+  start: "Starten",
+  "t-open-note": "Ohne CD nimmt das Spiel die eigenen Bilder, Töne, Texte und Rätsel von OpenWGT, auf",
+  "t-cd-lang": "Mit der CD spricht es die Sprache der CD.",
+  "t-enhanced": "Verbesserungen",
+  "t-enhanced-note":
+    "Ein paar Änderungen, die das Spiel leichter bedienbar machen als das Original: Der Baukasten " +
+    "zeigt einen ganzen Reiter auf einmal, und Fenster werden beim Ziehen ganz verschoben. Nimm den " +
+    "Haken heraus, damit alles genau wie im Original ist; Optionen ▸ Einstellungen schaltet das " +
+    "auch später ein und aus.",
+};
+
+// The start form's words by language code (English is the page's own).
+const WORDS = {
+  sv: SV,
+  fr: FR,
+  de: DE,
+};
 
 // The page's own words outside the form, in every language.
 const TURN = {
   en: "Turn the phone sideways for a bigger workshop.",
   sv: "Vänd telefonen på sidan för en större verkstad.",
   fr: "Tourne le téléphone sur le côté pour un atelier plus grand.",
+  de: "Drehe das Handy quer für eine größere Werkstatt.",
 };
-const LANGUAGE = { en: "Language", sv: "Språk", fr: "Langue" };
+const LANGUAGE = {
+  en: "Language",
+  sv: "Språk",
+  fr: "Langue",
+  de: "Sprache",
+};
 
 // Puts the page in the language `code`: its `lang` (which the touch
 // screen's text box follows, platform::web) and the words outside the
@@ -211,7 +245,10 @@ export function pageLanguage(code) {
 // "Play without the CD" follows (`?open&lang=`): the one picked last
 // time, else the browser's.
 function formLanguage($) {
-  const browser = (navigator.language || "").toLowerCase().slice(0, 2);
+  // The language tag's first part ("de" of "de-AT"); Norwegian ("no",
+  // "nn") reads Bokmål's words.
+  const primary = (navigator.language || "").toLowerCase().split("-")[0];
+  const browser = { no: "nb", nn: "nb" }[primary] || primary;
   const words = WORDS[browser];
   if (words) {
     for (const [id, text] of Object.entries(words)) {
