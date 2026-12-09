@@ -87,7 +87,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Script: {}" => "Bebodgewrit: {}",
         "&Apply" => "&Freme",
         "{}: the script is applied." => "{}: þæt bebodgewrit is gefremed.",
-        "&Vim keys in the script editor" => "&Vim-cæga þæs bebodgewrites betendes",
+        "&Vim keys in the script editor" => "&Vim-cæga on bebodgewrite",
         "&External editor" => "&Uteweard betend",
         "{}: saved there, it comes back here." => "{}: gehealden þær, hit cymþ hider eft.",
         "{} changed: read again." => "{} wæs awended: eft geræd.",
