@@ -118,7 +118,7 @@ References).
 
 | English | Middle High German | gender |
 |---|---|---|
-| Pendulum | Swenkel | stm. |
+| Pendulum | Swanclôt | stn. |
 | Gravity Chamber | Swærekamer | stf. |
 | Cannon | Donerbühse | swf. |
 | Stopwatch | Zîtmëzzære | stm. |
@@ -230,7 +230,7 @@ SENDE/ENPHÂCH.
   or schalvâhære (Doc's texts; both coined, both transparent); phone/tablet
   hantschrîn; calculator rechenbrët; number pad zalknöpfe; arrow keys
   strâleknöpfe; arrow (button on a part) strâl; quiz vrâgespil; picture set
-  bildeschar; message box mærevënster; speech balloon blâse; fork (software)
+  bildeschar; message box mærevënster; speech balloon redekreiz; fork (software)
   zwîc; licence urloup; credits meister; planet plânête swm.; gravity swære /
   swærekraft; sound card schalbrët; minus sign minnerzeichen; decimals zale
   mit komma; warning light warnelieht; master switch houbetkêrære; result
@@ -272,7 +272,9 @@ SENDE/ENPHÂCH.
   whose dictionary sense did not fit were replaced (rûschen for rûsch,
   gelîchen for vergelîchen, wegen for wëgen, wërn for wæren) and two words
   without the sense in the dictionaries were reclassified as COINED (tërze,
-  zuolegen). The texts were checked against Paul's grammar for case,
+  zuolegen). Words with a crude secondary sense were replaced, since this
+  is a children's game: kukuk for gouch, Swanclôt for Swenkel, redekreiz
+  for blâse. The texts were checked against Paul's grammar for case,
   gender, agreement and verb forms. Nobody speaks the language natively,
   and the review was done with the dictionaries, not by a specialist.
 - **Extended senses.** Many ATTESTED words are used in a sense they never
@@ -280,7 +282,7 @@ SENDE/ENPHÂCH.
   Recorder, Wandelære "traveller" for the Converter, gebrëste "defect" for a
   bug, tor "gate" for a logic gate, kanâl for a network channel, slac for a
   tick, vunt for a widget). The etymological glossary says so in each case.
-- **Coinages** (119 lemmas, marked COINED below) are transparent compounds
+- **Coinages** (121 lemmas, marked COINED below) are transparent compounds
   and agent nouns from attested elements; their forms (strong/weak, gender)
   follow the last element, which is the usual pattern of MHG compounds.
 - **Loans not found in Lexer:** sëcunde (Latin secunda, formed like
@@ -384,7 +386,6 @@ rare word may still be missing.
 - **bîten** stv. 'wait': ATTESTED: Lexer 1,286
 - **biten** stv. 'ask': ATTESTED: Lexer 1,286; Lexer biten, bitten stv. I,1 (the swv. biten is 'linger')
 - **blâ** adj. 'blue': ATTESTED: Lexer 1,294; Lexer blâ -wes adj.; blâ swf.
-- **blâse** swf. 'speech balloon': ATTESTED: Lexer 1,297; Lexer blâse swf.; extended sense; extended: speech balloon
 - **blat** stn. 'leaf, page': ATTESTED: Lexer 1,298; a page of the parts tray
 - **blîben** stv. 'stay': ATTESTED: Lexer 1,172; Lexer blîben stv. II.; blîben stv.
 - **blic** stm. 'glance': ATTESTED: Lexer 1,305; an einem blicke 'at a glance'
@@ -506,7 +507,6 @@ rare word may still be missing.
 - **geziuc** stm. 'tools, equipment': ATTESTED: Lexer 1,1004; Debugging tools: Gebresten-geziuc
 - **gitter** stn. 'grid': ATTESTED: Lexer 1,1025; Lexer gitter stn.
 - **glocke** swf. 'bell': ATTESTED: Lexer 1,1036; Lexer glocke swstf.
-- **gouch** stm. 'cuckoo; fool': ATTESTED: Lexer 1,1057; assorted sound
 - **grâ** adj. 'grey': ATTESTED: Lexer 1,1063; Lexer grâ interj.; grâ -wes adj.; grâ stn.
 - **grât** stm. 'degree (angle)': ATTESTED: Lexer 1,1072; Lexer grât 'step, degree'; angle sense extended
 - **groeze** stf. 'size': ATTESTED: Lexer 1,1095; Lexer grœze
@@ -607,6 +607,7 @@ rare word may still be missing.
 - **küchenûr** stf. 'kitchen timer': COINED; küche + ûr
 - **kugel** swf. 'ball, sphere': ATTESTED: Lexer 1,1765; Lexer kugele, kugel swf. (1,1113 is gugele 'hood')
 - **kugele** swf. 'sphere, ball': ATTESTED: Lexer 1,1765; Lexer kugele swf.
+- **kukuk** stm. 'cuckoo': ATTESTED: Lexer 1,1765; Lexer kukuk stm.; assorted sound (replaces gouch, which also means 'fool' and 'bastard')
 - **kûme** adv. 'barely': ATTESTED: Lexer 1,1768
 - **Kündebrët** stn. 'Billboard (part)': COINED; künden + brët
 - **küniclîn** stn. 'rabbit': ATTESTED: Lexer 1,1775
@@ -641,6 +642,7 @@ rare word may still be missing.
 - **loben** swv. 'praise; endorse': ATTESTED: Lexer 1,1947; Lexer 'loben, preisen; geloben'; extended: endorse
 - **lôs** adj. 'loose, let go (lâ lôs)': ATTESTED: Lexer 1,1956; Lexer lôs adj.
 - **losen** swv. 'listen': ATTESTED: Lexer 1,1957; Lexer losen swv.; lôsen swv.; lôsen stn.
+- **lôt** stn. 'lead weight, plumb': ATTESTED: Lexer 1,1961; Lexer lôt stn. 'blei'; in Swanclôt
 - **louf** stm. 'run, course': ATTESTED: Lexer 1,1966; a widget's run
 - **loufen** stv. 'run': ATTESTED: Lexer 1,1967; Lexer loufen stv. red. III.; loufen stn.
 - **lüejen** swv. 'moo': ATTESTED: Lexer 1,1976; used as noun
@@ -698,7 +700,7 @@ rare word may still be missing.
 - **natûre** stf. 'nature; science': ATTESTED: Lexer 2,40; Lexer 'natur, beschaffenheit'; extended: science (der natûre wërcstat)
 - **nëmen** stv. 'take': ATTESTED: Lexer 2,52; Lexer nemen swv.; nëmen stv. I, 2. sw.; nëmen stn.
 - **nennen** swv. 'name': ATTESTED: Lexer 2,54
-- **netze** stn. 'net (Internet)': ATTESTED: Lexer 2,59; Lexer netze stf.; netze stn. sw.; extended: the Internet (daz wîte netze)
+- **netze** stn. 'net (Internet)': ATTESTED: Lexer 2,59; Lexer netze stf.; netze stn. sw.; extended: the Internet (daz wîte netze); only the neuter (daz netze) is used: Lexer's homograph netze stf. 'urine' (one late chronicle citation) is a different word and is not meant
 - **netzebrief** stm. 'e-mail': COINED; netze stn. + brief stm.
 - **netzeschouwære** stm. 'web browser': COINED; netze stn. + schouwære stm.
 - **nider** adv. 'down': ATTESTED: Lexer 2,66; Lexer nîder stm.; nider adj. adv.; nider adv.
@@ -740,6 +742,7 @@ rare word may still be missing.
 - **rechenschrîn** stm. 'computer': COINED; rechenen + schrîn: reckoning chest
 - **Rechenære** stm. 'Totaler (part)': ATTESTED: Lexer 2,360; Lexer: reckoner, calculator; part name for the Totaler
 - **rede** stf. 'speech': ATTESTED: Lexer 2,364; Lexer rede stf.
+- **redekreiz** stm. 'speech balloon': COINED; rede stf. + kreiz stm. 'circle' (replaces blâse, whose main sense is 'bladder')
 - **reden** swv. 'speak': ATTESTED: Lexer 2,367; Lexer rëden stv. I, 1. swf.; reden swv.; reden stn.
 - **regen** swv. 'move (animation)': ATTESTED: Lexer 2,373; Lexer rëgen swv.; rëgen stm. n. m.; rëgen stv. I, 1.; used for "animate" (sich regen)
 - **register** stn. 'register, index': ATTESTED: Lexer 2,376
@@ -881,10 +884,10 @@ rare word may still be missing.
 - **sûsen** stn. 'whoosh': ATTESTED: Lexer 2,1328; Lexer sûsen swv.; sûsen stn.
 - **swach** adj. 'weak, slight': ATTESTED: Lexer 2,1330; comp. swecher
 - **swanc** stm. 'swing; wave': ATTESTED: Lexer 2,1334; Lexer swanc; swanc -ges -kes stm.; swanc adj.
+- **Swanclôt** stn. 'Pendulum (part)': COINED; swanc stm. 'swing' + lôt stn. 'lead weight' (replaces Swenkel, which Lexer also lists with an obscene sense)
 - **Swancschouwære** stm. 'Oscilloscope (part)': COINED; swanc + schouwære: swing-viewer
 - **swëben** swv. 'float': ATTESTED: Lexer 2,1347; Lexer swëben, sweben swv.
 - **swëdisch** adj. 'Swedish': COINED; modern adjective in -isch after englisch/walhisch; Lexer has no entry for the Swedes (its swëde stfn. 'eye-salve' is unrelated)
-- **Swenkel** stm. 'Pendulum (part)': ATTESTED: Lexer 2,1360; Lexer: swinging thing (bell clapper); part name for the Pendulum
 - **swenken** swv. 'swing': ATTESTED: Lexer 2,1360; Lexer swenken swv.
 - **swinden** stv. 'wane, vanish': ATTESTED: Lexer 2,1376
 - **swingen** stv. 'swing': ATTESTED: Lexer 2,1378

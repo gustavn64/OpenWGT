@@ -258,13 +258,13 @@ Die wîle der vunt niht loufet, drücke mit dem zeiger **zwir** ûf daz stücke.
 Daz vënster zeiget:
 
 - des stückes bilde mit sînen knoden, unde waz ez ûz sendet,
-- eine blâsen mit rede, diu dir seit, waz daz stücke tuot,
+- einen redekreiz, der dir seit, waz daz stücke tuot,
 - des stückes eigen wal: knöpfe, zëdel unde kasten, dâ dû în schrîben maht.
 
 Drücke **OK**, sô behaltest dû dînen wandel, oder **Lâ stân**, sô blîbet daz stücke, als ez was.
 
 ## Der knopf Doc
-In dem winkel der blâsen sitzet der meister der wërcstat, Doc. Drücke ûf in, sô sihest dû einen *bûwerât*: einen gedanc, waz dû mit dem stücke bûwen maht. Drücke aber ûf in, sô lisest dû aber, waz daz stücke ist.
+In dem winkel des redekreizes sitzet der meister der wërcstat, Doc. Drücke ûf in, sô sihest dû einen *bûwerât*: einen gedanc, waz dû mit dem stücke bûwen maht. Drücke aber ûf in, sô lisest dû aber, waz daz stücke ist.
 
 = Alliu stücke {#parts}
 keywords: stücke, geziuc, zëdel der stücke
@@ -277,7 +277,7 @@ Hie sint diu siben vach des [schrînes](#tray), unde waz dar inne ist:
 - [Zalstücke](#number-parts): Ziferbrët, Drîziferzal, Zeler, Kleiniu drîziferzal, Rigel, Zuolegære, Abenëmære, Manecvaltære, Teiler, Phenningwurf, Zalwürfel, Rechenære, Gelîchære, Rechenkünste, Wîte/Rûm, Wandelære unde diu UNDE-, ODER-, EINWËDER- unde NIHT-tor.
 - [Kêrstücke](#switch-parts): Liehtkêrære, Knopfdruc, Mûsknopf, Mûswëcmëzzære, Donerstempfel, Wëhselære unde Zwîgabel, Drîgabel unde Viergabel.
 - [Wortstücke](#text-parts): Schrift, Mærezëdel, Kündebrët unde zëhen Klëbebilde.
-- [Wunderstücke](#super-parts): Sigeprüevære, Swenkel, Swærekamer, Donerbühse, Hërze, Sunnenrinc unde, ist diu bezzerunge an, [Sendære unde Enphâhære](#network-parts).
+- [Wunderstücke](#super-parts): Sigeprüevære, Swanclôt, Swærekamer, Donerbühse, Hërze, Sunnenrinc unde, ist diu bezzerunge an, [Sendære unde Enphâhære](#network-parts).
 
 Ieglîchez stücke seit ouch sëlbe, waz ez ist: drücke ûf der tavel zwir dar ûf unde lis sîn [vënster Ordenunge](#settings).
 
@@ -318,7 +318,7 @@ Daz vach mit dem ôren. Gedenke: schal hoeret man niht, ê er ze einem **Schall�
 ## Daz êrste blat
 - **Schalkêrære** - wirt AN, swenne er durch dîn hoerrôr einen lûten schal hoeret, als einen klapf mit den handen, unde blîbet AN, unz der vunt stille stêt. Dû maht kiesen, wie scharpfe er hoeret.
 - **Tierstimmen** - swenne ir înganc an gât, sô sendent si einen hunt, eine katzen, einen hanen oder eine kuo.
-- **Allerhande schal** - daz sëlbe, mit zëhen schallen ze kiesen, als ein brummen, eine glocken, einen klapf oder einen gouch.
+- **Allerhande schal** - daz sëlbe, mit zëhen schallen ze kiesen, als ein brummen, eine glocken, einen klapf oder einen kukuk.
 - **Schallære** - lât allen schal hoeren, der ze im kumt. Sendest dû im eine zal, sô lât er einen dôn mit sô vil hertz hoeren (440 ist daz A, dar nâch die spilliute ir seiten rihtent).
 
 ## Daz ander blat
@@ -399,13 +399,13 @@ Daz vach mit dem buochstaben A.
 Rætsel nützent Schrift unde Kündebrët, daz si dir sagen, waz dû tuon solt. Sich [Rætsel errâten](#puzzles).
 
 = Wunderstücke {#super-parts}
-keywords: wunderstücke, natûre, gesigen, verliesen, sigeprüevære, swenkel, swærekamer, donerbühse, hërze, sunnenrinc, plânête, versuoch
+keywords: wunderstücke, natûre, gesigen, verliesen, sigeprüevære, swanclôt, swærekamer, donerbühse, hërze, sunnenrinc, plânête, versuoch
 
 Daz vach mit dem plânêten: der natûre wërcstat unde daz stücke, daz diu spil endet.
 
 ## Daz êrste blat
 - **Sigeprüevære** - wartet, unz sîn înganc ein zil erreichet, danne lât er sînen Sigeschal oder Verlustschal hoeren unde heltet den vunt ûf. Sich [Der Sigeprüevære](#win-lose).
-- **Swenkel** - swenket, swenne sîn înganc an gât. Wandel sîne lenge unde die swære, sô sihest dû, wie sich der swanc wandelt; er mac ûz senden, wie lange ein swanc wërt, oder AN ie, sô er durch daz mittel gât.
+- **Swanclôt** - swenket, swenne sîn înganc an gât. Wandel sîne lenge unde die swære, sô sihest dû, wie sich der swanc wandelt; ez mac ûz senden, wie lange ein swanc wërt, oder AN ie, sô er durch daz mittel gât.
 - **Swærekamer** - swenne ir înganc an gât, sô lât si eine vëdern, einen hëlfant oder einen bal vallen von einer hoehe, die dû kiusest, ûf dem plânêten, den dû kiusest, unde wirt AN, swenne ez nider kumt.
 - **Donerbühse** - schiuzet eine kugeln, swenne ir înganc an gât. Si mac die wîte, die hoehe, die snëlheit oder AN, sô diu kugele nider kumt, ûz senden. Si rechent mit m unde km/h.
 

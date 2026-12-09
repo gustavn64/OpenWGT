@@ -2,22 +2,22 @@
 # swing there and back takes 2.0 to 2.09 seconds. Period x 10, rounded
 # down, must be 20. In meters (the Swedish units): 1 m on Earth (2.006 s)
 # or 28-30 m on the Sun do; no whole number on Jupiter or the Moon.
-title "Der Swenkel von 2 sëcunden"
+title "Daz Swanclôt von 2 sëcunden"
 background 0
 
 part title TxLb 20 98
-label title 0 "Der Swenkel von 2 sëcunden"
+label title 0 "Daz Swanclôt von 2 sëcunden"
 radio title 0 1
 part t1 TxLb 16 135
 label t1 0 "Docs ûr bedarf eines"
 part t2 TxLb 16 152
-label t2 0 "swenkels, der hin unde wider"
+label t2 0 "swanclôtes, daz hin unde wider"
 part t3 TxLb 16 169
 label t3 0 "in 2 s swenket: 2,0 unz 2,09."
 part t4 TxLb 16 194
 label t4 0 "Drücke STANT unde drücke zwir"
 part t5 TxLb 16 211
-label t5 0 "den Swenkel: sô wandelst dû in."
+label t5 0 "daz Swanclôt: sô wandelst dû ez."
 part t6 TxLb 330 135
 label t6 0 "Ein kürzeriu snuor swenket"
 part t7 TxLb 330 152
