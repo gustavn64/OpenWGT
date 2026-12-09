@@ -163,7 +163,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Run" => "&Uitvoeren",
         "&Don't run" => "&Niet uitvoeren",
         "The widget's scripts are listed above; none of them runs until you start it." => {
-            "De scripts van de uitvinding staan hierboven; geen ervan draait voordat je het start."
+            "De scripts van de uitvinding staan hierboven; geen van alle draait voordat je het start."
         }
         // Links and downloads.
         "A link to {} is on the clipboard ({} characters)." => "Er staat een link naar {} op het Klembord ({} tekens).",

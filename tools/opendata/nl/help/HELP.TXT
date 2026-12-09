@@ -59,7 +59,7 @@ keywords: welkom, inleiding, uitvinding, wat is
 
 OpenWGT is een werkplaats voor uitvindingen. Je pakt onderdelen uit een bak – schakelaars, lampen, klokken, getallenvakjes, luidsprekers, een kanon en nog veel meer – en zet ze op een groot, leeg werkblad. Daar verbind je ze met draden. Dan druk je op **START**, en je *uitvinding* komt tot leven.
 
-Een uitvinding kan zo eenvoudig zijn als een schakelaar die een lamp aandoet, of zo slim als een quiz, een reactiespel of een natuurkundeproef die een olifant op de maan laat vallen. Je kunt het niet fout doen: probeer dingen uit, druk op START en kijk wat er gebeurt.
+Een uitvinding kan zo eenvoudig zijn als een schakelaar die een lamp aandoet, of zo slim als een quiz, een reactiespel of een natuurkundeproef die een olifant op de maan laat vallen. Je kunt niets fout doen: probeer dingen uit, druk op START en kijk wat er gebeurt.
 
 Zin in een uitdaging? Laad een van de [puzzels](#puzzles): elke puzzel is een half afgemaakte uitvinding die jij moet afmaken.
 
@@ -287,7 +287,7 @@ keywords: weergave, gloeilamp, lamp, kleurenmenger, kleur, strookschrijver, graf
 De map met de monitor op de tab. Deze onderdelen laten zien wat je uitvinding doet.
 
 ## Pagina 1
-- **Gloeilamp** – gaat branden als de ingang AAN is, of een getal behalve 0.
+- **Gloeilamp** – gaat branden als de ingang AAN is, of een ander getal dan 0.
 - **Kleurenmenger** – één grote gekleurde vlek. Stuur getallen van 0 tot 100 naar de ingangen voor rood, groen en blauw, en meng bijna elke kleur die je maar wilt.
 - **Strookschrijver** – tekent een grafiek van een getal in de loop van de tijd. Jij kiest het bereik van de getallen en hoe lang de grafiek duurt; een AAN op de tweede ingang veegt hem schoon.
 - **Beeldprojector** – laat plaatjes zien uit een van zes plaatjesreeksen. Stuur het nummer van een plaatje om het te laten zien.
