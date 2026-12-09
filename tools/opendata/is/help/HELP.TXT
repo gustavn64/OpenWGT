@@ -1,6 +1,6 @@
 title: Hjálp fyrir OpenWGT
 
-= Efnisyfirlit
+= Efnisyfirlit {#contents}
 keywords: efnisyfirlit, hjálp, efni
 
 Velkomin á verkstæði OpenWGT! Veldu efni hér fyrir neðan, eða ýttu á **Atriðaskrá** til að fletta upp orði.
