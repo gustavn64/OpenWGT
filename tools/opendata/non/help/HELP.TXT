@@ -71,16 +71,16 @@ keywords: fyrsta smíð, kennsla, upphaf, ljósker, rofi, byrjandi
 Gerum ljósker er þú mátt kveikja ok slökkva. Þat tekr um eina mínútu.
 
 ## 1. Sæk rofa
-Í [hlutakistunni](#tray) efst, drep á hólfit með litla rofanum á (**Rofahlutir**). Ýt músarknappinum niðr á **Ljósrofa**, halt honum niðri ok drag rofann niðr á hvíta smiðjuna. Slepp honum hvar er þú vilt.
+Í [hlutakistunni](#tray) efst, drep á hólfit með rofanum litla á (**Rofahlutir**). Ýt músarknappinum niðr á **Ljósrofa**, halt honum niðri ok drag rofann niðr á smiðjuna hvítu. Slepp honum hvar er þú vilt.
 
 ## 2. Sæk ljósker
 Drep á hólfit með skjánum á (**Sýnihlutir**). Drag **Ljósker** á smiðjuna, lítt til hægri við rofann.
 
-## 3. Teng þá með þræði
+## 3. Teng þau með þræði
 Sé vel á rofann: á jaðri hans er lítill depill. Sá depill er *knútr*, þar er þræðir festask. Bend á hann (örin verðr at hendi er heldr á tengli), ýt á músarknappinn ok drag. Þráðr fylgir örinni. Fær hann yfir Ljóskerit: þá er hann verðr grænn hefir hann fundit knút ljóskersins. Slepp, ok þráðrinn helzk. Sé [Knútar ok þræðir](#wires) til at vita meira.
 
 ## 4. Ýt á GAKK
-Drep á græna **GAKK**-knappinn til vinstri (eða ýt á Enter). Kistan hverfr ok smíð þín gengr. Drep á rofann: ljóskerit lýsir! Drep aftr á hann ok slokknar ljóskerit.
+Drep á **GAKK**-knappinn græna til vinstri (eða ýt á Enter). Kistan hverfr ok smíð þín gengr. Drep á rofann: ljóskerit lýsir! Drep aftr á hann ok slokknar ljóskerit.
 
 ## 5. Ýt á STÖÐVA
 Drep á **STÖÐVA** (eða ýt á Esc) til at hverfa aftr til smíðar. Allt verðr sett aftr sem þat var í upphafi.
@@ -93,25 +93,25 @@ keywords: smiðja, skjár, gluggr, skipun, tólaröð
 Gluggr OpenWGT hefir fjóra hluti:
 
 - **Valskrárröðin** allra efst, með Skrá, Breyta, Kostir ok Hjálp. Sé [Valskrárnar](#menus).
-- **Stjórnborðit**, litla spjaldit efst til vinstri, með GAKK, STÖÐVA ok knöppunum Ljós ok Hljóð. Sé [Stjórnborðit](#control-box).
-- **Hlutakistan**, breiða spjaldit hjá því, með tólunum, hólfunum ok hlutunum sjálfum. Sé [Hlutakistan](#tray) ok [Tólin þrjú](#tools).
-- **Smiðjan**, mikla svæðit er fyllir þat er eptir er af glugganum, þar er þú smíðar. Sé [Smiðjan](#worksheet).
+- **Stjórnborðit**, spjaldit litla efst til vinstri, með GAKK, STÖÐVA ok knöppunum Ljós ok Hljóð. Sé [Stjórnborðit](#control-box).
+- **Hlutakistan**, spjaldit breiða hjá því, með tólunum, hólfunum ok hlutunum sjálfum. Sé [Hlutakistan](#tray) ok [Tólin þrjú](#tools).
+- **Smiðjan**, svæðit mikla er fyllir þat er eptir er af glugganum, þar er þú smíðar. Sé [Smiðjan](#worksheet).
 
-Stjórnborðit ok hlutakistan fljóta yfir smiðjunni. Til at færa annat hvárt ór vegi, drag þat í dökku slána efst á því.
+Stjórnborðit ok hlutakistan fljóta yfir smiðjunni. Til at færa annat hvárt ór vegi, drag þat í slána dökku efst á því.
 
 Þá er þú bendir á knapp eða hlut í kistunni, stendr nafn hans efst í kistunni.
 
 = Stjórnborðit {#control-box}
 keywords: stjórnborð, GAKK, STÖÐVA, ljós, hljóð, þögn, myrkr
 
-Stjórnborðit er litla spjaldit í efra vinstra horni.
+Stjórnborðit er spjaldit litla í efra vinstra horni.
 
-- **GAKK** lætr smíð þína ganga. Hlutakistan hverfr meðan hon gengr. Enter gerir it sama. Sé [At láta smíð ganga](#running).
+- **GAKK** lætr smíð þína ganga. Hlutakistan hverfr meðan smíðin gengr. Enter gerir it sama. Sé [At láta smíð ganga](#running).
 - **STÖÐVA** stöðvar hana ok setr hvern hlut aftr sem hann var áðr en þú ýttir á GAKK. Esc gerir it sama.
 - **Ljós** (knappr með ljóskeri) slekkr ok kveikir ljósin í smiðju þinni. Þá er ljósin eru slokkin verðr smiðjan myrk ok hlutirnir sýna nætrásjónu sína - rétt fyrir ljósaleik.
 - **Hljóð** (knappr með lúðri) tekr af öll hljóð ok gefr aftr: hljóð smíðarinnar sjálfrar ok smelli ok þyt smiðjunnar.
 
-Þú mátt draga Stjórnborðit hvert er þú vilt í dökku slána efst á því.
+Þú mátt draga Stjórnborðit hvert er þú vilt í slána dökku efst á því.
 
 = Hlutakistan {#tray}
 keywords: kista, hlutakista, hólf, blað, örvar, at taka hluti
@@ -132,7 +132,7 @@ Flest hólf hafa fleiri blöð en eitt. Örvarnar við hægra enda kistunnar fle
 Ýt músarknappinum niðr á hlut í kistunni, halt honum niðri ok drag hlutinn á smiðjuna. Slepp honum þar er þú vilt hafa hann. Ef þú skiptir hug, slepp honum aftr á kistuna.
 
 ## Tölur ok gráir hlutir
-Í hverri smíð mátt þú taka svá marga af hverjum hlut sem þú vilt. Í [gátu](#puzzles) gefr kistan stundum fáa: lítil tala á hlut segir hversu margir eru eptir, ok grár hlutr er uppi. Ef þú eyðir hlut af smiðjunni kemr hann aftr í kistuna.
+Í venjuligri smíð mátt þú taka svá marga af hverjum hlut sem þú vilt. Í [gátu](#puzzles) gefr kistan stundum fáa: lítil tala á hlut segir hversu margir eru eptir, ok grár hlutr er uppi. Ef þú eyðir hlut af smiðjunni kemr hann aftr í kistuna.
 
 ## Allt hólfit í senn
 Þá er **Bætr** eru á í [Kostir > Skipan](#openwgt-settings), sýnir kistan öll blöð hólfs í senn, hvert undir öðru, ok eru þá engar örvar.
@@ -143,7 +143,7 @@ keywords: tól, ör, glófi, skæri, hönd, færa, draga
 Knapparnir þrír við vinstra enda [hlutakistunnar](#tray) velja hvat músin gerir á smiðjunni.
 
 ## Ör (glófinn)
-Mikli knappinn. Þetta tól notar þú mest. Með því mátt þú:
+Inn mikli knappr. Þetta tól notar þú mest. Með því mátt þú:
 
 - draga hluti um smiðjuna,
 - draga frá knúti til at gera þráð (sé [Knútar ok þræðir](#wires)),
@@ -161,7 +161,7 @@ At taka hlut ór kistunni, at ýta á GAKK ok at opna skrá setja allt Örina af
 = Smiðjan {#worksheet}
 keywords: smiðja, svæði, grunnr, velja, lýsa, eyða, taka aftr
 
-Smiðjan er mikla svæðit þar er þú smíðar. Þar er ekki rúðunet: hlutir standa þar sem þú sleppir þeim, ok mega liggja hverr yfir öðrum. Hlutr er þú drepr á kemr fram.
+Smiðjan er svæðit mikla þar er þú smíðar. Þar er ekki rúðunet: hlutir standa þar sem þú sleppir þeim, ok mega liggja hverr yfir öðrum. Hlutr er þú drepr á kemr fram.
 
 ## Hvat er undir örinni
 Eigi þarftu at drepa á til at velja. Hvat er undir örinni er - hlutr, þráðr eða liðr - þat lýsisk, ok á þat verkar **Delete**-lykillinn ok skærin. Hlutr fær grænan ramma, þráðr verðr digrari.
@@ -264,7 +264,7 @@ Glugginn sýnir:
 Drep á **Gott** til at halda breytingum þínum, eða á **Hætt við** til at láta hlutinn vera sem hann var.
 
 ## Doc-knappr
-Í horni blöðrunnar sitr spekingr smiðjunnar, Doc. Drep á hann til at sjá *smíðarráð*: hugmynd um hvat smíða má með hlutnum. Drep aftr á hann til at lesa lýsinguna á ný.
+Í horni blöðrunnar sitr spekingr smiðjunnar, Doc. Drep á hann til at sjá *smíðarráð*: hugmynd um hvat smíða má með hlutnum. Drep aftr á hann til at lesa lýsinguna af nýju.
 
 = Allir hlutir {#parts}
 keywords: hlutir, tól, skrá hluta
@@ -394,7 +394,7 @@ Hólfit með stafnum A á merkinu.
 - **Boðfjöl** - sýnir lengri orðsending þína meðan inngangr hennar er Á.
 
 ## Blöð 2 til 4
-- **Skrautmyndir** - tíu myndir er einungis prýða smíð þína. Þær tengjask engu.
+- **Skrautmyndir** - tíu myndir er at eins prýða smíð þína. Þær tengjask engu.
 
 Gátur nota Letr ok Boðfjalir til at gefa þér forsögn sína. Sé [At ráða gátur](#puzzles).
 
@@ -471,7 +471,7 @@ Vel **Skrá > Opna gátu...**. Vel gátu af skránni ok drep á **Gott** (eða d
 
 ## Svá gengr gáta
 - **Forsögnin stendr á smiðjunni**, rituð á Letr ok Boðfjalir. Les hana fyrst!
-- **Sumir hlutir ok þræðir eru læstir.** Þeir lýsask eigi undir örinni, ok þú mátt eigi færa þá, skera né tengja á ný. Þeir eru hluti gátunnar.
+- **Sumir hlutir ok þræðir eru læstir.** Þeir lýsask eigi undir örinni, ok þú mátt eigi færa þá, skera né tengja af nýju. Þeir eru hluti gátunnar.
 - **Kistan má vera takmörkuð.** Lítil tala á hlut í kistunni segir hversu marga þú mátt enn taka; gráa hluti má alls eigi nota. Ef þú eyðir hlut kemr hann aftr.
 - **Sigrdómari ræðr.** Þá er smíð þín gerir þat er gátan biðr, leikr [Sigrdómarinn](#win-lose) sigrhljóð sitt, stöðvar smíðina ok merkir gátuna ráðna.
 
@@ -505,7 +505,7 @@ keywords: gera gátu, höfundr, læsa, takmarka, tala í kistu, talnalyklar
 
 Hver smíð má verða gáta fyrir vin. Smíða þá hluti smíðarinnar er gefnir skulu vera, rita forsögnina á Letr eða Boðfjöl, ok bæt við [Sigrdómara](#win-lose) er segir nær hon er ráðin. Síðan:
 
-- **Læs hluti ok þræði.** Bend á hlut eða þráð ok ýt á **L**. Hann er læstr: eigi má lengr færa hann, skera né tengja á ný. (Breyta > Tak aftr tekr lás aftr.)
+- **Læs hlutum ok þráðum.** Bend á hlut eða þráð ok ýt á **L**. Hann er læstr: eigi má lengr færa hann, skera né tengja af nýju. (Breyta > Tak aftr tekr lás aftr.)
 - **Takmarka kistuna.** Bend á hlut í kistunni, eða á einn af því kyni á smiðjunni, ok ýt á **+** eða **-** á talnalyklunum. It fyrsta + á ótakmörkuðum hlut setr hann á 0 (engan at taka); hvert + eptir þat gefr einn til. Ef þú ýtir á - undir 0 verðr hann ótakmarkaðr aftr.
 - **Geym hana** með Skrá > Geym sem... Lásar ok takmörk geymask með, ok koma aftr þá er vinr þinn opnar skrána.
 
@@ -693,13 +693,13 @@ Opna þessa hjálp hvenær sem er með **Hjálp > Efni** eða **F1**. Hjálpargl
 keywords: ráð, villuleit, vandi, hjálp, ekki gerisk, ekki hljóð, rautt X, sími, spjaldtölva, snertiskjár
 
 ## Þráðr minn vill eigi festask
-Hverr knútr heldr einum þræði, ok þræðir liggja einungis frá útgangi til inngangs. Ef knútr sá er þú vilt er tekinn, fær eða tak brott inn forna þráð fyrst, eða nota [Kvísl](#switch-parts).
+Hverr knútr heldr einum þræði, ok þræðir liggja at eins frá útgangi til inngangs. Ef knútr sá er þú vilt er tekinn, fær eða tak brott inn forna þráð fyrst, eða nota [Kvísl](#switch-parts).
 
 ## Ek heyri ekki
 Er **Lúðr** tengdr við enda hljóðhluta þinna? Er Hljóð-knappinn á [Stjórnborðinu](#control-box) á? Sumir hlutir, svá sem Dýrahljóð, leika eigi fyrr en inngangr þeirra verðr Á.
 
 ## Ekki gerisk er ek drep á hlut
-Hlutir svara einungis meðan smíðin gengr: ýt fyrst á GAKK. Ef hlutr vill eigi færask né lýsask meðan þú smíðar, er hann ef til vill læstr í [gátu](#puzzles).
+Hlutir svara at eins meðan smíðin gengr: ýt fyrst á GAKK. Ef hlutr vill eigi færask né lýsask meðan þú smíðar, er hann ef til vill læstr í [gátu](#puzzles).
 
 ## Skjár sýnir rautt X
 Talan kemsk eigi fyrir, eða hlutr mátti eigi finna svar (t.d. at deila með 0). Reyn Tístafaskjá fyrir stórar tölur.

@@ -10,7 +10,7 @@ radio title 0 1
 part t1 TxLb 16 135
 label t1 0 "OK-hliðit kveikir ljósit"
 part t2 TxLb 16 152
-label t2 0 "þá eina er BÁÐIR inngangar"
+label t2 0 "því at eins at BÁÐIR inngangar"
 part t3 TxLb 16 169
 label t3 0 "eru Á. En önnur tveggja"
 part t4 TxLb 16 186

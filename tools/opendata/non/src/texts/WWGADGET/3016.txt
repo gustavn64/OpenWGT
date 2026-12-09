@@ -1,2 +1,2 @@
 Smíðarráð:
-Rað ljóskerum í röð at gera mæli: send Sleða gegnum Kvíslir til nökkurra Samjafnara, hvers á meiri en við sína tölu, ok gef hverjum Samjafnara sitt ljósker. Því lengra sem þú dregr, því fleiri ljósker kvikna.
+Raða ljóskerum í röð at gera mæli: send Sleða gegnum Kvíslir til nökkurra Samjafnara, hvern settan á meiri en við sína tölu, ok gef hverjum Samjafnara sitt ljósker. Því lengra sem þú dregr, því fleiri ljósker kvikna.

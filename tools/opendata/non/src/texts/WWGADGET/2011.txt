@@ -1,1 +1,1 @@
-XEÐA-hliðit (annathvárt EÐA) hefir tvá inngangu ok einn útgang. Útgangrinn segir JÁ (1) þá er einn inngangr ok eigi fleiri er JÁ. Þá er báðir eru JÁ, eða báðir NEI, segir hann NEI (0). Hver tala önnur en 0 telsk JÁ.
+XEÐA-hliðit (annathvárt EÐA) hefir tvá innganga ok einn útgang. Útgangrinn segir JÁ (1) þá er einn inngangr ok eigi fleiri er JÁ. Þá er báðir eru JÁ, eða báðir NEI, segir hann NEI (0). Hver tala önnur en 0 telsk JÁ.

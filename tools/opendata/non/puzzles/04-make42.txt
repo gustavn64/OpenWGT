@@ -9,7 +9,7 @@ radio title 0 1
 part t1 TxLb 16 135
 label t1 0 "Lát skjáinn sýna 42!"
 part t2 TxLb 16 160
-label t2 0 "Nýt þriggja talna ok tveggja"
+label t2 0 "Haf tölurnar þrjár ok tvá"
 part t3 TxLb 16 177
 label t3 0 "reiknihluta ór kistunni."
 part t4 TxLb 300 135

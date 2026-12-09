@@ -37,4 +37,4 @@ Letr þess: MS Sans Serif ok Small Fonts ór Wine, undir GNU LGPL 2.1 eða síð
 öllum er geymdu skífu sína af Widget Workshop
 ok öllum er enn smíða smíðir
 
-Widget Workshop er (c) 1995 Maxis. Widget Workshop ok Maxis eru vörumerki eigenda sinna. OpenWGT er óopinbert verk ok er hvárki tengt þeim né studt af þeim.
+Widget Workshop er (c) 1995 Maxis. Widget Workshop ok Maxis eru vörumerki eigenda sinna. OpenWGT er óopinbert verk ok er hvárki tengt þeim né stutt af þeim.

@@ -1,1 +1,1 @@
-OK-hliðit hefir tvá inngangu ok einn útgang. Því at eins at bæði fyrri inngangr OK síðari eru JÁ, segir útgangrinn JÁ (1); í öllum öðrum dæmum segir hann NEI (0). Hver tala önnur en 0 telsk JÁ.
+OK-hliðit hefir tvá innganga ok einn útgang. Því at eins at bæði fyrri inngangr OK síðari eru JÁ, segir útgangrinn JÁ (1); í öllum öðrum dæmum segir hann NEI (0). Hver tala önnur en 0 telsk JÁ.

@@ -170,7 +170,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Run" => "&Lát ganga",
         "&Don't run" => "Lát &eigi ganga",
         "The widget's scripts are listed above; none of them runs until you start it." => {
-            "Galdrar smíðarinnar eru taldir hér fyrir ofan; enginn þeirra gengr fyrr en þú lætr hann ganga."
+            "Galdrar smíðarinnar eru taldir hér fyrir ofan; engi þeirra gengr fyrr en þú lætr hann ganga."
         }
         // Links and downloads.
         "A link to {} is on the clipboard ({} characters)." => {

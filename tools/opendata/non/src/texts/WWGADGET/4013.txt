@@ -1,2 +1,2 @@
 Smíðarráð:
-Haf hann fyrir viðvörunarljós er logar meðan tvær tölur eru eigi jafnháar, svá sem meðan getgáta kemr eigi enn heim við svarit.
+Haf hann fyrir viðvörunarljós er logar meðan tvær tölur eru eigi jafnháar, svá sem meðan geta er eigi enn jöfn svarinu.

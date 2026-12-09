@@ -48,4 +48,4 @@ label t3 0 "á kveikinn at byrja."
 part t4 TxLb 16 351
 label t4 0 "Er tíminn er úti, kviknar"
 part t5 TxLb 16 368
-label t5 0 "ljósit ok klukka hringir."
+label t5 0 "ljósit ok klukku er hringt."
