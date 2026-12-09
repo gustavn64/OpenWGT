@@ -248,7 +248,7 @@ STÁNT sézzet îogelîchen teil wíder, sô ér wás êr LÓUF: zéllâra gânt
 Éin [Sígeméz](#win-lose) mág éinen giziug sélbo gestíllen.
 
 = Éines teiles gesézzeda wéhselôn {#settings}
-keywords: gesézzeda, fénster, chlápho zwíro, wála, Doc, zímberrât, éigenskéfte
+keywords: gesézzeda, fénster, chlápho zwíro, wála, Doc, zímberrât, éigenscéfte
 
 Día mêrûn teila múgen in ánderên wîsôn wúrchen: dés Slágmézes snélli, dáz tîer dero Tîero stímmâ, día wórt ûf démo Scríftbréte.
 
@@ -399,7 +399,7 @@ Dáz fah mit démo bûohstábe A ûf sînemo zéichene.
 Râtiscâ brûchent Zéichen únde Scríftbret, dáz sîe dír íro lêrâ gébên. Lís [Spílo râtiscâ](#puzzles).
 
 = Úberteila {#super-parts}
-keywords: úberteila, wístuom, sígu, flúst, sígeméz, swéibel, swârichámera, wérfâri, hérza, súnnûn ríng, stérno, chórunga
+keywords: úberteila, wístuom, sígo, flúst, sígeméz, swéibel, swârichámera, wérfâri, hérza, súnnûn ríng, stérno, chórunga
 
 Dáz fah mit démo stérnen ûf sînemo zéichene: díu stúba dés wístuomes únde dér teil, dér spílen énde gíbet.
 
@@ -482,7 +482,7 @@ Chíus **Scríft > Hólo éina râtisca...**. Chíus éina râtiscûn ûzer dero
 **Scríft > Behált álsô...** behaltet dîna lôsunga álsô éinen gewónlîchen giziug: día slózza únde día mâza des teilchásten sínt ába, únde íz ne íst níeht mêr râtisca. Wíle dû éigeno râtiscâ máchôn? Lís [Mácho dîne éigene râtiscâ](#make-puzzles).
 
 = Dáz Sígeméz {#win-lose}
-keywords: sígu, flúst, sígeméz, stánt, spíles énde, énde, zîl
+keywords: sígo, flúst, sígeméz, stánt, spíles énde, énde, zîl
 
 Dáz Sígeméz, in démo fáhe dero [Úberteilo](#super-parts), lâzet éinen giziug sélbo énden. Íz hábet éinen íngang.
 

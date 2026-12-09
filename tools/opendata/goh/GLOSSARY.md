@@ -293,7 +293,7 @@ names and code are not listed.
 | chnóphríemo | button strip (toolbar of buttons) | COINED | from *knopf* + *riomo*: knopf "knob, button" + riomo "strap, strip" |
 | chómen | come | ATTESTED | *queman* (N, B, BG) |
 | chóra | trial, try | ATTESTED | *kora* (Gl) |
-| chórôn | try, test | ATTESTED | *koron* (N, Gl, JB) |
+| chórôn | try, test | ATTESTED | *koron* (N, Gl, B) |
 | chórunga | trial, test | ATTESTED | *korunga* (N, B, FP) |
 | chôsewérh | chat program | COINED | from *koson* + *werh*: koson "talk" + werh "work, program" |
 | chráft | strength, force | ATTESTED | *kraft* (N, APs, B) |
@@ -305,7 +305,7 @@ names and code are not listed.
 | chûo | cow | ATTESTED | *kuo* (N, Gl, KG) |
 | chúrz | short | ATTESTED | *kurz* (N, Gl, MH) |
 | dánch | thanks | ATTESTED | *dank* (N, C, Gl) |
-| dénchen | think | ATTESTED | *denken* (N, Gl, I) |
+| dénchen | think | ATTESTED | *denken* (N, Gl, O) |
 | dícche | thick | ATTESTED | *dikki* (Gl, O, PN) |
 | dícchi | density | ATTESTED | *dikki* (N, Gl, O) |
 | díng | thing | ATTESTED | *ding* (N, G, GA) |
@@ -325,12 +325,10 @@ names and code are not listed.
 | égislîh | terrible | ATTESTED | *egislih* (N, Gl) |
 | éigen | own | ATTESTED | *eigan* (N, Gl) |
 | éigenlîcho | properly, as one's own | COINED | from *eigan*: adverb in -lîcho from eigan "own" |
-| éigenscáft | property | ATTESTED | *eiganscaft* (Gl) |
-| éigenskáft | property, attribute | ATTESTED | *eiganskaft* (Gl) |
+| éigenscáft | property, attribute | ATTESTED | *eiganskaft* (Gl) |
 | éin | one, a | ATTESTED | *ein* (N, Gl) |
 | éinêst | once | ATTESTED | *einest* (N) |
-| éinfálte | simple | ATTESTED | *einfalt* (Gl, O) |
-| éinfálter | simple, plain | ATTESTED | *einfalt* (Gl, O) |
+| éinfálte | simple, plain | ATTESTED | *einfalt* (Gl, O) |
 | éinig | single, only | ATTESTED | *einag* (N, Gl) |
 | éinluzzi | single, stand-alone | ATTESTED | *einluzzi* (N, Gl) |
 | éino | alone, only | ATTESTED | *eino* (Gl, O) |
@@ -416,7 +414,7 @@ names and code are not listed.
 | fúrder | further, on | ATTESTED | *furdir* (N, Gl, NGl) |
 | gábela | fork | ATTESTED | *gabala* (Gl) |
 | gân | go | ATTESTED | *gan* (N, B, G) |
-| gángan | go, walk | ATTESTED | *gangan* (N, APs, B) |
+| gángen | go, walk | ATTESTED | *gangan* (N, APs, B) |
 | gánz | whole | ATTESTED | *ganz* (N, Gl, O) |
 | gáro | ready; preset | ATTESTED | *garo* (N, B, GB) |
 | gében | give | ATTESTED | *geban* (N, APs, B) |
@@ -435,7 +433,7 @@ names and code are not listed.
 | gelîchôn | compare | COINED | from *gilihhon*: new sense of attested gilihhon "make even": compare two numbers |
 | gelîchunga | comparison | COINED | from *gilihhon*: noun in -unga from gilihhon "make equal" |
 | gelîh | like, same, equal | ATTESTED | *gilih* (N, B, DH) |
-| gélo | yellow | ATTESTED | *gelo* (Gl, KT) |
+| gélo | yellow | ATTESTED | *gelo* (Gl) |
 | gélten | be worth | ATTESTED | *geltan* (N, B, GB) |
 | gelûte | sounds, noises | COINED | from *luti*: collective in ge- from luti "sound" |
 | gescéhen | happen | ATTESTED | *giskehan* (N, Gl, NGl) |
@@ -471,7 +469,7 @@ names and code are not listed.
 | hálb | half | ATTESTED | *halb* (N, Gl, O) |
 | hálbôn | halve | COINED | from *halb*: verb in -ôn from attested halb "half" |
 | hálbtân | half-done | COINED | from *halb* + *tuon*: halb "half" + tân, participle of tuon "do" |
-| háltan | hold, keep | ATTESTED | *haltan* (N, APs, B) |
+| hálten | hold, keep | ATTESTED | *haltan* (N, APs, B) |
 | hángen | hang | ATTESTED | *hangen* (N, B, GB) |
 | háno | cock, rooster | ATTESTED | *hano* (Gl, LSal, MF) |
 | hánt | hand | ATTESTED | *hant* (N, Gl, APs) |
@@ -565,12 +563,12 @@ names and code are not listed.
 | lúzzil | little, small | ATTESTED | *luzzil* (N, APs, B) |
 | máchôn | make | ATTESTED | *mahhon* (N, B, C) |
 | mágad | maiden; Virgo | ATTESTED | *magad* (N, Gl, GP) |
-| mágan | can, may | ATTESTED | *magan* (N, Gl, MF) |
-| mâl | time (occasion) | ATTESTED | *mal* (N, G, Gl) |
+| mágen | can, may | ATTESTED | *magan* (N, Gl, MF) |
+| mâl | time (occasion) | ATTESTED | *mal* (N, Gl) |
 | mâlen | paint | ATTESTED | *malen* (N, Gl) |
 | mán | man, person | ATTESTED | *man* (N, APs, B) |
 | mánig | many | ATTESTED | *manag* (N, B, BB) |
-| mánigfalt | manifold, complex | ATTESTED | *manigfalt* (N, Gl, O) |
+| mánigfalt | manifold, complex | ATTESTED | *managfalt* (N, Gl, O) |
 | mánigfáltâri | Multiplier | COINED | from *manigfalt*: agent noun in -âri from manigfalt "manifold": "the manifolder" |
 | mánigfáltôn | multiply | COINED | from *manigfalton*: verb in -ôn from manigfalt "manifold"; see note |
 | mánigfáltunga | multiplication | COINED | from *manigfalt*: noun in -unga from manigfalt "manifold" (cf. manigfalton "multiply") |
@@ -586,7 +584,7 @@ names and code are not listed.
 | mêrâri | Adder | COINED | from *meron*: agent noun in -âri of meron "increase": "the increaser" |
 | mêter | metre | COINED | international unit name with circumflex for the long e |
 | méz | measure | ATTESTED | *mez* (N, B, FP) |
-| mézzan | measure; fit (to) | ATTESTED | *mezzan* (N, Gl, APs) |
+| mézzen | measure; fit (to) | ATTESTED | *mezzan* (N, Gl, APs) |
 | míchel | big, great | ATTESTED | *mihhil* (N, APs, B) |
 | mícheli | size, greatness | ATTESTED | *mihhili* (N, B, GB) |
 | mín | less | ATTESTED | *min* (N, B, GB) |
@@ -603,7 +601,7 @@ names and code are not listed.
 | mítti | middle | ATTESTED | *mitti* (N, Gl, HM) |
 | mû | moo | COINED | onomatopoeia, modern play |
 | múot | mind, mood | ATTESTED | *muot* (N, B, BG) |
-| mûozan | must, may | ATTESTED | *muozan* (N, AB, BG) |
+| mûozen | must, may | ATTESTED | *muozan* (N, AB, BG) |
 | mûs | mouse (animal; the computer mouse) | ATTESTED | *mus* (N, Gl, NGl) |
 | mûschnóph | Mouse Button | COINED | from *mus* + *knopf*: mus "mouse" + knopf "knob, button": calque of "mouse button" |
 | mûswég | mouse path | COINED | from *mus* + *weg*: mus "mouse" + weg "way": the distance the mouse moves |
@@ -627,21 +625,17 @@ names and code are not listed.
 | níuwi | new | ATTESTED | *niuwi* (N, B, GB) |
 | nôt | need, trouble | ATTESTED | *not* (N, Gl, JB) |
 | núlla | zero | COINED | Latin nulla "none" as the name of the digit zero |
-| núz | use, benefit | ATTESTED | *nuz* (Gl) |
-| núzzen | use | ATTESTED | *nuzzen* (Gl) |
+| núzzôn | use | ATTESTED | *nuzzon* (N, Gl, O) |
 | óbana | above, on top | ATTESTED | *obana* (Gl, O) |
 | óbanentîg | upper, top (number) | ATTESTED | *obanentig* (T) |
-| óbaro | upper | ATTESTED | *obaro* (N, Gl, NGl) |
 | óbenân | at the top | ATTESTED | *obanan* (N, Gl, NGl) |
 | óbero | upper | ATTESTED | *obaro* (N, Gl) |
 | óberôsto | highest, top | ATTESTED | *obarosto* (N, Gl) |
 | ódowân | perhaps | ATTESTED | *odowan* (N, Gl) |
-| óffan | open | ATTESTED | *offan* (N, B, GB) |
 | óffen | open | ATTESTED | *offan* (N, Gl) |
 | ófto | often | ATTESTED | *ofto* (N, Gl) |
 | ôra | ear | ATTESTED | *ora* (N, APs, B) |
-| órdenunga | order | ATTESTED | *ordinunga* (N, Gl) |
-| órdinunga | order, arrangement | ATTESTED | *ordinunga* (N, Gl, NGl) |
+| órdenunga | order, arrangement | ATTESTED | *ordinunga* (N, Gl) |
 | pfénning | penny, coin | ATTESTED | *phenning* (N, Gl) |
 | pfénningwúrf | coin flip (part) | COINED | from *phenning* + *wurf*: compound phenning "coin" + wurf "throw": calque of "coin toss" |
 | pfúnt | pound (weight) | ATTESTED | *pfunt* (N) |
@@ -683,7 +677,7 @@ names and code are not listed.
 | sámo | the same; like | ATTESTED | *samo* (Gl, PN) |
 | sáng | song | ATTESTED | *sang* (N, Gl) |
 | sâr | at once | ATTESTED | *sar* (N, Gl) |
-| scal | sound | ATTESTED | *scal* (N, Gl) |
+| scal | sound | ATTESTED | *skal* (N, Gl) |
 | scállbret | sound card | COINED | from *scal* + *bret*: compound scal "sound" + bret "board", calque of "sound board/card" |
 | scállíngang | sound input | COINED | from *scal* + *ingang*: compound scal "sound" + ingang "entrance", used for input |
 | scállscríft | sound file | COINED | from *skal* + *skrift*: skal "sound" + skrift "writing, file" |
@@ -700,12 +694,11 @@ names and code are not listed.
 | scînen | shine | ATTESTED | *skinan* (N, B, GB) |
 | scíobâri | slider (part) | COINED | from *scioban*: agent noun in -âri from scioban "push, shove": the pusher |
 | scôni | beautiful | ATTESTED | *sconi* (N) |
-| scorpio | Scorpio (sign) | ATTESTED | *scorpio* (Gl) |
+| scorpio | Scorpio (sign) | ATTESTED | *skorpio* (Gl, O) |
 | scóuwâri | viewer, browser | COINED | from *skouwon*: agent noun in -âri from skouwon "look at" |
 | scóuwôn | look, watch | ATTESTED | *scouwon* (N) |
-| scrîban | write; save (to a file) | ATTESTED | *scriban* (N) |
 | scrîbâri | editor | COINED | from *scribari*: new sense of attested scribari "writer, scribe": the program part that writes and edits |
-| scrîben | write | ATTESTED | *skriban* (N, B, GB) |
+| scrîben | write; save (to a file) | ATTESTED | *skriban* (N, B, GB) |
 | scríft | file | COINED | from *scrift*: new sense of attested scrift "writing, written record": a file on disk |
 | scríftbret | text box, label (part) | COINED | from *scrift* + *bret*: compound scrift "writing" + bret "board, tablet": a board to write on |
 | scríftchíesâri | file chooser | COINED | from *skrift* + *kiosan*: skrift "file" + agent noun of kiosan "choose" |
@@ -718,7 +711,6 @@ names and code are not listed.
 | scúz | shot | ATTESTED | *scuz* (N, Gl) |
 | scúzzo | archer; Sagittarius | ATTESTED | *scuzzo* (N, Gl) |
 | sécunda | second (of time) | COINED | Latin secunda (minuta) borrowed as in the medieval computus; no OHG word for a second |
-| séhan | see | ATTESTED | *sehan* (N, B, G) |
 | séhen | see | ATTESTED | *sehan* (N, Gl) |
 | séhs | six | ATTESTED | *sehs* (N, Gl) |
 | sélb | self, same | ATTESTED | *selb* (N, Gl) |
@@ -730,7 +722,6 @@ names and code are not listed.
 | sígerôn | win, triumph | ATTESTED | *sigiron* (Gl) |
 | sígescál | victory sound | COINED | from *sigu* + *skal*: sigu "victory" + skal "sound" |
 | sígo | victory | ATTESTED | *sigu* (N, Gl) |
-| sígu | victory | ATTESTED | *sigu* (N, Gl, I) |
 | sínchen | sink | ATTESTED | *sinkan* (N, Gl) |
 | síngen | sing | ATTESTED | *singan* (N, B, GB) |
 | sîta | side | ATTESTED | *sita* (N, Gl) |
@@ -740,10 +731,8 @@ names and code are not listed.
 | slâf | sleep | ATTESTED | *slaf* (N, Gl) |
 | slág | stroke, beat; tick | ATTESTED | *slag* (N, Gl) |
 | slágméz | metronome, tick timer (part) | COINED | from *slag* + *mez*: compound slag "beat" + mez "measure" |
-| slahan | strike | ATTESTED | *slahan* (N, Gl) |
-| sláhen | strike, clap | ATTESTED | *slahan* (N, B, G) |
+| sláhen | strike, beat, clap | ATTESTED | *slahan* (N, B, G) |
 | slahta | kind, sort | ATTESTED | *slahta* (N, Gl) |
-| sláhta | kind | ATTESTED | *slahta* (N, Gl, MNPsA) |
 | sléht | straight | ATTESTED | *sleht* (N, B, GB) |
 | slíht | straight, plain | ATTESTED | *sliht* (N, Gl) |
 | slóz | lock | ATTESTED | *sloz* (N, Gl) |
@@ -758,7 +747,7 @@ names and code are not listed.
 | spîegelteil | display part | COINED | from *spiegal* + *teil*: compound spiegal "display" + teil "part" |
 | spíl | game, play | ATTESTED | *spil* (N) |
 | spílâri | player | ATTESTED | *spilari* (Gl) |
-| spílman | minstrel, musician | ATTESTED | *spilaman* (N, Gl) |
+| spílman | minstrel, musician | ATTESTED | *spiloman* (N, Gl) |
 | spílôn | play | ATTESTED | *spilon* (N) |
 | sprâcha | language | ATTESTED | *sprahha* (N) |
 | spráchablâtera | speech bubble | COINED | from *sprahha* + *blatara*: sprahha "speech" + blatara "bubble" |
@@ -767,7 +756,6 @@ names and code are not listed.
 | stáb | bar (progress bar) | COINED | from *stab*: new sense of attested stab "staff, bar": a progress bar |
 | stáhel | steel | ATTESTED | *stahal* (Gl) |
 | stân | stand | ATTESTED | *stan* (N) |
-| stántan | stand; stop | ATTESTED | *stantan* (N) |
 | stánten | stand; stop | ATTESTED | *stantan* (N, B, FB) |
 | stárch | strong | ATTESTED | *stark* (N) |
 | stát | place | ATTESTED | *stat* (N, Gl) |
@@ -775,11 +763,11 @@ names and code are not listed.
 | stâte | steady, constant | ATTESTED | *stati* (N) |
 | stéccho | stick; plug | ATTESTED | *stekko* (Gl) |
 | stéchen | stick in, plug in | ATTESTED | *stehhan* (Gl, O) |
-| stéinbóch | ibex; Capricorn | ATTESTED | *steinbuk* (Gl) |
+| stéinbóch | ibex; Capricorn | ATTESTED | *steinbok* (Gl) |
 | stérno | star | ATTESTED | *sterno* (N) |
 | stîega | stairs, staircase | ATTESTED | *stiega* (Gl) |
 | stíer | bull; Taurus | ATTESTED | *stior* (Gl) |
-| stîgan | climb, rise | ATTESTED | *stigan* (N, Gl) |
+| stîgen | climb, rise | ATTESTED | *stigan* (N, Gl) |
 | stîgezála | counting-up number (part) | COINED | from *stigan* + *zala*: stigan "rise" + zala "number": a number that climbs |
 | stíllen | silence | ATTESTED | *stillen* (N, Gl) |
 | stíllestân | stand still (stop running) | COINED | from *stilli* + *stan*: stilli "still" + stan "stand": calque of "stand still" |
@@ -812,7 +800,7 @@ names and code are not listed.
 | swéibel | pendulum | COINED | from *sweibon*: noun in -el from sweibon "sway, swing": the swinger |
 | swéibôn | swing, sway | ATTESTED | *sweibon* (N) |
 | swéibwîla | period (of a swing) | COINED | from *sweibon* + *wila*: compound sweibon "swing" + wila "while, time" |
-| swíndan | dwindle, vanish | ATTESTED | *swintan* (N, Gl) |
+| swínden | dwindle, vanish | ATTESTED | *swintan* (N, Gl) |
 | tág | day | ATTESTED | *tag* (N, Gl) |
 | tât | deed | ATTESTED | *tat* (N, Gl) |
 | távela | board, tablet | ATTESTED | *tavala* (N, Gl) |
@@ -883,7 +871,7 @@ names and code are not listed.
 | wárten | watch, look at | ATTESTED | *warten* (N, Gl) |
 | wázzer | water | ATTESTED | *wazzar* (N, Gl) |
 | wázzerman | water carrier; Aquarius | ATTESTED | *wazzarman* (Gl) |
-| wécchen | wake | ATTESTED | *wecken* (N, Gl) |
+| wécchen | wake | ATTESTED | *wekken* (N, Gl) |
 | wég | way, path | ATTESTED | *weg* (N, Gl) |
 | wégescéidunga | fork in the road | COINED | from *weg* + *sceidunga*: compound weg "way" + sceidunga "parting": a parting of ways |
 | wéhsel | change; switch | ATTESTED | *wehsal* (N, Gl) |
