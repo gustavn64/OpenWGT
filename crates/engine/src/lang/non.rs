@@ -166,7 +166,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "part" => "hlutr",
         "not allowed" => "eigi leyft",
         "This widget comes with scripts." => "Þessi smíð hefir galdra með sér.",
-        "&Show" => "&Sýn",
+        "&Show" => "Sý&n",
         "&Run" => "&Lát ganga",
         "&Don't run" => "Lát &eigi ganga",
         "The widget's scripts are listed above; none of them runs until you start it." => {
