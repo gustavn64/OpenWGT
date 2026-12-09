@@ -1,0 +1,1 @@
+Bautipp:Ein UND-Gatter ergibt ein Sicherheitsschloss mit zwei Tasten: Verbinde zwei Tastendrücke damit, und es sagt nur JA, solange beide Tasten gedrückt sind. Für mehr als zwei Bedingungen führst du den Ausgang eines Gatters in ein weiteres UND-Gatter.

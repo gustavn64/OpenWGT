@@ -1,6 +1,6 @@
 title: Aide d'OpenWGT
 
-= Sommaire
+= Sommaire {#contents}
 keywords: sommaire, aide, rubriques
 
 Bienvenue dans l'atelier d'OpenWGT ! Choisis une rubrique ci-dessous, ou appuie sur **Index** pour chercher un mot.
@@ -635,7 +635,7 @@ keywords: clavier, touches, raccourcis, raccourcis clavier, accélérateurs
 - **Alt** ou **F10** - va dans la barre de menus ; ensuite les flèches, Entrée et Échap. Alt avec une lettre soulignée ouvre ce menu.
 
 = La fenêtre Paramètres {#openwgt-settings}
-keywords: paramètres, options, échelle, zoom, taille, améliorations, plein écran, langue, anglais, suédois, français, changer de cd, sans le cd, préférences
+keywords: paramètres, options, échelle, zoom, taille, améliorations, plein écran, langue, anglais, suédois, français, allemand, islandais, danois, norvégien, bokmål, néerlandais, vieux norrois, vieil anglais, vieux haut allemand, moyen haut allemand, changer de cd, sans le cd, préférences
 
 **Options > Paramètres...** ouvre la fenêtre Paramètres propre à OpenWGT. L'échelle, les améliorations, le plein écran et la langue changent tout de suite, et OpenWGT garde le tout pour la prochaine fois.
 
@@ -656,7 +656,7 @@ Les améliorations sont activées au départ. Décoche **Améliorations** pour q
 OpenWGT occupe tout l'écran, ou revient dans une fenêtre. **F11** et **Alt+Entrée** font la même chose.
 
 ## Langue
-Chaque clic sur le bouton de la langue fait passer tout de suite OpenWGT à la langue suivante : anglais (English), suédois (svenska) ou français. Ton Eurêka reste tel quel sur la zone de travail ; un problème est rechargé dans la nouvelle langue (Édition > Annuler te rend ce que tu avais fait). Avec un CD, le bouton est grisé : c'est le CD qui décide de la langue.
+Chaque clic sur le bouton de la langue fait passer tout de suite OpenWGT à la langue suivante : anglais (English), suédois (svenska), français, allemand (Deutsch), islandais (íslenska), danois (dansk), norvégien bokmål (norsk bokmål), néerlandais (Nederlands), vieux norrois (dönsk tunga), vieil anglais (Englisc), vieux haut allemand (diutisk) ou moyen haut allemand (tiutsch). Ton Eurêka reste tel quel sur la zone de travail ; un problème est rechargé dans la nouvelle langue (Édition > Annuler te rend ce que tu avais fait). Avec un CD, le bouton est grisé : c'est le CD qui décide de la langue.
 
 ## Changer de CD...
 Choisit une image du CD de Widget Workshop (un fichier .iso) à utiliser par OpenWGT, puis relance l'atelier avec elle. Il te propose d'abord d'enregistrer ton Eurêka. Si ton ordinateur n'a pas de sélecteur de fichiers pour cela, OpenWGT te demande plutôt de déposer l'image du CD sur sa fenêtre ; dans le navigateur web, c'est la page qui te la demande. Voir [Jouer avec ou sans le CD](#cd).
@@ -671,7 +671,7 @@ Tu n'as pas besoin du CD de Widget Workshop pour jouer. OpenWGT apporte tout ce 
 
 - **OpenWGFX** - ses propres images de chaque pièce, de chaque bouton et de chaque pointeur ;
 - **OpenWSFX** - ses propres sons ;
-- **OpenWDATA** - ses propres textes, fenêtres de réglages, menus, problèmes, Eurêkas d'exemple et cette aide, en anglais, en suédois et en français.
+- **OpenWDATA** - ses propres textes, fenêtres de réglages, menus, problèmes, Eurêkas d'exemple et cette aide, en anglais, en suédois, en français, en allemand, en islandais, en danois, en norvégien bokmål, en néerlandais, en vieux norrois, en vieil anglais, en vieux haut allemand et en moyen haut allemand.
 
 Chaque pièce garde la taille, les bornes et le rôle de l'original : les Eurêkas créés avec le Widget Workshop d'origine s'ouvrent et fonctionnent de la même façon dans OpenWGT, et inversement.
 

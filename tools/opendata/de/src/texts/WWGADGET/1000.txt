@@ -1,0 +1,1 @@
+Mit dem Pendel findest du heraus, wovon es abhängt, wie lange ein Hin- und Herschwingen dauert. Ändere die Länge und die Schwerkraft, und die Schwingungsdauer kann sich stark ändern. Probiere auch, das Gewicht zu ändern: Es macht überhaupt keinen Unterschied.

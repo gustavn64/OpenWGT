@@ -1,0 +1,2 @@
+Bautipp:
+Lege einen Lichtschalter an den oberen Eingang, um zwischen zwei Quellen zu wählen, etwa zwei dreistelligen Zahlen für eine leichte und eine schwere Stufe. Ausgeschaltet kommt der obere Dateneingang durch, eingeschaltet der untere.

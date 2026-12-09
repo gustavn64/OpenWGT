@@ -1,0 +1,1 @@
+Ziehe den Schieber des Schiebereglers oder klicke auf seine Pfeile, um eine Zahl auszusenden. Du bestimmst, welchen Zahlenbereich der Schieberegler abdeckt.

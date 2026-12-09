@@ -1,0 +1,2 @@
+Bautipp:
+Prüfe eine Antwort: Vergleiche die Zahl, die jemand auf der Zehnertastatur eintippt, mit der richtigen, und verbinde das Ergebnis mit einer Glühbirne oder einem Gewinnprüfer.

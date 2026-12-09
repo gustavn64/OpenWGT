@@ -1,0 +1,1 @@
+Das UND-Gatter hat zwei Eingänge und einen Ausgang. Nur wenn der erste Eingang UND der zweite Eingang beide JA sind, sagt der Ausgang JA (1); in allen anderen Fällen sagt er NEIN (0). Jede Zahl außer 0 zählt als JA.
