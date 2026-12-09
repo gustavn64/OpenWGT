@@ -57,11 +57,11 @@ Wís gegrûozet in dero wérchstéte OpenWGT! Chíus éina ráchûn hîer níder
 = Wís gegrûozet ze OpenWGT {#welcome}
 keywords: grûoz, ánagénge, giziug, wáz íst
 
-OpenWGT íst éin wérchstát fúre níuwiu díng. Dû nímest teila ûzer éinemo chásten - wéhsela, lîeht, zîtméz, zálâ, lûtspréchun, éinen wérfâri únde mánag ánderez -, légest sîe ûf éina míchela lâra wérchtávela únde bíntest sîe mit drâten zesámine. Dánne drúcchest dû **LÓUF**, únde dîn wérch, dáz man *giziug* héizet, wírdet chéc.
+OpenWGT íst éin wérchstát fúre níuwiu díng. Dû nímest teila ûzer éinemo chásten - wéhsela, lîeht, zîtméz, zálâ, lûtspréchun, éinen wérfâri únde mánig ánderez -, légest sîe ûf éina míchela lâra wérchtávela únde bíntest sîe mit drâten zesámine. Dánne drúcchest dû **LÓUF**, únde dîn wérch, dáz man *giziug* héizet, wírdet chéc.
 
-Éin giziug mág sô éinfálte sîn sô éin wéhsel, dér éin lîeht zúntet, álde sô chlûog sô éin frâgespíl, éin spíl dero snélli álde éin chórunga, día éinen hélfant ûf démo mânen fállen lâzet. Nehéin wég ze zímberônne ne íst únrého: chóro, drúcche LÓUF únde síh, wáz dâr gescíhet.
+Éin giziug mág sô éinfálte sîn sô éin wéhsel, dér éin lîeht zúntet, álde sô mánigfálte sô éin frâgespíl, éin spíl dero snélli álde éin chórunga, día éinen élafant ûf démo mânen fállen lâzet. Nehéin wég ze zímberônne ne íst únréht: chóro, drúcche LÓUF únde síh, wáz dâr gescíhet.
 
-Wíle dû éina árbéit, sô hólo éina dero [râtiscûn](#puzzles): îogelîchiu íst éin hálbtân giziug, dén dû fóllemáchôn sólt.
+Wíle dû éina árbeit, sô hólo éina dero [râtiscûn](#puzzles): îogelîchiu íst éin hálbtân giziug, dén dû fóllemáchôn sólt.
 
 Níuwe hîer? Begínne mit [dînemo êristen giziuge](#first-widget).
 
@@ -77,7 +77,7 @@ In démo [teilchásten](#tray) óbenân chlápho dáz fáh mit démo lúzzilen w
 Chlápho dáz fáh mit démo spîegele (día **Spîegelteila**). Zíuh dáz **Lîehtfáz** ûf día wérchtávela, lúzzel ze zésewûn des wéhseles.
 
 ## 3. Bínt sîe zesámine
-Scówo dén wéhsel nâho: ér hábet éinen lúzzilen stúpf ûf sînemo énde. Dér stúpf íst éin *chnodo*, dâr día drâte íngânt. Zéigo dára (dér zéigâri wírdet éin hánt, día éinen stécchen hábet), drúcche dén mûschnóph únde zíuh. Éin drât fólgêt démo zéigâre. Fûore ín ûber dáz Lîehtfáz: sô ér grûone wírdet, sô hábet ér des fázzes chnóden fúnden. Lâz ín, sô blíbet dér drât. Mêr lísest dû in [Chnódun únde drâte](#wires).
+Scóuwo dén wéhsel nâho: ér hábet éinen lúzzilen stúpf ûf sînemo énde. Dér stúpf íst éin *chnódo*, dâr día drâte íngânt. Zéigo dára (dér zéigâri wírdet éin hánt, día éinen stécchen hábet), drúcche dén mûschnóph únde zíuh. Éin drât fólgêt démo zéigâre. Fûore ín ûber dáz Lîehtfáz: sô ér grûone wírdet, sô hábet ér des fázzes chnóden fúnden. Lâz ín, sô blîbet dér drât. Mêr lísest dû in [Chnódun únde drâte](#wires).
 
 ## 4. Drúcche LÓUF
 Chlápho dén grûonen chnóph **LÓUF** ze wínsterûn (álde drúcche Enter). Dér teilchasto ferswíndet, únde dîn giziug lóufet. Chlápho dén wéhsel: dáz fáz líuhtet! Chlápho ín áber, sô erlískit íz.
@@ -104,10 +104,10 @@ Sô dû ûf éinen chnóph álde éinen teil in démo chásten zéigôst, sô st
 = Dér wáltchásto {#control-box}
 keywords: wáltchásto, LÓUF, STÁNT, lîeht, scal, stílli, fínstri
 
-Dér wáltchásto íst dáz lúzzila bret in démo wínsteren óberen híuhele.
+Dér wáltchásto íst dáz lúzzila bret in démo wínsteren óberen wínchele.
 
 - **LÓUF** lâzet dînen giziug lóufen. Dér teilchasto ferswíndet, únz ér lóufet. Enter tûot dáz sélba. Síh [Éinen giziug lóufen lâzen](#running).
-- **STÁNT** gestíllet ín únde sezzet îogelîchen teil wíder, sô ér wás, êr dû LÓUF drúcchetôst. Esc tûot dáz sélba.
+- **STÁNT** gestíllet ín únde sézzet îogelîchen teil wíder, sô ér wás, êr dû LÓUF drúcchetôst. Esc tûot dáz sélba.
 - **Lîeht** (dér chnóph mit démo fázze) tûot dáz lîeht dînero wérchstéte ába únde ána. Âne lîeht wírdet día wérchtávela fínster, únde día teila zéigônt íro náhtbílde - réht ze éinemo lîehtspíle.
 - **Scál** (dér chnóph mit démo lûtspréchen) tûot álla scélle ába únde ána: dés giziuges éigene scélle únde óuh dáz chláphôn únde sûsôn dero zímberstéte.
 
@@ -123,7 +123,7 @@ Dér teilchasto hábet álle día teila, mit dên dû zímberôn máht, in síbe
 - dáz ôra: [Scállteila](#sound-parts)
 - 1-2-3: [Zálateila](#number-parts)
 - dér wéhsel: [Wéhselteila](#switch-parts)
-- dér búohstap A: [Scríftteila](#text-parts)
+- dér bûohstab A: [Scríftteila](#text-parts)
 - dér stérno: [Úberteila](#super-parts)
 
 Día mêrûn fáh hábent mêr dánne éin blat. Día strâlâ ze démo zésewen énde des chásten blétirônt ze démo êreren álde démo nâhesten blate, únde díu zála zwíscen ín ságet dír, ûf wélchemo blate dû bíst.
@@ -175,24 +175,24 @@ Dû ne bedárft níeht chláphôn, dáz dû íeht chíusêst. Wáz sô únder d�
 - **Wérch > Tîlego álle fûogî** máchôt álle drâte sléht.
 - **Wérch > Míz dia wérchtávela ...** scíubet día teila nâhôr zesámine, dáz dîn giziug in éinen mínneren spîegel gât. Dû chíusest día mícheli des spîegeles.
 
-In éinero [râtiscûn](#puzzles) blîbent día bestózenen teila únde drâte in állemo dísemo, dâr sîe sínt.
+In éinero [râtiscûn](#puzzles) blîbent día bestôzenen teila únde drâte in állemo dísemo, dâr sîe sínt.
 
 ## Grúnte
 Día chíesezála **Wála** hábet fíer grúnte dînero wérchtávelûn: Éinfálter grúnt, Îsenúndâ, Dôz únde Stáhel. Día gemâleten hábent éina râma fóne rôren úmbe día énde. Dér grúnt wírdet mit dînemo giziuge behálten.
 
 = Chnódun únde drâte {#wires}
-keywords: chnodo, drât, bínten, íngang, ûzgang, stécho, bánt, spáltâri
+keywords: chnódo, drât, bínten, íngang, ûzgang, stéccho, bánt, spáltâri
 
 Teila spréchent mit éin ánderên dúrh drâte. Îogelîh drât lóufet zwíscen zwéin *chnódun*, dên lúzzilên stúpfen ûf dén énden dero teilo.
 
 ## Íngánga únde ûzgánga
-Îogelîh chnodo íst álde éin **ûzgang**, dâr éin teil íeht ûz séntet, álde éin **íngang**, dâr éin teil íeht ín nímet. Éin drât lóufet îo fóne éinemo ûzgange ze éinemo íngange. Éin wéhsel hábet éinen ûzgang; éin lîehtfáz hábet éinen íngang. In éines teiles [fénstere dero gesézzedo](#settings) gesíhest dû sîn bílde mit sînên gezéichenetên chnódun.
+Îogelîh chnódo íst álde éin **ûzgang**, dâr éin teil íeht ûz séntet, álde éin **íngang**, dâr éin teil íeht ín nímet. Éin drât lóufet îo fóne éinemo ûzgange ze éinemo íngange. Éin wéhsel hábet éinen ûzgang; éin lîehtfáz hábet éinen íngang. In éines teiles [fénstere dero gesézzedo](#settings) gesíhest dû sîn bílde mit sînên gezéichenetên chnódun.
 
 ## Éinen drât máchôn
 Mít démo Zéigâre zéigo ûf éinen lârên chnóden: dér zéigâri wírdet éin hánt, día éinen stécchen hábet. Drúcche dén mûschnóph únde zíuh. Dér níuwo drât íst rôt, únz sîn lôsez énde in dero lúfte hánget. Fûore dén zéigâri ûber éinen ánderen teil: dér drât spríngit ze dés teiles nâhesten lârên chnóden réhtero slahta únde wírdet grûone. Lâz ín, sô íst ér gebúnden. Lâzest dû ín ûber lârero stéte, sô ferlíusest dû dén drât.
 
 ## Éin drât in éinemo chnóden
-Îogelîh chnodo hábet éino éinen drât. Wíle dû éinen ûzgang ze zwéin stéten álde mêr sénten, sô brûche éinen [spáltâri](#switch-parts): ér ábascrîbet, wáz dâr ín chúmet, ze îogelîchemo sînemo ûzgange.
+Îogelîh chnódo hábet éino éinen drât. Wíle dû éinen ûzgang ze zwéin stéten álde mêr sénten, sô brûche éinen [spáltâri](#switch-parts): ér ábascrîbet, wáz dâr ín chúmet, ze îogelîchemo sînemo ûzgange.
 
 ## Éinen drât scíeben
 Drúcche ûf éinen chnóden, dér éinen drât hábet, sô nímest dû dáz énde des drâtes ûf. Lâz íz ûf éinemo ánderen lârên chnóden, sô stéchest dû íz dâr ín. Lâzest dû íz ánderswâr, sô spríngit íz wíder.
@@ -203,9 +203,9 @@ Chlápho ín mit dero scâru, álde zéigo dára únde drúcche **Delete**. **W�
 Dû máht óuh [fûogî](#joints) in éinen drât légen, dáz dîn giziug sûbere sî. Wáz éin drât trégit, ságet [Wáz in démo drâte fáret](#values).
 
 = Fûogî in drâten {#joints}
-keywords: fûogî, híuhel, sléht máchôn
+keywords: fûogî, wínchel, sléht máchôn
 
-Éin drât ne bedárf níeht sléht sîn. Chlápho mit démo Zéigâre, wâr sô dû wíle, ûf éinen drât, sô wírdet dâr éin *fûogî* (éin lúzzil fínster fíerecchi); hábe dén chnóph níder únde zíuh sîa, dâr dû dén híuhel wíle. Îogelîh chláph ûf éinemo drâte légêt éina ándera fûogî zûo.
+Éin drât ne bedárf níeht sléht sîn. Chlápho mit démo Zéigâre, wâr sô dû wíle, ûf éinen drât, sô wírdet dâr éin *fûogî* (éin lúzzil fínster fíerecchi); hábe dén chnóph níder únde zíuh sîa, dâr dû dén wínchel wíle. Îogelîh chláph ûf éinemo drâte léget éina ándera fûogî zûo.
 
 - Wíle dû éina fûogî scíeben, sô zíuh sîa.
 - Wíle dû sîa tîlegôn, sô chlápho sîa mit dero scâru, álde zéigo dára únde drúcche **Delete**.
@@ -219,7 +219,7 @@ keywords: zála, bóto, ána, ába, jâ, néin, wâr, unwâr, zála, scal
 Drîo slahta díngo fárent in drâten.
 
 ## Ána únde ába
-Wéhsela, chnópha, tor únde mánagiu ánderiu teila séntent éinfálto **ÁNA álde ÁBA**. Dû gesíhest íz óuh JÂ únde NÉIN héizen, álde WÂR únde UNWÂR: íz íst dáz sélba. Sô man éinero zálo bedárf, sô gílt ÁNA 1 únde ÁBA 0.
+Wéhsela, chnópha, tor únde mánigiu ánderiu teila séntent éinfálto **ÁNA álde ÁBA**. Dû gesíhest íz óuh JÂ únde NÉIN héizen, álde WÂR únde UNWÂR: íz íst dáz sélba. Sô man éinero zálo bedárf, sô gílt ÁNA 1 únde ÁBA 0.
 
 ## Zálâ
 Zálateila, scíobâra, zîtméz únde día teila dero chúnnôn séntent **zálâ**, óuh zálâ únder núlle únde brúchzálâ. Sô éin teil ÁNA álde ÁBA wíle, sô gílt îogelîch zála âne 0 ÁNA, únde 0 gílt ÁBA. Sô máht dû éina zála réhto in éin Lîehtfáz bínten: íz líuhtet ze állero zálo âne 0.
@@ -228,7 +228,7 @@ Zálateila, scíobâra, zîtméz únde día teila dero chúnnôn séntent **zál
 Scállteila, sô Tîero stímmâ álde dér Gehúgâri, séntent éinen **scal**. Dén scal gehôret man êrest, sô ér ze éinemo [Lûtspréchen](#sound-parts) chúmet. Ûf démo wége mág ér dúrh éinen spáltâri, éinen Wéhselâri álde éinen Scállwántelâri fáren.
 
 ## Wénne díng gescéhent
-Día teila scówônt îo íro íngánga, únz dér giziug lóufet, sô gât éin wéhsel sâr dúrh dén giziug. Súmeliche teila, sô dér Mêrâri, bedúrfen éinero wîlo, êr sîe íro ántwúrti fíndent.
+Día teila scóuwônt îo íro íngánga, únz dér giziug lóufet, sô gât éin wéhsel sâr dúrh dén giziug. Súmelîche teila, sô dér Mêrâri, bedúrfen éinero wîlo, êr sîe íro ántwúrti fíndent.
 
 = Éinen giziug lóufen lâzen {#running}
 keywords: lóuf, LÓUF, STÁNT, lóufen, begínnen, stánden, spílôn
@@ -237,20 +237,20 @@ Drúcche **LÓUF** (álde Enter), sô begínnet dîn giziug, únde **STÁNT** (�
 
 ## Únz ér lóufet
 - Dér teilchasto íst ferbórgen, únde dû ne máht teila níeht scíeben, bínten nóh tîlegôn.
-- Dû máht día teila *brûchen*: wéhsela, chnópha únde tásta chláphôn, dén chnóph des Scíobâres zíehen, ûf dero Zálachnóphûn scrîben, día strâlâ dero Drîzéichigûn zálo chláphôn únde sô fúre.
+- Dû máht día teila *brûchen*: wéhsela únde chnópha chláphôn, dén chnóph des Scíobâres zíehen, ûf dero Zálachnóphûn scrîben, día strâlâ dero Drîzéichigûn zálo chláphôn únde sô fúre.
 - Zîtméz slahent, slágméz chlóphônt, scélle lûtent, únde día teila dero chúnnôn tûont íro chórunga.
 - Hábe **Ctrl** únde zíuh, sô scíubest dû dén gánzen giziug.
 - Día mêrûn wála sínt grâo, únz dû STÁNT drúcchest.
 
 ## Sô ér stât
-STÁNT sezzet îogelîchen teil wíder, sô ér wás êr LÓUF: zéllâra gânt wíder ze 0, wéhsela ze íro ánagénge, bílde wérdent ferwísket. Dîn giziug íst gáro, dáz ér áber lóufe.
+STÁNT sézzet îogelîchen teil wíder, sô ér wás êr LÓUF: zéllâra gânt wíder ze 0, wéhsela ze íro ánagénge, bílde wérdent ferwíscet. Dîn giziug íst gáro, dáz ér áber lóufe.
 
 Éin [Sígeméz](#win-lose) mág éinen giziug sélbo gestíllen.
 
 = Éines teiles gesézzeda wéhselôn {#settings}
 keywords: gesézzeda, fénster, chlápho zwíro, wála, Doc, zímberrât, éigenskéfte
 
-Día mêrûn teila múgen in ánderên wîson wúrchen: dés Slágmézes snélli, dáz tîer dero Tîero stímmâ, día wórt ûf démo Scríftbréte.
+Día mêrûn teila múgen in ánderên wîsôn wúrchen: dés Slágmézes snélli, dáz tîer dero Tîero stímmâ, día wórt ûf démo Scríftbréte.
 
 ## Día gesézzeda íntûon
 Únz dér giziug níeht ne lóufet, chlápho **zwíro** mit démo Zéigâre ûf dén teil. Sîn fénster dero gesézzedo gât ûf. (Chlápho zwíro ûf dén teil sélbo, níeht ûf éinen drât, dér dárúber gât.) Ûf éinemo spîegele, dén man mit fíngere rûorit, hábe dînen fínger éina wîla stílle ûf démo teile.
@@ -264,7 +264,7 @@ Dáz fénster zéigôt:
 Chlápho **OK**, sô behéltest dû dîne wéhsela, álde **Ferlâz**, sô lâzest dû dén teil, sô ér wás.
 
 ## Dér chnóph Doc
-In démo híuhele dero blâterûn sízzet dér wízzo dero wérchstéte, Doc. Chlápho ín, sô gesíhest dû éinen *zímberrât*: éinen gedánch, wáz dû mit démo teile zímberôn máht. Chlápho ín áber, sô lísest dû día ságûn áber.
+In démo wínchele dero blâterûn sízzet dér wízzo dero wérchstéte, Doc. Chlápho ín, sô gesíhest dû éinen *zímberrât*: éinen gedánch, wáz dû mit démo teile zímberôn máht. Chlápho ín áber, sô lísest dû día ságûn áber.
 
 = Álle día teila {#parts}
 keywords: teila, giziuga, teilo zála
@@ -274,7 +274,7 @@ Hîer sínt día síben fah des [teilchásten](#tray) únde wáz dârínne íst:
 - [Spîegelteila](#display-parts): Lîehtfáz, Fárwemíscâri, Ríemenbílde, Bíldewérfâri, Drîzéichig spîegel, Zéhenzéichig spîegel, únde, sô día bézzerunga ána sínt, dér [Bótescóuwâri](#oscilloscope).
 - [Zîtteila](#timer-parts): Stúntzéigâri, Zîtméz, Slágméz.
 - [Scállteila](#sound-parts): Scállwéhsel, Tîero stímmâ, Mísselîche scélle, Lûtsprécho, Stímmgábela, Gehúgâri, Scállwántelâri.
-- [Zálateila](#number-parts): Zálachnópha, Drîzéichig zála, Zéllâri, Lúzzil drîzéichig zála, Scíobâri, Mêrâri, Mínnirâri, Mánagfáltâri, Téilâri, Pfénningwúrf, Lózzála, Samanâri, Gelîchâri, Zálawérch, Wîti/mícheli, Wántelâri únde día ÚNDE-, ÁLDE-, ÉINWEDER- únde NÍEHT-tor.
+- [Zálateila](#number-parts): Zálachnópha, Drîzéichig zála, Zéllâri, Lúzzil drîzéichig zála, Scíobâri, Mêrâri, Mínnirâri, Mánigfáltâri, Téilâri, Pfénningwúrf, Lózzála, Samanâri, Gelîchâri, Zálawérch, Wîti/mícheli, Wántelâri únde día ÚNDE-, ÁLDE-, ÉINWEDER- únde NÍEHT-tor.
 - [Wéhselteila](#switch-parts): Lîehtwéhsel, Chnóphdrúcch, Mûschnóph, Mûswégmézzâri, Dónarzúntâri, Wéhselâri únde dér Zwîspáltâri, Drîspáltâri únde Fíerspáltâri.
 - [Scríftteila](#text-parts): Zéichen, Bóteskáftzála, Scríftbret únde zéhen Chlébebílde.
 - [Úberteila](#super-parts): Sígeméz, Swéibel, Swârichámera, Wérfâri, Hérza, Súnnûn ríng, únde, sô día bézzerunga ána sínt, [Séntâri únde Ínfâhâri](#network-parts).
@@ -329,7 +329,7 @@ Dáz fah mit démo ôren ûf sînemo zéichene. Gehúgi: éino dér **Lûtspréc
 Des Lûtspréchen scal únde día scélle dés zímberônnes máht dû gestíllen mit démo chnóphe Scál ûf démo [wáltchásten](#control-box). Lís óuh [Wáz ûf démo drâte fáret](#values).
 
 = Zálateila {#number-parts}
-keywords: zála, réchenunga, zálachnópha, drîzéichig zála, zéllâri, scíobâri, mêrâri, mínnirâri, mánagfáltâri, téilâri, pfénningwúrf, lóz, samanâri, gelîchâri, zálawérch, wîti, mícheli, wántelunga, wántelâri, tor, únde-tor, álde-tor, éinweder-tor, níeht-tor
+keywords: zála, réchenunga, zálachnópha, drîzéichig zála, zéllâri, scíobâri, mêrâri, mínnirâri, mánigfáltâri, téilâri, pfénningwúrf, lóz, samanâri, gelîchâri, zálawérch, wîti, mícheli, wántelunga, wántelâri, tor, únde-tor, álde-tor, éinweder-tor, níeht-tor
 
 Dáz fah mit 1-2-3 ûf sînemo zéichene. Íz íst dáz méista fah, mit fímf bléteren.
 
@@ -343,7 +343,7 @@ Dáz fah mit 1-2-3 ûf sînemo zéichene. Íz íst dáz méista fah, mit fímf b
 ## Blat 2: réchenunga
 - **Mêrâri** - léget sîne zwêne íngánga zesámine.
 - **Mínnirâri** - nímet día óberûn zála fóne dero zálo ze dero sîtûn.
-- **Mánagfáltâri** - mánagfáltôt sîne zwêne íngánga.
+- **Mánigfáltâri** - mánigfáltôt sîne zwêne íngánga.
 - **Téilâri** - téilet día zála ze dero sîtûn mit dero óberûn zálo. Téilest dû mit 0, sô bríchet ér.
 
 ## Blat 3: lóz únde gelîchunga
@@ -353,7 +353,7 @@ Dáz fah mit 1-2-3 ûf sînemo zéichene. Íz íst dáz méista fah, mit fímf b
 - **Gelîchâri** - gelîchôt día zála ze dero sîtûn mit dero óberûn (gelîh, ungelîh, mêrera, mínnera...) únde séntet JÂ álde NÉIN ûz.
 
 ## Blat 4: réchenunga únde wístuom
-- **Zálawérch** - wúrzala, día zála mit íro sélbûn mánagfáltôt, día mánagfáltunga állero zálôn únz ze íro, sinus, cosinus, tangens álde níder ze gánzero zálo.
+- **Zálawérch** - wúrzala, día zála mit íro sélbûn mánigfáltôt, día mánigfáltunga állero zálôn únz ze íro, sinus, cosinus, tangens álde níder ze gánzero zálo.
 - **Wîti/mícheli** - día wîti éines fíerecches álde éines zírchiles, álde día mícheli éines wúrfeles álde éinero chlíuwûn, ûzer éinero sîtûn álde éinemo hálbemo dúrhméze.
 - **Wántelâri** - wántelôt Fahrenheit ze Celsius, fûoze ze mêteren, pfúnt ze kilogrammen, únde wíder.
 
@@ -365,7 +365,7 @@ Tor wérchônt mit JÂ únde NÉIN (ÁNA únde ÁBA). Îogelîh zála âne 0 gí
 - **ÉINWEDER-tor** - JÂ, sô réhto éin íngang JÂ íst.
 - **NÍEHT-tor** - máchôt JÂ ze NÉIN únde NÉIN ze JÂ.
 
-Lís óuh [Spîegelteila](#display-parts), dáz dû dîniu ántwúrti zéigêst, únde [Wéhselteila](#switch-parts).
+Lís óuh [Spîegelteila](#display-parts), dáz dû dîniu ántwúrti zéigôst, únde [Wéhselteila](#switch-parts).
 
 = Wéhselteila {#switch-parts}
 keywords: wéhsel, lîehtwéhsel, chnóphdrúcch, chnóphbret, mûschnóph, mûswég, dónarzúntâri, wéhselâri, spáltâri
@@ -374,7 +374,7 @@ Dáz fah mit démo wéhsele ûf sînemo zéichene. Mit dísên teilen wáltest d
 
 ## Blat 1: wáltunga
 - **Lîehtwéhsel** - chlápho ín, sô wéhselôt ér únder ÁNA únde ÁBA. Dû chíusest, óbe ér ána álde ába begínnet.
-- **Chnóphdrúcch** - ÁNA, únz sîn chnóph ûf démo chnóphbréte nídergedrúcchet íst. Dû chíusest dén búohstáb álde dáz zéichen; dû máht ín óuh mit dero mûs chláphôn.
+- **Chnóphdrúcch** - ÁNA, únz sîn chnóph ûf démo chnóphbréte nídergedrúcchet íst. Dû chíusest dén bûohstab álde dáz zéichen; dû máht ín óuh mit dero mûs chláphôn.
 - **Mûschnóph** - ÁNA, únz éin mûschnóph nídergedrúcchet íst, îo wâr in démo fénstere.
 - **Mûswégmézzâri** - mízzet in centimêteren, wío férro díu mûs fáret, únz dû éinen chnóph níder hábest.
 - **Dónarzúntâri** - drúcche ín éinêst, sô wírdet ér ÁNA únde blîbet ána, únz dér giziug stât.
@@ -386,10 +386,10 @@ Dáz fah mit démo wéhsele ûf sînemo zéichene. Mit dísên teilen wáltest d
 = Scríftteila {#text-parts}
 keywords: scríft, zéichen, bóteskáftzála, scríftbret, chlébebílde, wórt, námo, zîerda
 
-Dáz fah mit démo búohstábe A ûf sînemo zéichene.
+Dáz fah mit démo bûohstábe A ûf sînemo zéichene.
 
 ## Blat 1
-- **Zéichen** - éin námo álde éin ánascríft ûf dînemo giziuge, mit lúzzilên álde míchelên búohstában. Íz ne hábet nehéinen chnóden.
+- **Zéichen** - éin námo álde éin ánascríft ûf dînemo giziuge, mit lúzzilên álde míchelên bûohstában. Íz ne hábet nehéinen chnóden.
 - **Bóteskáftzála** - hábet fíer bóteskéfte. Sénte 1, 2, 3 álde 4 dára ín, sô zéigôt íz día bóteskáft, 0, sô ne zéigôt íz nehéina.
 - **Scríftbret** - zéigôt éina léngera bóteskáft dîna, únz sîn íngang ÁNA íst.
 
@@ -401,20 +401,20 @@ Râtiscâ brûchent Zéichen únde Scríftbret, dáz sîe dír íro lêrâ géb�
 = Úberteila {#super-parts}
 keywords: úberteila, wístuom, sígu, flúst, sígeméz, swéibel, swârichámera, wérfâri, hérza, súnnûn ríng, stérno, chórunga
 
-Dáz fah mit démo stérnen ûf sînemo zéichene: díu stúba dés wístuomes únde dér teil, dér spílen énte gíbet.
+Dáz fah mit démo stérnen ûf sînemo zéichene: díu stúba dés wístuomes únde dér teil, dér spílen énde gíbet.
 
 ## Blat 1
 - **Sígeméz** - wártêt, únz sîn íngang zîl errêichet, spílôt dánne éinen síges álde flúste scal únde gestíllet dén giziug. Lís [Dáz Sígeméz](#win-lose).
 - **Swéibel** - begínnet swéibôn, sô sîn íngang ána wírdet. Wéhselo sîna léngî únde día swârî, sô gesíhest dû, wío sih dáz swéibôn wéhselôt; ér mág ûz sénten, wío lángo éin swéibôn wérêt, álde ÁNA, sô óft sô ér día mítta fúre fáret.
-- **Swârichámera** - sô ír íngang ána wírdet, lâzet sî éina féddera, éinen hélfant álde éinen bál fállen, fóne dero hôhi, día dû chíusest, ûf démo stérnen, dén dû chíusest, únde wírdet ÁNA, sô íz níder chúmet.
+- **Swârichámera** - sô ír íngang ána wírdet, lâzet sî éina féddera, éinen élafant álde éinen bál fállen, fóne dero hôhi, día dû chíusest, ûf démo stérnen, dén dû chíusest, únde wírdet ÁNA, sô íz níder chúmet.
 - **Wérfâri** - scíuzet éinen bál, sô sîn íngang ána wírdet. Ér mág día férri, día hôhi, día snélli álde ÁNA, sô dér bál níder chúmet, ûz sénten. Ér réchenôt in mêteren únde chilomêteren in éinero stúntûn.
 
 ## Blat 2
-- **Hérza** - slehet sô dáz hérza éines tîeres, dáz dû chíusest, fóne éinero mûs únz ze éinemo hélfante. Íz séntet ÁNA mit îogelîchemo slége, álde día zála dero slégo álde dés hérzen swârî.
+- **Hérza** - slehet sô dáz hérza éines tîeres, dáz dû chíusest, fóne éinero mûs únz ze éinemo élafante. Íz séntet ÁNA mit îogelîchemo slége, álde día zála dero slégo álde dés hérzen swârî.
 - **Súnnûn ríng** - chíus éinen stérnen, sô séntet ér éin díng fóne ímo álsô éina zála ûz: sîna mícheli, día léngî sînes tágis álde jâres, sîna férri fóne dero súnnûn únde mêr.
 
 ## Blat 3
-Sô día [bézzerunga](#openwgt-settings) ána sínt, hábet éin júngistez blat zwêne teila, día OpenWGT éigen sínt: dén **Séntâri** únde dén **Ínfâhâri**, mit dên giziuga ubere dáz wéraltnézzi zesámine spréchent. Lís [Séntâri únde Ínfâhâri](#network-parts).
+Sô día [bézzerunga](#openwgt-settings) ána sínt, hábet éin júngistez blat zwêne teila, día OpenWGT éigen sínt: dén **Séntâri** únde dén **Ínfâhâri**, mit dên giziuga úber dáz wéraltnézzi zesámine spréchent. Lís [Séntâri únde Ínfâhâri](#network-parts).
 
 Rât: éin [Wántelâri](#number-parts) máchôt des Wérfâres mêtera ze fûozen.
 
@@ -439,13 +439,13 @@ Rât: bínt éin Slágméz in B únde éina Lózzála in A, únde scóuwo, wío 
 = Séntâri únde Ínfâhâri {#network-parts}
 keywords: séntâri, ínfâhâri, nézzi, wéraltnézzi, rúnsa, rúnsûn námo, fríunt, férro, zwíscenbóto, unmûozig, lîeht, tóugeni
 
-Zwêne teila, día OpenWGT éigen sínt, níeht dés álten wérches: mit ín spréchent giziuga zesámine ubere dáz wéraltnézzi, fóne éinemo réchenâre ze ánderemo. Sîe sínt ûf démo júngisten bléte dero [Úberteilo](#super-parts), únz día [bézzerunga](#openwgt-settings) ána sínt.
+Zwêne teila, día OpenWGT éigen sínt, níeht dés álten wérches: mit ín spréchent giziuga zesámine úber dáz wéraltnézzi, fóne éinemo réchenâre ze ánderemo. Sîe sínt ûf démo júngisten bléte dero [Úberteilo](#super-parts), únz día [bézzerunga](#openwgt-settings) ána sínt.
 
 - **Séntâri** - séntet, wáz dâr ín gebúnden íst, éinen ÁNA/ÁBA-bóten, éina zála álde éin bílde, állen Ínfâhârin mit démo sélben rúnsûn námen. Ér séntet, sô dû LÓUF drúcchest, únde dára nâh sô óft sô sîn íngang sih wéhselôt. Éin scal ne séntet níeht.
 - **Ínfâhâri** - séntet ûz, wáz sîn Séntâri séntet. Únz îeht chúmet, únde sô dér Séntâri hína gât, séntet ér ÁBA únde 0.
 
 ## Rúnsûn námen
-Îogelîh níuwe Séntâri álde Ínfâhâri gewínnet éinen rúnsûn námen fóne drín wórten ûzer lóze, álsô *cat-sun-oak*, dén sîn spîegel zéigôt. Chlápho dén teil zwíro, dáz dû ín gesíhêst álde wéhselôst, álde chlápho **Lóz** úmbe éinen níuwen. Ságe dén námen dînemo fríunte: éin Ínfâhâri mit démo námen in sînemo giziuge fâhet, wáz dîn Séntâri séntet. Éin námo hábet únz 20 búohstába, zéichen únde strîchelâ; míchele búohstába wérdent lúzzele únde lâriu stéte wérdent strîchelâ.
+Îogelîh níuwe Séntâri álde Ínfâhâri gewínnet éinen rúnsûn námen fóne drín wórten ûzer lóze, álsô *cat-sun-oak*, dén sîn spîegel zéigôt. Chlápho dén teil zwíro, dáz dû ín gesíhêst álde wéhselôst, álde chlápho **Lóz** úmbe éinen níuwen. Ságe dén námen dînemo fríunte: éin Ínfâhâri mit démo námen in sînemo giziuge fâhet, wáz dîn Séntâri séntet. Éin námo hábet únz 20 bûohstába, zéichen únde strîchelâ; míchele bûohstába wérdent lúzzele únde lâriu stéte wérdent strîchelâ.
 
 ## Dáz lîeht
 - grâo: níeht gebúnden (nehéin wéraltnézzi, álde íz chórôt áber);
@@ -457,7 +457,7 @@ Des Séntâres lîeht zéigôt sîne Ínfâhâra: grûone, sô sâr sô íro éi
 
 ## Gûot ze wízzenne
 - Día teila bíndent sih, sô sâr sô dér giziug íntân íst, únde lâzent ába, sô ér beslózzen wírdet, dér teil fertîlegôt wírdet álde sîn rúnsûn námo sih wéhselôt.
-- Wáz ubere dáz wéraltnézzi fáret: dér rúnsûn námo, óbe îogelîh giziug lóufe, únde wáz dér Séntâri séntet. Ánderes níeht fóne dír álde dînemo giziuge, únde dér zwíscenbóto ne behábet níeht.
+- Wáz úber dáz wéraltnézzi fáret: dér rúnsûn námo, óbe îogelîh giziug lóufe, únde wáz dér Séntâri séntet. Ánderes níeht fóne dír álde dînemo giziuge, únde dér zwíscenbóto ne behábet níeht.
 - Sô wér sô dén rúnsûn námen wéiz, dér mág dára sénten álde hôren; dánne ne sénte nehéin tóugen, únde chíus mit **Lóz** éinen níuwen námen, óbe frémide chóment.
 - Dáz álta Widget Workshop ne bechénnet dísiu teila níeht: íz tûot éinen giziug ûf, dér sîe hábet, áber âne sîe.
 
@@ -482,19 +482,19 @@ Chíus **Scríft > Hólo éina râtisca...**. Chíus éina râtiscûn ûzer dero
 **Scríft > Behált álsô...** behaltet dîna lôsunga álsô éinen gewónlîchen giziug: día slózza únde día mâza des teilchásten sínt ába, únde íz ne íst níeht mêr râtisca. Wíle dû éigeno râtiscâ máchôn? Lís [Mácho dîne éigene râtiscâ](#make-puzzles).
 
 = Dáz Sígeméz {#win-lose}
-keywords: sígu, flúst, sígeméz, stánt, spíles énte, énte, zîl
+keywords: sígu, flúst, sígeméz, stánt, spíles énde, énde, zîl
 
-Dáz Sígeméz, in démo fáhe dero [Úberteilo](#super-parts), lâzet éinen giziug sélbo énten. Íz hábet éinen íngang.
+Dáz Sígeméz, in démo fáhe dero [Úberteilo](#super-parts), lâzet éinen giziug sélbo énden. Íz hábet éinen íngang.
 
 In sînên gesézzedôn chíusest dû, wés íz wártêt:
 
-- **Gesígo, sô íz íst: Wâr álde Unwâr** - íz wártêt, únz sîn íngang ÁNA (álde ÁBA) íst.
-- **Gesígo álde flíus, sô íz íst:** gelîh, ungelîh, mêrera, mínnera, mêrera álde gelîh álde mínnera álde gelîh **díu zála**, día dû scrîbest.
+- **Sígero, sô íz íst: Wâr álde Unwâr** - íz wártêt, únz sîn íngang ÁNA (álde ÁBA) íst.
+- **Sígero álde flíus, sô íz íst:** gelîh, ungelîh, mêrera, mínnera, mêrera álde gelîh álde mínnera álde gelîh **díu zála**, día dû scrîbest.
 
 únde wáz íz spílôt:
 
-- **Síges scál** - éin frô énte. In éinero râtiscûn zéichenet íz día râtiscûn álsô ingelôsta.
-- **Flúste scál** - éin trûrîg énte, sô zît álde chóra ze énte sínt.
+- **Síges scál** - éin frô énde. In éinero râtiscûn zéichenet íz día râtiscûn álsô ingelôsta.
+- **Flúste scál** - éin trûrîg énde, sô zît álde chóra ze énde sínt.
 
 Sô sâr sô sîn íngang gelîh íst, spílôt dáz Sígeméz sîn bílde únde sînen scal únde gestíllet dén giziug.
 
@@ -505,7 +505,7 @@ keywords: râtisca máchôn, scrîbâri, beslíuzen, mâza, teilchasto, zálachn
 
 Îogelîh giziug mág râtisca wérden fúre éinen fríunt. Zímbero día teila des giziuges, día gegében sîn sóln, scrîb dén rât ûf Zéichen álde éin Scríftbret, únde fûoge éinen [Sígeméz](#win-lose) zûo, dér ságet, wénne íz errâten íst. Dára nâh:
 
-- **Beslíuz teila únde drâte.** Zéigo ûf éinen teil álde éinen drât únde drúcche **L**. Sô íst er beslózzen: man ne mág ín níeht mêr rúcchen, snîden nóh ánderes bínten. (Wérch > Ním wíder nímet dáz slóz wíder.)
+- **Beslíuz teila únde drâte.** Zéigo ûf éinen teil álde éinen drât únde drúcche **L**. Sô íst ér beslózzen: man ne mág ín níeht mêr rúcchen, snîden nóh ánderes bínten. (Wérch > Ním wíder nímet dáz slóz wíder.)
 - **Mâzo dén teilchásten.** Zéigo ûf éinen teil in démo teilchásten álde ûf éinen sînes slahtes ûf dero wérchtávelûn, únde drúcche **+** álde **-** ûf dén zálachnóphen. Dáz êrista + ûf éinemo teile âne mâza sézzet ín ze 0 (nehéin ze némenne); îogelîh ánderiu + gíbet éinen mêr. Drúcchest dû - únder 0, sô íst er áber âne mâza.
 - **Behált íz** mit Scríft > Behált álsô... Día slóz únde día mâzâ wérdent dára míte behálten únde chóment wíder, sô dîn fríunt día scríft íntûot.
 
@@ -525,7 +525,7 @@ Giziuga wérdent behálten álsô **.wgt**-scrífte, día sélben, día dáz ál
 Íst dîn giziug ze bréit fúre éinen lúzzilen spîegel, sô bíutet íz dír ódowân, sîne teila nâhôr zesámine ze rúcchenne, dáz óuh fríunda mit dero Macintosh-wîsûn Widget Workshopes ín íntûon múgîn. Dû máht dáz féld zéichenen, dáz dîn ántwúrti behálten wérde.
 
 ## Lâz éina scríft fállen
-Dû máht óuh éina .wgt-scríft fóne dînemo réchenâre ûf dáz fénster OpenWGTes zíehen, dáz si íntân wérde.
+Dû máht óuh éina .wgt-scríft fóne dînemo réchenâre ûf dáz fénster OpenWGTes zíehen, dáz sî íntân wérde.
 
 ## In éinemo nézzescóuwâre
 In démo nézzescóuwâre wírchent Íntûo únde Behált mit des scóuwâres éigenemo hórte. **Scríft > Behált ze hólônne** gíbet dír dînen giziug álsô scríft ze beháltenne, únde **Scríft > Hólo éinen giziug...** lâzet dih éinen giziug chíesen, dén dû in démo scóuwâre behíelte, únde gíbet dír ín ze hólônne. Wíle dû éina scríft ínbríngen, sô lâz si ûf día sîtûn fállen.
@@ -561,9 +561,9 @@ keywords: éinluzzêr, éinluzze giziuga, exe, sélbo lóufende, hólôn
 Dáz álta Widget Workshop máhta éinen giziug behálten in éin éigen wérh, éinen *éinluzzen giziug*, dér âne día wérchstát lóufet.
 
 - **Scríft > Hólo éinen éinluzzen giziug...** íntûot sô gelîh wérh únde nímet dén giziug dâr ûz, dáz dû ín scóuwôn únde wéhselôn máht.
-- **Scríft > Behált álsô éinluzzen giziug** ne íst in OpenWGT níeht ze háben; dáz wórt blíbet grâo. Téile dîne giziuga dára fúre álsô [.wgt-scrífte](#files) álde [bánt](#links).
+- **Scríft > Behált álsô éinluzzen giziug** ne íst in OpenWGT níeht ze háben; dáz wórt blîbet grâo. Téile dîne giziuga dára fúre álsô [.wgt-scrífte](#files) álde [bánt](#links).
 
-= Nim dîne éigenen scélle ûf {#recording}
+= Ním dîne éigenen scélle ûf {#recording}
 keywords: ûfnémen, gehúgâri, hôrâri, wav, scállscríft, stímma
 
 Dér **Gehúgâri**, in démo fáhe [Scállteila](#sound-parts), behéltet éinen dînen éigenen scál, dér wérêt únz drî sécundâ únde éina hálba.
@@ -581,7 +581,7 @@ Bínt îeht ze des Gehúgâres íngange, álsô éinen Chnóphdrúcch álde éin
 
 Día ûfnáma wírdet in dînemo giziuge behálten. Éin níuwiu ûfnáma gât sâr in dén teil; chláphôst dû dára nâh Ferlâz, sô ne chúmet dér álto scál níeht wíder.
 
-Dér **Scállwéhsel** lósêt óuh dînemo hôrâre, dáz er ána gánge bî éinemo chláphe álde éinemo rûofe. Béide bedúrfen éines hôrâres, únde dîn réchenâri álde nézzescóuwâri frâgêt dih ódowân, óbe OpenWGT ín brûchen mûoze.
+Dér **Scállwéhsel** lósêt óuh dînemo hôrâre, dáz ér ána gánge bî éinemo chláphe álde éinemo rûofe. Béide bedúrfen éines hôrâres, únde dîn réchenâri álde nézzescóuwâri frâgêt dih ódowân, óbe OpenWGT ín brûchen mûoze.
 
 = Día chíesezálâ {#menus}
 keywords: chíesezála, chíesezálâ, scríft, wérch, wála, hélfa, ûzscrîben
@@ -607,7 +607,7 @@ keywords: chíesezála, chíesezálâ, scríft, wérch, wála, hélfa, ûzscrîb
 - **Fóne OpenWGT...** - dér námo, díu ûzgába únde dér dánch. Chlápho álde drúcche Space, dáz íz sih beslíuze.
 - **Ráchâ** - dísiu hélfa (F1).
 
-Sô lángo éin giziug lóufet, sínt día mêisten wórt dero chíesezálôno grâo. Drúcche ê STÁNT.
+Sô lángo éin giziug lóufet, sínt día méisten wórt dero chíesezálôno grâo. Drúcche ê STÁNT.
 
 = Chúrze wégâ des chnóphbrétes {#keys}
 keywords: chnóphbret, chnópha, chúrze wégâ
@@ -632,7 +632,7 @@ keywords: chnóphbret, chnópha, chúrze wégâ
 - **Ctrl+Z** álde **Alt+Backspace** - Ním wíder
 - **Ctrl+V** álde **Shift+Insert** - Íntûo giziuges bánt
 - **F1** - Hélfa: Ráchâ
-- **Alt** álde **F10** - gâ ze dero zîlûn dero chíesezálôno; dánne día strâlchnópha, Enter únde Esc. Alt mit éinemo únderzéichenten búohstábe íntûot día chíesezála.
+- **Alt** álde **F10** - gâ ze dero zîlûn dero chíesezálôno; dánne día strâlchnópha, Enter únde Esc. Alt mit éinemo únderzéichenten bûohstábe íntûot día chíesezála.
 
 = Dáz fénster Gesézzeda {#openwgt-settings}
 keywords: gesézzeda, wála, mâza, mícheli, bézzerunga, gánzêr spîegel, sprâcha, éngilisc, swêdisc, frénkisc, scîbûn wéhselôn, âne scîbûn
@@ -640,7 +640,7 @@ keywords: gesézzeda, wála, mâza, mícheli, bézzerunga, gánzêr spîegel, sp
 **Wála > Gesézzeda...** íntûot OpenWGTes éigen fénster Gesézzeda. Díu mâza, día bézzerunga, gánzêr spîegel únde díu sprâcha wéhselônt sih sâr, únde OpenWGT gehúget íro állero ze ánderemo mâle.
 
 ## Mâza
-Wîo míchel állez gezéichenet wírdet. **Sélbo (des spîegeles)** fólgêt dînes spîegeles éigenero gesézzedo; ûf éinemo rûorespîegele wérdent día wérchstába sô bréit sô dér spîegel. Nim dáz zéichen ába únde brûche **-** únde **+**, dáz dû éina mícheli chíesêst fóne 1x únz 4x, îo úmbe éin fíerdeil.
+Wîo míchel állez gezéichenet wírdet. **Sélbo (des spîegeles)** fólgêt dînes spîegeles éigenero gesézzedo; ûf éinemo rûorespîegele wérdent día wérchstába sô bréit sô dér spîegel. Ním dáz zéichen ába únde brûche **-** únde **+**, dáz dû éina mícheli chíesêst fóne 1x únz 4x, îo úmbe éin fíerteil.
 
 ## Bézzerunga
 Súmelîche wéhsela, día OpenWGT éin lúzzel lîhtôr ze brûchenne máchônt dánne dáz álta:
@@ -650,19 +650,19 @@ Súmelîche wéhsela, día OpenWGT éin lúzzel lîhtôr ze brûchenne máchônt
 - día Spîegelteila gewínnent ze júngist dén [Bótescóuwâri](#oscilloscope);
 - día Úberteila gewínnent éin júngista blat mit démo [Séntâre únde démo Ínfâhâre](#network-parts).
 
-Día bézzerunga sínt ána ze ánagénge. Nim dáz zéichen fóne **Bézzerunga**, dáz állez éigenlîcho sî sô in démo álten.
+Día bézzerunga sínt ána ze ánagénge. Ním dáz zéichen fóne **Bézzerunga**, dáz állez éigenlîcho sî sô in démo álten.
 
 ## Gánzêr spîegel
 Fúllit dén gánzen spîegel mit OpenWGT, álde gât wíder ze éinemo fénstere. **F11** únde **Alt+Enter** tûont dáz sélba.
 
 ## Sprâcha
-Îogelîh chláph ûf dén chnóph dero sprâchûn wéhselôt OpenWGT sâr ze dero nâhestûn sprâchûn: éngilisc, swêdisc (svenska) álde frénkisc (français). Dîn giziug blíbet ûf dero wérchtávelûn, sô er íst; éin râtisca wírdet áber gehólôt in dero níuwûn sprâchûn (Wérch > Ním wíder bríngit wíder, dáz dû getân hábetôst). Mit éinero scîbûn íst dér chnóph grâo: díu scîba chíuset día sprâcha.
+Îogelîh chláph ûf dén chnóph dero sprâchûn wéhselôt OpenWGT sâr ze dero nâhestûn sprâchûn: éngilisc, swêdisc (svenska) álde frénkisc (français). Dîn giziug blîbet ûf dero wérchtávelûn, sô er íst; éin râtisca wírdet áber gehólôt in dero níuwûn sprâchûn (Wérch > Ním wíder bríngit wíder, dáz dû getân hábetôst). Mit éinero scîbûn íst dér chnóph grâo: díu scîba chíuset día sprâcha.
 
 ## Wéhselo scîbûn...
 Chíuset éin scîbûn bílde Widget Workshopes (éina .iso-scríft), dáz OpenWGT íz brûche, únde begínnet dánne día wérchstát áber dára míte. Íz frâgêt dih ê, óbe dû dînen giziug behálten wéllêst. Wâr dîn réchenâri nehéinen scríftchíesâri dára zûo ne hábet, dâr bítet dih OpenWGT, dáz scîbûn bílde ûf sîn fénster fállen ze lâzenne; in démo nézzescóuwâre bítet díu sîta dâr úmbe. Síh [Spílen mit scîbûn álde âne sîa](#cd).
 
 ## Spílo âne scîbûn
-Mit éinero scîbûn begínnet OpenWGT áber mit sînên éigenên bílden, scéllen únde wórten, sô íz ê gefrâgêt hábet, óbe dû dînen giziug behálten wéllêst. Íz blíbet âne scîbûn, óuh sô íz ánderêst begínnet, únz **Wéhselo scîbûn...** éina chíuset. Día wórt chóment in dero sprâchûn, dia dér chnóph dero sprâchûn ê chôs, álde ánderês in dînes réchenâres sprâchûn, únde dér chnóph chíuset sîa áber.
+Mit éinero scîbûn begínnet OpenWGT áber mit sînên éigenên bílden, scéllen únde wórten, sô íz ê gefrâgêt hábet, óbe dû dînen giziug behálten wéllêst. Íz blîbet âne scîbûn, óuh sô íz ánderêst begínnet, únz **Wéhselo scîbûn...** éina chíuset. Día wórt chóment in dero sprâchûn, dia dér chnóph dero sprâchûn ê chôs, álde ánderês in dînes réchenâres sprâchûn, únde dér chnóph chíuset sîa áber.
 
 = Spílen mit scîbûn álde âne sîa {#cd}
 keywords: scîba, iso, âne scîbûn, OpenWGFX, OpenWSFX, OpenWDATA, wórt, álta, sprâcha, Uppfinnarverkstan, Eurêka
@@ -676,7 +676,7 @@ Dû ne bedárft dero scîbûn Widget Workshopes níeht ze spílenne. OpenWGT br�
 Îogelîh teil behéltet des álten mícheli, chnódôn únde wérch; sô wérdent giziuga, día mit démo álten Widget Workshop gemáchôt sínt, in OpenWGT íntân únde wírchent sámo, únde óuh úmbe.
 
 ## Brûche dîna scîbûn
-Hábest dû día álten scîbûn (día PC/Mac-scîbûn, íro swêdisca ûzgába Uppfinnarverkstan, íro frénkisca ûzgába Eurêka, le Laboratoire du savant fou, álde día OS/2 Warp-scîbûn), sô mág OpenWGT íro bílde, scélle, râtiscûn, bíldegiziuga únde hélfa dára fúre brûchen, únde sprichet dero scîbûn sprâcha. Chíus sîa mit **Wéhselo scîbûn...** in [Wála > Gesézzeda](#openwgt-settings). OpenWGT gehúget dînero wálo. Éin .iso-scríft in démo fáhe, dâr OpenWGT ínne begínnet, wírdet óuh sélbo gefúndan. **Spílo âne scîbûn**, in démo sélben fénstere, gât wíder ze OpenWGTes éigenemo, únz dû áber éina scîbûn chíusest.
+Hábest dû día álten scîbûn (día PC/Mac-scîbûn, íro swêdisca ûzgába Uppfinnarverkstan, íro frénkisca ûzgába Eurêka, le Laboratoire du savant fou, álde día OS/2 Warp-scîbûn), sô mág OpenWGT íro bílde, scélle, râtiscûn, bíldegiziuga únde hélfa dára fúre brûchen, únde spríchet dero scîbûn sprâcha. Chíus sîa mit **Wéhselo scîbûn...** in [Wála > Gesézzeda](#openwgt-settings). OpenWGT gehúget dînero wálo. Éin .iso-scríft in démo fáhe, dâr OpenWGT ínne begínnet, wírdet óuh sélbo gefúndan. **Spílo âne scîbûn**, in démo sélben fénstere, gât wíder ze OpenWGTes éigenemo, únz dû áber éina scîbûn chíusest.
 
 = Sô brûchest dû dísa hélfa {#using-help}
 keywords: hélfa, wórtzála, wíder, ráchâ, F1, sûochen
@@ -685,7 +685,7 @@ Tûo dísa hélfa ûf, wénne sô dû wíle, mit **Hélfa > Ráchâ** álde **F1
 
 - Chlápho îogelîh únderzéichenet wórt, dáz dû ze dero ráchûn spríngêst.
 - **Ráchâ** bríngit dih wíder ze dero zálo dero rácho.
-- **Wórtzála** zéllet día wórt, día dû sûochen máht. Scrîb día êristen búohstába éines wórtes, chíus íz ûzer dero zálo únde chlápho **Zéigo**.
+- **Wórtzála** zéllet día wórt, día dû sûochen máht. Scrîb día êristen bûohstába éines wórtes, chíus íz ûzer dero zálo únde chlápho **Zéigo**.
 - **Wíder** chêret wíder ze dero ráchûn, dia dû ê láse.
 - **<<** únde **>>** gânt dúrh día ráchâ nâh órdenungo.
 
@@ -693,7 +693,7 @@ Tûo dísa hélfa ûf, wénne sô dû wíle, mit **Hélfa > Ráchâ** álde **F1
 keywords: râta, nôt, árbeite, hélfa, níeht ne gescíhet, nehéin scál, rôt X, hántréchenâri, rûorespîegel
 
 ## Mîn drât ne wíle níeht háften
-Îogelîh chnodo hábet éino éinen drât, únde drâte gânt éino fóne éinemo ûzgange ze éinemo íngange. Íst dér chnodo, dén dû wíle, besézzen, sô rúcche álde tîlego ê dén álten drât, álde brûche éinen [Spáltâri](#switch-parts).
+Îogelîh chnódo hábet éino éinen drât, únde drâte gânt éino fóne éinemo ûzgange ze éinemo íngange. Íst dér chnódo, dén dû wíle, besézzen, sô rúcche álde tîlego ê dén álten drât, álde brûche éinen [Spáltâri](#switch-parts).
 
 ## Ih ne hôro níeht
 Íst éin **Lûtsprécho** gebúnden ze démo énde dînero scállteilo? Íst dér chnóph Scál ûf démo [wáltchásten](#control-box) ána? Súmelîche teila, álsô Tîero stímmâ, spílent éino, sô íro íngang ána gât.
@@ -717,15 +717,15 @@ Fûoge éinen álde zwêne teila ze éinemo mâle zûo, drúcche LÓUF, síh, ó
 Éin rûoren íst éin chláph, únde éin fínger, dér stílle ûf éinemo teile líget, íntûot sîna gesézzeda, sô zwíro chláphôn tûot. In démo nézzescóuwâre bríngit éin rûoren ûf éin féld, dâr dû ín scrîbest, dáz chnóphbret. Chêre dén hántréchenâri ze twérhe, sô wírdet díu wérchstát mêra, únde tûo **Gánzêr spîegel** ána in [Wála > Gesézzeda](#openwgt-settings).
 
 = Fóne OpenWGT {#about}
-keywords: fóne, dánch, lóub, AGPL, Maxis, Doridian, éigen, ûzgába, LGPL, OFL, búohstába
+keywords: fóne, dánch, lóub, AGPL, Maxis, Doridian, éigen, ûzgába, LGPL, OFL, bûohstába
 
-**OpenWGT** íst éin óffen tríbwérch fúre **Widget Workshop: A Mad Scientist's Laboratory**, dáz fíndespíl, dáz Maxis in démo jâre 1995 ûz gáb (in swêdiscûn Uppfinnarverkstan, in frénkiscûn Eurêka, le Laboratoire du savant fou). Íz zímberôt día wérchstát níuwes fóne grúnde fúre día réchenâra dísses táges - Linux, Windows, macOS únde dén nézzescóuwâri -, dáz día giziuga únde râtiscûn des álten fúre wírchên.
+**OpenWGT** íst éin óffen tríbwérch fúre **Widget Workshop: A Mad Scientist's Laboratory**, dáz fíndespíl, dáz Maxis in démo jâre 1995 ûz gáb (in swêdiscûn Uppfinnarverkstan, in frénkiscûn Eurêka, le Laboratoire du savant fou). Íz zímberôt día wérchstát níuwes fóne grúnte fúre día réchenâra dísses táges - Linux, Windows, macOS únde dén nézzescóuwâri -, dáz día giziuga únde râtiscûn des álten fúre wírchên.
 
 ## Dánch
-OpenWGT íst éin zwîg fóne Doridianes zímbere Widget Workshopes (github.com/Doridian/GadgetGenerator), dér des spíles wérch níuwes zímberôta. Díser zwîg fûoget sîniu éigeniu bílde (OpenWGFX), scélle (OpenWSFX) únde wórt (OpenWDATA: día wórt, fénster dero gesézzedo, râtiscûn, bíldegiziuga únde dísa hélfa) zûo, dáz íz âne día álten scîbûn lóufe, únde dára zûo bézzerunga únde níuwiu dínc, álsô giziugo bánt únde dáz fénster Gesézzeda.
+OpenWGT íst éin zwîg fóne Doridianes zímbere Widget Workshopes (github.com/Doridian/GadgetGenerator), dér des spíles wérch níuwes zímberôta. Díser zwîg fûoget sîniu éigeniu bílde (OpenWGFX), scélle (OpenWSFX) únde wórt (OpenWDATA: día wórt, fénster dero gesézzedo, râtiscûn, bíldegiziuga únde dísa hélfa) zûo, dáz íz âne día álten scîbûn lóufe, únde dára zûo bézzerunga únde níuwiu díng, álsô giziugo bánt únde dáz fénster Gesézzeda.
 
 ## Lóub
-OpenWGT íst frî wérh únder dero GNU Affero General Public License, version 3 álde júngerûn (AGPL-3.0-or-later). Sîniu éigeniu bílde, scélle únde wórt sínt únder démo sélben lóube. Dû máht íz brûchen, lírnen, téilen únde wéhselôn nâh des lóubes wórten. Día búohstába, día íz trégit, hábent éigeniu lóub: MS Sans Serif únde Small Fonts, ûzer Wine, sínt únder dero GNU Lesser General Public License, version 2.1 álde júngerûn, únde Widget Sans, gemáchôt ûzer Liberation Sans, únder dero SIL Open Font License 1.1.
+OpenWGT íst frî wérh únder dero GNU Affero General Public License, version 3 álde júngerûn (AGPL-3.0-or-later). Sîniu éigeniu bílde, scélle únde wórt sínt únder démo sélben lóube. Dû máht íz brûchen, lírnen, téilen únde wéhselôn nâh des lóubes wórten. Día bûohstába, día íz trégit, hábent éigeniu lóub: MS Sans Serif únde Small Fonts, ûzer Wine, sínt únder dero GNU Lesser General Public License, version 2.1 álde júngerûn, únde Widget Sans, gemáchôt ûzer Liberation Sans, únder dero SIL Open Font License 1.1.
 
 ## Widget Workshop
 Widget Workshop íst (c) Maxis, únde sîn námo íst éin márchzéichen sînero hêrrôn. OpenWGT íst éin únhêrlîh wérh, níeht gemáchôt, gelóbôt nóh gehólfen fóne Maxis álde Electronic Arts, únde íz ne hábet nehéin wórt nóh bílde des álten spíles. Wíle dû des álten bílde únde scélle brûchen, sô bedárft dû dînero éigenûn scîbûn.

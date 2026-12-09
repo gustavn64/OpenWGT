@@ -30,7 +30,7 @@ Frî wérh:
 
 OpenWGT wírdet gegében únder dero GNU Affero General Public License, version 3 álde (sô dû wíle) îogelîchero júngerûn. Dû máht íz lésen, wéhselôn únde téilen.
 
-Sîne búohstába: MS Sans Serif únde Small Fonts ûzer Wine, únder GNU LGPL 2.1 álde júngerûn, únde Widget Sans, gemáchôt ûzer Liberation Sans, únder SIL Open Font License 1.1.
+Sîne bûohstába: MS Sans Serif únde Small Fonts ûzer Wine, únder GNU LGPL 2.1 álde júngerûn, únde Widget Sans, gemáchôt ûzer Liberation Sans, únder SIL Open Font License 1.1.
 
 Sundirîgen dánch állen:
 

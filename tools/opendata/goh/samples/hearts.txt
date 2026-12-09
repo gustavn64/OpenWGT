@@ -61,7 +61,7 @@ wire eleg 2 elen 0
 part elep Spkr 330 282
 wire elen 1 elep 0
 part ele1 TxLb 425 280
-label ele1 0 "Hélfantes hérza: mû"
+label ele1 0 "Élafantes hérza: mû"
 part ele2 TxLb 425 297
 label ele2 0 "49 slága in éinero mínûtûn"
 

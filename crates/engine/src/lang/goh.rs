@@ -45,7 +45,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Windows Help" => "Windows-hélfa",
         "Help Topics: {}" => "Hélfo ráchâ: {}",
         "&1  Type the first few letters of the word you're looking for." => {
-            "&1  Scrîb díe êristen búohstába des wórtes, dáz dû sûochest."
+            "&1  Scrîb díe êristen bûohstába des wórtes, dáz dû sûochest."
         }
         "&2  Click the index entry you want, and then click Display." => {
             "&2  Chlápho dáz wórt, dáz dû wíle, únde dára nâh Zéigo."
@@ -172,7 +172,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
             "Des giziuges gebót stânt óbe gescríben; nehéinez lóufet, êr dû íz begínnêst."
         }
         // Links and downloads.
-        "A link to {} is on the clipboard ({} characters)." => "Éin bánt ze {} lît in démo behaltnísse ({} búohstába).",
+        "A link to {} is on the clipboard ({} characters)." => "Éin bánt ze {} lît in démo behaltnísse ({} bûohstába).",
         "the widget" => "démo giziuge",
         "The link could not be copied." => "Dáz bánt ne máhta níeht ába gescríben wérden.",
         "The clipboard holds no link to a widget." => "Dáz behaltnísse ne hábet nehéin bánt ze éinemo giziuge.",
