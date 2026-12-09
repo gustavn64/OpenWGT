@@ -102,7 +102,7 @@
   {
    "id": 107,
    "class": "button",
-   "text": "Hent en .WAV-fil",
+   "text": "Indlæs en .WAV-fil",
    "rect": [
     124,
     110,

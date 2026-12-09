@@ -114,7 +114,7 @@
   {
    "id": 105,
    "class": "button",
-   "text": "Vind når den er:1",
+   "text": "Vind når det er:1",
    "rect": [
     140,
     90,
@@ -126,7 +126,7 @@
   {
    "id": 106,
    "class": "button",
-   "text": "Vind/tab når den er:1",
+   "text": "Vind/tab når det er:1",
    "rect": [
     4,
     90,

@@ -467,7 +467,7 @@ keywords: gåde, gåder, indlæs gåde, udfordring, løst, låst
 En gåde er en opfindelse, der ikke er helt færdig. Din opgave er at gøre den færdig.
 
 ## Indlæs en gåde
-Vælg **Filer > Hent gåde...**. Vælg en gåde på listen, og klik på **OK** (eller dobbeltklik på den). Gåder, du allerede har løst, har et **+** foran navnet. **Glem løste gåder** fjerner alle mærkerne, så du kan begynde helt forfra.
+Vælg **Filer > Åbn gåde...**. Vælg en gåde på listen, og klik på **OK** (eller dobbeltklik på den). Gåder, du allerede har løst, har et **+** foran navnet. **Glem løste gåder** fjerner alle mærkerne, så du kan begynde helt forfra.
 
 ## Sådan fungerer en gåde
 - **Instruktionerne står på arbejdsfladen**, skrevet på etiketter og opslagstavler. Læs dem først!
@@ -573,8 +573,8 @@ keywords: optag, optager, mikrofon, wav, lydfil, stemme
 - Klik på **Optag lyd**, og tal (eller syng eller klap) ind i din mikrofon. Bjælken viser, hvor meget tid der er tilbage.
 - Klik på OK.
 
-## Hent en .WAV-fil
-Klik i stedet på **Hent en .WAV-fil**, og vælg en lydfil på din computer. Korte, enkle lyde virker bedst.
+## Indlæs en .WAV-fil
+Klik i stedet på **Indlæs en .WAV-fil**, og vælg en lydfil på din computer. Korte, enkle lyde virker bedst.
 
 ## Afspil den
 Forbind noget med optagerens indgang, for eksempel et tastetryk eller en lyskontakt, og forbind dens udgang med en **højttaler**. Mens dens indgang er TIL, spiller optageren. Du kan også sende lyden gennem en lydforvandler først for at gøre den lysere, dybere eller baglæns.
@@ -588,7 +588,7 @@ keywords: menu, menuer, Filer-menuen, Rediger-menuen, Valg-menuen, Hjælp-menuen
 
 ## Filer
 - **Ny**, **Åbn...**, **Gem**, **Gem som...**, **Gendan** – se [Gem og åbn opfindelser](#files).
-- **Hent gåde...** – se [Løs gåder](#puzzles).
+- **Åbn gåde...** – se [Løs gåder](#puzzles).
 - **Importér selvstændig opfindelse...**, **Gem som selvstændig opfindelse** – se [Selvstændige opfindelser](#standalone).
 - **Gem til hentning**, **Hent en opfindelse...** – kun i webbrowseren.
 - **Åbn link til opfindelse**, **Kopiér link til opfindelsen** – se [Links til opfindelser](#links).
