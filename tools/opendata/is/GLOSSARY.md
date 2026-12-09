@@ -99,7 +99,7 @@ listed at the end; the open questions are listed there too.
 | pixel | **díll** (m., pl. dílar) | |
 | factorial | **aðfeldi** (n.) | Orðabanki (also *hrópmerktur*, read *n hrópmerkt*) |
 | NAND / NOR | **EKKI-OG** / **EKKI-EÐA** | |
-| a comparison setting (Comparer, Win / Lose Checker) | **sú sama og**, **ekki sú sama og**, **stærri en**, **minni en**, **ekki minni en** (≥), **ekki stærri en** (≤) | agrees with *tala* (f.); every choice takes the nominative, so the label after the choices (*seinni talan*, *talan*) fits all six (*jöfn* would need the dative) |
+| a comparison setting (Comparer, Win / Lose Checker) | **sú sama og**, **ekki sú sama og**, **stærri en**, **minni en**, **ekki minni en** (greater or equal), **ekki stærri en** (less or equal) | agrees with *tala* (f.); every choice takes the nominative, so the label after the choices (*seinni talan*, *talan*) fits all six (*jöfn* would need the dative) |
 | ON pulse / ON signal | **kveikjupúls** / **kveikjumerki** | |
 | hertz | **rið** (n.); symbol *Hz* | Orðabanki |
 | knock (a keypress as a pulse) | **bankhögg** (n.) | the puzzles' word |
