@@ -32,7 +32,7 @@ OpenWGT erscheint unter der GNU Affero General Public License, Version 3 oder (w
 
 Seine Schriften: MS Sans Serif und Small Fonts aus Wine, unter der GNU LGPL 2.1 oder später, und Widget Sans, gemacht aus Liberation Sans, unter der SIL Open Font License 1.1.
 
-Ein besonderer Dank an:
+Besonderer Dank an:
 
 alle, die ihre Widget-Workshop-CD aufgehoben haben
 und alle, die immer noch Erfindungen bauen

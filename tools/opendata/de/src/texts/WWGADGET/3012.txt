@@ -1,2 +1,2 @@
 Bautipp:
-Nimm einen Lichtschalter als Hauptschalter: Führe ihn zusammen mit deinem Signal in ein UND-Gatter, dann kommt das Signal nur durch, solange der Schalter an ist. Wähle EIN beim Start, wenn er anfangs eingeschaltet sein soll.
+Nimm einen Lichtschalter als Hauptschalter: Führe ihn zusammen mit deinem Signal in ein UND-Gatter, dann kommt das Signal nur durch, solange der Schalter an ist. Wähle Anfangs EIN, wenn er anfangs eingeschaltet sein soll.

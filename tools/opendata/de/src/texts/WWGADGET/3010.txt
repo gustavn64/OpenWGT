@@ -1,2 +1,2 @@
 Bautipp:
-Gib jedem Spieler eine Taste: Verbinde einen Tastendruck mit der Taste A und einen mit der Taste L mit zwei Zählern und sieh, wer schneller tippen kann. Ein Mausklick auf die Taste geht auch.
+Gib jedem Spieler eine Taste: Stelle einen Tastendruck auf A und einen auf L, verbinde sie mit zwei Zählern und sieh, wer schneller tippen kann. Ein Mausklick auf die Taste geht auch.

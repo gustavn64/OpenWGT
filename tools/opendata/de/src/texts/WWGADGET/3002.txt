@@ -1,2 +1,2 @@
 Bautipp:
-Stelle den Ausgang auf Entfernung, schicke ihn an eine zehnstellige Anzeige und feuere denselben Schuss einmal auf der Erde und einmal auf dem Mond ab. Schalte auf Geschwindigkeit um, dann siehst du, wie schnell die Kugel beim Landen ist, in Kilometern pro Stunde.
+Stelle den Ausgang auf Weite, schicke ihn an eine zehnstellige Anzeige und feuere denselben Schuss einmal auf der Erde und einmal auf dem Mond ab. Schalte auf Tempo um, dann siehst du, wie schnell die Kugel beim Landen ist, in Kilometern pro Stunde.
