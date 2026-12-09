@@ -1,0 +1,1 @@
+De EN-poort heeft twee ingangen en één uitgang. Alleen als de eerste ingang EN de tweede ingang allebei JA zijn, zegt de uitgang JA (1); in alle andere gevallen zegt hij NEE (0). Elk getal behalve 0 telt als JA.

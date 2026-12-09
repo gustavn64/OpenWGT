@@ -1,0 +1,1 @@
+Dit display laat hele getallen zien van -99 tot en met 999. Getallen met decimalen worden afgerond op het dichtstbijzijnde hele getal, en er verschijnt een rode X als een getal niet past.
