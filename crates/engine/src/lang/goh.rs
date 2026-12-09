@@ -45,10 +45,10 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Windows Help" => "Windows-hélfa",
         "Help Topics: {}" => "Hélfo ráchâ: {}",
         "&1  Type the first few letters of the word you're looking for." => {
-            "&1  Scrîb díe êristen bûohstába des wórtes, dáz dû sûochest."
+            "&1  Scrîb tîe êristen bûohstába des wórtes, táz tû sûochest."
         }
         "&2  Click the index entry you want, and then click Display." => {
-            "&2  Chlápho dáz wórt, dáz dû wíle, únde dára nâh Zéigo."
+            "&2  Chlápho dáz wórt, táz tû wíle, únde dára nâh Zéigo."
         }
         "&Display" => "&Zéigo",
         // The port's Settings window.
@@ -57,13 +57,13 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Automatic (the display's)" => "&Sélbo (tes spîegeles)",
         "&Enhancements" => "&Pézzerunga",
         "The parts tray shows a whole folder at once; windows drag whole." => {
-            "Dér téilchásto zéigôt éin gánz fah ze éinemo mâle; fénster zíehent sih gánz."
+            "Tér téilchásto zéigôt éin gánz fáh ze éinemo mâle; fénster zíehent sih kánz."
         }
         "&Full screen" => "&Kánzêr spîegel",
         "&Change CD..." => "&Wéhselo scîbûn...",
         "Play &without the CD" => "Spílo â&ne scîbûn",
         "&Language:" => "S&prâcha:",
-        "Language: the CD's ({})" => "Sprâcha: tero scîbûn ({})",
+        "Language: the CD's ({})" => "Sprâcha: téro scîbûn ({})",
         "Close" => "Peslíuz",
         // The port's File menu, Options menu.
         "Save to Do&wnload" => "Pehált ze &hólônne",
@@ -108,10 +108,10 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "ticks/pixel" => "slága/stúpf",
         "pixels/tick" => "stúpfa/slág",
         "Right-click a wire, a knot or a part, then Show Graph." => {
-            "Chlápho mit dero zésewûn éinen drât, éinen chnóden álde éinen teil, dára nâh Zéigo zálabílde."
+            "Chlápho mit téro zésewûn éinen drât, éinen chnóden álde éinen téil, tára nâh Zéigo zálabílde."
         }
         "Right-click a wire, a knot or a part to watch it, or to hold the run when it changes." => {
-            "Chlápho mit dero zésewûn éinen drât, éinen chnóden álde éinen teil, dáz dû sîn wártêst, álde dáz dér lóuf stánde, sô ér sih wéhselôt."
+            "Chlápho mit téro zésewûn éinen drât, éinen chnóden álde éinen téil, táz tû sîn wártêst, álde dáz tér lóuf stánde, sô ér sih wéhselôt."
         }
         "Probes" => "Méz-stúpfa",
         "Watches" => "Wártâ",
@@ -137,7 +137,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "too long to go back in" => "ze láng ze wíderfárenne",
         "GO to record a run" => "LÓUF, sô wírdet tér lóuf kescríben",
         "The run is too long to go back in; the timeline stops." => {
-            "Dér lóuf íst ze láng ze wíderfárenne; díu zîtzîla hábet énde."
+            "Tér lóuf íst ze láng ze wíderfárenne; tíu zîtzîla hábet énde."
         }
         "nothing is recorded yet: GO first" => "nóh níeht íst kescríben: êrest LÓUF",
         "the run was too long to go back in" => "tér lóuf wás ze láng ze wíderfárenne",
@@ -168,7 +168,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Run" => "&Lâz lóufen",
         "&Don't run" => "Ne lâz &níeht lóufen",
         "The widget's scripts are listed above; none of them runs until you start it." => {
-            "Des giziuges gebót stânt óbe gescríben; nehéinez lóufet, êr dû íz begínnêst."
+            "Tes kiziuges kebót stânt óbe gescríben; nehéinez lóufet, êr dû íz pegínnêst."
         }
         // Links and downloads.
         "A link to {} is on the clipboard ({} characters)." => "Éin bánt ze {} lît in démo behaltnísse ({} bûohstába).",
@@ -179,21 +179,21 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "The widget could not be downloaded." => "Tér giziug ne máhta níeht kehólôt wérden.",
         // Choosing the CD natively (the widget crate's `pick`), and
         // starting again.
-        "Choose the Widget Workshop CD image" => "Chíus tero Widget Workshop-scîbûn bílde",
+        "Choose the Widget Workshop CD image" => "Chíus téro Widget Workshop-scîbûn bílde",
         "CD image" => "Scîbûn bílde",
         "All files" => "Álle scrífte",
         "That isn't Widget Workshop's CD image ({}). Choose another." => {
-            "Dáz ne íst níeht Widget Workshopes scîbûn bílde ({}). Chíus éin ánderez."
+            "Táz ne íst níeht Widget Workshopes scîbûn bílde ({}). Chíus éin ánderez."
         }
         "{} isn't Widget Workshop's CD image ({}). Drop another." => {
             "{} ne íst níeht Widget Workshopes scîbûn bílde ({}). Lâz éin ánderez hára fállen."
         }
         "no WWGADGET.DLL on it" => "târ ne íst nehéin WWGADGET.DLL ána",
         "Drop the game's CD image (.iso) on this window, or a folder with its files." => {
-            "Lâz des spíles scîbûn bílde (.iso) ûf díz fénster fállen, álde éin scrîni mit sînên scríften."
+            "Lâz tes spíles scîbûn bílde (.iso) ûf tíz fénster fállen, álde éin scrîni mit sînên scríften."
         }
         "There's no file dialog here to choose it with (no xdg-desktop-portal, no zenity)." => {
-            "Hîer ne íst nehéin scríftfénster, dâr mit dû íz chíesêst (nehéin xdg-desktop-portal, nehéin zenity)."
+            "Hîer ne íst nehéin scríftfénster, târ mit tû íz chíesêst (nehéin xdg-desktop-portal, nehéin zenity)."
         }
         "Esc goes back to the game." => "Esc kât wíder ze démo spíle.",
         "OpenWGT didn't start again: {}" => "OpenWGT ne begónda níeht áber: {}",
@@ -202,7 +202,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Reading the CD image…" => "Ih lîso dáz scîbûn bílde…",
         "The CD image didn't read: {}." => "Táz scîbûn bílde ne líez sih níeht lésen: {}.",
         "That CD image isn't Widget Workshop's: it has no WWGADGET.DLL." => {
-            "Dáz scîbûn bílde ne íst níeht Widget Workshopes: íz ne hábet nehéin WWGADGET.DLL."
+            "Táz scîbûn bílde ne íst níeht Widget Workshopes: íz ne hábet nehéin WWGADGET.DLL."
         }
         "That file doesn't open as a CD image: {}." => "Tíu scríft ne mág man níeht álsô scîbûn bílde íntûon: {}.",
         // The parts' first words, the original's code's.
@@ -215,15 +215,15 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Save changes to {}?" => "Sól ih tíe wéhsela in {} behálten?",
         "{} already exists.\nDo you want to replace it?" => "{} íst jû dâr.\nWíle dû íz wéhselôn?",
         "{}\nPath not found.\nPlease verify the correct path was given." => {
-            "{}\nDér wég ne wárd níeht fúnden.\nChíus, úbe dér wég réht íst."
+            "{}\nTér wég ne wárd níeht fúnden.\nChíus, úbe dér wég réht íst."
         }
         "{}\nFile not found.\nPlease verify the correct file name was given." => {
-            "{}\nDíu scríft ne wárd níeht fúnden.\nChíus, úbe dér scríftnámo réht íst."
+            "{}\nTíu scríft ne wárd níeht fúnden.\nChíus, úbe dér scríftnámo réht íst."
         }
         "Nothing to fit" => "Níeht ze gefûogenne",
         "Your widget is already fit to any Windows screen" => "Tîn giziug kât jû in îogelîchen Windows-spîegel",
         "Do you really want to mark all puzzles as unsolved?\nThis is a permanent change\n" => {
-            "Wíle dû wârlîcho álle râtiscâ álsô ungelôsto zéichenen?\nDáz ne mág man níeht wíder tûon\n"
+            "Wíle dû wârlîcho álle râtiscâ álsô ungelôsto zéichenen?\nTáz ne mág man níeht wíder tûon\n"
         }
         "Can't find file: WIDGET.SLF\nIt must be in the same directory as Widget Workshop\n" => {
             "Ih ne fíndo dîa scríft WIDGET.SLF\nSî mûoz lígen in démo sélben scrîne sô Widget Workshop\n"
