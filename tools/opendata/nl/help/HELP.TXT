@@ -1,0 +1,733 @@
+title: Help bij OpenWGT
+
+= Inhoud {#contents}
+keywords: inhoud, help, onderwerpen
+
+Welkom in de werkplaats van OpenWGT! Kies hieronder een onderwerp, of druk op **Index** om een woord op te zoeken.
+
+## Aan de slag
+- [Welkom bij OpenWGT](#welcome)
+- [Je eerste uitvinding: een schakelaar en een lamp](#first-widget)
+- [Zo gebruik je deze help](#using-help)
+
+## Uitvindingen bouwen
+- [De editor in één oogopslag](#editor)
+- [Het Bedieningspaneel: START, STOP, Licht en Geluid](#control-box)
+- [De onderdelenbak](#tray)
+- [De drie gereedschappen: aanwijzer, schaar en hand](#tools)
+- [Het werkblad](#worksheet)
+- [Aansluitingen en draden](#wires)
+- [Knikpunten in draden](#joints)
+- [Wat er door een draad gaat](#values)
+- [Een uitvinding laten draaien](#running)
+- [De instellingen van een onderdeel veranderen](#settings)
+
+## De onderdelen
+- [Alle onderdelen](#parts)
+- [Weergaveonderdelen](#display-parts)
+- [Tijdonderdelen](#timer-parts)
+- [Geluidsonderdelen](#sound-parts)
+- [Getalonderdelen](#number-parts)
+- [Schakelonderdelen](#switch-parts)
+- [Tekstonderdelen](#text-parts)
+- [Superonderdelen](#super-parts)
+- [De Oscilloscoop](#oscilloscope)
+- [Zender en Ontvanger](#network-parts)
+
+## Puzzels
+- [Puzzels spelen](#puzzles)
+- [De Winstcontrole](#win-lose)
+- [Zelf puzzels maken](#make-puzzles)
+
+## Bestanden en delen
+- [Uitvindingen opslaan en openen](#files)
+- [De voorbeelduitvindingen](#samples)
+- [Links naar uitvindingen](#links)
+- [Zelfstandige uitvindingen](#standalone)
+- [Je eigen geluiden opnemen](#recording)
+
+## Menu's, toetsen en instellingen
+- [De menu's](#menus)
+- [Sneltoetsen](#keys)
+- [Het venster Instellingen](#openwgt-settings)
+- [Spelen met of zonder de cd](#cd)
+- [Tips en oplossingen voor problemen](#tips)
+- [Over OpenWGT](#about)
+
+= Welkom bij OpenWGT {#welcome}
+keywords: welkom, inleiding, uitvinding, wat is
+
+OpenWGT is een werkplaats voor uitvindingen. Je pakt onderdelen uit een bak – schakelaars, lampen, klokken, getallenvakjes, luidsprekers, een kanon en nog veel meer – en zet ze op een groot, leeg werkblad. Daar verbind je ze met draden. Dan druk je op **START**, en je *uitvinding* komt tot leven.
+
+Een uitvinding kan zo eenvoudig zijn als een schakelaar die een lamp aandoet, of zo slim als een quiz, een reactiespel of een natuurkundeproef die een olifant op de maan laat vallen. Je kunt het niet fout doen: probeer dingen uit, druk op START en kijk wat er gebeurt.
+
+Zin in een uitdaging? Laad een van de [puzzels](#puzzles): elke puzzel is een half afgemaakte uitvinding die jij moet afmaken.
+
+Nieuw hier? Begin met [je eerste uitvinding](#first-widget).
+
+= Je eerste uitvinding {#first-widget}
+keywords: eerste uitvinding, uitleg, aan de slag, lamp, schakelaar, beginner
+
+We bouwen een lamp die je aan en uit kunt doen. Dat duurt ongeveer een minuut.
+
+## 1. Pak een schakelaar
+Klik in de [onderdelenbak](#tray) bovenaan op de tab van de map met het schakelaartje erop (de **Schakelonderdelen**). Druk de muisknop in op de **Lichtschakelaar**, houd hem ingedrukt en sleep de schakelaar naar beneden, op het witte werkblad. Laat los waar je maar wilt.
+
+## 2. Pak een lamp
+Klik op de tab met de monitor erop (de **Weergaveonderdelen**). Sleep de **Gloeilamp** naar het werkblad, een stukje rechts van de schakelaar.
+
+## 3. Verbind ze met een draad
+Kijk goed naar de schakelaar: aan de rand zit een klein stipje. Dat stipje is een *aansluiting*, waar draden in passen. Wijs het aan (de aanwijzer wordt een hand met een stekker), druk de muisknop in en sleep. Er loopt een draad achter de aanwijzer aan. Beweeg hem over de Gloeilamp: wordt hij groen, dan heeft hij de aansluiting van de lamp gevonden. Laat los, en de draad blijft zitten. Meer hierover lees je in [Aansluitingen en draden](#wires).
+
+## 4. Druk op START
+Klik links op de groene knop **START** (of druk op Enter). De onderdelenbak verdwijnt en je uitvinding draait. Klik op de schakelaar: de lamp gaat aan! Klik nog eens en de lamp gaat weer uit.
+
+## 5. Druk op STOP
+Klik op **STOP** (of druk op Esc) om weer verder te bouwen. Alles wordt teruggezet zoals het aan het begin was.
+
+Probeer nu eens iets te veranderen: zet een [NIET-poort](#number-parts) tussen de schakelaar en de lamp, of verbind de schakelaar met een [geluidsonderdeel](#sound-parts) en een Luidspreker. Heb je iets gemaakt waar je blij mee bent? [Bewaar het dan](#files).
+
+= De editor in één oogopslag {#editor}
+keywords: editor, scherm, venster, indeling, werkbalk
+
+Het venster van OpenWGT bestaat uit vier delen:
+
+- **De menubalk** helemaal bovenaan, met Bestand, Bewerken, Opties en Help. Zie [De menu's](#menus).
+- **Het Bedieningspaneel**, het kleine paneel linksboven, met START, STOP en de knoppen Licht en Geluid. Zie [Het Bedieningspaneel](#control-box).
+- **De onderdelenbak**, het brede paneel ernaast, met de gereedschappen, de tabs van de mappen en de onderdelen zelf. Zie [De onderdelenbak](#tray) en [De drie gereedschappen](#tools).
+- **Het werkblad**, het grote vlak dat de rest van het venster vult. Daar bouw je. Zie [Het werkblad](#worksheet).
+
+Het Bedieningspaneel en de onderdelenbak zweven boven het werkblad. Zit er een in de weg? Sleep hem dan aan de donkere balk langs de bovenrand opzij.
+
+Wijs je een knop of een onderdeel in de bak aan, dan verschijnt de naam ervan in de strook bovenaan de bak.
+
+= Het Bedieningspaneel {#control-box}
+keywords: bedieningspaneel, START, STOP, licht, geluid, geluid uit, donker
+
+Het Bedieningspaneel is het kleine paneel in de linkerbovenhoek.
+
+- **START** zet je uitvinding aan het werk. Zolang hij draait, is de onderdelenbak verdwenen. Op Enter drukken doet hetzelfde. Zie [Een uitvinding laten draaien](#running).
+- **STOP** stopt hem en zet elk onderdeel terug zoals het was voordat je op START drukte. Op Esc drukken doet hetzelfde.
+- **Licht** (de knop met de lamp) doet het licht in je werkplaats uit en weer aan. Is het licht uit, dan wordt het werkblad donker en laten de onderdelen zien hoe ze er 's nachts uitzien – precies goed voor een lichtshow.
+- **Geluid** (de knop met de luidspreker) zet al het geluid uit en weer aan: de geluiden van je uitvinding, maar ook de klikjes en het gezoef van de editor.
+
+Je kunt het Bedieningspaneel overal neerzetten door het aan de donkere balk bovenaan te slepen.
+
+= De onderdelenbak {#tray}
+keywords: bak, onderdelenbak, map, tab, pagina, pijlen, onderdelen pakken
+
+In de onderdelenbak zit elk onderdeel waarmee je kunt bouwen, verdeeld over zeven mappen. Klik op een tab bovenaan de bak om een map te openen:
+
+- de monitor: [Weergaveonderdelen](#display-parts)
+- de stopwatch: [Tijdonderdelen](#timer-parts)
+- het oor: [Geluidsonderdelen](#sound-parts)
+- de 1-2-3: [Getalonderdelen](#number-parts)
+- de schakelaar: [Schakelonderdelen](#switch-parts)
+- de letter A: [Tekstonderdelen](#text-parts)
+- de planeet: [Superonderdelen](#super-parts)
+
+De meeste mappen hebben meer dan één pagina. Met de pijlen aan de rechterkant van de bak blader je naar de vorige of de volgende pagina, en het getal ertussen vertelt je op welke pagina je bent.
+
+## Een onderdeel pakken
+Druk de muisknop in op een onderdeel in de bak, houd hem ingedrukt en sleep het onderdeel naar het werkblad. Laat los waar je het hebben wilt. Bedenk je je? Laat het dan gewoon weer op de bak vallen.
+
+## Getallen en grijze onderdelen
+In een gewone uitvinding mag je van elk onderdeel zoveel pakken als je wilt. In een [puzzel](#puzzles) deelt de bak er soms maar een paar uit: een klein getal op een onderdeel vertelt hoeveel er nog over zijn, en een grijs onderdeel is op. Haal je een onderdeel van het werkblad weg, dan gaat het terug naar de bak.
+
+## De hele map tegelijk
+Staan de **Verbeteringen** aan in [Opties > Instellingen](#openwgt-settings), dan laat de bak alle pagina's van een map tegelijk zien, onder elkaar. Pijlen om te bladeren zijn er dan niet.
+
+= De drie gereedschappen {#tools}
+keywords: gereedschap, aanwijzer, handschoen, knippen, schaar, verplaatsen, hand, verschuiven
+
+Met de drie knoppen links in de [onderdelenbak](#tray) kies je wat de muis op het werkblad doet.
+
+## Aanwijzer (de handschoen)
+De grote knop. Dit gereedschap gebruik je het meest. Je kunt ermee:
+
+- onderdelen over het werkblad slepen,
+- vanaf een aansluiting slepen om een draad te maken (zie [Aansluitingen en draden](#wires)),
+- op een draad klikken om er een knikpunt in te zetten (zie [Knikpunten in draden](#joints)),
+- dubbelklikken op een onderdeel om de [instellingen](#settings) ervan te openen.
+
+## Schaar (om te knippen)
+Klik met de schaar op een onderdeel, een draad of een knikpunt om het weg te halen. Een onderdeel gaat terug naar de bak, en de draden die erin zitten gaan mee. Houd **Shift** ingedrukt om even de schaar te gebruiken; laat je los, dan heb je je eigen gereedschap weer.
+
+## Hand (om te verschuiven)
+Sleep ergens met de hand om de *hele* uitvinding over het werkblad te schuiven – elk onderdeel, elke draad en elk knikpunt gaat mee. Helemaal van het scherm af duwen lukt niet. Houd **Ctrl** ingedrukt om even de hand te gebruiken; dat werkt ook terwijl de uitvinding draait.
+
+Pak je een onderdeel uit de bak, druk je op START of open je een bestand, dan krijg je weer de aanwijzer.
+
+= Het werkblad {#worksheet}
+keywords: werkblad, werkgebied, achtergrond, selecteren, oplichten, verwijderen, ongedaan maken
+
+Het werkblad is het grote vlak waarop je bouwt. Er is geen raster: onderdelen komen precies daar waar je ze loslaat, en ze mogen over elkaar heen liggen. Een onderdeel waarop je klikt, komt bovenop te liggen.
+
+## Wat er onder de aanwijzer zit
+Je hoeft niet te klikken om iets te selecteren. Wat er onder de aanwijzer zit – een onderdeel, een draad of een knikpunt – licht op, en daarop werken de toets **Delete** en de schaar. Een onderdeel krijgt een groen kader, een draad wordt dikker.
+
+## Ongedaan maken
+**Bewerken > Ongedaan maken** (Ctrl+Z) maakt het laatste wat je deed ongedaan: verplaatsen, een draad leggen, iets weghalen, een instelling veranderen enzovoort. Je kunt één stap ongedaan maken; kies je Ongedaan maken een tweede keer, dan komt de verandering terug.
+
+## Opruimen
+- **Bewerken > Werkblad leegmaken** haalt alle onderdelen en draden weg.
+- **Bewerken > Alle draden verwijderen** haalt alle draden weg, maar laat de onderdelen staan.
+- **Bewerken > Alle knikpunten verwijderen** trekt alle draden recht.
+- **Bewerken > Werkblad passend maken...** schuift de onderdelen dichter bij elkaar, zodat je uitvinding op een kleiner scherm past. Je kiest zelf de schermgrootte.
+
+In een [puzzel](#puzzles) blijven de vergrendelde onderdelen en draden bij al deze dingen gewoon liggen.
+
+## Achtergronden
+In het menu **Opties** staan vier achtergronden voor je werkblad: Effen achtergrond, Metalen golven, Ruis en Staal. De achtergronden met een patroon krijgen een rand van buizen langs de kant. De achtergrond wordt met je uitvinding opgeslagen.
+
+= Aansluitingen en draden {#wires}
+keywords: aansluiting, draad, verbinden, ingang, uitgang, stekker, verbinding, verdeler
+
+Onderdelen praten met elkaar via draden. Elke draad loopt tussen twee *aansluitingen*, de stipjes aan de randen van de onderdelen.
+
+## Ingangen en uitgangen
+Elke aansluiting is een **uitgang**, waar een onderdeel iets naar buiten stuurt, of een **ingang**, waar een onderdeel iets binnenkrijgt. Een draad loopt altijd van een uitgang naar een ingang. Een schakelaar heeft bijvoorbeeld één uitgang; een gloeilamp heeft één ingang. In het [instellingenvenster](#settings) van een onderdeel zie je zijn plaatje, met de aansluitingen erop aangegeven.
+
+## Een draad maken
+Wijs met de aanwijzer een vrije aansluiting aan: de aanwijzer wordt een hand met een stekker. Druk de muisknop in en sleep. De nieuwe draad is rood zolang het losse eind in de lucht hangt. Beweeg de aanwijzer over een ander onderdeel: de draad springt naar de dichtstbijzijnde vrije aansluiting van de goede soort op dat onderdeel en wordt groen. Laat los om hem vast te maken. Laat je los boven een leeg stuk werkblad, dan verdwijnt de draad weer.
+
+## Eén draad per aansluiting
+Op elke aansluiting past maar één draad. Wil je één uitgang naar twee of meer plekken sturen? Gebruik dan een [verdeler](#switch-parts): die kopieert wat er binnenkomt naar elk van zijn uitgangen.
+
+## Een draad verplaatsen
+Druk op een aansluiting waar al een draad in zit, en je pakt dat eind van de draad op. Laat het op een andere vrije aansluiting vallen om het daar in te pluggen. Laat je het ergens anders los, dan veert het terug.
+
+## Een draad weghalen
+Klik er met de schaar op, of wijs hem aan en druk op **Delete**. **Bewerken > Alle draden verwijderen** haalt ze allemaal weg. Haal je een onderdeel weg, dan verdwijnen ook de draden die erin zitten.
+
+Je kunt ook [knikpunten](#joints) in een draad zetten, zodat je uitvinding netjes blijft. Wat een draad vervoert, lees je in [Wat er door een draad gaat](#values).
+
+= Knikpunten in draden {#joints}
+keywords: knikpunt, knik, hoek, rechttrekken
+
+Een draad hoeft geen rechte lijn te zijn. Klik met de aanwijzer ergens op een draad, en daar verschijnt een *knikpunt* (een klein donker vierkantje). Houd de knop ingedrukt en sleep het naar de plek waar je de hoek wilt hebben. Elke klik op een draad maakt er een knikpunt bij.
+
+- Om een knikpunt te verplaatsen, sleep je het.
+- Om er een weg te halen, klik je erop met de schaar, of wijs je het aan en druk je op **Delete**.
+- Om alle draden in één keer recht te trekken, kies je **Bewerken > Alle knikpunten verwijderen**.
+
+Knikpunten blijven staan waar je ze neerzette als je een onderdeel verplaatst. Heb je onderdelen verschoven, dan wil je de knikpunten misschien ook even netjes leggen. De hand en Werkblad passend maken nemen ze wel mee met al het andere.
+
+= Wat er door een draad gaat {#values}
+keywords: waarden, signaal, aan, uit, ja, nee, waar, onwaar, getal, geluid
+
+Er gaan drie soorten dingen door draden.
+
+## Aan en uit
+Schakelaars, toetsen, poorten en veel andere onderdelen sturen een eenvoudig **AAN of UIT**. Soms heet het ook JA en NEE, of WAAR en ONWAAR: dat is precies hetzelfde. Is er een getal nodig, dan telt AAN als 1 en UIT als 0.
+
+## Getallen
+Getalonderdelen, schuifregelaars, klokken en wetenschapsonderdelen sturen **getallen**, ook negatieve getallen en kommagetallen. Wil een onderdeel AAN of UIT, dan telt elk getal behalve 0 als AAN, en 0 als UIT. Je kunt dus een getal rechtstreeks op een Gloeilamp aansluiten: die brandt bij alles behalve 0.
+
+## Geluiden
+Geluidsonderdelen zoals de Dierengeluiden of de Recorder sturen een **geluid**. Je hoort een geluid pas als het een [Luidspreker](#sound-parts) bereikt. Onderweg kan het door een verdeler, een Omschakelaar of een Geluidsvervormer gaan.
+
+## Wanneer er iets gebeurt
+Zolang de uitvinding draait, kijken onderdelen steeds naar hun ingangen, dus een verandering golft bijna meteen door de hele uitvinding. Een paar onderdelen, zoals de Opteller, hebben even tijd nodig om hun antwoord uit te rekenen.
+
+= Een uitvinding laten draaien {#running}
+keywords: draaien, START, STOP, uitvoering, starten, stoppen, spelen
+
+Druk op **START** (of Enter) om je uitvinding te starten, en op **STOP** (of Esc) om hem te stoppen.
+
+## Terwijl hij draait
+- De onderdelenbak is verborgen, en je kunt geen onderdelen verplaatsen, verbinden of weghalen.
+- Je kunt de onderdelen wel *gebruiken*: op schakelaars, toetsen en knoppen klikken, het knopje van de Schuifregelaar slepen, op de Cijfertoetsen typen, op de pijltjes van het Driecijferig getal klikken, enzovoort.
+- Klokken tikken, metronomen slaan de maat, geluiden klinken en de wetenschapsonderdelen doen hun proeven.
+- Houd **Ctrl** ingedrukt en sleep om de hele uitvinding te verschuiven.
+- De meeste menu-items zijn grijs tot je stopt.
+
+## Als hij stopt
+Met STOP zet je elk onderdeel terug zoals het was vóór START: tellers gaan terug naar 0, schakelaars naar hun beginstand, grafieken worden gewist. Je uitvinding is klaar om opnieuw te draaien.
+
+Een [Winstcontrole](#win-lose) kan een uitvinding uit zichzelf stoppen.
+
+= De instellingen van een onderdeel veranderen {#settings}
+keywords: instellingen, dialoogvenster, dubbelklikken, opties, Doc, bouwtip, eigenschappen
+
+De meeste onderdelen kun je op verschillende manieren laten werken: de snelheid van een Metronoom, het dier van de Dierengeluiden, de woorden op een Reclamebord.
+
+## De instellingen openen
+**Dubbelklik** met de aanwijzer op het onderdeel terwijl de uitvinding niet draait. Het instellingenvenster gaat open. (Dubbelklik op het onderdeel zelf, niet op een draad die eroverheen loopt.) Op een aanraakscherm houd je in plaats daarvan je vinger even stil op het onderdeel.
+
+Je ziet in het venster:
+
+- het plaatje van het onderdeel, met zijn aansluitingen, en wat het naar buiten stuurt,
+- een tekstballon die vertelt wat het onderdeel doet,
+- de eigen keuzes van het onderdeel: knoppen, lijsten en vakjes om in te typen.
+
+Klik op **OK** om je veranderingen te bewaren, of op **Annuleren** om het onderdeel te laten zoals het was.
+
+## De knop Doc
+In de hoek van de ballon zit de wetenschapper van de werkplaats, Doc. Klik op hem voor een *bouwtip*: een idee voor iets wat je met het onderdeel kunt bouwen. Klik nog een keer op hem om de beschrijving opnieuw te lezen.
+
+= Alle onderdelen {#parts}
+keywords: onderdelen, apparaten, lijst van onderdelen
+
+Dit zijn de zeven mappen van de [onderdelenbak](#tray) en wat erin zit:
+
+- [Weergaveonderdelen](#display-parts): Gloeilamp, Kleurenmenger, Strookschrijver, Beeldprojector, Driecijferig display, Tiencijferig display en, met de verbeteringen aan, de [Oscilloscoop](#oscilloscope).
+- [Tijdonderdelen](#timer-parts): Digitale klok, Stopwatch, Metronoom.
+- [Geluidsonderdelen](#sound-parts): Geluidsschakelaar, Dierengeluiden, Allerlei geluiden, Luidspreker, Stemvork, Recorder, Geluidsvervormer.
+- [Getalonderdelen](#number-parts): Cijfertoetsen, Driecijferig getal, Teller, Klein driecijferig getal, Schuifregelaar, Opteller, Aftrekker, Vermenigvuldiger, Deler, Kop of munt, Toevalsgenerator, Totalisator, Vergelijker, Wiskundefuncties, Oppervlakte/inhoud, Omrekenaar en de EN-, OF-, XOF- en NIET-poort.
+- [Schakelonderdelen](#switch-parts): Lichtschakelaar, Toetsaanslag, Muisknop, Muisafstandsmeter, Dynamietontsteker, Omschakelaar en de Tweeweg-, Drieweg- en Vierwegverdeler.
+- [Tekstonderdelen](#text-parts): Label, Berichtenlijst, Reclamebord en tien Stickers.
+- [Superonderdelen](#super-parts): Winstcontrole, Slinger, Zwaartekrachtkamer, Kanon, Hart, Zonnestelsel en, met de verbeteringen aan, de [Zender en de Ontvanger](#network-parts).
+
+Elk onderdeel legt zichzelf ook uit: dubbelklik erop op het werkblad en lees het [instellingenvenster](#settings).
+
+= Weergaveonderdelen {#display-parts}
+keywords: weergave, gloeilamp, lamp, kleurenmenger, kleur, strookschrijver, grafiek, beeldprojector, plaatje, driecijferig display, tiencijferig display, oscilloscoop
+
+De map met de monitor op de tab. Deze onderdelen laten zien wat je uitvinding doet.
+
+## Pagina 1
+- **Gloeilamp** – gaat branden als de ingang AAN is, of een getal behalve 0.
+- **Kleurenmenger** – één grote gekleurde vlek. Stuur getallen van 0 tot 100 naar de ingangen voor rood, groen en blauw, en meng bijna elke kleur die je maar wilt.
+- **Strookschrijver** – tekent een grafiek van een getal in de loop van de tijd. Jij kiest het bereik van de getallen en hoe lang de grafiek duurt; een AAN op de tweede ingang veegt hem schoon.
+- **Beeldprojector** – laat plaatjes zien uit een van zes plaatjesreeksen. Stuur het nummer van een plaatje om het te laten zien.
+
+## Pagina 2
+- **Driecijferig display** – laat hele getallen zien van -99 tot 999. Een rode X betekent dat het getal niet past.
+- **Tiencijferig display** – laat grote getallen en kommagetallen zien, tot tien tekens lang.
+- **Oscilloscoop** – met de [verbeteringen](#openwgt-settings) aan: tekent twee ingangen als lijnen die steeds verder schuiven. Zie [De Oscilloscoop](#oscilloscope).
+
+Tip: sluit tijdens het bouwen een display aan op een uitgang om te zien wat dat onderdeel stuurt. Zie ook [Getalonderdelen](#number-parts) en [Tekstonderdelen](#text-parts).
+
+= Tijdonderdelen {#timer-parts}
+keywords: tijd, timer, klok, digitale klok, stopwatch, metronoom, maat, tel
+
+De map met de stopwatch op de tab.
+
+- **Digitale klok** – laat de tijd van de klok van je computer zien, als 12-uurs- of 24-uurstijd. Hij kan de seconden, de minuten of de uren sturen.
+- **Stopwatch** – meet de tijd. Opzij heeft hij een ingang START en een ingang STOP, en bovenop een ingang WIS. Hij kan seconden of minuten sturen, of gewoon AAN zolang hij loopt.
+- **Metronoom** – stuurt bij elke tel een kort AAN-pulsje, van 1 tot 120 tellen per minuut. Sluit hem aan op een Teller om seconden te tellen, of op een geluidsonderdeel voor een drumritme.
+
+Zie ook [Getalonderdelen](#number-parts) voor de Teller, en [Geluidsonderdelen](#sound-parts).
+
+= Geluidsonderdelen {#sound-parts}
+keywords: geluid, luidspreker, lawaai, dierengeluiden, allerlei geluiden, stemvork, recorder, geluidsvervormer, geluidsschakelaar, microfoon, klap
+
+De map met het oor op de tab. Denk erom: je hoort geluiden pas als ze een **Luidspreker** bereiken.
+
+## Pagina 1
+- **Geluidsschakelaar** – gaat AAN als hij via je microfoon een hard geluid hoort, zoals een klap, en blijft aan tot de uitvinding stopt. Je kunt instellen hoe gevoelig hij is.
+- **Dierengeluiden** – als de ingang aangaat, stuurt dit onderdeel een hond, een kat, een haan of een koe.
+- **Allerlei geluiden** – hetzelfde, maar met tien geluiden om uit te kiezen, zoals een zoemer, een klokkenspel, een klap of een koekoek.
+- **Luidspreker** – speelt elk geluid af dat hem bereikt. Stuur je hem een getal, dan speelt hij een toon van zoveel hertz (440 is de A waarop muzikanten stemmen).
+
+## Pagina 2
+- **Stemvork** – laat een korte, zuivere toon horen telkens als de ingang aangaat. Jij kiest de toon.
+- **Recorder** – speelt een geluid af dat je zelf hebt opgenomen of uit een .WAV-bestand hebt geladen. Zie [Je eigen geluiden opnemen](#recording).
+- **Geluidsvervormer** – verandert een geluid dat erdoorheen gaat: hoger, lager of achterstevoren.
+
+Het geluid van de Luidspreker en de eigen geluidjes van de editor zet je uit met de knop Geluid op het [Bedieningspaneel](#control-box). Zie ook [Wat er door een draad gaat](#values).
+
+= Getalonderdelen {#number-parts}
+keywords: getal, rekenen, wiskunde, cijfertoetsen, driecijferig getal, teller, schuifregelaar, opteller, aftrekker, vermenigvuldiger, deler, kop of munt, toeval, totalisator, vergelijker, wiskundefuncties, oppervlakte, inhoud, omrekenen, omrekenaar, logische poorten, EN-poort, OF-poort, XOF-poort, NIET-poort
+
+De map met 1-2-3 op de tab. Het is de grootste map, met vijf pagina's.
+
+## Pagina 1: getallen invoeren
+- **Cijfertoetsen** – typ een getal in terwijl de uitvinding draait, net als op een rekenmachine. Het onderdeel kan het getal ook verbergen, voor geheime codes.
+- **Driecijferig getal** – stuurt een getal van 0 tot 999. Klik op de pijltjes boven en onder de cijfers om het te veranderen, zelfs terwijl de uitvinding draait.
+- **Teller** – telt er één bij telkens als de ingang verandert, en stuurt de stand.
+- **Klein driecijferig getal** – een klein onderdeel dat altijd hetzelfde getal stuurt, van 0 tot 999. Je stelt het in bij de instellingen.
+- **Schuifregelaar** – sleep het knopje, of klik op de pijltjes, om een getal te sturen uit een bereik dat jij kiest.
+
+## Pagina 2: rekenen
+- **Opteller** – telt de twee ingangen bij elkaar op.
+- **Aftrekker** – trekt het getal bovenaan af van het getal opzij.
+- **Vermenigvuldiger** – vermenigvuldigt de twee ingangen met elkaar.
+- **Deler** – deelt het getal opzij door het getal bovenaan. Delen door 0 gaat mis.
+
+## Pagina 3: toeval en vergelijken
+- **Kop of munt** – gooit een munt op als de ingang AAN is: 1 voor kop, 0 voor munt.
+- **Toevalsgenerator** – kiest getallen die niemand kan raden, uit een bereik dat jij kiest.
+- **Totalisator** – houdt elk getal bij dat hij krijgt en geeft het totaal, het gemiddelde, het grootste of het kleinste.
+- **Vergelijker** – vergelijkt het getal opzij met het getal bovenaan (gelijk, niet gelijk, groter, kleiner...) en stuurt JA of NEE.
+
+## Pagina 4: wiskunde en wetenschap
+- **Wiskundefuncties** – wortel, kwadraat, faculteit, sinus, cosinus, tangens, of naar beneden afronden op een heel getal.
+- **Oppervlakte/inhoud** – de oppervlakte van een vierkant of cirkel, of de inhoud van een kubus of bol, uit een zijde of een straal.
+- **Omrekenaar** – rekent Fahrenheit om naar Celsius, voet naar meter, pond naar kilogram, en terug.
+
+## Pagina 5: logische poorten
+Poorten werken met JA en NEE (AAN en UIT). Elk getal behalve 0 telt als JA.
+
+- **EN-poort** – JA alleen als beide ingangen JA zijn.
+- **OF-poort** – JA als minstens één ingang JA is.
+- **XOF-poort** – JA als precies één ingang JA is.
+- **NIET-poort** – maakt van JA NEE en van NEE JA.
+
+Zie ook [Weergaveonderdelen](#display-parts) om je antwoorden te laten zien, en [Schakelonderdelen](#switch-parts).
+
+= Schakelonderdelen {#switch-parts}
+keywords: schakelaar, lichtschakelaar, toetsaanslag, toets, toetsenbord, muisknop, muisafstand, dynamietontsteker, omschakelaar, verdeler
+
+De map met de schakelaar op de tab. Hier vind je de onderdelen waarmee je je uitvinding bedient, plus de onderdelen die draden de weg wijzen.
+
+## Pagina 1: bediening
+- **Lichtschakelaar** – klik erop om te wisselen tussen AAN en UIT. Jij kiest of hij aan of uit begint.
+- **Toetsaanslag** – AAN zolang zijn toets op het toetsenbord ingedrukt is. Jij kiest de letter of het cijfer; erop klikken met de muis werkt ook.
+- **Muisknop** – AAN zolang er een muisknop ingedrukt is, waar in het venster ook.
+- **Muisafstandsmeter** – meet in centimeters hoe ver de muis beweegt terwijl je een knop ingedrukt houdt.
+- **Dynamietontsteker** – druk hem één keer in en hij gaat AAN, en blijft aan tot de uitvinding stopt.
+
+## Pagina 2: de weg wijzen
+- **Omschakelaar** – twee ingangen voor gegevens, één uitgang. Normaal komt de bovenste ingang erdoor; stuur AAN naar de ingang bovenop, en dan komt de onderste erdoor.
+- **Tweewegverdeler**, **Driewegverdeler**, **Vierwegverdeler** – kopiëren wat er binnenkomt (AAN/UIT, een getal of een geluid) naar elke uitgang. Omdat er op elke [aansluiting maar één draad past](#wires), laat je zo één onderdeel meerdere andere voeden.
+
+= Tekstonderdelen {#text-parts}
+keywords: tekst, label, berichtenlijst, reclamebord, sticker, woorden, titel, versiering
+
+De map met de letter A op de tab.
+
+## Pagina 1
+- **Label** – een naam of opmerking op je uitvinding, in kleine of grote letters. Het heeft geen aansluitingen.
+- **Berichtenlijst** – bewaart vier berichten. Stuur 1, 2, 3 of 4 om dat bericht te laten zien, of 0 om er geen te laten zien.
+- **Reclamebord** – laat een langer bericht van jezelf zien zolang de ingang AAN is.
+
+## Pagina 2 tot 4
+- **Stickers** – tien plaatjes die je uitvinding gewoon mooi maken. Ze worden nergens op aangesloten.
+
+Puzzels geven je hun opdracht via Labels en Reclameborden. Zie [Puzzels spelen](#puzzles).
+
+= Superonderdelen {#super-parts}
+keywords: superonderdelen, wetenschap, winnen, verliezen, winstcontrole, slinger, zwaartekrachtkamer, kanon, hart, zonnestelsel, planeet, proef
+
+De map met de planeet op de tab: het wetenschapslab, en het onderdeel dat spelletjes beëindigt.
+
+## Pagina 1
+- **Winstcontrole** – wacht tot de ingang een doel bereikt, speelt dan een winnend of verliezend geluid af en stopt de uitvinding. Zie [De Winstcontrole](#win-lose).
+- **Slinger** – begint te slingeren als de ingang aangaat. Verander de lengte en de zwaartekracht en kijk hoe de slingering verandert; hij kan sturen hoe lang één slingering duurt, of AAN telkens als hij door het midden gaat.
+- **Zwaartekrachtkamer** – als de ingang aangaat, laat hij een veer, een olifant of een honkbal vallen van een hoogte die jij kiest, op de planeet die jij kiest, en gaat AAN als die landt.
+- **Kanon** – vuurt een kogel af als de ingang aangaat. Het kan de afstand, de hoogte of de snelheid sturen, of AAN als de kogel landt. Het rekent in meters en kilometers per uur.
+
+## Pagina 2
+- **Hart** – klopt als het hart van een dier dat jij kiest, van een gerbil tot een olifant. Het stuurt AAN bij elke slag, of de hartslag of het gewicht van het hart.
+- **Zonnestelsel** – kies een planeet en het stuurt een feit erover als getal: de grootte, de lengte van een dag of een jaar, de afstand tot de zon en meer.
+
+## Pagina 3
+Met de [verbeteringen](#openwgt-settings) aan heeft de map nog een laatste pagina met twee eigen onderdelen van OpenWGT: de **Zender** en de **Ontvanger**, waarmee uitvindingen via internet met elkaar praten. Zie [Zender en Ontvanger](#network-parts).
+
+Tip: een [Omrekenaar](#number-parts) maakt van de meters van het Kanon voet.
+
+= De Oscilloscoop {#oscilloscope}
+keywords: oscilloscoop, scoop, grafiek, spoor, lijn, golf, blokgolf, signaal, bevriezen, vasthouden, tijdschaal, bereik
+
+Een onderdeel dat van OpenWGT zelf is, niet van het origineel: het tekent wat er in zijn twee ingangen gaat als twee lijnen die steeds verder schuiven zolang de uitvinding draait, net als het scherm van een echte oscilloscoop. Het is het laatste van de [Weergaveonderdelen](#display-parts) zolang de [verbeteringen](#openwgt-settings) aan staan.
+
+- **A** (geel) en **B** (blauw) – sluit hier getallen of AAN/UIT-signalen op aan. Getallen gaan op en neer; een AAN/UIT-signaal wordt getekend als een blokgolf, die van A boven die van B.
+- **De onderste ingang** – een AAN houdt het beeld stil, zodat je het rustig kunt bekijken; UIT laat het weer verder lopen.
+- **De uitgang** – stuurt door wat er in A gaat, zodat je de Oscilloscoop midden in een draad kunt zetten.
+
+Anders dan de [Strookschrijver](#display-parts) raakt hij nooit vol: zodra de lijn de rechterkant bereikt, schuift het beeld naar links en verdwijnt het oudste stuk van het scherm. Druk opnieuw op START voor een leeg scherm.
+
+## Instellingen
+- **Bereik** – bij **Automatisch** past het bereik zich aan de getallen aan (het scherm laat het hoogste en het laagste getal in de hoeken zien). Kies **Van** en typ twee getallen om het bereik vast te zetten; getallen daarbuiten blijven aan de rand.
+- **Tijdschaal** – hoe snel de lijnen bewegen: bij **1×** schuift het beeld elke tik één punt op (60 per seconde), bij **8×** één punt per acht tikken, zodat je acht keer zoveel tijd ziet.
+- **Alleen punten** – tekent voor elk moment een punt in plaats van doorgetrokken lijnen.
+
+Tip: sluit een Metronoom aan op B en een Toevalsgenerator op A, en kijk hoe de getallen bij elke tel veranderen.
+
+= Zender en Ontvanger {#network-parts}
+keywords: zender, ontvanger, netwerk, internet, online, kanaal, kanaalnaam, vriend, ver weg, server, bezet, lampje, privacy
+
+Twee onderdelen die van OpenWGT zelf zijn, niet van het origineel: ermee praten uitvindingen via internet met elkaar, van de ene computer naar de andere. Ze staan op de laatste pagina van de [Superonderdelen](#super-parts) zolang de [verbeteringen](#openwgt-settings) aan staan.
+
+- **Zender** – stuurt wat erop is aangesloten, een AAN/UIT-signaal, een getal of een plaatje, naar elke Ontvanger met dezelfde kanaalnaam. Hij zendt als je op START drukt, en daarna telkens als de ingang verandert. Een geluid zendt hij niet.
+- **Ontvanger** – stuurt door wat zijn Zender stuurt. Zolang er nog niets komt, en nadat de Zender weg is, stuurt hij UIT en 0.
+
+## Kanaalnamen
+Elke nieuwe Zender of Ontvanger krijgt een kanaalnaam van drie willekeurige woorden, zoals *cat-sun-oak*, die op zijn display staat. Dubbelklik op het onderdeel om de naam te bekijken of te veranderen, of klik op **Willekeurig** voor een nieuwe. Vertel de naam aan een vriend of vriendin: een Ontvanger met die naam in zijn of haar uitvinding krijgt wat jouw Zender stuurt. Een naam heeft maximaal 20 letters (a tot z), cijfers en streepjes; hoofdletters worden kleine letters en spaties worden streepjes.
+
+## Het lampje
+- grijs: geen verbinding (geen internet, of hij probeert het opnieuw);
+- rood: verbonden, maar er is niemand aan de andere kant;
+- geel: de andere kant is er, maar die uitvinding staat stil;
+- groen: de uitvinding aan de andere kant draait.
+
+Het lampje van een Zender laat zijn Ontvangers zien: groen zodra er één draait. Eén Zender kan met veel Ontvangers praten, maar een kanaal heeft maar één Zender tegelijk: een tweede laat **BEZET** zien en neemt het over als de eerste weggaat.
+
+## Goed om te weten
+- De onderdelen maken verbinding zodra de uitvinding open is, en laten los als die wordt gesloten, als het onderdeel wordt weggehaald of als de kanaalnaam verandert.
+- Wat er over internet gaat: de kanaalnaam, of elke uitvinding draait, en de waarden van de Zender. Verder niets over jou of je uitvinding, en de server ertussen bewaart niets.
+- Iedereen die een kanaalnaam kent, kan ernaar zenden of meeluisteren. Stuur dus geen geheimen, en kies een nieuwe naam met **Willekeurig** als er vreemden meedoen.
+- Het originele Widget Workshop kent deze onderdelen niet: het opent een uitvinding waar ze in zitten wel, maar dan zonder deze onderdelen.
+
+= Puzzels spelen {#puzzles}
+keywords: puzzel, puzzels, puzzel laden, uitdaging, opgelost, vergrendeld
+
+Een puzzel is een uitvinding die nog niet helemaal af is. Jouw taak: maak hem af.
+
+## Een puzzel laden
+Kies **Bestand > Puzzel laden...**. Kies een puzzel in de lijst en klik op **OK** (of dubbelklik erop). Puzzels die je al hebt opgelost, hebben een **+** voor hun naam. **Opgeloste puzzels wissen** haalt alle plusjes weg, zodat je opnieuw kunt beginnen.
+
+## Zo werkt een puzzel
+- **De opdracht staat op het werkblad**, op Labels en Reclameborden. Lees die eerst!
+- **Sommige onderdelen en draden zijn vergrendeld.** Ze lichten niet op onder de aanwijzer, en je kunt ze niet verplaatsen, knippen of anders verbinden. Ze horen bij de puzzel.
+- **De bak kan beperkt zijn.** Een klein getal op een onderdeel in de bak zegt hoeveel je er nog mag pakken; grijze onderdelen kun je helemaal niet gebruiken. Haal je een onderdeel weg, dan krijg je het terug.
+- **Een Winstcontrole beslist.** Doet je uitvinding wat de puzzel vraagt, dan speelt de [Winstcontrole](#win-lose) het winnende geluid af, stopt de uitvinding en markeert de puzzel als opgelost.
+
+## Opnieuw beginnen
+**Bestand > Terugzetten** zet de puzzel terug zoals hij was toen je hem laadde.
+
+## Je werk bewaren
+**Bestand > Opslaan als...** bewaart je oplossing als een gewone uitvinding: de vergrendelingen en de grenzen van de bak verdwijnen, en het is geen puzzel meer. Wil je zelf puzzels maken? Zie [Zelf puzzels maken](#make-puzzles).
+
+= De Winstcontrole {#win-lose}
+keywords: winnen, verliezen, winstcontrole, stopper, game over, einde, doel
+
+Met de Winstcontrole, in de map [Superonderdelen](#super-parts), kan een uitvinding uit zichzelf eindigen. Hij heeft één ingang.
+
+In de instellingen kies je waarop hij wacht:
+
+- **Win als het is: Waar of Onwaar** – hij wacht tot de ingang AAN (of UIT) is.
+- **Win/verlies als het is:** gelijk aan, niet gelijk aan, groter dan, kleiner dan, groter dan of gelijk aan, of kleiner dan of gelijk aan **het getal** dat je intypt.
+
+en wat hij afspeelt:
+
+- **Winstgeluid** – een vrolijk einde. In een puzzel markeert dit de puzzel als opgelost.
+- **Verliesgeluid** – een treurig einde, voor als de tijd of de pogingen op zijn.
+
+Zodra de ingang klopt, speelt de controle zijn animatie en geluid af en stopt de uitvinding.
+
+Je kunt er ook meer dan één in een uitvinding zetten: één met het Winstgeluid die let op het goede antwoord, en één met het Verliesgeluid die een Stopwatch in de gaten houdt, voor een spel tegen de klok.
+
+= Zelf puzzels maken {#make-puzzles}
+keywords: puzzel maken, maker, vergrendelen, beperken, aantal in de bak, numeriek toetsenblok
+
+Van elke uitvinding kun je een puzzel voor een vriend maken. Bouw de delen van de uitvinding die al gegeven moeten zijn, schrijf de opdracht op Labels of een Reclamebord, en voeg een [Winstcontrole](#win-lose) toe die ziet wanneer de puzzel is opgelost. Dan:
+
+- **Vergrendel onderdelen en draden.** Wijs een onderdeel of een draad aan en druk op **L**. Nu zit het vast: het kan niet meer worden verplaatst, geknipt of anders verbonden. (Bewerken > Ongedaan maken haalt een vergrendeling weer weg.)
+- **Beperk de bak.** Wijs een onderdeel in de bak aan, of een van die soort op het werkblad, en druk op **+** of **-** op het numerieke toetsenblok. De eerste + op een onbeperkt onderdeel zet het op 0 (niets te pakken); elke volgende + geeft er één bij. Druk je op - onder 0, dan is het weer onbeperkt.
+- **Bewaar de puzzel** met Bestand > Opslaan als... De vergrendelingen en grenzen worden mee opgeslagen en komen terug als je vriend het bestand opent.
+
+Een uitvinding die uit een bestand is geopend, telt niet als een van de ingebouwde puzzels. Het Winstgeluid zet dus geen + in de puzzellijst – maar de controle beëindigt het spel wel.
+
+= Uitvindingen opslaan en openen {#files}
+keywords: opslaan, openen, nieuw, terugzetten, bestand, wgt, laden, neerzetten
+
+Uitvindingen worden opgeslagen als **.wgt**-bestanden, dezelfde soort die het originele Widget Workshop maakt. Uitvindingen kunnen dus heen en weer.
+
+- **Bestand > Nieuw** geeft je een leeg werkblad.
+- **Bestand > Openen...** opent een opgeslagen uitvinding.
+- **Bestand > Opslaan** bewaart je uitvinding opnieuw onder dezelfde naam. De eerste keer wordt er om een naam gevraagd.
+- **Bestand > Opslaan als...** bewaart hem onder een nieuwe naam.
+- **Bestand > Terugzetten** gaat terug naar de versie die je het laatst hebt opgeslagen.
+
+Is je uitvinding te ver uitgespreid voor een klein scherm, dan stelt OpenWGT bij het opslaan soms voor om de onderdelen dichter bij elkaar te zetten, zodat vrienden met de Macintosh-versie van Widget Workshop hem ook kunnen openen. Met het vakje **Antwoord onthouden** blijft je keuze bewaard.
+
+## Een bestand neerzetten
+Je kunt ook een .wgt-bestand van je computer op het venster van OpenWGT slepen om het te openen.
+
+## In een webbrowser
+In de browser werken Openen en Opslaan met de eigen opslag van de browser. **Bestand > Opslaan om te downloaden** geeft je je uitvinding als bestand om te bewaren, en met **Bestand > Een uitvinding downloaden...** kies je een uitvinding die in de browser is opgeslagen en krijg je hem als download. Wil je een bestand binnenhalen? Laat het dan op de pagina vallen.
+
+Voordat OpenWGT een uitvinding vervangt die je hebt veranderd, vraagt het of je hem eerst wilt bewaren. Zie ook [De voorbeelduitvindingen](#samples) en [Links naar uitvindingen](#links).
+
+= De voorbeelduitvindingen {#samples}
+keywords: voorbeelden, voorbeeld, funwidge, voorbeelduitvindingen, ideeën
+
+OpenWGT heeft kant-en-klare uitvindingen om mee te spelen, uit elkaar te halen en van te leren.
+
+Kies **Bestand > Openen...** en open de lijst **Zoeken in** bovenaan het venster. Onder **OpenWGT-voorbeelden** vind je de map **FUNWIDGE** met de voorbeelden. Open er een, druk op START en kijk wat het doet; druk daarna op STOP en bekijk hoe de draden lopen. Dubbelklik op een onderdeel om te zien hoe het is ingesteld.
+
+Je mag een voorbeeld zoveel veranderen als je wilt. Wil je je veranderingen bewaren? Sla het dan op met **Opslaan als...** in een eigen map.
+
+Zonder de cd zijn de voorbeelden van OpenWGT zelf; met de cd zijn het die van het origineel, onder **Widget Workshop-cd**.
+
+= Links naar uitvindingen {#links}
+keywords: link, delen, klembord, link kopiëren, uitvindingslink openen, url, web
+
+Een uitvinding past in een weblink, dus je kunt hem delen in een bericht of een e-mail.
+
+- **Bestand > Link naar uitvinding kopiëren** zet een link naar je uitvinding op het Klembord. Plak hem waar je maar wilt. Wie hem opent, krijgt je uitvinding in OpenWGT in de eigen webbrowser.
+- **Bestand > Uitvindingslink openen** (Ctrl+V) opent de uitvinding waarvan de link op het Klembord staat.
+
+Links naar uitvindingen met veel onderdelen zijn langer, en elke Recorder maakt een link een flink stuk langer, omdat hij zijn hele opname meeneemt. Sommige chatprogramma's knippen lange berichten af.
+
+Een link is geen opgeslagen bestand: gebruik ook [Bestand > Opslaan](#files) om je uitvinding te bewaren. **Link naar uitvinding kopiëren** kan niet zolang er een puzzel geladen is.
+
+= Zelfstandige uitvindingen {#standalone}
+keywords: zelfstandig, zelfstandige uitvinding, exe, programma, importeren
+
+Het originele Widget Workshop kon een uitvinding opslaan als een eigen programma, een *zelfstandige uitvinding*, die draait zonder de werkplaats.
+
+- **Bestand > Zelfstandige uitvinding importeren...** opent zo'n programma en haalt de uitvinding eruit, zodat je hem kunt bekijken en veranderen.
+- **Bestand > Opslaan als zelfstandige uitvinding** bestaat niet in OpenWGT; het menu-item blijft grijs. Deel je uitvindingen in plaats daarvan als [.wgt-bestanden](#files) of [links](#links).
+
+= Je eigen geluiden opnemen {#recording}
+keywords: opnemen, recorder, microfoon, wav, geluidsbestand, stem
+
+De **Recorder**, in de map [Geluidsonderdelen](#sound-parts), bewaart een eigen geluid van maximaal ongeveer drieënhalve seconde.
+
+## Opnemen
+- Zet een Recorder op het werkblad en dubbelklik erop.
+- Klik op **Geluid opnemen** en praat (of zing, of klap) in je microfoon. De balk laat zien hoeveel tijd er nog over is.
+- Klik op OK.
+
+## Een .WAV-bestand laden
+Klik in plaats daarvan op **.WAV-bestand laden** en kies een geluidsbestand op je computer. Korte, eenvoudige geluiden werken het best.
+
+## Afspelen
+Sluit iets aan op de ingang van de Recorder, zoals een Toetsaanslag of een Lichtschakelaar, en sluit de uitgang aan op een **Luidspreker**. Zolang de ingang AAN is, speelt de Recorder. Je kunt het geluid ook eerst door een Geluidsvervormer sturen om het hoger, lager of achterstevoren te maken.
+
+De opname wordt in je uitvinding bewaard. Een nieuwe opname gaat meteen het onderdeel in, dus als je daarna op Annuleren klikt, komt het oude geluid niet terug.
+
+Ook de **Geluidsschakelaar** luistert naar je microfoon, om aan te gaan bij een klap of een kreet. Voor allebei heb je een microfoon nodig, en je computer of browser vraagt misschien of OpenWGT die mag gebruiken.
+
+= De menu's {#menus}
+keywords: menu, menu's, menu bestand, menu bewerken, menu opties, menu help, afdrukken
+
+## Bestand
+- **Nieuw**, **Openen...**, **Opslaan**, **Opslaan als...**, **Terugzetten** – zie [Uitvindingen opslaan en openen](#files).
+- **Puzzel laden...** – zie [Puzzels spelen](#puzzles).
+- **Zelfstandige uitvinding importeren...**, **Opslaan als zelfstandige uitvinding** – zie [Zelfstandige uitvindingen](#standalone).
+- **Opslaan om te downloaden**, **Een uitvinding downloaden...** – alleen in de webbrowser.
+- **Uitvindingslink openen**, **Link naar uitvinding kopiëren** – zie [Links naar uitvindingen](#links).
+- **Afdrukvoorbeeld**, **Afdrukinstellingen...**, **Afdrukken** – overgenomen uit het origineel, maar OpenWGT drukt niet af.
+- **Afsluiten** – sluit OpenWGT, maar vraagt eerst of je je uitvinding wilt bewaren.
+
+## Bewerken
+- **Ongedaan maken** – maakt de laatste verandering ongedaan; kies het nog eens om de verandering terug te halen.
+- **Werkblad leegmaken**, **Alle draden verwijderen**, **Alle knikpunten verwijderen**, **Werkblad passend maken...** – zie [Het werkblad](#worksheet).
+
+## Opties
+- **Effen achtergrond**, **Metalen golven**, **Ruis**, **Staal** – de achtergrond van het werkblad.
+- **Instellingen...** – de schaal, de verbeteringen, volledig scherm, de taal en de cd. Zie [Het venster Instellingen](#openwgt-settings).
+
+## Help
+- **Info over OpenWGT...** – de titel, de versie en wie eraan hebben meegewerkt. Klik of druk op de spatiebalk om het te sluiten.
+- **Inhoud** – deze help (F1).
+
+Terwijl een uitvinding draait, zijn de meeste menu-items grijs. Druk eerst op STOP.
+
+= Sneltoetsen {#keys}
+keywords: toetsenbord, toetsen, sneltoetsen, sneltoets, toetscombinaties
+
+## Bij het bouwen
+- **Enter** – START: de uitvinding starten.
+- **Delete** – het onderdeel, de draad of het knikpunt onder de aanwijzer weghalen.
+- **Shift** (ingedrukt) – de schaar, tot je loslaat.
+- **Ctrl** (ingedrukt) – de hand, tot je loslaat.
+- **L** – het onderdeel of de draad onder de aanwijzer vergrendelen (zie [Zelf puzzels maken](#make-puzzles)).
+- **+** en **-** op het numerieke toetsenblok – veranderen hoeveel de bak er van een onderdeel uitdeelt.
+
+## Tijdens het draaien
+- **Esc** – STOP.
+- **Ctrl** (ingedrukt) – sleep om de hele uitvinding te verschuiven.
+- Elke toets waar een [Toetsaanslag](#switch-parts) naar luistert.
+
+## Menu's
+- **Ctrl+N** – Nieuw
+- **Ctrl+O** – Openen
+- **Ctrl+S** – Opslaan
+- **Ctrl+Z** of **Alt+Backspace** – Ongedaan maken
+- **Ctrl+V** of **Shift+Insert** – Uitvindingslink openen
+- **F1** – Inhoud van de help
+- **Alt** of **F10** – naar de menubalk; dan de pijltoetsen, Enter en Esc. Alt met een onderstreepte letter opent dat menu.
+
+= Het venster Instellingen {#openwgt-settings}
+keywords: instellingen, opties, schaal, schalen, zoomen, grootte, verbeteringen, volledig scherm, taal, Engels, Zweeds, Frans, Nederlands, andere cd, zonder de cd, voorkeuren
+
+**Opties > Instellingen...** opent het eigen venster Instellingen van OpenWGT. De schaal, de verbeteringen, volledig scherm en de taal veranderen meteen, en OpenWGT onthoudt ze allemaal voor de volgende keer.
+
+## Schaal
+Hoe groot alles getekend wordt. **Automatisch** volgt de eigen instelling van je scherm; op een aanraakscherm worden de werkbalken zo breed als het scherm. Vink het uit en kies met **-** en **+** een grootte van 1x tot 4x, in stapjes van een kwart.
+
+## Verbeteringen
+Een paar veranderingen die OpenWGT een beetje makkelijker maken dan het origineel:
+
+- de onderdelenbak laat een hele map tegelijk zien, de pagina's onder elkaar, zonder pijlen om te bladeren;
+- de werkbalken, instellingenvensters en berichtvensters bewegen in hun geheel mee als je ze sleept, niet als omtrek;
+- de Weergaveonderdelen krijgen de [Oscilloscoop](#oscilloscope) erbij, helemaal achteraan;
+- de Superonderdelen krijgen een laatste pagina met de [Zender en de Ontvanger](#network-parts).
+
+In het begin staan de verbeteringen aan. Vink **Verbeteringen** uit om alles precies zo te maken als in het origineel.
+
+## Volledig scherm
+Vult het hele scherm met OpenWGT, of gaat terug naar een venster. **F11** en **Alt+Enter** doen hetzelfde.
+
+## Taal
+Met elke klik op de taalknop schakelt OpenWGT meteen over op de volgende taal: Engels (English), Zweeds (svenska), Frans (français) of Nederlands. Je uitvinding blijft zoals hij is op het werkblad liggen; een puzzel wordt opnieuw geladen in de nieuwe taal (Bewerken > Ongedaan maken haalt terug wat je had gedaan). Met een cd is de knop grijs: dan bepaalt de cd de taal.
+
+## Andere cd...
+Kiest een schijfkopie van de Widget Workshop-cd (een .iso-bestand) voor OpenWGT en start de werkplaats daarmee opnieuw. Eerst vraagt OpenWGT of je je uitvinding wilt bewaren. Heeft je computer geen bestandsvenster om hem mee te kiezen, dan vraagt OpenWGT je om de schijfkopie op het venster te laten vallen; in de webbrowser vraagt de pagina erom. Zie [Spelen met of zonder de cd](#cd).
+
+## Spelen zonder de cd
+Met een cd start OpenWGT opnieuw, maar dan met zijn eigen plaatjes, geluiden en teksten, nadat het heeft gevraagd of je je uitvinding wilt bewaren. Het blijft zonder de cd, ook de volgende keren dat het start, tot **Andere cd...** er een kiest. De teksten komen in de taal die de taalknop eerder koos, anders in die van je computer, en de knop kiest die taal weer.
+
+= Spelen met of zonder de cd {#cd}
+keywords: cd, iso, geen cd, zonder cd, schijfkopie, OpenWGFX, OpenWSFX, OpenWDATA, gegevens, origineel, taal, Uppfinnarverkstan, Eurêka
+
+Je hebt de cd van Widget Workshop niet nodig om te spelen. OpenWGT heeft alles wat het nodig heeft zelf bij zich:
+
+- **OpenWGFX** – eigen plaatjes van elk onderdeel, elke knop en elke aanwijzer;
+- **OpenWSFX** – eigen geluiden;
+- **OpenWDATA** – eigen teksten, instellingenvensters, menu's, puzzels, voorbeelduitvindingen en deze help, in het Engels, Zweeds, Frans en Nederlands.
+
+Elk onderdeel heeft dezelfde grootte, aansluitingen en taak als in het origineel. Uitvindingen die met het originele Widget Workshop zijn gemaakt, gaan dus open en werken net zo in OpenWGT, en andersom.
+
+## Je cd gebruiken
+Heb je de originele cd (de pc/Mac-cd, de Zweedse uitgave Uppfinnarverkstan, de Franse uitgave Eurêka, le Laboratoire du savant fou, of de cd voor OS/2 Warp), dan kan OpenWGT in plaats daarvan de plaatjes, geluiden, puzzels, voorbeelden en help van die cd gebruiken, en spreekt het de taal van de cd. Kies hem met **Andere cd...** in [Opties > Instellingen](#openwgt-settings). OpenWGT onthoudt je keuze. Een .iso-bestand in de map waarin OpenWGT start, wordt ook vanzelf gevonden. **Spelen zonder de cd**, in hetzelfde venster, gaat terug naar die van OpenWGT zelf, tot je weer een cd kiest.
+
+= Zo gebruik je deze help {#using-help}
+keywords: help, index, vorige, inhoud, F1, zoeken
+
+Open deze help wanneer je maar wilt met **Help > Inhoud** of **F1**. Het helpvenster zweeft boven de werkplaats; je kunt gewoon verder bouwen terwijl het open is.
+
+- Klik op een onderstreept woord om naar dat onderwerp te springen.
+- **Inhoud** brengt je terug naar de lijst met onderwerpen.
+- **Index** geeft de woorden die je kunt opzoeken. Typ de eerste letters van een woord, kies het in de lijst en klik op **Weergeven**.
+- **Vorige** gaat terug naar het onderwerp dat je daarvoor las.
+- **<<** en **>>** lopen de onderwerpen op volgorde langs.
+
+= Tips en oplossingen voor problemen {#tips}
+keywords: tips, problemen oplossen, problemen, help, er gebeurt niets, geen geluid, rode X, telefoon, tablet, aanraakscherm
+
+## Mijn draad wil niet vast
+Op elke aansluiting past maar één draad, en draden gaan alleen van een uitgang naar een ingang. Is de aansluiting die je wilt al bezet? Verplaats of verwijder dan eerst de oude draad, of gebruik een [verdeler](#switch-parts).
+
+## Ik hoor niets
+Zit er een **Luidspreker** aan het eind van je geluidsonderdelen? Staat de knop Geluid op het [Bedieningspaneel](#control-box) aan? Sommige onderdelen, zoals de Dierengeluiden, spelen alleen als hun ingang aangaat.
+
+## Er gebeurt niets als ik op een onderdeel klik
+Onderdelen reageren alleen terwijl de uitvinding draait: druk eerst op START. Wil een onderdeel tijdens het bouwen niet bewegen of oplichten? Dan is het misschien vergrendeld door een [puzzel](#puzzles).
+
+## Een display laat een rode X zien
+Het getal past niet, of een onderdeel kon geen antwoord uitrekenen (bijvoorbeeld bij delen door 0). Probeer het Tiencijferig display voor grote getallen.
+
+## Ik zie mijn uitvinding niet meer
+Gebruik de hand (of houd Ctrl ingedrukt) om hem terug in beeld te schuiven, of kies **Bewerken > Werkblad passend maken...**.
+
+## Oeps!
+**Bewerken > Ongedaan maken** (Ctrl+Z) maakt de laatste verandering ongedaan.
+
+## Bouw stap voor stap
+Zet er een of twee onderdelen tegelijk bij, druk op START, kijk of ze werken en zet er dan meer bij. Sluit een Driecijferig display aan op een uitgang om te zien wat een onderdeel stuurt.
+
+## Op een telefoon of tablet
+Tikken is klikken, en een vinger die even stil op een onderdeel blijft, opent de instellingen, net als dubbelklikken. In de webbrowser verschijnt het toetsenbord als je op een vakje tikt waarin je kunt typen. Draai je telefoon dwars voor een grotere werkplaats, en zet **Volledig scherm** aan in [Opties > Instellingen](#openwgt-settings).
+
+= Over OpenWGT {#about}
+keywords: over, makers, licentie, AGPL, Maxis, Doridian, auteursrecht, copyright, versie, LGPL, OFL, lettertypen
+
+**OpenWGT** is een opensource-engine voor **Widget Workshop: A Mad Scientist's Laboratory**, het uitvindersspeelgoed dat Maxis in 1995 uitbracht (in het Zweeds Uppfinnarverkstan, in het Frans Eurêka, le Laboratoire du savant fou). Het bouwt de werkplaats helemaal opnieuw op voor de computers van nu – Linux, Windows, macOS en de webbrowser – zodat de uitvindingen en puzzels van het origineel blijven werken.
+
+## Met dank aan
+OpenWGT is een fork van de port van Widget Workshop door Doridian (github.com/Doridian/GadgetGenerator), die nabouwde hoe het spel werkt. Deze fork voegt eigen plaatjes (OpenWGFX), geluiden (OpenWSFX) en gegevens (OpenWDATA: de teksten, instellingenvensters, puzzels, voorbeelduitvindingen en deze help) toe, zodat hij zonder de originele cd draait, met daarbij foutoplossingen en nieuwe functies zoals links naar uitvindingen en het venster Instellingen.
+
+## Licentie
+OpenWGT is vrije software onder de GNU Affero General Public License, versie 3 of later (AGPL-3.0-or-later). De eigen plaatjes, geluiden en gegevens vallen onder dezelfde licentie. Je mag het gebruiken, bestuderen, delen en veranderen volgens de voorwaarden van die licentie. De lettertypen die erbij zitten, hebben hun eigen licenties: MS Sans Serif en Small Fonts, uit Wine, vallen onder de GNU Lesser General Public License, versie 2.1 of later, en Widget Sans, gemaakt van Liberation Sans, onder de SIL Open Font License 1.1.
+
+## Widget Workshop
+Widget Workshop is (c) Maxis, en de naam is een handelsmerk van de eigenaren ervan. OpenWGT is een onofficieel project, niet gemaakt, goedgekeurd of ondersteund door Maxis of Electronic Arts, en het bevat niets van de gegevens van het originele spel. Wil je de plaatjes en geluiden van het origineel gebruiken, dan heb je een eigen exemplaar van de cd nodig.
+
+Dank aan iedereen die het originele speelgoed heeft gemaakt, en aan iedereen die het in leven houdt.
