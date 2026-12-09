@@ -115,7 +115,7 @@ the dictionaries listed under References. Corrections are welcome.
 | Sender / Receiver | **Sendir** / **Viðtakandi** m. | |
 | channel / Channel name: | **rás** f. / **Rásarnafn:** | |
 | BUSY | **Í ÖNNUM** | "in the midst of work" |
-| SEND / RECEIVE (picture words) | **SEND** / **TAK VIÐ** | imperatives |
+| SEND / RECEIVE (picture words) | **SENDA** / **TAKA VIÐ** | infinitives, as the French and German (the imperative *send* would read as the English) |
 | IN / OUT (knot arrows) | **Í** / **ÚT** | *inn* is too wide for the down arrow |
 | Random (channel button) | **Kasta hlut** | "cast a lot" |
 | Timing: | **Tímamál:** | |
