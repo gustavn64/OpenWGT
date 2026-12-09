@@ -49,7 +49,7 @@ Vel kominn í smiðju OpenWGT! Vel efni hér fyrir neðan, eða ýt á **Orðask
 ## Valskrár, lyklar ok skipan
 - [Valskrárnar](#menus)
 - [Flýtilyklar](#keys)
-- [Glugginn Skipan](#openwgt-settings)
+- [Gluggrinn Skipan](#openwgt-settings)
 - [At leika með skífunni eða án hennar](#cd)
 - [Ráð ok villuleit](#tips)
 - [Um OpenWGT](#about)
@@ -74,7 +74,7 @@ Gerum ljósker er þú mátt kveikja ok slökkva. Þat tekr um eina mínútu.
 Í [hlutakistunni](#tray) efst, drep á hólfit með rofanum litla á (**Rofahlutir**). Ýt músarknappinum niðr á **Ljósrofa**, halt honum niðri ok drag rofann niðr á smiðjuna hvítu. Slepp honum hvar er þú vilt.
 
 ## 2. Sæk ljósker
-Drep á hólfit með skjánum á (**Sýnihlutir**). Drag **Ljósker** á smiðjuna, lítt til hægri við rofann.
+Drep á hólfit með skjánum á (**Sýnihlutir**). Drag **Ljósker** á smiðjuna, skammt til hægri við rofann.
 
 ## 3. Teng þau með þræði
 Sé vel á rofann: á jaðri hans er lítill depill. Sá depill er *knútr*, þar er þræðir festask. Bend á hann (örin verðr at hendi er heldr á tengli), ýt á músarknappinn ok drag. Þráðr fylgir örinni. Fær hann yfir Ljóskerit: þá er hann verðr grænn hefir hann fundit knút ljóskersins. Slepp, ok þráðrinn helzk. Sé [Knútar ok þræðir](#wires) til at vita meira.
@@ -88,7 +88,7 @@ Drep á **STÖÐVA** (eða ýt á Esc) til at hverfa aptr til smíðar. Allt ver
 Reyn nú at breyta hlutum: set [EIGI-hlið](#number-parts) milli rofans ok ljóskersins, eða tengðu rofann við [hljóðhlut](#sound-parts) ok Lúðr. Þá er þú hefir gert þat er þér líkar, [geym þat](#files).
 
 = Smiðjan í stuttu máli {#editor}
-keywords: smiðja, skjár, gluggr, skipun, tólaröð
+keywords: smiðja, skjár, gluggr, skipan, tólaröð
 
 Gluggr OpenWGT hefir fjóra hluti:
 
@@ -132,7 +132,7 @@ Flest hólf hafa fleiri blöð en eitt. Örvarnar við hægra enda kistunnar fle
 Ýt músarknappinum niðr á hlut í kistunni, halt honum niðri ok drag hlutinn á smiðjuna. Slepp honum þar er þú vilt hafa hann. Ef þú skiptir hug, slepp honum aptr á kistuna.
 
 ## Tölur ok gráir hlutir
-Í venjuligri smíð mátt þú taka svá marga af hverjum hlut sem þú vilt. Í [gátu](#puzzles) gefr kistan stundum fáa: lítil tala á hlut segir hversu margir eru eptir, ok grár hlutr er uppi. Ef þú eyðir hlut af smiðjunni kemr hann aptr í kistuna.
+Í venjuligri smíð mátt þú taka svá marga af hverjum hlut sem þú vilt. Í [gátu](#puzzles) gefr kistan stundum fáa: lítil tala á hlut segir hversu margir eru eptir, ok grár hlutr er þrotinn. Ef þú eyðir hlut af smiðjunni kemr hann aptr í kistuna.
 
 ## Allt hólfit í senn
 Þá er **Bætr** eru á í [Kostir > Skipan](#openwgt-settings), sýnir kistan öll blöð hólfs í senn, hvert undir öðru, ok eru þá engar örvar.
@@ -167,7 +167,7 @@ Smiðjan er svæðit mikla þar er þú smíðar. Þar er ekki rúðunet: hlutir
 Eigi þarftu at drepa á til at velja. Hvat sem undir örinni er - hlutr, þráðr eða liðr - þat lýsisk, ok til þess ná **Delete**-lykillinn ok skærin. Hlutr fær grænan ramma, þráðr verðr digrari.
 
 ## Tak aptr
-**Breyta > Tak aptr** (Ctrl+Z) tekr aptr þat er þú gerðir síðast: færslu, þráð, eyðing, breytta skipan ok svá framvegis. Eitt spor má aptr taka; ef þú velr Tak aptr í annat sinn kemr breytingin aptr.
+**Breyta > Tak aptr** (Ctrl+Z) tekr aptr þat er þú gerðir síðast: færslu, þráð, eyðing, breytta skipan ok annat þvílíkt. Eitt spor má aptr taka; ef þú velr Tak aptr í annat sinn kemr breytingin aptr.
 
 ## At hreinsa til
 - **Breyta > Hreinsa smiðjuna** tekr brott hvern hlut ok þráð.
@@ -237,10 +237,10 @@ keywords: gangr, GAKK, STÖÐVA, ganga, byrja, stöðva, leikr
 
 ## Meðan hon gengr
 - Hlutakistan er fólgin, ok þú mátt eigi færa, tengja né eyða hlutum.
-- Þú mátt *nota* hlutina: drepa á rofa, lykla ok knappa, draga húninn á Sleða, rita á Talnaborð, drepa á örvar Þriggja stafa tölu, ok svá framvegis.
+- Þú mátt *nota* hlutina: drepa á rofa, lykla ok knappa, draga húninn á Sleða, rita á Talnaborð, drepa á örvar Þriggja stafa tölu, ok annat þvílíkt.
 - Klukkur ganga, slagmælar slá, hljóð heyrask, ok vísindahlutir gera raunir sínar.
 - Halt **Ctrl** niðri ok drag til at færa alla smíðina.
-- Flest atriði valskránna eru grá þar til þú stöðvar.
+- Flestar greinir valskránna eru gráar þar til þú stöðvar.
 
 ## Þá er hon stöðvask
 STÖÐVA setr hvern hlut aptr sem hann var fyrir GAKK: teljarar fara aptr á 0, rofar í upphafsstöðu, línurit eru hreinsuð. Smíð þín er búin at ganga af nýju.
@@ -250,12 +250,12 @@ STÖÐVA setr hvern hlut aptr sem hann var fyrir GAKK: teljarar fara aptr á 0, 
 = At breyta skipan hlutar {#settings}
 keywords: skipan, gluggr, tvídrep, kostir, Doc, smíðarráð, eiginleikar
 
-Flesta hluti má skipa svá at þeir hagi sér á ýmsa vegu: hraða Slagmælis, dýrit í Dýrahljóðum, orðin á Boðfjöl.
+Flestum hlutum má skipa svá at þeir hagi sér á ýmsa vegu: hraða Slagmælis, dýrit í Dýrahljóðum, orðin á Boðfjöl.
 
 ## At opna skipanina
 Meðan smíðin gengr eigi, **drep tvisvar** á hlutinn með Örinni. Skipanargluggr hans opnask. (Drep tvisvar á hlutinn sjálfan, eigi á þráð er liggr yfir honum.) Á snertiskjá, halt fingri kyrrum á hlutnum litla stund í staðinn.
 
-Glugginn sýnir:
+Gluggrinn sýnir:
 
 - mynd hlutarins, með knútum hans, ok hvat hann sendir út,
 - orðablöðru er segir hvat hlutrinn gerir,
@@ -306,7 +306,7 @@ Hólfit með skeiðklukkunni á merkinu.
 
 - **Talnaklukka** - sýnir tímann eptir klukku reiknivélar þinnar, með 12 stundum eða 24. Hon má senda út sekúndur, mínútur eða stundir.
 - **Skeiðklukka** - mælir tíma. Hon hefir inngang til at byrja ok inngang til at stöðva á hlið sér, ok inngang til at hreinsa efst. Hon má senda út sekúndur, mínútur eða einfaldliga Á meðan hon gengr.
-- **Slagmælir** - sendir út stutt Á við hvert slag, frá 1 til 120 slaga á mínútu. Teng hann við Teljara til at telja sekúndur, eða við hljóðhlut fyrir trumbuslátt.
+- **Slagmælir** - sendir út stutt Á við hvert slag, frá 1 til 120 slaga á mínútu. Teng hann við Teljara til at telja sekúndur, eða við hljóðhlut fyrir bumbuslátt.
 
 Sé ok [Talnahlutir](#number-parts) um Teljarann, ok [Hljóðhlutir](#sound-parts).
 
@@ -346,7 +346,7 @@ Hólfit með 1-2-3 á merkinu. Þat er mest hólfa, með fimm blöðum.
 - **Margfaldari** - margfaldar tvá innganga sína.
 - **Deilari** - deilir hliðartölunni með inni efri tölu. At deila með 0 brýtr hann.
 
-## Blað 3: hending ok samjöfnuðr
+## Blað 3: hending ok samjafnan
 - **Peningskast** - kastar peningi þá er inngangr hans er Á: 1 fyrir aðra hlið hans, 0 fyrir hina.
 - **Hlutfall** - velr tölur er engi má geta, af bili er þú velr.
 - **Samteljari** - gætir hverrar tölu er honum er send ok gefr samtölu þeirra, meðaltal, ina hæstu eða ina lægstu.
@@ -427,7 +427,7 @@ Hlutr er OpenWGT á sjálft, eigi inn forni leikr: hann dregr þat er í tvá in
 - **Inn nezti inngangr** - Á heldr myndinni kyrri, svá at þú megir sjá á hana; AF lætr hana halda áfram.
 - **Útgangrinn** - sendir út þat er í A ferr, svá at þú mátt setja Sveiflusjána á miðjan þráð.
 
-Ólíkt [Línuriti](#display-parts) fyllisk hann aldri: þá er línan nær hægri hlið, rennr myndin til vinstri ok inn ellzti hlutr hverfr af skjánum. Ýt af nýju á GAKK fyrir auðan skjá.
+Hann er ólíkr [Línuriti](#display-parts) ok fyllisk aldri: þá er línan nær hægri hlið, rennr myndin til vinstri ok inn ellzti hlutr hverfr af skjánum. Ýt af nýju á GAKK fyrir auðan skjá.
 
 ## Skipan
 - **Talnabil** - **Sjálfgengt** lætr tölurnar komask fyrir á skjánum (skjárinn sýnir efstu ok neztu tölu í hornum sínum). Vel **Frá** ok rita tvær tölur til at halda bilinu kyrru; tölur utan þess standa við jaðarinn.
@@ -458,7 +458,7 @@ Ljósker Sendis sýnir Viðtakendr hans: grænt þegar er einn þeirra gengr. Ei
 ## Gott at vita
 - Hlutirnir tengjask þegar er smíðin er opin, ok sleppa þá er henni er lokat, hlutnum eytt eða rásarnafni hans breytt.
 - Hvat ferr um Netit: rásarnafnit, hvárt hver smíð gengr, ok gildi Sendisins. Ekki annat um þik eða smíð þína, ok millimaðrinn geymir ekki.
-- Hverr er kann rásarnafn má senda á þá rás eða hlýða á, svá at send eigi leyndarmál, ok vel nýtt nafn með **Kasta hlut** ef ókunnir menn koma til.
+- Hverr er kann rásarnafn má senda á þá rás eða hlýða á; send því eigi leyndarmál, ok vel nýtt nafn með **Kasta hlut** ef ókunnir menn koma til.
 - Inn forni Widget Workshop kann eigi þessa hluti: hann opnar smíð er hefir þá, en án þeirra.
 
 = At ráða gátur {#puzzles}
@@ -561,7 +561,7 @@ keywords: sjálfgeng, sjálfgengr, exe, taka inn
 Inn forni Widget Workshop mátti geyma smíð í sérstöku forriti, *sjálfgengri smíð*, er gengr án smiðjunnar.
 
 - **Skrá > Tak inn sjálfgenga smíð...** opnar slíkt forrit ok tekr smíðina ór því, svá at þú mátt sjá hana ok breyta henni.
-- **Skrá > Geym sem sjálfgenga smíð** er eigi til í OpenWGT; atriðit er æ grátt. Deil smíðum þínum sem [.wgt-skrám](#files) eða [hlekkjum](#links) í staðinn.
+- **Skrá > Geym sem sjálfgenga smíð** er eigi til í OpenWGT; greinin er æ grá. Deil smíðum þínum sem [.wgt-skrám](#files) eða [hlekkjum](#links) í staðinn.
 
 = At taka upp sín hljóð {#recording}
 keywords: taka upp, hljóðgeymir, hljóðnemi, wav, hljóðskrá, rödd
@@ -601,13 +601,13 @@ keywords: valskrá, valskrár, skrá, breyta, kostir, hjálp, rita út
 
 ## Kostir
 - **Sléttr grunnr**, **Málmbylgjur**, **Gnýr**, **Stál** - grunnr smiðjunnar.
-- **Skipan...** - stærð, bætr, allr skjárinn, tunga ok skífa. Sé [Glugginn Skipan](#openwgt-settings).
+- **Skipan...** - stærð, bætr, allr skjárinn, tunga ok skífa. Sé [Gluggann Skipan](#openwgt-settings).
 
 ## Hjálp
 - **Um OpenWGT...** - titull, gerð ok þeir er at unnu. Drep á eða ýt á bil-lykilinn til at loka.
 - **Efni** - þessi hjálp (F1).
 
-Meðan smíð gengr eru flest atriði valskránna grá. Ýt fyrst á STÖÐVA.
+Meðan smíð gengr eru flestar greinir valskránna gráar. Ýt fyrst á STÖÐVA.
 
 = Flýtilyklar {#keys}
 keywords: lyklaborð, lyklar, flýtilyklar, hraðlyklar
@@ -634,7 +634,7 @@ keywords: lyklaborð, lyklar, flýtilyklar, hraðlyklar
 - **F1** - Efni hjálpar
 - **Alt** eða **F10** - far til valskrárraðarinnar; síðan örvalyklarnir, Enter ok Esc. Alt með undirstrikuðum staf opnar þá valskrá.
 
-= Glugginn Skipan {#openwgt-settings}
+= Gluggrinn Skipan {#openwgt-settings}
 keywords: skipan, kostir, stærð, mælikvarði, bætr, allr skjárinn, tunga, enska, sænska, valska, norræna, skipta um skífu, án skífunnar
 
 **Kostir > Skipan...** opnar glugga OpenWGT sjálfs, Skipan. Stærð, bætr, allr skjárinn ok tunga breytask þegar, ok OpenWGT man þau öll til næsta sinns.
@@ -646,7 +646,7 @@ Hversu stórt allt er dregit. **Eptir skjánum** fylgir skipan skjás þíns; á
 Fáar breytingar er gera OpenWGT nökkuru hægra at nota en inn forna leik:
 
 - hlutakistan sýnir heilt hólf í senn, blöð þess hvert undir öðru, án örva;
-- tólaraðir, skipanargluggar ok orðsendingagluggar dragask heil þá er þú dregr þau, eigi sem umgjörð ein;
+- tólaraðir, skipanargluggar ok orðsendingagluggar dragask heil þá er þú dregr þau, eigi sem umgerð ein;
 - Sýnihlutir fá [Sveiflusjá](#oscilloscope) at lokum;
 - Ofrhlutir fá síðasta blað með [Sendi ok Viðtakanda](#network-parts).
 
