@@ -61,7 +61,6 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Play &without the CD" => "S&pila án disksins",
         "&Language:" => "&Tungumál:",
         "Language: the CD's ({})" => "Tungumál: disksins ({})",
-        "{} (experimental)" => "{} (tilraun)",
         "Close" => "Loka",
         // The port's File menu, Options menu.
         "Save to Do&wnload" => "Vista &til niðurhals",
