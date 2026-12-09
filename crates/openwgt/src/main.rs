@@ -5,7 +5,7 @@
 //! editor (the original's main menu is left out), with a new widget or
 //! the one given.
 //!
-//! `openwgt [--open] [--lang=en|sv|fr] [--opengfx[=DIR]] [--opensfx[=DIR]]
+//! `openwgt [--open] [--lang=CODE] [--opengfx[=DIR]] [--opensfx[=DIR]]
 //! [--opendata[=DIR]] [--overrides=DIR] [--export=DIR] [--no-audio]
 //! [--window-size=WxH] [--fullscreen|--windowed] [--ui-scale=N|auto]
 //! [--relay=URL] [--help] [--script FILE [--headless] [--watch] [--out DIR] [--seed N]
@@ -72,7 +72,7 @@ use crate::sound::Sound;
 const LINK_PAGE: &str = "https://gustavn.se/openwgt/play/";
 
 const USAGE: &str =
-    "usage: openwgt [--open] [--lang=en|sv|fr] [--opengfx[=DIR]] [--opensfx[=DIR]] [--opendata[=DIR]] [--overrides=DIR] [--export=DIR] [--no-audio] [--window-size=WxH] \
+    "usage: openwgt [--open] [--lang=CODE] [--opengfx[=DIR]] [--opensfx[=DIR]] [--opendata[=DIR]] [--overrides=DIR] [--export=DIR] [--no-audio] [--window-size=WxH] \
 [--fullscreen|--windowed] [--ui-scale=N|auto] [--relay=URL] [--help] \
 [--script FILE [--headless] [--watch] [--out DIR] [--seed N] [--budget N] [--timeout S]] [CD] [WIDGET.WGT|LINK]
 
@@ -88,8 +88,9 @@ const USAGE: &str =
                    puzzles, samples) instead of the CD's
   --open           no CD at all: the three packs alone (also what it does
                    when no CD is given or found)
-  --lang=en|sv|fr  the language of the port's own packs (default: the
-                   system's); with a CD the CD's language is used
+  --lang=CODE      the language of the port's own packs, by its code: en,
+                   sv, fr, de... (the Settings window lists them; default:
+                   the system's); with a CD the CD's language is used
   --opengfx=DIR, --opensfx=DIR, --opendata=DIR
                    the same from a folder of that pack's layout
   --overrides=DIR  resources that replace or add to the CD's:
@@ -266,7 +267,8 @@ fn args(mut it: impl Iterator<Item = std::ffi::OsString>) -> Args {
                 let v = value().unwrap_or_default();
                 a.lang = engine::lang::Lang::from_code(&v);
                 if a.lang.is_none() {
-                    fail(&format!("--lang={v}: not a language of the port's (en, sv, fr)"));
+                    let codes: Vec<_> = engine::lang::Lang::ALL.iter().map(|l| l.code()).collect();
+                    fail(&format!("--lang={v}: not a language of the port's ({})", codes.join(", ")));
                 }
             }
             "--export" => a.export = value().map(PathBuf::from),
@@ -864,13 +866,12 @@ fn assets_for(args: &Args, cd: Option<&dyn Source>, lang: engine::lang::Lang) ->
         eprintln!("{p}");
     }
     if cd.is_none() {
-        // A data pack from a folder says its own language (its word for
-        // Cancel): the parts reckon in it, whatever the system's.
-        // The pictures' words follow it too: built again in it.
+        // A data pack from a folder says its own language (its code, or
+        // its word for Cancel): the parts reckon in it, whatever the
+        // system's. The pictures' words follow it too: built again in it.
         let own = matches!(args.opendata, Some(Pack::Dir(_)))
-            .then(|| assets.string(0xf221))
-            .flatten()
-            .and_then(|w| engine::lang::Lang::of_cancel(&w));
+            .then(|| engine::lang::Lang::of_strings(|id| assets.string(id)))
+            .flatten();
         if let Some(own) = own
             && own != lang
         {

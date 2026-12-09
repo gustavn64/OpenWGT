@@ -12,9 +12,9 @@ overrides' layout (`<MODULE>/<type>/<id>.bin`), as OpenWDATA's
     WWGADGET/1020/2900...4901   the Doc texts (src/texts)
     words.txt                   the random channel names' words
 
-and the Swedish and French ones (sv/src, fr/src over src/, as OpenWDATA
-does it) into opennet-sv and opennet-fr, only what differs from the
-English. draw.py draws the pictures beside them.
+and every other language's (sv/src, fr/src, de/src ... over src/, as
+OpenWDATA does it: every folder here named by a language code) into
+opennet-<code>, only what differs from the English. draw.py draws the pictures beside them.
 
     build.py
 """
@@ -29,7 +29,7 @@ sys.path.insert(0, str(ROOT / "tools/opendata"))
 import resfmt as R  # noqa: E402
 
 OUT = ROOT / "crates/engine/opennet"
-LANGS = ["sv", "fr"]
+LANGS = R.languages(HERE)   # sv/, fr/ ...: every folder with a src/
 
 
 def load(p):

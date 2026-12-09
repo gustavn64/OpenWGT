@@ -1,0 +1,2 @@
+Bautipp:
+Verbinde zwei Tastendrücke mit START und STOPP, und du kannst alles von Hand stoppen. Stelle den Ausgang auf Timer EIN/AUS, dann sagt sie JA, solange die Uhr läuft – verbinde sie mit einer Glühbirne, dann siehst du, wann die Uhr tickt.

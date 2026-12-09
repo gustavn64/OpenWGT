@@ -72,8 +72,8 @@ the Zodiac's names, the Fortune Teller's answers, ...) have Swedish
 versions in an overlay pack, `crates/engine/opengfx-sv`: the same layout,
 but only the sheets whose words differ, and `sheets.txt` lines for those;
 the engine takes every other sheet from the English pack. The words are
-`wgfx.WORDS["sv"]` (English to Swedish, with `\n` where a sign breaks its
-lines); `--lang sv` draws everything with them and keeps the sheets that
+`words/sv.json` (English to Swedish, with `\n` where a sign breaks its
+lines; `wgfx.WORDS["sv"]` reads it); `--lang sv` draws everything with them and keeps the sheets that
 come out different from the English pack's:
 
 ```sh
@@ -84,7 +84,8 @@ tools/opengfx/make.py EXPORT --lang sv --parts PARTS-SV
 ```
 
 Draw the English pack first (the overlay is what differs from it). A new
-language is a new `WORDS` entry and `--lang` code; words that don't fit
+language is a new `words/<code>.json` (the same keys as `words/sv.json`;
+a word left out stays English) and `--lang <code>`; words that don't fit
 are shrunk by `text_fit`, and the pixel fonts (`TINY_FONT` in
 `sheets/chrome.py`, `GLYPHS` in `sheets/_numbers_kit.py`, `_G` in
 `sheets/_science_kit.py`) need a glyph for every letter they draw.
@@ -109,6 +110,18 @@ French, in pictures of its own:
 | IN, OUT (the settings' arrows) | E, S (entrée, sortie) | no words |
 | for Widget Workshop | pour Widget Workshop | |
 | GO/STOP, ON/OFF, AM/PM, the Stopwatch's START/STOP | kept | kept |
+
+### German
+
+`crates/engine/opengfx-de`, made the same way with `--lang de` from
+`words/de.json` (there was no German edition: the words are the
+project's own, after the German glossary in `tools/opendata/de/GLOSSARY.md`):
+LOS/STOPP, EIN/AUS, UND/ODER/XOR/NICHT, KOPF/ZAHL, E/A on the settings'
+arrows (Eingang, Ausgang), NULL on the Strip Chart, EINGABE on the
+keypad, m/kg/ft/lb on the Converter, the signs and the Zodiac in German.
+AM/PM stay (the Digital Clock is a 12-hour clock). The Label's tray
+picture says Etikett: the part's name, Beschriftung, is too long to read
+at that size.
 
 The texts' glossary is OpenWDATA's (`tools/opendata/README.md`).
 

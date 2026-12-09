@@ -1,0 +1,1 @@
+Schicke ein Geräusch durch den Klangverwandler, um es höher oder tiefer klingen zu lassen oder rückwärts abzuspielen. Ein höherer Ton macht das Geräusch außerdem kürzer. Dein Computer muss dafür Töne abspielen können.

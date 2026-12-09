@@ -1,0 +1,1 @@
+Dieses Bauteil berechnet Flächen und Volumen. Gib ihm eine Länge (eine Seite oder einen Radius), und es nennt dir die Fläche eines Quadrats oder eines Kreises oder das Volumen eines Würfels oder einer Kugel.

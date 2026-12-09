@@ -79,14 +79,7 @@ fn the_tray_names_draws_and_gives_it() {
         let p = (x - e.tray.bar.pos.0, y - menu::BAR_H - e.tray.bar.pos.1);
         assert_eq!(e.tray.hover_id(p), Some(2567));
         let name = e.assets.string(2567).unwrap();
-        assert_eq!(
-            name,
-            if lang == Lang::Sv {
-                "Oscilloskop"
-            } else {
-                "Oscilloscope"
-            }
-        );
+        assert_eq!(Some(name), crate::l10n_tests::string("openparts", lang, 2567));
         e.draw();
         let width = e.surface.bounds().width();
         let mut colours = std::collections::BTreeSet::new();

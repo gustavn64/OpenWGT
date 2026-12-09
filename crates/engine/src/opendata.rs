@@ -35,19 +35,14 @@ pub fn builtin() -> Embedded {
 }
 
 include!(concat!(env!("OUT_DIR"), "/opendata_files.rs"));
-include!(concat!(env!("OUT_DIR"), "/opendata-sv_files.rs"));
-include!(concat!(env!("OUT_DIR"), "/opendata-fr_files.rs"));
+include!(concat!(env!("OUT_DIR"), "/opendata_langs.rs"));
 
-/// The built-in pack in `lang` (`crates/engine/opendata-sv` for Swedish,
-/// `opendata-fr` for French), English where there's none or it has no
-/// resources (a folder with only its help is no pack).
+/// The built-in pack in `lang` (`crates/engine/opendata-<code>`:
+/// `opendata-sv` for Swedish ...), English where there's none or it has
+/// no resources (a folder with only its help is no pack).
 #[must_use]
 pub fn builtin_for(lang: crate::lang::Lang) -> Embedded {
-    let pack = match lang {
-        crate::lang::Lang::Sv => BUILTIN_SV,
-        crate::lang::Lang::Fr => BUILTIN_FR,
-        crate::lang::Lang::En => BUILTIN,
-    };
+    let pack = crate::assets::files_for(BUILTIN_LANGS, lang);
     if pack.iter().any(|(path, _)| path.starts_with("WIDGET/")) {
         Embedded::new(pack)
     } else {
@@ -108,6 +103,12 @@ mod tests {
             assert!(l.puzzles.is_some() && l.help.is_some(), "{lang:?}");
             assert_eq!(l.samples.len(), 5, "{lang:?}");
             assert!(l.problems.is_empty(), "{lang:?}: {:?}", l.problems);
+            // It says its language: by its code, or its word for Cancel.
+            let string = |id: u32| {
+                let block = l.resources.get(&(Module::Exe, formats::pe::RT_STRING, id / 16 + 1))?;
+                formats::pe::string_in_block(block, id % 16)
+            };
+            assert_eq!(crate::lang::Lang::of_strings(string), Some(lang));
         }
     }
 
