@@ -157,12 +157,16 @@ const FRENCH: Physics = Physics {
 impl Physics {
     /// The units of the edition in `lang`: the game's language
     /// ([`crate::assets::Assets::lang`]), the CD's or the data pack's.
+    /// A language with no edition of its own reckons as the Swedish pack
+    /// does: metric, with the Swedish edition's numbers (its slip put
+    /// right).
     #[must_use]
     pub fn of(lang: Lang) -> &'static Physics {
         match lang {
             Lang::En => &IMPERIAL,
             Lang::Sv => &SWEDISH,
             Lang::Fr => &FRENCH,
+            _ => &SWEDISH_PACK,
         }
     }
 }
@@ -1192,7 +1196,7 @@ mod tests {
     #[test]
     fn a_meter_long_pendulum_beats_two_seconds_on_earth() {
         // 2π√(1/9.81) ≈ 2.006 s: puzzle 5's answer in the metric editions.
-        for lang in [Lang::Sv, Lang::Fr] {
+        for lang in Lang::ALL.into_iter().filter(|&l| l != Lang::En) {
             let mut b = Bench::new(1.0);
             b.assets.lang = lang;
             let mut p = Pendulum::default();
@@ -1225,11 +1229,12 @@ mod tests {
         assert!(close(b.core.number, (vy * vy + v * v).sqrt() * 3.6));
     }
 
-    /// A number as `lang` writes it, from its first digit: thousands
+    /// A number as `lang` writes it, from its first digit, by its
+    /// registration's separators (`lang::Info::numbers`): thousands
     /// grouped with "," in English, with spaces in Swedish and French,
     /// which write a decimal comma. With the decimals it was given to.
     fn local_number(s: &str, lang: Lang) -> (f64, i32) {
-        let (group, point) = if lang == Lang::En { (',', '.') } else { (' ', ',') };
+        let (group, point) = lang.numbers();
         let start = s.find(|c: char| c.is_ascii_digit() || c == point).unwrap();
         let mut digits = String::new();
         let mut decimals = None;
@@ -1254,6 +1259,8 @@ mod tests {
         assert_eq!(local_number("8 848 m (Mount Everest)", Lang::Sv), (8848.0, 0));
         assert_eq!(local_number("1,83 m (grande personne)", Lang::Fr), (1.83, 2));
         assert_eq!(local_number("(39 889 km/h)", Lang::Fr), (39_889.0, 0));
+        assert_eq!(local_number("8\u{a0}848 m (Mount Everest)", Lang::De), (8848.0, 0));
+        assert_eq!(local_number("Mond (0,17 g)", Lang::De), (0.17, 2));
     }
 
     /// The presets are read by their place in the list, not their text

@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Draws the network parts' pictures (engine::net::pack) into
 crates/engine/opennet, with OpenWGFX's kit (tools/opengfx/wgfx.py), and
-their words in Swedish and French into the overlays opennet-sv and
-opennet-fr (only the frames that differ):
+their words in every other language (the folders here, with the words of
+tools/opengfx/words/<code>.json) into the overlays opennet-<code> (only
+the frames that differ):
 
     sheet 1900  the Sender, frames 1 to 4: its lamp grey (no link), red
                 (nobody there), amber (there, stopped), green (running)
@@ -38,14 +39,13 @@ from PIL import Image, ImageDraw, ImageFilter  # noqa: E402
 from wgfx import INK, STEEL_D, STEEL_L, WHITE, Canvas, darker, lighter  # noqa: E402
 
 OUT = ROOT / "crates/engine/opennet"
-LANGS = ["en", "sv", "fr"]
+sys.path.insert(0, str(ROOT / "tools/opendata"))
+import resfmt  # noqa: E402
 
-# The words on the parts, short and loud.
-WORDS = {
-    "en": ("SEND", "RECEIVE"),
-    "sv": ("SÄND", "TA EMOT"),
-    "fr": ("ENVOYER", "RECEVOIR"),
-}
+# English and every language with a folder here; the words on the parts
+# (short and loud: SEND, RECEIVE) are the language's picture words
+# (tools/opengfx/words/<code>.json).
+LANGS = ["en"] + resfmt.languages(HERE)
 
 W, H = 88, 50
 TRAY_W, TRAY_H = 44, 25
@@ -165,7 +165,7 @@ def icon(q, img, box):
 
 def draw(lang, q):
     """Every frame in `lang`: {sheet: [image, ...]}."""
-    send_word, recv_word = WORDS[lang]
+    send_word, recv_word = wgfx.tr("SEND"), wgfx.tr("RECEIVE")
     sk, rk = knots()
     s = [sender(send_word, col, sk).finish(q) for col in LAMPS]
     r = [receiver(recv_word, col, rk).finish(q) for col in LAMPS]
