@@ -207,7 +207,9 @@ vëlt stn.; icon bildelîn stn.; property eigenschaft stf.; untitled namelôs.
 The port's network and oscilloscope parts (overlays): Sendære / Enphâhære;
 channel **kanâl** stm., Channel name: **Kanâlname**, Random: **Würfele**
 (imperative "throw the dice"), BUSY: **UNMÜEZEC**; the oscilloscope's Number
-Range **Der zalen kreiz**, Automatic **Sëlbe**, From/To **Von / unz**, Time
+Range **Der zalen kreiz**, Automatic **Sëlbe**, From/To **Von / unz**
+(the Rigel's (slider's) settings, dialog 1015, have **biz**, Lexer 1,292 "gleichbedeut.
+mit unze", in a slot where unz is too wide), Time
 scale **Mâze der zît**, Dots only **Niuwan puncte**. Picture words: GO/STOP
 LOUF/STANT, XOR EINWËDER, ENTER GIP, RESET NIUWE, HEADS/TAILS HOUBET/ZAL
 (the coin's sides), the zodiac Wider, Stier, Zwinele, Krebez, Lewe, Maget,
