@@ -1,0 +1,2 @@
+Smíðarráð:
+Kveik á villuleitartólum (Skipan), vel hlutinn ok slepp .js-skrá með definePart þínum í gluggann. Ef galdrinn ferr illa, brotnar hlutrinn þar til þú ýtir á STÖÐVA; annállinn segir hví.
