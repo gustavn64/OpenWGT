@@ -20,7 +20,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Download widget" => "Kiziug hólôn",
         "Import from self-running widget" => "Ûzer éinluzzemo giziuge hólôn",
         "Save Into Stand Alone Widget" => "Álsô éinluzzen giziug pehálten",
-        "Import from Wave format file" => "Scal ûzer Wave-scrífte hólôn",
+        "Import from Wave format file" => "Scál ûzer Wave-scrífte hólôn",
         "Saved widgets (*.wgt)" => "Pehaltene giziuga (*.wgt)",
         "Self running widgets (*.exe)" => "Éinluzze giziuga (*.exe)",
         "Wave files (*.wav)" => "Wave-scrífte (*.wav)",
@@ -97,7 +97,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "on" => "ána",
         "off" => "ába",
         "picture {}" => "pílde {}",
-        "sound {} s" => "scal {} s",
+        "sound {} s" => "scál {} s",
         "no object" => "nehéin díng",
         "&Console\tF8" => "&Wórtbret\tF8",
         "&Graph" => "&Zálabílde",
@@ -128,7 +128,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Add &Probe" => "Fûoge zûo &méz-stúpf",
         "&Watch" => "&Wárte",
         "&Break When Changes" => "&Stánt, sô ér sih wéhselôt",
-        "&Name This Part..." => "&Námo dísen teil...",
+        "&Name This Part..." => "&Námo dísen téil...",
         "&Copy Reference" => "Scrîb &zéichen ába",
         "&Timeline" => "&Zîtzîla",
         "Timeline" => "Zîtzîla",
@@ -159,9 +159,9 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         }
         "{}: not a text file." => "{}: nehéin wórtscríft.",
         "Keep" => "Pehált",
-        "There is no language here for scripted parts." => "Hîer ne íst nehéin sprâcha fúre gebóteteila.",
-        "{} is the script of part #{} now." => "{} íst nû dáz kebót tes teiles #{}.",
-        "part" => "teil",
+        "There is no language here for scripted parts." => "Hîer ne íst nehéin sprâcha fúre gebótetéila.",
+        "{} is the script of part #{} now." => "{} íst nû dáz kebót tes téiles #{}.",
+        "part" => "téil",
         "not allowed" => "níeht erlóubet",
         "This widget comes with scripts." => "Tísêr giziug prínget kebót mit ímo.",
         "&Show" => "&Zéigo",
@@ -199,12 +199,12 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "OpenWGT didn't start again: {}" => "OpenWGT ne begónda níeht áber: {}",
         "OpenWGT stopped: {}" => "OpenWGT stûont: {}",
         // The browser's start (the widget crate's `web`).
-        "Reading the CD image…" => "Ih líso dáz scîbûn bílde…",
+        "Reading the CD image…" => "Ih lîso dáz scîbûn bílde…",
         "The CD image didn't read: {}." => "Táz scîbûn bílde ne líez sih níeht lésen: {}.",
         "That CD image isn't Widget Workshop's: it has no WWGADGET.DLL." => {
             "Dáz scîbûn bílde ne íst níeht Widget Workshopes: íz ne hábet nehéin WWGADGET.DLL."
         }
-        "That file doesn't open as a CD image: {}." => "Tía scríft ne mág man níeht álsô scîbûn bílde íntûon: {}.",
+        "That file doesn't open as a CD image: {}." => "Tîa scríft ne mág man níeht álsô scîbûn bílde íntûon: {}.",
         // The parts' first words, the original's code's.
         "Label" => "Zéichen",
         "Message One" => "Pótescáft éin",
@@ -228,10 +228,10 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Can't find file: WIDGET.SLF\nIt must be in the same directory as Widget Workshop\n" => {
             "Ih ne fíndo día scríft WIDGET.SLF\nSî mûoz lígen in démo sélben scrîne sô Widget Workshop\n"
         }
-        "There was an error while recording sound" => "Tô dér scal gescríben wárd, kescáh éin írretûom",
-        "Can`t open file" => "Tía scríft ne mág ih níeht íntûon",
+        "There was an error while recording sound" => "Tô dér scál gescríben wárd, kescáh éin írretûom",
+        "Can`t open file" => "Tîa scríft ne mág ih níeht íntûon",
         "Bad file format" => "Úbeliu scríftslahta",
-        "Can't import non-8 bit sound" => "Ih ne mág níeht hólôn wán 8-bit-scal",
+        "Can't import non-8 bit sound" => "Ih ne mág níeht hólôn wán 8-bit-scál",
         // The planets' captions (the Solar System): their Latin names, as
         // a Latin-schooled writer of 1000 would give them, and the native
         // ÉRDA for the Earth.

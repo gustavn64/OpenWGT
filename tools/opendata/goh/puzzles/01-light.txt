@@ -11,7 +11,7 @@ label t1 0 "Tísez lîehtfáz ne hábet wéhsel."
 part t2 TxLb 16 160
 label t2 0 "Zíuh éinen Lîehtwéhsel ûzer"
 part t3 TxLb 16 177
-label t3 0 "témo teilchásten ûf tía távela."
+label t3 0 "témo téilchásten ûf tîa távela."
 part t4 TxLb 16 202
 label t4 0 "Pínt ín ze démo spáltâre: zíuh"
 part t5 TxLb 16 219

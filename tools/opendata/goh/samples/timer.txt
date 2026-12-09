@@ -40,7 +40,7 @@ wire bell 1 spk 0
 
 # What to do.
 part t1 TxLb 16 292
-label t1 0 "Trúcche LÓUF, sézze día zît"
+label t1 0 "Trúcche LÓUF, sézze dîa zît"
 part t2 TxLb 16 309
 label t2 0 "mit tên strâlôn. Trúcche dánne"
 part t3 TxLb 16 326

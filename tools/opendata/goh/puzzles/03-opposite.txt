@@ -18,7 +18,7 @@ label t4 0 "zwéio zálôn íst îo ÁBA (0)!"
 part t5 TxLb 330 135
 label t5 0 "Pínt sîe únde zúnte dáz lîeht"
 part t6 TxLb 330 152
-label t6 0 "mit éinemo teile ûzer démo"
+label t6 0 "mit éinemo téile ûzer démo"
 part t7 TxLb 330 169
 label t7 0 "chásten. Trúcche dánne LÓUF."
 

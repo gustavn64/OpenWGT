@@ -9,7 +9,7 @@
  ],
  "menu": null,
  "class": null,
- "title": "ÉINWEDER-tor",
+ "title": "ÉINWÉDER-tor",
  "font": [
   8,
   "MS Sans Serif"
@@ -42,7 +42,7 @@
   {
    "id": 101,
    "class": "static",
-   "text": "ÉINWEDER-tor",
+   "text": "ÉINWÉDER-tor",
    "rect": [
     3,
     -58,

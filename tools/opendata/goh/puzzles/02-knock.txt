@@ -7,13 +7,13 @@ part title TxLb 20 98
 label title 0 "Chlópho síben stúnt"
 radio title 0 1
 part t1 TxLb 16 135
-label t1 0 "Tía tóugenûn túre gât ûf,"
+label t1 0 "Tîa tóugenûn túre gât ûf,"
 part t2 TxLb 16 152
 label t2 0 "sô man síben stúnt chlóphôt."
 part t3 TxLb 16 177
 label t3 0 "Ním dén Chnóphdrúcch ûzer"
 part t4 TxLb 16 194
-label t4 0 "témo teilchásten únde bínt ín"
+label t4 0 "témo téilchásten únde bínt ín"
 part t5 TxLb 16 211
 label t5 0 "ze démo Zéllâre."
 part t6 TxLb 16 236

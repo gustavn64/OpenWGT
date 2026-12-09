@@ -1,6 +1,6 @@
 OpenWGT – éin óffen tríbwérch fúre Widget Workshop
 
-Éin frî únde óffen wég, îo nóh kiziuga ze zímberônne ûf tén réchenârin dísses táges. Hîer sínt tía líute únde día teila, tía íz ûf tén spîegel bríngent:
+Éin frî únde óffen wég, îo nóh kiziuga ze zímberônne ûf tén réchenârin dísses táges. Hîer sínt tîa líute únde dîa téila, tîa íz ûf tén spîegel bríngent:
 
 
 OpenWGT:
@@ -34,7 +34,7 @@ Sîne bûohstába: MS Sans Serif únde Small Fonts ûzer Wine, únder GNU LGPL 2
 
 Sundirîgen dánch állen:
 
-tía íro Widget Workshop-scîbûn behíelten
-únde día nóh híuto giziuga zímberônt
+tîa íro Widget Workshop-scîbûn behíelten
+únde dîa nóh híuto giziuga zímberônt
 
 Widget Workshop íst (c) 1995 Maxis. Widget Workshop únde Maxis sínt márchzéichen íro hêrrôn. OpenWGT íst éin únhêrlîh wérh únde ne íst níeht mit ín gebúnden nóh fóne ín gelóbôt.

@@ -1,7 +1,7 @@
 {
   "GO": "LÓUF", "STOP": "STÁNT",
   "IN": "ÍN", "OUT": "ÛZ",
-  "AND": "ÚNDE", "OR": "ÁLDE", "XOR": "ÉINWEDER", "NOT": "NÍEHT",
+  "AND": "ÚNDE", "OR": "ÁLDE", "XOR": "ÉINWÉDER", "NOT": "NÍEHT",
   "ON": "ÁNA", "OFF": "ÁBA",
   "Label": "Zéichen", "RESET": "WÍSCE",
   "M": "m", "Kg": "kg", "Ft": "fûoz", "Lb": "lb",
@@ -10,14 +10,14 @@
   "ENTER": "KÍB",
   "KEEP\nOFF!": "NE\nTRÍT!", "STAY AWAY!": "WÍS FÉRRO!",
   "PUSH\nTO START": "TRÚCCHE:\nLÓUF!", "PUSH\nTO STOP": "TRÚCCHE:\nSTÁNT!",
-  "PUSH": "TRÚCCHE", "HERE": "HÍER", "ENTER\nHERE": "KÁNG\nHÍER ÍN",
+  "PUSH": "TRÚCCHE", "HERE": "HÎER", "ENTER\nHERE": "KÁNG\nHÍER ÍN",
   "THE ANSWER IS": "TÁZ ÁNTWÚRTI:", "VOICE": "STÍMMA", "ACTIVATED": "WÉCCHET",
   "Mad Scientist\nat Work!": "Tóbônter wízzo\nan wérche!", "It's\nMagic!": "Íz ist\nzóuber!",
   "HEADS": "HÓUBIT", "TAILS": "CHRÛZE",
   "Aquarius": "Wázzerman", "Pisces": "Físca", "Aries": "Wídar", "Taurus": "Stíer",
   "Gemini": "Zwínelinga", "Cancer": "Chrébiz", "Leo": "Lêwo", "Virgo": "Mágad",
   "Libra": "Wâga", "Scorpio": "Scorpio", "Sagittarius": "Scúzzo", "Capricorn": "Stéinbóch",
-  "No": "Néin", "Yes": "Jâ", "NEVER!": "NÍOMER!", "Ask\nagain\nlater": "Frâge\náber\nsîd",
+  "No": "Néin", "Yes": "Jâ", "NEVER!": "NÎOMER!", "Ask\nagain\nlater": "Frâge\náber\nsîd",
   "Maybe": "Ódowân", "For sure": "Kiwísso", "Of\nCourse!": "Âne\nzwîfel!", "Not Today": "Híuto\nníeht",
   "for Widget Workshop": "fúre Widget Workshop"
 }

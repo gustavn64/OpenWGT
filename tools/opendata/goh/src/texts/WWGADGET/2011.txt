@@ -1,1 +1,1 @@
-Táz ÉINWEDER-tor (éinwéder, níeht péide) hábet zwêne íngánga únde éinen ûzgang. Tér ûzgang ságet JÂ (1), sô éino éin íngang JÂ íst. Sô béide JÂ sínt álde béide NÉIN, ságet ér NÉIN (0). Îogelîchiu zála âne 0 íst JÂ.
+Táz ÉINWÉDER-tor (éinwéder, níeht péide) hábet zwêne íngánga únde éinen ûzgang. Tér ûzgang ságet JÂ (1), sô éino éin íngang JÂ íst. Sô béide JÂ sínt álde béide NÉIN, ságet ér NÉIN (0). Îogelîchiu zála âne 0 íst JÂ.

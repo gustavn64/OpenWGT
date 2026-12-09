@@ -9,13 +9,13 @@ radio title 0 1
 part t1 TxLb 16 135
 label t1 0 "Tér spîegel sól 42 zéigôn!"
 part t2 TxLb 16 160
-label t2 0 "Ním día drî zálâ únde zwêne"
+label t2 0 "Ním dîa drî zálâ únde zwêne"
 part t3 TxLb 16 177
-label t3 0 "zálateila ûzer démo chásten."
+label t3 0 "zálatéila ûzer démo chásten."
 part t4 TxLb 300 135
-label t4 0 "Éines zálateiles ántwúrti mág"
+label t4 0 "Éines zálatéiles ántwúrti mág"
 part t5 TxLb 300 152
-label t5 0 "in éinen ánderen zálateil gân."
+label t5 0 "in éinen ánderen zálatéil gân."
 
 part n6 MiCo 30 230
 label n6 0 "6"

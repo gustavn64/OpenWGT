@@ -35,9 +35,10 @@ and every one is marked as such in the glossary. Corrections are welcome.
     texts write it (*sâlig, êwig, mánig*); the final *-c* found in some other
     Alemannic glosses is not used;
   - prefixes are written *ge-, be-, er-, fer-, ze-*.
-- Accent marking is normalized but not perfectly regular: some very frequent
-  words are left unmarked (*teil*, *teila*, *dia*), as Notker's manuscripts
-  themselves vary.
+- Accents follow Notker's majority spelling in the TITUS edition of his
+  works where his forms vary (*téil*, *dîa*, *wîo*, *îeht*, *nîoman*,
+  *wánda*, *scál*); function words keep one of his common spellings
+  (*dáz*, *dér*, *démo*, *dû*, *sô*, *fóne*, *únde*, *mit*).
 
 ## Windows-1252 mapping
 
@@ -191,6 +192,9 @@ The parts' names are listed in the etymological glossary below.
   so on.
 - Edward H. Sehrt and Wolfram K. Legner, *Notker-Wortschatz*. Halle (Saale):
   Niemeyer (year not checked here).
+- TITUS (Thesaurus Indogermanischer Text- und Sprachmaterialien), *Notker der
+  Deutsche*, electronic edition, titus.uni-frankfurt.de: the source of
+  Notker's spellings and accents (numerals, *-ig*, *sc/sk*, accents) used here.
 - Aditi Lahiri and Astrid Kraehenmann, "On maintaining and extending
   contrasts: Notker's Anlautgesetz", *Transactions of the Philological
   Society* 102:1 (2004), 1–55.
@@ -345,7 +349,7 @@ names and code are not listed.
 | éinig | single, only | ATTESTED | *einag* (N, Gl) |
 | éinluzzi | single, stand-alone | ATTESTED | *einluzzi* (N, Gl) |
 | éino | alone, only | ATTESTED | *eino* (Gl, O) |
-| éinweder | one of the two; exclusive or | ATTESTED | *einwedar* (N, Gl) |
+| éinwéder | one of the two; exclusive or | ATTESTED | *einwedar* (N, Gl) |
 | élafant | elephant | ATTESTED | *elafant* (N, Gl) |
 | énde | end | ATTESTED | *enti* (N, Gl) |
 | énden | end | ATTESTED | *enton* (N, Gl) |
@@ -363,7 +367,7 @@ names and code are not listed.
 | errêichen | reach | ATTESTED | *irreihhen* (N) |
 | erwélen | choose | ATTESTED | *irwellen* (N, B, GB) |
 | ésterîh | floor | ATTESTED | *estrih* (Gl) |
-| fah | compartment; folder (tray) | COINED | from *fah*: new sense of attested fah "compartment, section": a folder of parts |
+| fáh | compartment; folder (tray) | COINED | from *fah*: new sense of attested fah "compartment, section": a folder of parts |
 | fâhen | catch, receive | ATTESTED | *fahan* (N, B, BR) |
 | fállen | fall | ATTESTED | *fallan* (N, B, GB) |
 | fáren | go, travel, move | ATTESTED | *faran* (N, B, Ch) |
@@ -389,7 +393,7 @@ names and code are not listed.
 | fîerecwúrz | square root | COINED | from *fior* + *egga* + *wurz*: fîerecchi "square" + wurz "root": calque of "square root" (Lat. radix) |
 | fîerspáltâri | Four-way Splitter | COINED | from *fior* + *spaltan*: fior "four" + agent noun of spaltan "split" |
 | fîerstúnt | four times | COINED | from *fior* + *stunta*: fior "four" + -stunt "times", on the model of attested dristunt (drîstúnt) |
-| fîerteil | quarter | ATTESTED | *fiorteil* (Gl) |
+| fîertéil | quarter | ATTESTED | *fiorteil* (Gl) |
 | fílo | much, very | ATTESTED | *filu* (N, B, BR) |
 | fínf | five | ATTESTED | *fimf* (N, B, Ch) |
 | fínfto | fifth | ATTESTED | *fimfto* (N, B, GB) |
@@ -433,7 +437,7 @@ names and code are not listed.
 | gében | give | ATTESTED | *geban* (N, APs, B) |
 | gebót | command; script | COINED | from *gibot*: new sense of attested gibot "command": a script is a list of commands |
 | gebótscrîbâri | script editor | COINED | from *gibot* + *skriban*: gibot "script" + agent noun of skriban "write" |
-| gebótteil | Scripted Part | COINED | from *gibot* + *teil*: gibot "command, script" + teil "part" |
+| gebóttéil | Scripted Part | COINED | from *gibot* + *teil*: gibot "command, script" + teil "part" |
 | gedánch | thought | ATTESTED | *gidank* (N, AB, B) |
 | gedánchblat | thought-bubble picture set | COINED | from *gidank* + *blat*: gidank "thought" + blat "leaf" |
 | gehélli | harmony; Chord (sound) | COINED | from *gihelli*: new sense of attested gihelli "harmony, agreement": notes sounding together |
@@ -690,11 +694,11 @@ names and code are not listed.
 | sámo | the same; like | ATTESTED | *samo* (Gl, PN) |
 | sáng | song | ATTESTED | *sang* (N, Gl) |
 | sâr | at once | ATTESTED | *sar* (N, Gl) |
-| scal | sound | ATTESTED | *skal* (N, Gl) |
+| scál | sound | ATTESTED | *skal* (N, Gl) |
 | scállbret | sound card | COINED | from *scal* + *bret*: compound scal "sound" + bret "board", calque of "sound board/card" |
 | scállíngang | sound input | COINED | from *scal* + *ingang*: compound scal "sound" + ingang "entrance", used for input |
 | scállscríft | sound file | COINED | from *skal* + *skrift*: skal "sound" + skrift "writing, file" |
-| scállteil | sound part | COINED | from *scal* + *teil*: compound scal "sound" + teil "part" |
+| scálltéil | sound part | COINED | from *scal* + *teil*: compound scal "sound" + teil "part" |
 | scállwántelâri | sound changer (part) | COINED | from *scal* + *wantalon*: scal "sound" + agent noun in -âri of wantalon "change, transform" |
 | scállwéhsel | sound switch (part) | COINED | from *scal* + *wehsal*: compound scal "sound" + wehsal "change, exchange" |
 | scara | group, share | ATTESTED | *scara* (Gl) |
@@ -718,7 +722,7 @@ names and code are not listed.
 | scríftfénster | file window, file dialog | COINED | from *scrift* + *fenstar*: compound scrift "file" + fenstar "window" |
 | scríftnámo | file name | COINED | from *scrift* + *namo*: compound scrift "file" + namo "name", calque of "file name" |
 | scríftslahta | file type | COINED | from *scrift* + *slahta*: compound scrift "file" + slahta "kind, sort", calque of "file type" |
-| scríftteila | text parts (tray page) | COINED | from *scrift* + *teil*: compound scrift "writing" + teil "part": parts that handle text |
+| scrífttéila | text parts (tray page) | COINED | from *scrift* + *teil*: compound scrift "writing" + teil "part": parts that handle text |
 | scrîni | folder (on disk) | COINED | from *scrini*: new sense of attested scrini "shrine, chest, box": the box that holds files |
 | scrít | step | ATTESTED | *skrit* (Gl, OT, T) |
 | scúz | shot | ATTESTED | *scuz* (N, Gl) |
@@ -757,7 +761,7 @@ names and code are not listed.
 | snûor | string, cord | ATTESTED | *snuor* (Gl) |
 | spáltâri | splitter (part) | COINED | from *spaltan*: agent noun in -âri from spaltan "split": the splitter |
 | spîegel | display, screen | COINED | from *spiegal*: new sense of attested spiegal "mirror": the surface a number or picture shows on |
-| spîegelteil | display part | COINED | from *spiegal* + *teil*: compound spiegal "display" + teil "part" |
+| spîegeltéil | display part | COINED | from *spiegal* + *teil*: compound spiegal "display" + teil "part" |
 | spíl | game, play | ATTESTED | *spil* (N) |
 | spílâri | player | ATTESTED | *spilari* (Gl) |
 | spílman | minstrel, musician | ATTESTED | *spiloman* (N, Gl) |
@@ -817,9 +821,9 @@ names and code are not listed.
 | tág | day | ATTESTED | *tag* (N, Gl) |
 | tât | deed | ATTESTED | *tat* (N, Gl) |
 | távela | board, tablet | ATTESTED | *tavala* (N, Gl) |
-| teil | part | ATTESTED | *teil* (N, Gl) |
+| téil | part | ATTESTED | *teil* (N, Gl) |
 | téilâri | Divider (part) | COINED | from *teilari*: new sense of attested teilari "divider, distributor": the part that divides |
-| teilchasto | parts tray | COINED | from *teil* + *kasto*: compound teil "part" + kasto "box, chest": calque of "parts box" |
+| téilchasto | parts tray | COINED | from *teil* + *kasto*: compound teil "part" + kasto "box, chest": calque of "parts box" |
 | téilen | divide | ATTESTED | *teilen* (N, Gl) |
 | téilôn | divide | ATTESTED | *teilon* (N, Gl) |
 | tîer | animal | ATTESTED | *tior* (N, Gl) |
@@ -842,7 +846,7 @@ names and code are not listed.
 | twérh | across, sideways | ATTESTED | *dwerah* (Gl) |
 | úbel | bad, wrong | ATTESTED | *ubil* (N, Gl) |
 | úbergân | go over, exceed | ATTESTED | *ubargan* (Gl, O) |
-| úberteil | extra parts (tray page) | COINED | from *ubar* + *teil*: compound ubar "over, extra" + teil "part" |
+| úbertéil | extra parts (tray page) | COINED | from *ubar* + *teil*: compound ubar "over, extra" + teil "part" |
 | ûfnáma | recording | COINED | from *uf* + *neman*: uf "up" + a noun from neman "take": a recording |
 | ûfnémen | record | COINED | from *uf* + *neman*: uf "up" + neman "take" |
 | úmbechêren | turn round, reverse | ATTESTED | *umbikeren* (Gl, O) |
@@ -890,7 +894,7 @@ names and code are not listed.
 | wéhsel | change; switch | ATTESTED | *wehsal* (N, Gl) |
 | wéhselâri | switcher (part) | COINED | from *wehsalari*: new sense of attested wehsalari "money-changer": the part that switches |
 | wéhselôn | change | ATTESTED | *wehsalon* (N, Gl, NGl) |
-| wéhselteil | switch parts (tray page) | COINED | from *wehsal* + *teil*: compound wehsal "switch" + teil "part" |
+| wéhseltéil | switch parts (tray page) | COINED | from *wehsal* + *teil*: compound wehsal "switch" + teil "part" |
 | wéllen | want | ATTESTED | *wellen* (N, Gl) |
 | wéraltnézzi | Internet | COINED | from *weralt* + *nezzi*: weralt "world" + nezzi "net" |
 | wérch | work | ATTESTED | *werk* (N, Gl) |
@@ -937,7 +941,7 @@ names and code are not listed.
 | zálabílde | graph | COINED | from *zala* + *bilidi*: compound zala "number" + bilidi "picture": a picture of numbers |
 | zálachnóph | number key | COINED | from *zala* + *knoph*: compound zala "number" + knoph "knob, button" |
 | zálachnópha | number spinner | COINED | from *zala* + *knopf*: zala "number" + knopf "knob" |
-| zálateil | number part | COINED | from *zala* + *teil*: compound zala "number" + teil "part" |
+| zálatéil | number part | COINED | from *zala* + *teil*: compound zala "number" + teil "part" |
 | zálawérch | number machine (calculator part) | COINED | from *zala* + *werk*: compound zala "number" + werk "work" |
 | zéhen | ten | ATTESTED | *zehan* (N, Gl) |
 | zéhenzéichig | ten-digit | COINED | from *zehan* + *zeihhan*: zehan "ten" + zeihhan "sign, character" + -ig: "having ten signs" |
@@ -965,7 +969,7 @@ names and code are not listed.
 | zîtmárcha | time limit | COINED | from *zit* + *marka*: compound zit "time" + marka "border, limit" |
 | zîtmâza | time measure, tempo | COINED | from *zit* + *maza*: compound zit "time" + maza "measure" |
 | zîtméz | timer (part) | COINED | from *zit* + *mez*: compound zit "time" + mez "measure" |
-| zîtteil | time parts (tray page) | COINED | from *zit* + *teil*: compound zit "time" + teil "part" |
+| zîttéil | time parts (tray page) | COINED | from *zit* + *teil*: compound zit "time" + teil "part" |
 | zítterôn | tremble | ATTESTED | *zittaron* (Gl) |
 | zîtzîla | timeline | COINED | from *zit* + *zila*: compound zit "time" + zila "line", calque of "timeline" |
 | zóuber | magic | ATTESTED | *zoubar* (N, Gl) |

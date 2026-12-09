@@ -46,7 +46,7 @@ label jl 0 "ûf Jupiter"
 part t1 TxLb 16 330
 label t1 0 "Trúcche LÓUF, tánne chlápho"
 part t2 TxLb 16 347
-label t2 0 "tía strâlâ: sézze dîna swârî."
+label t2 0 "tîa strâlâ: sézze dîna swârî."
 part t3 TxLb 16 372
 label t3 0 "Mars zíuhet mín dánne Érda,"
 part t4 TxLb 16 389
