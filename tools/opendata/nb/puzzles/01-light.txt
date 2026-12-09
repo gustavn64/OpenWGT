@@ -21,7 +21,7 @@ label t6 0 "fordelerens venstre kontakt."
 part t7 TxLb 16 261
 label t7 0 "Trykk så på START og klikk"
 part t8 TxLb 16 278
-label t8 0 "på bryteren så lampen lyser!"
+label t8 0 "på bryteren, så lyser lampen!"
 
 part s Spl2 330 250
 part lamp bulb 400 148

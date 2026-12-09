@@ -50,4 +50,4 @@ label t2 0 "på pilene for vekten din."
 part t3 TxLb 16 372
 label t3 0 "Mars drar svakere enn jorden,"
 part t4 TxLb 16 389
-label t4 0 "Jupiter mye hardere!"
+label t4 0 "Jupiter mye sterkere!"

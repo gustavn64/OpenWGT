@@ -410,8 +410,8 @@ Fanen med planeten på: naturfaglaboratoriet, og delen som avslutter spill.
 - **Kanon** – skyter ut en kule når inngangen slås på. Den kan sende ut avstanden, høyden, farten eller PÅ når kulen lander. Den regner i meter og kilometer i timen.
 
 ## Side 2
-- **Hjerte** – slår som hjertet til et dyr du velger, fra en ørkenrotte til en elefant. Den sender PÅ for hvert slag, eller pulsen eller hvor mye hjertet veier.
-- **Solsystemet** – velg en planet, så sender den ut et faktum om den som et tall: størrelsen, hvor lang dagen eller året er, avstanden fra solen og mer.
+- **Hjerte** – slår som hjertet til et dyr du velger, fra en ørkenrotte til en elefant. Det sender PÅ for hvert slag, eller pulsen eller hvor mye hjertet veier.
+- **Solsystemet** – velg en planet, så sender delen ut et faktum om den som et tall: størrelsen, hvor lang dagen eller året er, avstanden fra solen og mer.
 
 ## Side 3
 Når [forbedringene](#openwgt-settings) er slått på, har en siste side to deler som er OpenWGTs egne: **Sender** og **Mottaker**, som lar oppfinnelser snakke med hverandre over Internett. Se [Sender og Mottaker](#network-parts).
@@ -423,14 +423,14 @@ keywords: oscilloskop, skop, graf, spor, strek, bølge, firkantbølge, signal, f
 
 En del som er OpenWGTs egen, ikke originalens: den tegner det som går inn på de to inngangene, som to streker som hele tiden flytter seg bortover mens oppfinnelsen går, akkurat som skjermen på et ekte oscilloskop. Den er den siste av [visningsdelene](#display-parts) når [forbedringene](#openwgt-settings) er slått på.
 
-- **A** (gul) og **B** (blå) – koble tall eller PÅ/AV-signaler til dem. Tall går opp og ned; et PÅ/AV-signal blir tegnet som en firkantbølge, As over Bs.
+- **A** (gul) og **B** (blå) – koble tall eller PÅ/AV-signaler til dem. Tall går opp og ned; et PÅ/AV-signal blir tegnet som en firkantbølge, A over B.
 - **Den nederste inngangen** – PÅ holder bildet stille, så du kan se på det; AV lar det gå videre.
 - **Utgangen** – sender ut det som går inn på A, så du kan sette oscilloskopet midt på en ledning.
 
 Ulikt [kurveskriveren](#display-parts) blir den aldri full: når streken når høyre side, glir bildet mot venstre, og den eldste delen forsvinner ut av skjermen. Trykk på START igjen for å få en tom skjerm.
 
 ## Innstillinger
-- **Tallområde** – **Automatisk** tilpasser tallene på skjermen etter dem (skjermen viser det øverste og det nederste tallet i hjørnene). Velg **Fra** og skriv inn to tall for å holde tallområdet fast; tall utenfor blir liggende i kanten.
+- **Tallområde** – **Automatisk** tilpasser tallområdet etter tallene (skjermen viser det øverste og det nederste tallet i hjørnene). Velg **Fra** og skriv inn to tall for å holde tallområdet fast; tall utenfor blir liggende i kanten.
 - **Tidsskala** – hvor fort strekene flytter seg: med **1×** flytter bildet seg én prikk hvert tikk (60 i sekundet), med **8×** én prikk hvert åttende tikk, så det viser åtte ganger så lang tid.
 - **Bare prikker** – tegner en prikk for hvert øyeblikk i stedet for sammenhengende streker.
 
@@ -514,7 +514,7 @@ En oppfinnelse som er åpnet fra en fil, regnes ikke som en av de innebygde oppg
 = Lagre og åpne oppfinnelser {#files}
 keywords: lagre, åpne, ny, gå tilbake, fil, wgt, hente, slippe
 
-Oppfinnelser blir lagret som **.wgt**-filer, samme slag som den originale Widget Workshop lager, så oppfinnelsene kan reise begge veier.
+Oppfinnelser blir lagret som **.wgt**-filer, samme slags filer som den originale Widget Workshop lager, så oppfinnelsene kan reise begge veier.
 
 - **Fil > Ny** gir deg en tom arbeidsflate.
 - **Fil > Åpne...** åpner en lagret oppfinnelse.
@@ -522,7 +522,7 @@ Oppfinnelser blir lagret som **.wgt**-filer, samme slag som den originale Widget
 - **Fil > Lagre som...** lagrer den under et nytt navn.
 - **Fil > Gå tilbake** går tilbake til kopien du lagret sist.
 
-Hvis oppfinnelsen din er for spredt utover til en liten skjerm, kan lagringen tilby å flytte delene nærmere hverandre, så venner med Macintosh-utgaven av Widget Workshop også kan åpne den. Du kan krysse av i boksen **Husk dette svaret** for å beholde svaret ditt.
+Hvis oppfinnelsen din er for stor for en liten skjerm, kan lagringen tilby å flytte delene nærmere hverandre, så venner med Macintosh-utgaven av Widget Workshop også kan åpne den. Du kan krysse av i boksen **Husk dette svaret** for å beholde svaret ditt.
 
 ## Slippe en fil
 Du kan også dra en .wgt-fil fra datamaskinen din over på OpenWGT-vinduet for å åpne den.

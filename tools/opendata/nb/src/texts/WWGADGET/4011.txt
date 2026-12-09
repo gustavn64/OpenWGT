@@ -1,2 +1,2 @@
 Byggetips:
-XOR virker som lyset i en trapp med en bryter i hver ende: koble to lysbrytere til den og en lyspære til utgangen, så endrer lyset seg uansett hvilken bryter du slår på.
+XOR virker som lyset i en trapp med en bryter i hver ende: koble to lysbrytere til den og en lyspære til utgangen, så skifter lyset hver gang du slår om en av bryterne.
