@@ -1,0 +1,1 @@
+Galdrahlutrinn gerir þat er galdr hans segir. Galdrinn, ritaðr í JavaScript, kallar á definePart: hann nefnir hlutinn, innganga hans ok útganga (allt at fjórum hvárra) ok segir hvat útgangar gefa hvert slag eptir því er kemr inn í innganga. Galdr ór smíð annars manns gengr eigi fyrr en þú leyfir; þangat til gerir hlutrinn ekki.
