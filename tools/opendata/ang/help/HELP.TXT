@@ -288,7 +288,7 @@ keywords: ætywan, leohtfæt, leoht, bleomengung, bleo, stricwritere, stric, bil
 
 ## Leaf 1
 - **Leohtfæt** - lyht þonne his ingang is ON oþþe ænig rim butan 0.
-- **Bleomengung** - an micel gebleod prica. Sete rim fram 0 oþ 100 on hire readan, grenan and blæwan ingang, and þu miht fulneah ælc bleo mengan.
+- **Bleomengung** - an micel gebleod prica. Sete rim fram 0 oþ 100 on hire readan, grenan and hæwenan ingang, and þu miht fulneah ælc bleo mengan.
 - **Stricwritere** - writ stric þe ætywþ hu an rim wendeþ on tide. Þu ceosest hwilce rim he ætywþ and hu lange se stric læst; ON on his æfteran ingange clænsaþ hine.
 - **Biliþweorpere** - ætywþ biliþ of anum of six biliþheapum. Send in biliþes rim, and hit bið ætywed.
 
