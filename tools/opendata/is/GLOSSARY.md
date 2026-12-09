@@ -56,7 +56,7 @@ listed at the end; the open questions are listed there too.
 | Pointer / Cut / Move tool | **Bendillinn**, **Skærin**, **Höndin** | tooltips name the tool alone |
 | Control Box | **stjórnborð** (n.) | |
 | GO / STOP | **RÆSA** / **STOPP** | button names, kept in capitals: *Ýttu á RÆSA* |
-| ON / OFF | pictures: **Á** / **AF**; text: **kveikt** / **slökkt** | *kveikja á ljósinu*, *slökkva á hljóðinu* |
+| ON / OFF | pictures: **Á** / **AF**; text: **kveikt** / **slökkt** | *kveikja á ljósinu*, *slökkva á hljóðinu*; short tooltips *Ljós á/af*, *Hljóð á/af* |
 | YES / NO | **JÁ** / **NEI** | |
 | TRUE / FALSE | **SATT** / **ÓSATT** | |
 | AND / OR / XOR / NOT | **OG** / **EÐA** / **XEÐA** / **EKKI** | |
@@ -255,3 +255,11 @@ short as the Swedish ones where Icelandic allows:
   names.
 - *diskmynd* for a CD image is common usage; it was not found in the
   term banks consulted.
+- *Ljósaskilti* (a lit sign) for the Billboard, shorter than
+  *Auglýsingaskilti*; the part shows lit, scrolling text.
+- Labels still more than a fifth longer than both English and Swedish,
+  with no shorter word that keeps the meaning: *Í lagi* and *Hætta við*
+  (OK, Cancel: the Icelandic Windows words), *Forstillt*, *Skipanagluggi*
+  (Console), *Stöðvunarpunktar* (Breakpoints), *Af handahófi* (Random),
+  *Flatarmál/rúmmál*, *Afturkalla*, *Efnisyfirlit*, *Snúa aftur*
+  (Revert), *Niður um fimmund*, *Annað veldi*. All fit their controls.
