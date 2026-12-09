@@ -91,7 +91,7 @@ and tone. The translation has **not** been reviewed by a native speaker.
 | open / load | åpne; a puzzle: hente (Hent oppgave...) |
 | clipboard | utklippstavlen |
 | stand-alone widget | frittstående oppfinnelse |
-| input / output | inngang / utgang; on the knots' arrows INN / UT |
+| input / output | inngang / utgang; on the knots' arrows I / U (see below) |
 | control box (GO, STOP, Light, Sound) | kontrollpanelet |
 | sample widget | eksempel (eksempeloppfinnelse) |
 | link (widget link) | lenke |

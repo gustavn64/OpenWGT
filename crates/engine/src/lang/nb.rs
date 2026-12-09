@@ -30,7 +30,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Save" => "&Lagre",
         "&Open" => "&Åpne",
         "Widget Workshop CD" => "Widget Workshop-CD-en",
-        "untitled.wgt" => "navnløs.wgt",
+        "untitled.wgt" => "uten navn.wgt",
         // WinHelp.
         "Can't find help file\nIt should be in the same folder as Widget Workshop and be named WIDGET.HLP" => {
             "Finner ikke hjelpefilen\nDen skal ligge i samme mappe som Widget Workshop og hete WIDGET.HLP"
@@ -166,7 +166,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Run" => "&Kjør",
         "&Don't run" => "&Ikke kjør",
         "The widget's scripts are listed above; none of them runs until you start it." => {
-            "Oppfinnelsens skript står over; ingen av dem kjører før du starter det."
+            "Oppfinnelsens skript står over; ingen av dem kjører før du starter oppfinnelsen."
         }
         // Links and downloads.
         "A link to {} is on the clipboard ({} characters)." => "En lenke til {} ligger på utklippstavlen ({} tegn).",
