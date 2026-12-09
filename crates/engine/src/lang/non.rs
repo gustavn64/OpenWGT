@@ -1,5 +1,5 @@
 //! The Old Norse (Old Icelandic, c. 1200-1250) of the port's own words:
-//! an experimental historical localization (see tools/opendata/non/GLOSSARY.md).
+//! a historical localization (see tools/opendata/non/GLOSSARY.md).
 //! Normalized spelling as in Íslenzk fornrit (o-ogonek and o-slash written ö, oe-ligature written æ). The game says
 //! "þú"; commands are imperatives.
 
@@ -62,7 +62,6 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Play &without the CD" => "&Leik án skífunnar",
         "&Language:" => "&Tunga:",
         "Language: the CD's ({})" => "Tunga: skífunnar ({})",
-        "{} (experimental)" => "{} (til reynslu)",
         "Close" => "Loka",
         // The port's File menu, Options menu.
         "Save to Do&wnload" => "Geym til at sækj&a",

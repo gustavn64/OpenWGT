@@ -656,7 +656,7 @@ Bætr eru á í fyrstu. Tak merkit af **Bætr** til at gera allt sem í inum for
 Fyllir allan skjáinn með OpenWGT, eða ferr aftr í glugg. **F11** ok **Alt+Enter** gera it sama.
 
 ## Tunga
-Hvert sinn er þú drepr á tungu-knappinn skiptir OpenWGT þegar á næstu tungu: ensku, sænsku, valsku eða aðra, ok þar með norrænu (til reynslu). Smíð þín stendr á smiðjunni sem hon er; gáta er opnuð aftr á nýju tungunni (Breyta > Tak aftr færir aftr þat er þú hafðir gert). Með skífu er knappinn grár: skífan ræðr tungunni.
+Hvert sinn er þú drepr á tungu-knappinn skiptir OpenWGT þegar á næstu tungu: ensku, sænsku, valsku eða aðra, ok þar með norrænu. Smíð þín stendr á smiðjunni sem hon er; gáta er opnuð aftr á nýju tungunni (Breyta > Tak aftr færir aftr þat er þú hafðir gert). Með skífu er knappinn grár: skífan ræðr tungunni.
 
 ## Skipt um skífu...
 Velr skífumynd Widget Workshop (.iso-skrá) handa OpenWGT at nota, ok byrjar síðan smiðjuna aftr með henni. Hon biðr þik fyrst geyma smíð þína. Þar er reiknivél þín hefir engan skráaglugg til þess, biðr OpenWGT þik sleppa skífumyndinni á glugga sinn í staðinn; í vefsjá biðr vefsíðan um hana. Sé [At leika með skífunni eða án hennar](#cd).

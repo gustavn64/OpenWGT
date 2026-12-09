@@ -1,11 +1,11 @@
 # OpenWGT in Old Norse (non): glossary and notes
 
-**EXPERIMENTAL.** This is a historical-language localization made for fun
-and for learning, not a translation reviewed by a specialist or a native
-speaker of anything. Old Norse had no words for computers, files, sound
-recording or logic gates; most of the game's technical vocabulary here is
-coined (see the etymological glossary below, where every coinage is marked
-as such). Corrections are welcome.
+This is a historical-language localization. Old Norse had no words for
+computers, files, sound recording or logic gates; most of the game's
+technical vocabulary here is therefore modern coinage from attested roots
+(see the etymological glossary below, where every coinage is marked as
+such and its formation given). The attested words were checked against
+the dictionaries listed under References. Corrections are welcome.
 
 ## Period, variety and spelling
 
