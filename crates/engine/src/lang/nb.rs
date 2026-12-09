@@ -162,7 +162,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "part" => "del",
         "not allowed" => "ikke tillatt",
         "This widget comes with scripts." => "Denne oppfinnelsen har skript med seg.",
-        "&Show" => "&Vis",
+        "&Show" => "Vi&s",
         "&Run" => "&Kjør",
         "&Don't run" => "&Ikke kjør",
         "The widget's scripts are listed above; none of them runs until you start it." => {
