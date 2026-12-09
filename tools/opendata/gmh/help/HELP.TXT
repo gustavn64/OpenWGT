@@ -635,7 +635,7 @@ keywords: schrîbebrët, knöpfe, kurze wëge
 - **Alt** oder **F10** - var ze den zëdeln; dar nâch die strâleknöpfe, Enter unde Esc. Alt mit einem buochstaben, dâ ein strich under stêt, tuot die sëlben zëdel ûf.
 
 = Daz vënster Ordenunge {#openwgt-settings}
-keywords: ordenunge, wal, groeze, grôz, klein, bezzerunge, ganzer spiegel, sprâche, englisch, swëdisch, franzeis, ander schîbe, âne schîbe, gewonheit
+keywords: ordenunge, wal, groeze, grôz, klein, bezzerunge, ganzer spiegel, sprâche, englisch, swëdisch, franzeis, English, svenska, français, Deutsch, íslenska, dansk, norsk bokmål, Nederlands, dönsk tunga, Englisc, diutisk, tiutsch, ander schîbe, âne schîbe, gewonheit
 
 **Wal > Ordenunge...** tuot daz eigen vënster Ordenunge von OpenWGT ûf. Diu groeze, diu bezzerunge, der ganze spiegel unde diu sprâche wandelnt sich zehant, unde OpenWGT gehüget ir aller ze dem næhsten mâle.
 
@@ -656,7 +656,7 @@ Diu bezzerunge ist ze dem êrsten an. Nim daz zeichen von **Bezzerunge**, sô is
 Vüllet den ganzen spiegel mit OpenWGT, oder gât wider ze einem vënster. **F11** unde **Alt+Enter** tuont daz sëlbe.
 
 ## Sprâche
-Ieglîch drücken ûf den knopf der sprâche kêret OpenWGT zehant ze der næhsten sprâche: englisch, swëdisch (svenska) oder franzeis (français). Dîn vunt blîbet ûf der tavel, als er ist; ein rætsel wirt aber geladen in der niuwen sprâche (Wandel > Nim wider gît dir wider, waz dû getân hâtest). Mit einer schîbe ist der knopf grâ: diu schîbe kiuset die sprâche.
+Ieglîch drücken ûf den knopf der sprâche kêret OpenWGT zehant ze der næhsten sprâche, als ieglîchiu sich sëlbe nennet: English, svenska, français, Deutsch, íslenska, dansk, norsk bokmål, Nederlands, dönsk tunga, Englisc, diutisk oder tiutsch. Dîn vunt blîbet ûf der tavel, als er ist; ein rætsel wirt aber geladen in der niuwen sprâche (Wandel > Nim wider gît dir wider, waz dû getân hâtest). Mit einer schîbe ist der knopf grâ: diu schîbe kiuset die sprâche.
 
 ## Wëhsel die schîbe...
 Kiuset ein schîbenbilde von Widget Workshop (einen .iso-brief), daz OpenWGT ez nütze, unde beginnet dar nâch die wërcstat mit im aber. Ez vrâget ê, ob dû dînen vunt behalten wilt. Hât dîn rechenschrîn dar zuo kein vënster, dâ man briefe kiuset, sô bitet dich OpenWGT, daz schîbenbilde ûf sîn vënster vallen ze lâzen; in dem netzeschouwære vrâget daz blat dar nâch. Sich [Mit der schîbe oder âne si](#cd).
@@ -671,7 +671,7 @@ Dû bedarft der schîbe von Widget Workshop niht, sô dû spiln wilt. OpenWGT h�
 
 - **OpenWGFX** - sîniu eigen bilde aller stücke, knöpfe unde zeiger;
 - **OpenWSFX** - sînen eigenen schal;
-- **OpenWDATA** - sîniu eigen wort, vënster Ordenunge, zëdel, rætsel, bîspël unde dise hëlfe, englisch, swëdisch unde franzeis.
+- **OpenWDATA** - sîniu eigen wort, vënster Ordenunge, zëdel, rætsel, bîspël unde dise hëlfe, in den zwelf sprâchen: English, svenska, français, Deutsch, íslenska, dansk, norsk bokmål, Nederlands, dönsk tunga, Englisc, diutisk unde tiutsch.
 
 Ieglîch stücke heltet des alten groeze, knoden unde ambet; dar umbe tuont sich vünde, die mit dem alten Widget Workshop gemachet sint, in OpenWGT ûf unde gânt al gelîch, unde ouch wider umbe.
 
