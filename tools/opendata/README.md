@@ -139,6 +139,164 @@ in meters, km/h and kilograms, as in the Swedish pack, and the texts
 write German numbers: a decimal comma and a no-break space (U+00A0)
 between thousands, 8 848 m, 0,17 g; „…“ quotes and a spaced en dash.
 
+## Icelandic
+
+The Icelandic pack, `crates/engine/opendata-is`, is built the same way
+from `is/`. There was never an Icelandic edition: every Icelandic text is
+the port's own, translated from the English sources with the Swedish and
+French as references. The game says *þú*. The style guide and the
+glossary, shared with OpenWGFX's Icelandic pictures
+(`tools/opengfx/words/is.json`) and `engine::lang`, are in
+[is/GLOSSARY.md](is/GLOSSARY.md): widget uppfinning, part hlutur, puzzle
+þraut, parts tray verkfærakassi, worksheet vinnusvæði, wire vír, knot
+tengi, joint hnútur, GO/STOP RÆSA/STOPP, ON/OFF Á/AF, OG-, EÐA-, XEÐA-,
+EKKI-gátt, Preset/Custom Forstillt/Eigið. The parts reckon in meters,
+km/h and kilograms, as in the Swedish pack, and the texts write
+Icelandic numbers: a decimal comma and a dot between thousands, 8.848 m,
+0,17 g; „…“ quotes and a spaced en dash.
+
+## Danish
+
+The Danish pack, `crates/engine/opendata-da`, is built the same way from
+`da/`. There was never a Danish edition: every Danish text is the port's
+own, translated from the English sources with the Swedish and French as
+references. The game says *du*. The style guide and the glossary, shared
+with OpenWGFX's Danish pictures (`tools/opengfx/words/da.json`) and
+`engine::lang`, are in [da/GLOSSARY.md](da/GLOSSARY.md): widget
+opfindelse, part del, puzzle gåde, parts tray byggekasse, worksheet
+arbejdsflade, wire ledning, knot stik, joint knudepunkt, GO/STOP
+START/STOP, ON/OFF TIL/FRA, OG-, ELLER-, XELLER-, IKKE-gate, switch
+kontakt, Switcher omskifter, Preset/Custom Liste/Egen, the CD cd'en
+(Retskrivningsordbogen's spelling). The parts reckon in meters, km/h
+(km/t) and kilograms, as in the Swedish pack, and the texts write Danish
+numbers: a decimal comma and a dot between thousands, 8.848 m, 0,17 g;
+»…« quotes and a spaced en dash.
+
+## Norwegian Bokmål
+
+The Norwegian Bokmål pack, `crates/engine/opendata-nb`, is built the same
+way from `nb/`. There was never a Norwegian edition: every Norwegian text
+is the port's own, translated from the English sources with the Swedish
+and French as references, in Bokmål after Språkrådet's norm (moderate
+forms: *boken*, *lagret*, *fram*, *sju*). The game says *du*. The style
+guide and the glossary, shared with OpenWGFX's Norwegian pictures
+(`tools/opengfx/words/nb.json`) and `engine::lang`, are in
+[nb/GLOSSARY.md](nb/GLOSSARY.md): widget oppfinnelse, part del, puzzle
+oppgave, parts tray verktøykasse, worksheet arbeidsflate, wire ledning,
+knot kontakt, joint knutepunkt, GO/STOP START/STOPP, ON/OFF PÅ/AV,
+OG-, ELLER-, XOR-, IKKE-port, Preset/Custom Liste/Egen. The parts reckon
+in meters, km/t and kilograms, as in the Swedish pack, and the texts
+write Norwegian numbers: a decimal comma and a no-break space (U+00A0)
+between thousands, 8 848 m, 0,17 g; «…» quotes and a spaced en dash.
+The codes `no` and `nn` pick it too.
+
+## Dutch
+
+The Dutch pack, `crates/engine/opendata-nl`, is built the same way from
+`nl/`. There was never a Dutch edition: every Dutch text is the port's
+own, translated from the English sources with the Swedish and French as
+references, in standard Dutch for the Netherlands and Flanders. The game
+says *je*. The style guide and the glossary, shared with OpenWGFX's Dutch
+pictures (`tools/opengfx/words/nl.json`) and `engine::lang`, are in
+[nl/GLOSSARY.md](nl/GLOSSARY.md): widget uitvinding, part onderdeel,
+puzzle puzzel, parts tray onderdelenbak, worksheet werkblad, wire draad,
+knot aansluiting, joint knikpunt, GO/STOP START/STOP, ON/OFF AAN/UIT,
+EN-, OF-, EXOF-, NIET-poort, Preset/Custom Lijst/Eigen, the CD de cd. The
+parts reckon in meters, km/h and kilograms, as in the Swedish pack, and
+the texts write Dutch numbers: a decimal comma and a dot between
+thousands, 8.848 m, 0,17 g; “…” quotes and a spaced en dash. The
+translation has not been reviewed by a native speaker.
+
+## Old Norse
+
+The Old Norse pack, `crates/engine/opendata-non`, is built the same way
+from `non/`. There was never an Old Norse edition, and Old Norse has no
+words for computers, files or logic gates: every text is the port's own,
+written in the Old Icelandic of about 1200-1250 in the normalized
+spelling of the *Íslenzk fornrit* editions, with ö for both o-ogonek and
+o-slash and æ for the oe-ligature (Windows-1252 has no o-ogonek), the
+middle voice in -sk and the forms *ór*, *hon*, *ok*, *ek*, *eigi*. The
+game says *þú* and commands in the singular imperative. The style guide
+and the glossary, shared with OpenWGFX's Old Norse pictures
+(`tools/opengfx/words/non.json`) and `engine::lang`, are in
+[non/GLOSSARY.md](non/GLOSSARY.md): widget smíð, part hlutr, puzzle
+gáta, parts tray hlutakista, worksheet smiðja, wire þráðr, knot knútr,
+joint liðr, GO/STOP GAKK/STÖÐVA, ON/OFF Á/AF, TRUE/FALSE SATT/ÓSATT,
+OK-, EÐA-, XEÐA-, EIGI-hlið, Preset/Custom Valit/Eigit. Its
+etymological glossary gives every content word with its source: ATTESTED
+with the dictionary that has it (Zoëga 1910, Cleasby-Vigfusson 1874), or
+COINED with its formation from attested words, many after modern
+Icelandic (*reiknivél*, *skrá*, *tíðni*). The parts reckon in meters,
+km/h and kilograms, as in the Swedish pack, and the texts write numbers
+as Icelandic does: a decimal comma and a point between thousands,
+8.848 m, 0,17 g.
+
+## Old English
+
+The Old English pack, `crates/engine/opendata-ang`, is built the same way
+from `ang/`. It is a historical localization: Late West Saxon of about
+1000 in the normalized spelling of the grammars and readers (Ælfric's
+language), without length marks, since Windows-1252 has no macrons.
+Every text is the port's own, translated from the English sources with
+the Swedish as a reference. The game says *þu*. Words for things
+the period had no word for are made from attested Old English parts, and
+the glossary marks each one: every content word is ATTESTED (with its
+Bosworth-Toller entry) or COINED (with how it is formed). The style guide and
+the glossary, shared with OpenWGFX's Old English pictures
+(`tools/opengfx/words/ang.json`) and `engine::lang`, are in
+[ang/GLOSSARY.md](ang/GLOSSARY.md). Its main terms are widget searu, part dæl, puzzle
+rædels, parts tray cyst, tray folder fæc, worksheet weorcbred, wire wir,
+knot cnotta, joint lið, CD disc, Settings/Options Gesetnessa/Cyras,
+GO/STOP GA/STAND, ON/OFF ON/OF, AND-, OÐÞE-, AWÞER-, NA-geat, Preset/Custom
+Gearu/Agen. The parts reckon in meters, km/h and kilograms, as in the
+Swedish pack. The texts write a decimal point and a no-break space
+(U+00A0) between thousands (8 848 m, 1.8 m). The letters þ, ð and æ are used throughout.
+
+## Old High German
+
+The Old High German pack, `crates/engine/opendata-goh`, is built the same
+way from `goh/`. It is a historical localization: the Alemannic of
+St. Gallen around 1000, as Notker III wrote it, in the normalized spelling
+of the standard reference works (acute for a stressed short vowel,
+circumflex for a long one: *zála*, *lîeht*), with Notker's *Anlautgesetz*
+(*b, d, g* written *p, t, k* after a pause or a voiceless sound) in running
+text. Every text is the port's own, translated from the English sources
+with the Swedish and German as references. The game says *dû*. Words for
+things the period had no word for are made from attested Old High German
+parts, and the glossary marks each one: every content word is ATTESTED
+(with its sources) or COINED (with how it is formed). The style guide and
+the glossary, shared with OpenWGFX's Old High German pictures
+(`tools/opengfx/words/goh.json`) and `engine::lang`, are in
+[goh/GLOSSARY.md](goh/GLOSSARY.md). Its main terms are widget giziug, part
+téil, puzzle râtisca, parts tray téilchásto, tray folder fáh, worksheet
+wérchtávela, wire drât, knot chnódo, joint fûogî, Settings Kesézzeda,
+GO/STOP LÓUF/STÁNT, ON/OFF ÁNA/ÁBA, ÚNDE-, ÁLDE-, ÉINWÉDER-, NÍEHT-tor,
+Preset/Custom Káro/Éigen. The parts reckon in meters, km/h and kilograms,
+as in the Swedish pack, and the texts write a decimal comma and a space
+between thousands (8 848 m, 2,36 g).
+
+## Middle High German
+
+The Middle High German pack, `crates/engine/opendata-gmh`, is built the same
+way from `gmh/`. There was never a Middle High German edition, and the
+language had no words for most of the game's things: every text is the
+port's own, translated from the English sources with the Swedish and
+French as references, into the normalized literary Middle High German of
+about 1200 in the spelling of Lexer's dictionaries (circumflex long vowels,
+ë, æ, iu; Lexer's tailed z written z and œ written oe, so that every
+letter is in Windows-1252 and drawn by the game's fonts). The game says
+*dû*. The style guide and the glossary, shared with OpenWGFX's Middle High
+German pictures (`tools/opengfx/words/gmh.json`) and `engine::lang`, are in
+[gmh/GLOSSARY.md](gmh/GLOSSARY.md), with references and an etymological
+list of every content word, each marked as attested in the dictionaries
+or as a coinage from attested roots: widget vunt, part stücke, puzzle
+rætsel, parts tray schrîn, worksheet tavel, wire drât, knot knode, joint
+gelenke, GO/STOP LOUF/STANT, ON/OFF AN/ÛZ, UNDE-, ODER-, EINWËDER-,
+NIHT-tor, Preset/Custom Bereit/Eigen. The parts reckon in meters, km/h and
+kilograms, as in the Swedish pack, and the texts write numbers as the
+Swedish pack does: a decimal comma and a space between thousands,
+8 848 m, 0,17 g; straight quotes and hyphens only.
+
 ## Adding a language
 
 Every language is a set of folders named by its code (ISO 639-1, such as

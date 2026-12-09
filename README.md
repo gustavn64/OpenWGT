@@ -209,7 +209,15 @@ savant fou. (If you know of another edition, please say so in an
 issue.) Its own packs speak more, in texts of their own:
 
 - English (`en`), Swedish (`sv`), French (`fr`)
-- German (`de`)
+- German (`de`), Icelandic (`is`), Danish (`da`), Norwegian Bokmål (`nb`),
+  Dutch (`nl`)
+- Old Norse (`non`), Old English (`ang`), Old High German (`goh`),
+  Middle High German (`gmh`): each with a documented period and
+  dialect, its words checked against historical dictionaries and
+  grammars, and a glossary that tells attested words from new ones
+  (`tools/opendata/<code>/GLOSSARY.md`)
+
+Planned for later: modern Swabian and Alemannic.
 
 With a CD it plays in the
 CD's language (the Swedish edition, Uppfinnarverkstan, and the French

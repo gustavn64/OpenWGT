@@ -208,11 +208,196 @@ const DE = {
     "auch später ein und aus.",
 };
 
+const IS = {
+  "t-cd": "Diskmynd leiksins (.iso)",
+  "t-kept": "Geymd frá síðasta skipti:",
+  "t-kept2": ". Veldu aðra til að skipta henni út.",
+  "t-note":
+    "Widget Workshop: A Mad Scientist's Laboratory (Mac/PC-diskurinn), sænska útgáfan " +
+    "Uppfinnarverkstan eða sú franska, Eurêka, le Laboratoire du savant fou. Diskmyndin er geymd " +
+    "í þessum vafra og er ekki send neitt, rétt eins og uppfinningarnar sem þú vistar. Uppfinningar " +
+    "sem þú dregur á leikinn opnast, og Skrá ▸ Vista til niðurhals og Sækja uppfinningu gefa þér " +
+    "þær aftur. Skrá ▸ Afrita tengil á uppfinninguna býr til tengil sem opnar uppfinninguna fyrir " +
+    "alla sem eiga diskinn.",
+  "play-open": "Spila án disksins",
+  start: "Byrja",
+  "t-open-note": "Án disksins notar leikurinn eigin myndir, hljóð, texta og þrautir OpenWGT, á tungumálinu",
+  "t-cd-lang": "Með diskinum talar hann tungumál disksins.",
+  "t-enhanced": "Endurbætur",
+  "t-enhanced-note":
+    "Nokkrar breytingar sem gera leikinn þægilegri í notkun en upprunalega útgáfan: verkfærakassinn " +
+    "sýnir heilan flipa í einu, og gluggar færast í heilu lagi þegar þeir eru dregnir. Taktu hakið " +
+    "úr reitnum til að hafa allt nákvæmlega eins og í upprunalegu útgáfunni; Valkostir ▸ Stillingar " +
+    "kveikir og slekkur líka á því seinna.",
+};
+
+const DA = {
+  "t-cd": "Spillets cd-billede (.iso)",
+  "t-kept": "Gemt fra sidst:",
+  "t-kept2": ". Vælg et andet for at skifte det ud.",
+  "t-note":
+    "Widget Workshop: A Mad Scientist's Laboratory (Mac/pc-cd'en), den svenske udgave " +
+    "Uppfinnarverkstan eller den franske, Eurêka, le Laboratoire du savant fou. Billedet bliver " +
+    "i denne browser og bliver ikke sendt nogen steder hen, præcis som de opfindelser, du gemmer. " +
+    "Opfindelser, du trækker hen på spillet, bliver åbnet, og Filer ▸ Gem til hentning og Hent en " +
+    "opfindelse giver dig dem tilbage. Filer ▸ Kopiér link til opfindelsen laver et link, der åbner " +
+    "opfindelsen for alle, der har cd'en.",
+  "play-open": "Spil uden cd'en",
+  start: "Start",
+  "t-open-note": "Uden cd'en bruger spillet OpenWGT's egne billeder, lyde, tekster og gåder, på",
+  "t-cd-lang": "Med cd'en taler det cd'ens sprog.",
+  "t-enhanced": "Forbedringer",
+  "t-enhanced-note":
+    "Et par ændringer, der gør spillet lettere at bruge end originalen: Byggekassen viser en hel " +
+    "fane ad gangen, og vinduer bliver trukket hele. Fjern fluebenet, så alt er præcis som i " +
+    "originalen; Valg ▸ Indstillinger slår det også til og fra senere.",
+};
+
+const NB = {
+  "t-cd": "Spillets CD-bilde (.iso)",
+  "t-kept": "Lagret siden sist:",
+  "t-kept2": ". Velg et annet for å bytte det ut.",
+  "t-note":
+    "Widget Workshop: A Mad Scientist's Laboratory (Mac/PC-CD-en), den svenske utgaven " +
+    "Uppfinnarverkstan eller den franske, Eurêka, le Laboratoire du savant fou. CD-bildet blir " +
+    "i denne nettleseren og sendes ingen steder, akkurat som oppfinnelsene du lagrer. Oppfinnelser " +
+    "du drar inn i spillet, åpnes, og Fil ▸ Lagre for nedlasting og Last ned en oppfinnelse gir " +
+    "deg dem tilbake. Fil ▸ Kopier lenke til oppfinnelsen lager en lenke som åpner oppfinnelsen " +
+    "for alle som har CD-en.",
+  "play-open": "Spill uten CD-en",
+  start: "Start",
+  "t-open-note": "Uten CD-en bruker spillet OpenWGTs egne bilder, lyder, tekster og oppgaver, på",
+  "t-cd-lang": "Med CD-en snakker det CD-ens språk.",
+  "t-enhanced": "Forbedringer",
+  "t-enhanced-note":
+    "Noen endringer som gjør spillet lettere å bruke enn originalen: verktøykassen viser en hel fane " +
+    "om gangen, og vinduer flyttes i sin helhet når du drar dem. Fjern haken for å få alt akkurat " +
+    "som i originalen; Alternativer ▸ Innstillinger slår det av og på senere også.",
+};
+
+const NL = {
+  "t-cd": "De schijfkopie van het spel (.iso)",
+  "t-kept": "Opgeslagen sinds de vorige keer:",
+  "t-kept2": ". Kies een andere om die te vervangen.",
+  "t-note":
+    "Widget Workshop: A Mad Scientist's Laboratory (de Mac/pc-cd), de Zweedse uitgave " +
+    "Uppfinnarverkstan of de Franse, Eurêka, le Laboratoire du savant fou. De schijfkopie blijft " +
+    "in deze browser en wordt nergens heen gestuurd, net als de uitvindingen die je opslaat. " +
+    "Uitvindingen die je op het spel sleept, gaan open, en Bestand ▸ Opslaan om te downloaden " +
+    "en Een uitvinding downloaden geven ze je terug. Bestand ▸ Link naar uitvinding kopiëren maakt een " +
+    "link die de uitvinding opent voor iedereen die de cd heeft.",
+  "play-open": "Spelen zonder de cd",
+  start: "Starten",
+  "t-open-note": "Zonder de cd gebruikt het spel de eigen plaatjes, geluiden, teksten en puzzels van OpenWGT, in",
+  "t-cd-lang": "Met de cd spreekt het de taal van de cd.",
+  "t-enhanced": "Verbeteringen",
+  "t-enhanced-note":
+    "Een paar veranderingen die het spel makkelijker maken dan het origineel: de onderdelenbak " +
+    "toont een hele map tegelijk, en vensters worden in hun geheel versleept. Haal het vinkje weg " +
+    "om alles precies zo te hebben als in het origineel; met Opties ▸ Instellingen zet je het " +
+    "ook later aan of uit.",
+};
+
+const NON = {
+  "t-cd": "Skífumynd leiksins (.iso)",
+  "t-kept": "Geymd síðan síðast:",
+  "t-kept2": ". Vel aðra at setja í hennar stað.",
+  "t-note":
+    "Widget Workshop: A Mad Scientist's Laboratory (Mac/PC-skífan), ina sænsku gerð hennar " +
+    "Uppfinnarverkstan eða ina valsku, Eurêka, le Laboratoire du savant fou. Myndin helzk í þessum " +
+    "vafra ok er hvergi send, sem smíðir þær er þú geymir. Smíðir er þú dregr á leikinn eru opnaðar, " +
+    "ok Skrá ▸ Geym til at sækja ok Sæk smíð gefa þér þær aptr. Skrá ▸ Rita eptir hlekk smíðar " +
+    "gerir hlekk er opnar smíðina hverjum er skífuna á.",
+  "play-open": "Leika án skífu",
+  start: "Byrja",
+  "t-open-note": "Án skífu tekr leikrinn myndir OpenWGT sjálfs, hljóð, letr ok gátur, á",
+  "t-cd-lang": "Með skífunni mælir hann á tungu skífunnar.",
+  "t-enhanced": "Bætr",
+  "t-enhanced-note":
+    "Nökkurar breytingar er gera leikinn hægra at nota en inn forna: hlutakistan sýnir heilt hólf " +
+    "í senn, ok gluggar færask allir er þeir eru dregnir. Tak merkit af, svá at allt sé sem í inum " +
+    "forna; Kostir ▸ Skipan kveikir þat ok slekkr ok síðar.",
+};
+
+const ANG = {
+  "t-cd": "Þæs searuplegan disces anlicnes (.iso)",
+  "t-kept": "Gehealden fram þam æftemestan siþe:",
+  "t-kept2": ". Ceos oþre on hire stede.",
+  "t-note":
+    "Widget Workshop: A Mad Scientist's Laboratory (se Mac/PC-disc), his Sweona fadung " +
+    "Uppfinnarverkstan oþþe his Frencisce, Eurêka, le Laboratoire du savant fou. Seo anlicnes wunaþ " +
+    "on þissum nettsceawere and ne bið nahwider sended, swa swa þa searu þe þu healdest. Searu þe " +
+    "þu on þone plegan tihst beoþ geopenod, and Gewrit ▸ Heald and læd ut and Hlad searu of nette " +
+    "syllaþ hi þe eft. Gewrit ▸ Awrit hlencan to searwe macaþ hlencan þe þæt searu openaþ eallum " +
+    "þe þone disc habbaþ.",
+  "play-open": "Plega butan disce",
+  start: "Ongin",
+  "t-open-note": "Butan disce brycþ se plega OpenWGTes agenra biliþa, swega, worda and rædelsa, on",
+  "t-cd-lang": "Mid disce sprecþ he þæs disces geþeode.",
+  "t-enhanced": "Eacan",
+  "t-enhanced-note":
+    "Sume wendinga þe þone plegan eaþran to brucenne doþ þonne se ealda wæs: seo cyst ætywþ eall " +
+    "an fæc ætgædere, and eagþyrl faraþ eall, þonne þu hi tihst. Do þæt mearc aweg, and eall bið " +
+    "eallunga swa se ealda; Cyras ▸ Gesetnessa wendeþ þæt eac æfter on and of.",
+};
+
+const GOH = {
+  "t-cd": "Tes spíles scîbûn bílde (.iso)",
+  "t-kept": "Pehálten fóne démo júngesten mâle:",
+  "t-kept2": ". Chíus éin ánderez, íz ze wéhselônne.",
+  "t-note":
+    "Widget Workshop: A Mad Scientist's Laboratory (tíu Mac/PC-scîba), tíu swêdisca ûzgába " +
+    "Uppfinnarverkstan álde díu frénkisca, Eurêka, le Laboratoire du savant fou. Táz bílde blîbet in " +
+    "dísemo nézzescóuwâre únde ne gât níener ûz, sámo sô dîe giziuga, tîe dû behaltest. Kiziuga, " +
+    "tîe dû ûf táz spíl zíehest, wérdent íntân, únde Scríft ▸ Pehált ze hólônne únde Kiziug hólôn " +
+    "gébent sie dír wíder. Scríft ▸ Scrîb kiziuges pánt ába máchôt éin bánt, táz tén giziug " +
+    "íntûot állên, tîe dîa scîbûn hábent.",
+  "play-open": "Spílo âne scîbûn",
+  start: "Pegín",
+  "t-open-note": "Âne scîbûn nímet táz spíl OpenWGTes éigeniu bílde, scélle, wórt únde râtiscûn, in",
+  "t-cd-lang": "Mit téro scîbûn sprichet íz tîa sprâcha déro scîbûn.",
+  "t-enhanced": "Pézzerunga",
+  "t-enhanced-note":
+    "Ételiche wéhsela, tîe dáz spíl lîhtera ze brûchenne máchônt tánne dáz álta: tér téilchásto " +
+    "zéigôt éin gánz fáh ze éinemo mâle, únde fénster fárent kánz, sô man sie zíehet. Ním dáz " +
+    "zéichen ába, táz állez éigenlîcho sî sô in démo álten; Wála ▸ Kesézzeda wéhselôt íz óuh sîd.",
+};
+
+const GMH = {
+  "t-cd": "Des spiles schîbe als ein brief (.iso)",
+  "t-kept": "Behalten sît dem jungesten mâle:",
+  "t-kept2": ". Kius einen andern an sîne stat.",
+  "t-note":
+    "Widget Workshop: A Mad Scientist's Laboratory (die PC/Mac-schîbe), ir swëdische ûzgâbe " +
+    "Uppfinnarverkstan oder ir franzeise, Eurêka, le Laboratoire du savant fou. Der brief blîbet " +
+    "in disem netzeschouwære unde wirt niender hin gesant, als die vünde, die dû behaltest. Vünde, " +
+    "die dû ûf daz spil ziuhest, tuont sich ûf, unde Brief ▸ Behalt ze abeladen unde Hol einen vunt " +
+    "hër abe gëbent si dir wider. Brief ▸ Schrîp daz vuntbant abe machet ein bant, daz den vunt " +
+    "allen den ûf tuot, die die schîbe hânt.",
+  "play-open": "Spil âne die schîbe",
+  start: "Hebe an",
+  "t-open-note": "Âne die schîbe nimet daz spil OpenWGT eigeniu bilde, schal, wort unde rætsel, in",
+  "t-cd-lang": "Mit der schîben sprichet ez der schîben sprâche.",
+  "t-enhanced": "Bezzerunge",
+  "t-enhanced-note":
+    "Ëtelîche wandel, die daz spil lîhter ze nützen machent dan daz alte: der schrîn zeiget ein " +
+    "ganzez vach ze mâle, unde vënster ziuhet man ganz. Nim daz zeichen ûz dem vëlde, sô ist allez " +
+    "rëhte als in dem alten; Wal ▸ Ordenunge kêret ez ouch sît an unde ûz.",
+};
+
 // The start form's words by language code (English is the page's own).
 const WORDS = {
   sv: SV,
   fr: FR,
   de: DE,
+  is: IS,
+  da: DA,
+  nb: NB,
+  nl: NL,
+  non: NON,
+  ang: ANG,
+  goh: GOH,
+  gmh: GMH,
 };
 
 // The page's own words outside the form, in every language.
@@ -221,12 +406,28 @@ const TURN = {
   sv: "Vänd telefonen på sidan för en större verkstad.",
   fr: "Tourne le téléphone sur le côté pour un atelier plus grand.",
   de: "Drehe das Handy quer für eine größere Werkstatt.",
+  is: "Snúðu símanum á hliðina fyrir stærra verkstæði.",
+  da: "Vend telefonen på siden for et større værksted.",
+  nb: "Snu telefonen på siden for et større verksted.",
+  nl: "Draai je telefoon een kwartslag voor een grotere werkplaats.",
+  non: "Snú símanum á hlið, þá verðr smiðjan meiri.",
+  ang: "Wend þin handsearu on þa side for maran weorchuse.",
+  goh: "Chêre dînen hántréchenâri úbertwérh úmbe éina mêra wérchstát.",
+  gmh: "Kêre den spiegel twërhes, sô wirt diu wërcstat grœzer.",
 };
 const LANGUAGE = {
   en: "Language",
   sv: "Språk",
   fr: "Langue",
   de: "Sprache",
+  is: "Tungumál",
+  da: "Sprog",
+  nb: "Språk",
+  nl: "Taal",
+  non: "Tunga",
+  ang: "Geþeode",
+  goh: "Sprâcha",
+  gmh: "Sprâche",
 };
 
 // Puts the page in the language `code`: its `lang` (which the touch
