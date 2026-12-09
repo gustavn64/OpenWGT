@@ -1,0 +1,1 @@
+De Aftrekker haalt het getal bovenaan af van het getal links en stuurt het verschil uit.

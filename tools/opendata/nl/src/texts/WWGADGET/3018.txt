@@ -1,0 +1,2 @@
+Bouwtip:
+Verbind drie Lichtschakelaars met de ingangen voor rood, groen en blauw: elke schakelaar voegt zijn kleur op volle sterkte toe, dus je kunt acht kleuren mengen. Voor een lichtshow voed je de ingangen uit Toevalsgeneratoren die op 1-100 staan.

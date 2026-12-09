@@ -1,0 +1,1 @@
+De Totalisator houdt elk getal bij dat hij binnenkrijgt. Hij kan je de som vertellen, het gemiddelde, het grootste of het kleinste; jij kiest welke.

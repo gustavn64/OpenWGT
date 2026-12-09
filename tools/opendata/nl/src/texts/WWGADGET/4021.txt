@@ -1,0 +1,2 @@
+Bouwtip:
+Een Vergelijker maakt van elk getal een JA of NEE. Zet een grens op zijn bovenste ingang met een Driecijferig getal en verbind de uitkomst met een Gloeilamp of een geluidsonderdeel voor een waarschuwingslampje, een alarm of een eindstreep.

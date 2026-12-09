@@ -1,0 +1,1 @@
+De Geluidsschakelaar gaat aan als hij een geluid hoort dat hard genoeg is, zoals een klap of een schreeuw, en blijft aan tot de uitvinding stopt. Hij heeft een geluidskaart nodig en een microfoon of een andere geluidsingang.

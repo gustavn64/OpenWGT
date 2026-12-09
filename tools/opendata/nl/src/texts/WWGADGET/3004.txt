@@ -1,0 +1,2 @@
+Bouwtip:
+Verbind twee Toetsaanslagen met START en STOP en je kunt alles met de hand timen. Zet de uitgang op “Timer aan/uit” en hij zegt JA zolang de stopwatch loopt – verbind hem met een Gloeilamp om te zien wanneer de klok tikt.

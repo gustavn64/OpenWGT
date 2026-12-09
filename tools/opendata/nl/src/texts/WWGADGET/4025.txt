@@ -1,0 +1,2 @@
+Bouwtip:
+Zet een Lichtschakelaar op de bovenste ingang om tussen twee bronnen te kiezen, zoals twee Driecijferige getallen voor een makkelijk en een moeilijk niveau. Staat hij uit, dan gaat de bovenste gegevensingang door; staat hij aan, dan de onderste.

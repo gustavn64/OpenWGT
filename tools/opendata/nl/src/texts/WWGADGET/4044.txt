@@ -1,0 +1,2 @@
+Bouwtip:
+Zet “Van” en “Tot” op het bereik dat je getallen echt gebruiken, en maak de grafiek iets langer dan je experiment: is hij vol, dan stopt hij met tekenen. Een Toetsaanslag op de ingang WIS maakt hem leeg voor een nieuwe start, zonder de uitvinding te stoppen.

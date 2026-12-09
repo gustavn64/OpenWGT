@@ -1,0 +1,590 @@
+{
+ "1000": [
+  [
+   107,
+   "8.848 m (Mount Everest)"
+  ],
+  [
+   107,
+   "1.280 m (de Vesuvius)"
+  ],
+  [
+   107,
+   "448 m (Empire State Building)"
+  ],
+  [
+   107,
+   "300 m (Eiffeltoren)"
+  ],
+  [
+   107,
+   "6 m (T. rex)"
+  ],
+  [
+   107,
+   "1,8 m (lange persoon)"
+  ],
+  [
+   109,
+   "Zon (28 g)"
+  ],
+  [
+   109,
+   "Jupiter (2,36 g)"
+  ],
+  [
+   109,
+   "Aarde (1 g)"
+  ],
+  [
+   109,
+   "Maan (0,17 g)"
+  ],
+  [
+   111,
+   "De aarde (5,99E+24 kg)"
+  ],
+  [
+   111,
+   "Grote olifant (5.900 kg)"
+  ],
+  [
+   111,
+   "Volwassene (79 kg)"
+  ],
+  [
+   111,
+   "Huisvlieg (0,00014 kg)"
+  ]
+ ],
+ "1001": [
+  [
+   107,
+   "Zon (28 g)"
+  ],
+  [
+   107,
+   "Jupiter (2,36 g)"
+  ],
+  [
+   107,
+   "Aarde (1 g)"
+  ],
+  [
+   107,
+   "Maan (0,17 g)"
+  ],
+  [
+   109,
+   "8.848 m (Mount Everest)"
+  ],
+  [
+   109,
+   "1.280 m (de Vesuvius)"
+  ],
+  [
+   109,
+   "448 m (Empire State Building)"
+  ],
+  [
+   109,
+   "300 m (Eiffeltoren)"
+  ],
+  [
+   109,
+   "6 m (T. rex)"
+  ],
+  [
+   109,
+   "1,8 m (lange persoon)"
+  ],
+  [
+   111,
+   "Veer"
+  ],
+  [
+   111,
+   "Olifant"
+  ],
+  [
+   111,
+   "Honkbal"
+  ]
+ ],
+ "1002": [
+  [
+   107,
+   "Apollo 10 (27.200 km/h)"
+  ],
+  [
+   107,
+   "Geweerkogel (1.100 km/h)"
+  ],
+  [
+   107,
+   "Lijnvliegtuig (600 km/h)"
+  ],
+  [
+   107,
+   "Snelle worp (100 km/h)"
+  ],
+  [
+   107,
+   "Geen"
+  ],
+  [
+   109,
+   "Zon (28 g)"
+  ],
+  [
+   109,
+   "Jupiter (2,36 g)"
+  ],
+  [
+   109,
+   "Aarde (1 g)"
+  ],
+  [
+   109,
+   "Maan (0,17 g)"
+  ],
+  [
+   111,
+   "8.848 m (Mount Everest)"
+  ],
+  [
+   111,
+   "1.280 m (de Vesuvius)"
+  ],
+  [
+   111,
+   "448 m (Empire State Building)"
+  ],
+  [
+   111,
+   "300 m (Eiffeltoren)"
+  ],
+  [
+   111,
+   "6 m (T. rex)"
+  ],
+  [
+   111,
+   "1,8 m (lange persoon)"
+  ]
+ ],
+ "1003": [
+  [
+   107,
+   "Hond"
+  ],
+  [
+   107,
+   "Kat"
+  ],
+  [
+   107,
+   "Haan"
+  ],
+  [
+   107,
+   "Koe"
+  ]
+ ],
+ "1007": [
+  [
+   108,
+   "1-10"
+  ],
+  [
+   108,
+   "1-100"
+  ]
+ ],
+ "1008": [
+  [
+   109,
+   "A (440 Hz)"
+  ],
+  [
+   109,
+   "G#(415,30 Hz)"
+  ],
+  [
+   109,
+   "G (392 Hz)"
+  ],
+  [
+   109,
+   "F#(369,99 Hz)"
+  ],
+  [
+   109,
+   "F (349,23 Hz)"
+  ],
+  [
+   109,
+   "E (329,63 Hz)"
+  ],
+  [
+   109,
+   "D#(311,13 Hz)"
+  ],
+  [
+   109,
+   "D (293,66 Hz)"
+  ],
+  [
+   109,
+   "C#(277,18 Hz)"
+  ],
+  [
+   109,
+   "C (261,63 Hz)"
+  ],
+  [
+   109,
+   "B (246,94 Hz)"
+  ],
+  [
+   109,
+   "A#(233,08 Hz)"
+  ],
+  [
+   109,
+   "A (220 Hz)"
+  ]
+ ],
+ "1009": [],
+ "1010": [],
+ "1011": [
+  [
+   107,
+   "1   /  60 sec."
+  ],
+  [
+   107,
+   "2   /  30 sec."
+  ],
+  [
+   107,
+   "5   /  12 sec."
+  ],
+  [
+   107,
+   "10  /   6 sec."
+  ],
+  [
+   107,
+   "30  /   2 sec."
+  ],
+  [
+   107,
+   "60  /   1 sec."
+  ],
+  [
+   107,
+   "120 / 0,5 sec."
+  ]
+ ],
+ "1015": [
+  [
+   108,
+   "0-10"
+  ],
+  [
+   108,
+   "0-100"
+  ]
+ ],
+ "1017": [
+  [
+   107,
+   "Volwassen mens"
+  ],
+  [
+   107,
+   "Baby"
+  ],
+  [
+   107,
+   "Konijn"
+  ],
+  [
+   107,
+   "Schildpad"
+  ],
+  [
+   107,
+   "Olifant"
+  ],
+  [
+   107,
+   "Kat"
+  ],
+  [
+   107,
+   "Hond"
+  ],
+  [
+   107,
+   "Gerbil"
+  ]
+ ],
+ "2000": [
+  [
+   107,
+   "Mercurius"
+  ],
+  [
+   107,
+   "Venus"
+  ],
+  [
+   107,
+   "Aarde"
+  ],
+  [
+   107,
+   "Mars"
+  ],
+  [
+   107,
+   "Jupiter"
+  ],
+  [
+   107,
+   "Saturnus"
+  ],
+  [
+   107,
+   "Uranus"
+  ],
+  [
+   107,
+   "Neptunus"
+  ],
+  [
+   107,
+   "Pluto"
+  ],
+  [
+   109,
+   "Diameter (km)"
+  ],
+  [
+   109,
+   "Daglengte (aarde-uren)"
+  ],
+  [
+   109,
+   "Jaarlengte (aardedagen)"
+  ],
+  [
+   109,
+   "Afstand tot de zon (miljoen km)"
+  ],
+  [
+   109,
+   "Massa (x 1.000.000.000.000 gigaton)"
+  ],
+  [
+   109,
+   "Dichtheid (water = 1)"
+  ],
+  [
+   109,
+   "Zwaartekracht (aarde = 1)"
+  ],
+  [
+   109,
+   "Baansnelheid (x 1.000 km/h)"
+  ]
+ ],
+ "2005": [
+  [
+   107,
+   "Wortel"
+  ],
+  [
+   107,
+   "Kwadraat"
+  ],
+  [
+   107,
+   "Faculteit"
+  ],
+  [
+   107,
+   "Sin"
+  ],
+  [
+   107,
+   "Cos"
+  ],
+  [
+   107,
+   "Tan"
+  ],
+  [
+   107,
+   "Heel getal"
+  ]
+ ],
+ "2020": [
+  [
+   107,
+   "°Celsius naar °Fahrenheit"
+  ],
+  [
+   107,
+   "°Fahrenheit naar °Celsius"
+  ],
+  [
+   107,
+   "Meter naar voet"
+  ],
+  [
+   107,
+   "Voet naar meter"
+  ],
+  [
+   107,
+   "Kilogram naar pond"
+  ],
+  [
+   107,
+   "Pond naar kilogram"
+  ]
+ ],
+ "2035": [
+  [
+   107,
+   "Maanfasen"
+  ],
+  [
+   107,
+   "Telepathiekaarten"
+  ],
+  [
+   107,
+   "Sterrenbeelden"
+  ],
+  [
+   107,
+   "Waarzegster"
+  ],
+  [
+   107,
+   "Cijfers"
+  ],
+  [
+   107,
+   "Rockster"
+  ]
+ ],
+ "2038": [
+  [
+   109,
+   "Terts omhoog"
+  ],
+  [
+   109,
+   "Kwint omhoog"
+  ],
+  [
+   109,
+   "Octaaf omhoog"
+  ],
+  [
+   109,
+   "Terts omlaag"
+  ],
+  [
+   109,
+   "Kwint omlaag"
+  ],
+  [
+   109,
+   "Octaaf omlaag"
+  ]
+ ],
+ "2040": [
+  [
+   107,
+   "Hond"
+  ],
+  [
+   107,
+   "Kat"
+  ],
+  [
+   107,
+   "Haan"
+  ],
+  [
+   107,
+   "Koe"
+  ]
+ ],
+ "2041": [
+  [
+   107,
+   "Zoemer"
+  ],
+  [
+   107,
+   "Alarm"
+  ],
+  [
+   107,
+   "Klokkenspel"
+  ],
+  [
+   107,
+   "Klap"
+  ],
+  [
+   107,
+   "Adem"
+  ],
+  [
+   107,
+   "Lach"
+  ],
+  [
+   107,
+   "Koekoek"
+  ],
+  [
+   107,
+   "Vreemd"
+  ],
+  [
+   107,
+   "Griezelig"
+  ],
+  [
+   107,
+   "Akkoord\u0000"
+  ]
+ ],
+ "2044": [
+  [
+   113,
+   "10 seconden"
+  ],
+  [
+   113,
+   "1 minuut"
+  ],
+  [
+   113,
+   "10 minuten"
+  ],
+  [
+   113,
+   "1 uur"
+  ]
+ ]
+}

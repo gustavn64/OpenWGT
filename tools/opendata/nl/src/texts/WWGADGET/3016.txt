@@ -1,0 +1,2 @@
+Bouwtip:
+Zet een paar lampen op een rij en je hebt een meter: stuur een Schuifregelaar via Verdelers naar een paar Vergelijkers, die elk testen op “groter dan” een ander getal, en geef elke Vergelijker een eigen lamp. Hoe verder je schuift, hoe meer lampen er gaan branden.

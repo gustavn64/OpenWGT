@@ -1,0 +1,2 @@
+Bouwtip:
+Verbind er een Schuifregelaar mee, kies “Inhoud bol” en kijk wat er gebeurt als je de straal verdubbelt: de inhoud wordt acht keer zo groot. De oppervlakte van een vierkant of cirkel wordt vier keer zo groot.

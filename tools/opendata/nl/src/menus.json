@@ -1,0 +1,167 @@
+{
+ "2": {
+  "header": [
+   0,
+   0
+  ],
+  "items": [
+   {
+    "id": 32784,
+    "text": " ",
+    "flags": 1
+   }
+  ]
+ },
+ "3": {
+  "header": [
+   0,
+   0
+  ],
+  "items": [
+   {
+    "popup": "&Bestand",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57600,
+      "text": "&Nieuw",
+      "flags": 0
+     },
+     {
+      "id": 57601,
+      "text": "&Openen...",
+      "flags": 0
+     },
+     {
+      "id": 32771,
+      "text": "Puzzel laden...",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57603,
+      "text": "Op&slaan",
+      "flags": 1
+     },
+     {
+      "id": 57604,
+      "text": "Opslaan &als...",
+      "flags": 0
+     },
+     {
+      "id": 32772,
+      "text": "Terugzetten",
+      "flags": 1
+     },
+     "-",
+     {
+      "id": 32773,
+      "text": "Zelfstandige uitvinding importeren...",
+      "flags": 0
+     },
+     {
+      "id": 32774,
+      "text": "Opslaan als zelfstandige uitvinding",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57608,
+      "text": "Afdrukvoorbeeld",
+      "flags": 0
+     },
+     {
+      "id": 57606,
+      "text": "Afdrukinstellingen...",
+      "flags": 0
+     },
+     {
+      "id": 57607,
+      "text": "Afdrukken",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57665,
+      "text": "A&fsluiten",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "Be&werken",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57643,
+      "text": "&Ongedaan maken",
+      "flags": 1
+     },
+     "-",
+     {
+      "id": 32777,
+      "text": "Werkblad leegmaken",
+      "flags": 0
+     },
+     {
+      "id": 32778,
+      "text": "Alle draden verwijderen",
+      "flags": 0
+     },
+     {
+      "id": 32779,
+      "text": "Alle knikpunten verwijderen",
+      "flags": 0
+     },
+     {
+      "id": 32785,
+      "text": "Werkblad passend maken ...",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "Opties",
+    "flags": 0,
+    "items": [
+     {
+      "id": 32780,
+      "text": "Effen achtergrond",
+      "flags": 8
+     },
+     {
+      "id": 32781,
+      "text": "Metalen golven",
+      "flags": 0
+     },
+     {
+      "id": 32782,
+      "text": "Ruis",
+      "flags": 0
+     },
+     {
+      "id": 32783,
+      "text": "Staal",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "&Help",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57664,
+      "text": "&Info over OpenWGT...",
+      "flags": 0
+     },
+     {
+      "id": 32784,
+      "text": "Inhoud\tF1",
+      "flags": 0
+     }
+    ]
+   }
+  ]
+ }
+}

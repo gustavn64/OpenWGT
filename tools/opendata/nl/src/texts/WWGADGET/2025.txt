@@ -1,0 +1,1 @@
+Zie de Omschakelaar als een spoorwissel voor gegevens: er komen twee sporen binnen en er gaat er één uit. Normaal komt het bovenste spoor erdoor. Stuur een 1 of JA naar de ingang bovenaan, en dan komt in plaats daarvan het onderste spoor erdoor.

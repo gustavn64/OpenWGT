@@ -1,0 +1,2 @@
+Bouwtip:
+Controleer een antwoord: vergelijk het getal dat iemand intikt op de Cijfertoetsen met het goede getal, en verbind de uitkomst met een Gloeilamp of een Winstcontrole.

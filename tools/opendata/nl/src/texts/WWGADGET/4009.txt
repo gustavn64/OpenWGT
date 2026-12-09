@@ -1,0 +1,2 @@
+Bouwtip:
+Gebruik een OF-poort als een van meerdere dingen dezelfde actie moet starten, zoals een Toetsaanslag of de Muisknop. Schakel meer OF-poorten achter elkaar voor meer startknoppen.

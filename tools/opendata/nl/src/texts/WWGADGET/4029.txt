@@ -1,0 +1,2 @@
+Bouwtip:
+Hij meet alleen zolang er een muisknop ingedrukt is, dus houd een knop ingedrukt en volg een pad over het scherm om het in centimeters te meten. Voeg een Vergelijker en een Winstcontrole toe om het spel te laten eindigen zodra je 250 centimeter hebt gekrabbeld.

@@ -1,0 +1,2 @@
+Bouwtip:
+De volgorde telt: de Aftrekker haalt het getal bovenaan af van het getal aan de zijkant. Zet 10 aan de zijkant en 3 bovenaan en je krijgt 7; verwissel de draden en je krijgt -3.

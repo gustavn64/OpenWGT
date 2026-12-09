@@ -1,0 +1,2 @@
+Bouwtip:
+Zet hem tussen twee onderdelen in: wat er in A binnenkomt, gaat verder via de uitgang. “Automatisch” past de getallen aan het scherm aan; stel “Van” en “tot” in om ze stil te houden. Bij 8× bewegen de lijnen acht keer langzamer dan bij 1×, dus je ziet meer tijd.
