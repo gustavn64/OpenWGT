@@ -65,7 +65,7 @@ and tone. The translation has **not** been reviewed by a native speaker.
 | ON / OFF | **AAN** / **UIT** | |
 | YES / NO | **JA** / **NEE** | |
 | TRUE / FALSE | **WAAR** / **ONWAAR** | |
-| AND / OR / XOR / NOT | **EN** / **OF** / **XOF** / **NIET** | the gates: EN-poort, OF-poort, XOF-poort, NIET-poort (*poort* = logic gate) |
+| AND / OR / XOR / NOT | **EN** / **OF** / **EXOF** / **NIET** | the gates: EN-poort, OF-poort, EXOF-poort (exclusieve OF), NIET-poort (*poort* = logic gate); the usual Dutch gate names |
 | Preset / Custom | **Lijst** / **Eigen** | pick from the list / type your own value |
 | the scientist Doc | **Doc** | a name |
 | the CD | **de cd** (mv. cd's) | Groene Boekje spelling; *Andere cd...*, *Spelen zonder de cd*, *de Widget Workshop-cd* |
@@ -87,7 +87,7 @@ and tone. The translation has **not** been reviewed by a native speaker.
 | timeline, console, graph, watch list | tijdlijn, console, grafiek, Volglijst | |
 | slow motion | vertraagd (Vertraagd 1/2) | |
 | link, download | link, downloaden | |
-| NAND / NOR | NIET-EN-poort / NIET-OF-poort | in the parts' texts |
+| NAND / NOR | NEN-poort / NOF-poort | the usual Dutch names (nl.wikipedia *Logische poort*); not used in the texts so far |
 | Construction Tip / Hint | Bouwtip | |
 | Tape Player | Cassettespeler | |
 | ESP Cards | Telepathiekaarten | a picture set |
@@ -130,7 +130,7 @@ and tone. The translation has **not** been reviewed by a native speaker.
 | Converter | Omrekenaar |
 | Numeric Keypad | Cijfertoetsen |
 | Comparer | Vergelijker |
-| AND / OR / XOR / NOT Gate | EN-poort / OF-poort / XOF-poort / NIET-poort |
+| AND / OR / XOR / NOT Gate | EN-poort / OF-poort / EXOF-poort / NIET-poort |
 | Switcher | Omschakelaar |
 | Recorder | Recorder |
 | Speaker | Luidspreker |
@@ -177,7 +177,7 @@ of lists and buttons use “...”: kies “Maanfasen”.
 ## Picture words
 
 The words drawn into the parts' pictures (`opengfx/words/nl.json`) are
-short capitals: START, STOP, IN, UIT, EN, OF, XOF, NIET, AAN, UIT, WIS
+short capitals: START, STOP, IN, UIT, EN, OF, EXOF, NIET, AAN, UIT, WIS
 (RESET), ZEND, ONTVANG, BEZET. A few are wider than the Swedish ones and
 should be checked in the drawn pictures: GEMIDDELD, GROOTSTE, KLEINSTE,
 HET ANTWOORD IS, GESTUURD, Weegschaal, Boogschutter, Misschien, Niet

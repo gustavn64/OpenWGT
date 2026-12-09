@@ -274,7 +274,7 @@ Dit zijn de zeven mappen van de [onderdelenbak](#tray) en wat erin zit:
 - [Weergaveonderdelen](#display-parts): Gloeilamp, Kleurenmenger, Strookschrijver, Beeldprojector, Driecijferig display, Tiencijferig display en, met de verbeteringen aan, de [Oscilloscoop](#oscilloscope).
 - [Tijdonderdelen](#timer-parts): Digitale klok, Stopwatch, Metronoom.
 - [Geluidsonderdelen](#sound-parts): Geluidsschakelaar, Dierengeluiden, Allerlei geluiden, Luidspreker, Stemvork, Recorder, Geluidsvervormer.
-- [Getalonderdelen](#number-parts): Cijfertoetsen, Driecijferig getal, Teller, Klein driecijferig getal, Schuifregelaar, Opteller, Aftrekker, Vermenigvuldiger, Deler, Kop of munt, Toevalsgenerator, Totalisator, Vergelijker, Wiskundefuncties, Oppervlakte/inhoud, Omrekenaar en de EN-, OF-, XOF- en NIET-poort.
+- [Getalonderdelen](#number-parts): Cijfertoetsen, Driecijferig getal, Teller, Klein driecijferig getal, Schuifregelaar, Opteller, Aftrekker, Vermenigvuldiger, Deler, Kop of munt, Toevalsgenerator, Totalisator, Vergelijker, Wiskundefuncties, Oppervlakte/inhoud, Omrekenaar en de EN-, OF-, EXOF- en NIET-poort.
 - [Schakelonderdelen](#switch-parts): Lichtschakelaar, Toetsaanslag, Muisknop, Muisafstandsmeter, Dynamietontsteker, Omschakelaar en de Tweeweg-, Drieweg- en Vierwegverdeler.
 - [Tekstonderdelen](#text-parts): Label, Berichtenlijst, Reclamebord en tien Stickers.
 - [Superonderdelen](#super-parts): Winstcontrole, Slinger, Zwaartekrachtkamer, Kanon, Hart, Zonnestelsel en, met de verbeteringen aan, de [Zender en de Ontvanger](#network-parts).
@@ -329,7 +329,7 @@ De map met het oor op de tab. Denk erom: je hoort geluiden pas als ze een **Luid
 Het geluid van de Luidspreker en de eigen geluidjes van de editor zet je uit met de knop Geluid op het [Bedieningspaneel](#control-box). Zie ook [Wat er door een draad gaat](#values).
 
 = Getalonderdelen {#number-parts}
-keywords: getal, rekenen, wiskunde, cijfertoetsen, driecijferig getal, teller, schuifregelaar, opteller, aftrekker, vermenigvuldiger, deler, kop of munt, toeval, totalisator, vergelijker, wiskundefuncties, oppervlakte, inhoud, omrekenen, omrekenaar, logische poorten, EN-poort, OF-poort, XOF-poort, NIET-poort
+keywords: getal, rekenen, wiskunde, cijfertoetsen, driecijferig getal, teller, schuifregelaar, opteller, aftrekker, vermenigvuldiger, deler, kop of munt, toeval, totalisator, vergelijker, wiskundefuncties, oppervlakte, inhoud, omrekenen, omrekenaar, logische poorten, EN-poort, OF-poort, EXOF-poort, NIET-poort
 
 De map met 1-2-3 op de tab. Het is de grootste map, met vijf pagina's.
 
@@ -362,7 +362,7 @@ Poorten werken met JA en NEE (AAN en UIT). Elk getal behalve 0 telt als JA.
 
 - **EN-poort** – JA alleen als beide ingangen JA zijn.
 - **OF-poort** – JA als minstens één ingang JA is.
-- **XOF-poort** – JA als precies één ingang JA is.
+- **EXOF-poort** – JA als precies één ingang JA is.
 - **NIET-poort** – maakt van JA NEE en van NEE JA.
 
 Zie ook [Weergaveonderdelen](#display-parts) om je antwoorden te laten zien, en [Schakelonderdelen](#switch-parts).
