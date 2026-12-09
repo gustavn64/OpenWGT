@@ -83,7 +83,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Stop Sc&ripts" => "St&ille bebodgewritu",
         "tick {}" => "slege {}",
         "paused" => "gerest",
-        "changed, unread" => "awended, ungeræd",
+        "changed, unread" => "awended, ungerædd",
         "Script: {}" => "Bebodgewrit: {}",
         "&Apply" => "&Freme",
         "{}: the script is applied." => "{}: þæt bebodgewrit is gefremed.",
