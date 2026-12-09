@@ -147,19 +147,11 @@ pub fn taken_from_tray(core: &mut Core) {
 }
 
 /// A pack built into the program (`build.rs`) in `lang`: the English
-/// files `en` under the language's own, which have only what differs.
+/// files `en` under the language's own (among `langs`, by code), which
+/// have only what differs.
 #[must_use]
-pub fn embedded(
-    en: &'static [(&'static str, &'static [u8])],
-    sv: &'static [(&'static str, &'static [u8])],
-    fr: &'static [(&'static str, &'static [u8])],
-    lang: Lang,
-) -> Box<dyn Source> {
-    let top = match lang {
-        Lang::Sv => sv,
-        Lang::Fr => fr,
-        Lang::En => &[],
-    };
+pub fn embedded(en: crate::assets::Files, langs: &[(&str, crate::assets::Files)], lang: Lang) -> Box<dyn Source> {
+    let top = crate::assets::files_for(langs, lang);
     if top.is_empty() {
         Box::new(Embedded::new(en))
     } else {
@@ -171,11 +163,12 @@ pub fn embedded(
 }
 
 /// Puts every family's pack, in the language of the game's words (its
-/// word for Cancel, the CD's or OpenWDATA's), behind everything `a` has:
+/// word for Cancel or its language string, the CD's or OpenWDATA's),
+/// behind everything `a` has:
 /// they fill only what is missing, and a string only where its block
 /// leaves it empty (`Assets::string`).
 pub(crate) fn install(a: &mut Assets) {
-    let lang = a.string(0xf221).and_then(|w| Lang::of_cancel(&w)).unwrap_or(a.lang);
+    let lang = Lang::of_strings(|id| a.string(id)).unwrap_or(a.lang);
     let palette = a.palette();
     let mut extra: BTreeMap<(Module, u32, u32), Vec<u8>> = BTreeMap::new();
     for family in FAMILIES {

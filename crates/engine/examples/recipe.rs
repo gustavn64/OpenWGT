@@ -185,12 +185,10 @@ fn main() {
         data: Some(data.as_ref()),
     };
     let mut assets = Assets::load_with(None, packs, None).unwrap();
-    // The data pack's language (its word for Cancel), as the game takes
-    // it: new parts' words (a Label's, a Message Box's) come in it.
-    assets.lang = assets
-        .string(0xf221)
-        .and_then(|w| engine::lang::Lang::of_cancel(&w))
-        .unwrap_or_default();
+    // The data pack's language (its code, or its word for Cancel), as the
+    // game takes it: new parts' words (a Label's, a Message Box's) come in
+    // it.
+    assets.lang = engine::lang::Lang::of_strings(|id| assets.string(id)).unwrap_or_default();
     engine::lang::set(assets.lang);
     if args.first().map(String::as_str) == Some("--parts") {
         for class in engine::gadgets::CLASSES {

@@ -49,19 +49,14 @@ pub fn builtin() -> Embedded {
 }
 
 include!(concat!(env!("OUT_DIR"), "/opengfx_files.rs"));
-include!(concat!(env!("OUT_DIR"), "/opengfx-sv_files.rs"));
-include!(concat!(env!("OUT_DIR"), "/opengfx-fr_files.rs"));
+include!(concat!(env!("OUT_DIR"), "/opengfx_langs.rs"));
 
 /// The built-in pack for `lang`: the English pictures, under the
 /// language's own where it has them (its pictures with words,
-/// `crates/engine/opengfx-sv`, `opengfx-fr`).
+/// `crates/engine/opengfx-<code>`: `opengfx-sv` ...).
 #[must_use]
 pub fn builtin_for(lang: crate::lang::Lang) -> Box<dyn Source> {
-    let top = match lang {
-        crate::lang::Lang::Sv => BUILTIN_SV,
-        crate::lang::Lang::Fr => BUILTIN_FR,
-        crate::lang::Lang::En => &[],
-    };
+    let top = crate::assets::files_for(BUILTIN_LANGS, lang);
     if top.is_empty() {
         Box::new(builtin())
     } else {
