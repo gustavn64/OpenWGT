@@ -168,7 +168,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "part" => "stücke",
         "not allowed" => "niht erloubet",
         "This widget comes with scripts." => "Dirre vunt bringet schrifte mit im.",
-        "&Show" => "&Zeige",
+        "&Show" => "Zei&ge",
         "&Run" => "Lâ &loufen",
         "&Don't run" => "Lâ &niht loufen",
         "The widget's scripts are listed above; none of them runs until you start it." => {
