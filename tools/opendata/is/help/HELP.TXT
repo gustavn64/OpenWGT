@@ -347,7 +347,7 @@ Flipinn með 1-2-3. Þetta er stærsti flipinn, með fimm síðum.
 - **Deilir** – deilir tölunni á hliðinni með tölunni að ofan. Ef deilt er með 0 gengur dæmið ekki upp.
 
 ## Síða 3: tilviljun og samanburður
-- **Krónukast** – kastar krónu þegar kveikt er á inntakinu: 1 fyrir landvættahliðina, 0 fyrir fiskhliðina.
+- **Krónukast** – kastar krónu þegar kveikt er á inntakinu: 1 fyrir LAND (hliðina með landvættunum), 0 fyrir SJÓR (hliðina með fiskinum).
 - **Slembitalnagjafi** – velur tölur sem enginn getur giskað á, á bili sem þú velur.
 - **Tölusafnari** – fylgist með hverri tölu sem honum er send og gefur summu þeirra, meðaltal, þá stærstu eða þá minnstu.
 - **Samberi** – ber töluna á hliðinni saman við töluna að ofan (jafnt, ekki jafnt, stærra, minna...) og sendir frá sér JÁ eða NEI.

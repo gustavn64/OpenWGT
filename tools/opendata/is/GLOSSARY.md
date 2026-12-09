@@ -113,7 +113,7 @@ listed at the end; the open questions are listed there too.
 | square wave | **ferhyrningsbylgja** (f.) | |
 | relay server (network parts) | **miðlari** (m.) | |
 | fork (of a project) | **afleiða** (f.) | with *(fork)* in the help |
-| heads / tails (in text) | **vættir** / **fiskur**; *landvættahliðin* / *fiskhliðin* | after the coin's pictures |
+| heads / tails | **LAND** / **SJÓR** (pictures and texts); *hliðin með landvættunum* / *hliðin með fiskinum* | after the coin's pictures |
 
 ## The parts' names
 
@@ -248,8 +248,9 @@ short as the Swedish ones where Icelandic allows:
   buttons); *AF STAÐ* was the alternative.
 - The Coin Toss's sides: Icelandic coins show the land spirits
   (*landvættir*) on one side and a sea creature on the other; the
-  pictures say *VÆTTIR* / *FISKUR*. No fixed Icelandic heads-or-tails
-  pair was confirmed.
+  pictures say *LAND* / *SJÓR* (land and sea: *VÆTTIR* / *FISKUR* were
+  wider than the coin's 28-pixel window). No fixed Icelandic
+  heads-or-tails pair was confirmed.
 - *Dómari* (judge) for the Win / Lose Checker, *Tölusafnari* for the
   Totaler, *Dínamítkveikja* for the Dynamite Plunger, *Frádragari* for
   the Subtractor and *Víxlari* for the Switcher are the pack's own
