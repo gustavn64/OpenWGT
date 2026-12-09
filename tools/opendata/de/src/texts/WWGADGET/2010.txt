@@ -1,0 +1,1 @@
+Das NICHT-Gatter hat einen Eingang und einen Ausgang, und der Ausgang sagt immer das Gegenteil vom Eingang: JA hinein ergibt NEIN heraus, NEIN hinein ergibt JA heraus. Jede Zahl außer 0 zählt als JA.

@@ -881,13 +881,14 @@ const CM_SV: f64 = f64::from_bits(0x3fa2_0f59_d92b_cba0);
 const CM_FR: f64 = f64::from_bits(0x3fa2_4924_9249_2492);
 
 /// A screen pixel in the unit of the edition in `lang`: inches in the
-/// English build, centimeters in the Swedish and French editions.
+/// English build, centimeters in the Swedish and French editions, and as
+/// the Swedish in a language with no edition of its own.
 #[must_use]
 pub fn mouse_unit(lang: Lang) -> f64 {
     match lang {
         Lang::En => INCH,
-        Lang::Sv => CM_SV,
         Lang::Fr => CM_FR,
+        _ => CM_SV,
     }
 }
 
@@ -1049,13 +1050,14 @@ const HEARTS_FR: [(f64, f64); 8] = [
 ];
 
 /// The hearts of the edition in `lang`: the beats are the same, the
-/// weights in pounds or kilograms.
+/// weights in pounds or kilograms (the Swedish edition's in a language
+/// with no edition of its own).
 #[must_use]
 pub fn hearts(lang: Lang) -> &'static [(f64, f64); 8] {
     match lang {
         Lang::En => &HEARTS,
-        Lang::Sv => &HEARTS_SV,
         Lang::Fr => &HEARTS_FR,
+        _ => &HEARTS_SV,
     }
 }
 

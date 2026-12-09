@@ -1,0 +1,2 @@
+Bautipp:
+Nimm in den Einstellungen deine eigene Stimme auf, wie sie „Gut gemacht!“ sagt (oder lade eine kurze .WAV-Datei mit 8 Bit), bevor du LOS drückst. Hänge den Rekorder dann hinter das Bauteil, das die Antwort prüft, und weiter an einen Lautsprecher.

@@ -1,0 +1,1 @@
+Der Geräuschschalter schaltet ein, wenn er ein lautes Geräusch hört, etwa ein Klatschen oder einen Ruf, und bleibt an, bis die Erfindung anhält. Er braucht eine Soundkarte und ein Mikrofon oder einen anderen Toneingang.

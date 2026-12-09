@@ -590,6 +590,16 @@ impl Source for Dir {
     }
 }
 
+/// A pack built into the program (`build.rs`): its files, path and bytes.
+pub type Files = &'static [(&'static str, &'static [u8])];
+
+/// The files of `lang`'s pack among a family's languages' (`build.rs`'s
+/// `BUILTIN_LANGS`, by code); none if the language has none.
+#[must_use]
+pub fn files_for(langs: &[(&str, Files)], lang: crate::lang::Lang) -> Files {
+    langs.iter().find(|(code, _)| *code == lang.code()).map_or(&[], |&(_, files)| files)
+}
+
 /// Files built into the program (the port's own packs), as a [`Source`]:
 /// looked up without regard to case, as [`Dir`] does.
 pub struct Embedded {

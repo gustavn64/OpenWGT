@@ -37,6 +37,12 @@ pub fn encode(s: &str) -> Vec<u8> {
         .collect()
 }
 
+/// Whether Windows-1252 holds every character of `s`.
+#[must_use]
+pub fn holds(s: &str) -> bool {
+    decode(&encode(s)) == s
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;

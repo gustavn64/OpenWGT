@@ -1,0 +1,2 @@
+Bautipp:
+Stelle das Metronom auf 60 / 1 Sek. und verbinde es mit einem Zähler – schon hast du eine Uhr gebaut, die Sekunden zählt. Schnellere Einstellungen ergeben mit dem Bauteil Allerlei Geräusche, eingestellt auf Klatschen, einen Trommelrhythmus.

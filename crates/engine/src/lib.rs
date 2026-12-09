@@ -22,3 +22,6 @@ pub mod puzzle;
 pub mod script;
 pub mod sim;
 pub mod text;
+
+#[cfg(test)]
+pub(crate) mod l10n_tests;

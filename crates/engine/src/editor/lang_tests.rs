@@ -39,6 +39,12 @@ fn saved(e: &mut Editor) -> Vec<u8> {
     e.doc.save()
 }
 
+/// The language button's letter in the current language.
+fn language_letter() -> u8 {
+    let m = super::ui::mnemonic(crate::lang::tr("&Language:")).expect("a letter for the language button");
+    u8::try_from(m.to_ascii_uppercase()).expect("an ASCII letter")
+}
+
 /// The language button's letter pressed, and the host's part: the packs
 /// in the language it asks for handed over.
 fn next_language(e: &mut Editor, letter: u8) -> Lang {
@@ -94,8 +100,12 @@ fn the_widget_stays_as_the_language_changes() {
     assert_eq!(crate::lang::current(), Lang::Fr);
     let menu_fr = titles(&e);
     assert!(menu_fr != menu_en && menu_fr != menu_sv);
-    assert_eq!(next_language(&mut e, b'L'), Lang::En);
-    assert_eq!(titles(&e), menu_en);
+    // On through every other language, round to English.
+    for &lang in Lang::ALL[3..].iter().chain(&[Lang::En]) {
+        assert_eq!(next_language(&mut e, language_letter()), lang);
+        assert_eq!(crate::lang::current(), lang);
+        assert_eq!(titles(&e) == menu_en, lang == Lang::En, "{lang:?}'s menu");
+    }
     assert_eq!(saved(&mut e), before);
     e.key_down(VK_ESCAPE);
     assert!(e.settings.is_none());

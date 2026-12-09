@@ -1,0 +1,1 @@
+Schicke der Glühbirne ein EIN, ein JA oder irgendeine Zahl außer 0, und sie leuchtet. Sie ist einfach an oder aus; dimmen lässt sie sich nicht.

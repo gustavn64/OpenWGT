@@ -1,0 +1,2 @@
+Bautipp:
+Wie schnell kannst du tippen? Verbinde einen Tastendruck mit einem Zähler und den Zähler mit einem Gewinnprüfer, der gewinnt, wenn die Zahl größer oder gleich 50 ist. Der Zähler zeigt bis 999.

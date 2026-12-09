@@ -510,10 +510,11 @@ impl SettingsBox {
                 grey_check(s, font, r, tr("&Vim keys in the script editor"), on);
             }
         }
+        let name = self.lang.name();
         let language = if self.lang_from == LangFrom::Cd {
-            trf("Language: the CD's ({})", &[self.lang.name()])
+            trf("Language: the CD's ({})", &[name])
         } else {
-            format!("{} {}", tr("&Language:"), self.lang.name())
+            format!("{} {}", tr("&Language:"), name)
         };
         ui::button(
             s,
@@ -655,7 +656,9 @@ mod tests {
         assert_eq!(b.lang, Lang::Sv);
         assert_eq!(b.key(0x4c), Outcome::Language(Lang::Fr));
         assert_eq!(b.lang, Lang::Fr);
-        assert_eq!(b.key(0x4c), Outcome::Language(Lang::En));
+        for &lang in Lang::ALL[3..].iter().chain(&[Lang::En]) {
+            assert_eq!(b.key(0x4c), Outcome::Language(lang));
+        }
         assert_eq!(b.key(0x1b), Outcome::Close);
         assert_eq!(b.key(0x57), Outcome::None, "no CD to leave");
         b.lang_from = LangFrom::Pack;

@@ -1,0 +1,1 @@
+Stell dir den Umschalter wie eine Eisenbahnweiche für Daten vor: Zwei Gleise kommen herein, eines geht hinaus. Normalerweise kommt das obere Gleis durch. Schicke eine 1 oder ein JA in den Eingang oben, dann kommt stattdessen das untere Gleis durch.
