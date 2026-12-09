@@ -1,2 +1,2 @@
 Byggetip:
-Sæt kryds ved Skjul tallet, og lav en hemmelig kodelås: sammenlign taltastaturet med et lille trecifret tal, der holder koden, med en sammenligner sat til lig med, og send resultatet til en vind/tab-tjekker. Intet forlader taltastaturet, før der trykkes på ENTER.
+Sæt kryds ved Skjul tallet, og lav en hemmelig kodelås: sammenlign taltastaturet med et lille trecifret tal, med koden, med en sammenligner sat til lig med, og send resultatet til en vind/tab-tjekker. Intet forlader taltastaturet, før der trykkes på ENTER.

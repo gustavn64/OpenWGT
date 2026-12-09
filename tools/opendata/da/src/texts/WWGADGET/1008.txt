@@ -1,1 +1,1 @@
-Når indgangen tænder, sender stemmegaflen en kort, ren tone ud. Forbind den med en højttaler for at høre den.
+Når indgangen bliver TIL, sender stemmegaflen en kort, ren tone ud. Forbind den med en højttaler for at høre den.

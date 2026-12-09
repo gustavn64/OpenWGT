@@ -1,2 +1,2 @@
 Byggetip:
-Brug den til at se, hvornår noget når forbi et mål, for eksempel når en score kommer over 100. Hvis det også skal tælle at nå selve målet, så vælg større end eller lig med.
+Brug den til at se, hvornår noget kommer forbi et mål, for eksempel når en score kommer over 100. Hvis det også skal tælle at nå selve målet, så vælg større end eller lig med.

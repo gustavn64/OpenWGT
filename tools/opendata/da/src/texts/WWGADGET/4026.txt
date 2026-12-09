@@ -1,2 +1,2 @@
 Byggetip:
-Optag din egen stemme, der siger »Godt klaret!« (eller hent en kort 8-bit .WAV-fil) i indstillingerne, før du trykker på START. Forbind så optageren efter den del, der tjekker svaret, og videre til en højttaler.
+Optag din egen stemme, der siger »Godt klaret!« (eller indlæs en kort 8-bit .WAV-fil) i indstillingerne, før du trykker på START. Forbind så optageren efter den del, der tjekker svaret, og videre til en højttaler.
