@@ -1,0 +1,1 @@
+Mottakeren sender ut det senderen med samme kanalnavn sender, et PÅ/AV-signal, et tall eller et bilde, fra en annen oppfinnelse, til og med på en annen datamaskin. Til noe kommer, sender den AV og 0. Lampen: grå, ikke tilkoblet; rød, ingen sender; gul, senderen står stille; grønn, den går.

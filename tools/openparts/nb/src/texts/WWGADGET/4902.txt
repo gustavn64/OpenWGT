@@ -1,0 +1,2 @@
+Byggetips:
+Koble den inn mellom to deler: det som går inn i A, går videre ut av utgangen. Automatisk tilpasser tallene til skjermen; still inn Fra og til for å holde dem stille. Med 8× går linjene åtte ganger saktere enn med 1×, så du ser lengre tid.

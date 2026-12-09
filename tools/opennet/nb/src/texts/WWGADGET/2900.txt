@@ -1,0 +1,1 @@
+Senderen sender det du kobler inn i den, et PÅ/AV-signal, et tall eller et bilde, til alle mottakere med samme kanalnavn, i andre oppfinnelser, til og med på andre datamaskiner. Lampen: grå, ikke tilkoblet; rød, ingen mottaker; gul, en mottaker står stille; grønn, en mottaker går.
