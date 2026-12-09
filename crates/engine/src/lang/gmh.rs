@@ -33,9 +33,9 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "untitled.wgt" => "namelôs.wgt",
         // WinHelp.
         "Can't find help file\nIt should be in the same folder as Widget Workshop and be named WIDGET.HLP" => {
-            "Ich vinde den hëlfebrief niht\nEr sol in der selben laden ligen als Widget Workshop unde WIDGET.HLP heizen"
+            "Ich vinde den hëlfebrief niht\nEr sol in der sëlben laden ligen als Widget Workshop unde WIDGET.HLP heizen"
         }
-        "&Contents" => "&Begrif",
+        "&Contents" => "&Wëgewîser",
         "&Index" => "&Register",
         "I&ndex" => "Re&gister",
         "&Back" => "&Wider",
@@ -51,8 +51,8 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Display" => "&Zeige",
         // The port's Settings window.
         "Settings" => "Ordenunge",
-        "UI scale" => "Grôze",
-        "&Automatic (the display's)" => "&Selbe (des spiegels)",
+        "UI scale" => "Groeze",
+        "&Automatic (the display's)" => "&Sëlbe (des spiegels)",
         "&Enhancements" => "&Bezzerunge",
         "The parts tray shows a whole folder at once; windows drag whole." => {
             "Der schrîn zeiget ein ganzez vach ze mâle; vënster ziuhet man ganz."
@@ -239,7 +239,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
             "Wilt dû für wâr alliu rætsel als unerrâten zeichenen?\nDaz kanst dû niht wider nëmen\n"
         }
         "Can't find file: WIDGET.SLF\nIt must be in the same directory as Widget Workshop\n" => {
-            "Ich vinde den brief niht: WIDGET.SLF\nEr muoz in der selben laden ligen als Widget Workshop\n"
+            "Ich vinde den brief niht: WIDGET.SLF\nEr muoz in der sëlben laden ligen als Widget Workshop\n"
         }
         "There was an error while recording sound" => "Dô ich den schal merkte, misselanc ez",
         "Can`t open file" => "Der brief tuot sich niht ûf",

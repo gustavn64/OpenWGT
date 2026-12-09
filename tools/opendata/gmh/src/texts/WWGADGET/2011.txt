@@ -1,1 +1,1 @@
-Daz EINWEDER-tor (einweder daz ein oder daz ander, niht beide) hât zwêne îngenge unde einen ûzganc. Der ûzganc sagt JÂ (1), swenne rëht ein înganc JÂ ist. Sint si beide JÂ oder beide NEIN, sô sagt er NEIN (0). Ieglîchiu zal, diu niht 0 ist, gilt als JÂ.
+Daz EINWËDER-tor (einwëder daz ein oder daz ander, niht beide) hât zwêne îngenge unde einen ûzganc. Der ûzganc sagt JÂ (1), swenne rëht ein înganc JÂ ist. Sint si beide JÂ oder beide NEIN, sô sagt er NEIN (0). Ieglîchiu zal, diu niht 0 ist, gilt als JÂ.
