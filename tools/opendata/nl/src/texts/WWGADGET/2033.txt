@@ -1,0 +1,1 @@
+De Teller telt er één bij op elke keer dat zijn ingang verandert, en stuurt de stand uit.

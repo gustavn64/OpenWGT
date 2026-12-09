@@ -1,0 +1,2 @@
+Bouwtip:
+Meer dan vier kopieën nodig? Steek een van de uitgangen in een volgende Verdeler. Elke uitgang draagt nog steeds precies wat erin kwam, niet een deel ervan.

@@ -1,0 +1,1 @@
+Tik getallen in je uitvinding met de Cijfertoetsen, net als op een rekenmachine. Het schermpje heeft plaats voor 10 tekens, het minteken meegerekend. Stel eerst een begingetal in en tik dan nieuwe getallen terwijl de uitvinding draait.

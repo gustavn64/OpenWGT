@@ -1,0 +1,2 @@
+Bouwtip:
+De volgorde telt: het getal aan de zijkant wordt gedeeld door het getal bovenaan, dus 12 aan de zijkant en 4 bovenaan geeft 3. Delen door 0 laat de Deler vastlopen en geeft 0.

@@ -1,0 +1,2 @@
+Bouwtip:
+Vertel een verhaal regel voor regel: verbind een Toetsaanslag met een Teller en de Teller met een Berichtenlijst, en elke tik laat het volgende van de vier berichten zien.

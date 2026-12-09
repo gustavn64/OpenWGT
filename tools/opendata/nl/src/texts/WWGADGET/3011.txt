@@ -1,0 +1,2 @@
+Bouwtip:
+Zet de Metronoom op “60 / 1 sec.” en verbind hem met een Teller, en je hebt een klok gebouwd die seconden telt. Snellere standen, verbonden met Allerlei geluiden op “Klap”, maken een drumritme.

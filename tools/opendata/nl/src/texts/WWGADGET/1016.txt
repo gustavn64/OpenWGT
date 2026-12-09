@@ -1,0 +1,1 @@
+Stuur de Gloeilamp een AAN, een JA of een ander getal dan 0, en hij gaat branden. Hij is gewoon aan of uit; dimmen kan niet.

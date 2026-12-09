@@ -1,0 +1,1 @@
+Dit onderdeel bewaart vier berichten naar keuze (woorden, zinsdelen of korte zinnen), genummerd van 1 tot 4. Stuur het nummer van een bericht naar binnen om dat bericht te laten zien; stuur 0 (nul) om niets te laten zien.

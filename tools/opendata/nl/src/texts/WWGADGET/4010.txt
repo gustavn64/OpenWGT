@@ -1,0 +1,2 @@
+Bouwtip:
+Een NIET-poort maakt van aan uit: verbind een Dynamietontsteker via de poort met een Gloeilamp, en de lamp blijft branden tot de ontsteker wordt ingedrukt. Zet er een achter een EN- of OF-poort en je krijgt een NIET-EN- of een NIET-OF-poort.

@@ -1,0 +1,1 @@
+Het Driecijferig getal stuurt elk heel getal van 0 tot 999 uit. Terwijl je uitvinding draait, klik je op de pijltjes boven en onder elk cijfer om het te veranderen.

@@ -1,0 +1,2 @@
+Bouwtip:
+Laat de munt steeds opgooien met een Lichtschakelaar en stuur de uitkomst naar een Totalisator op “Gemiddelde”: hoe meer worpen, hoe dichter het gemiddelde bij 0,5 komt – half kop, half munt.

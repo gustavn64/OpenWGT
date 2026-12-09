@@ -1,0 +1,40 @@
+OpenWGT – een open engine voor Widget Workshop
+
+Een vrije en open manier om op de computers van nu uitvindingen te blijven bouwen. Dit zijn de mensen en onderdelen die het op je scherm brengen:
+
+
+OpenWGT:
+
+gustavn64
+gustavn.se/openwgt
+
+De port waarop het voortbouwt:
+
+Doridian
+github.com/Doridian/GadgetGenerator
+
+OpenWGT voegt zijn eigen vrije pakketten toe, allemaal gemaakt voor het project:
+
+OpenWGFX
+de plaatjes
+
+OpenWSFX
+de geluiden
+
+OpenWDATA
+de teksten
+
+Gebouwd in Rust, met winit, wgpu en cpal
+
+Vrije software:
+
+OpenWGT wordt uitgebracht onder de GNU Affero General Public License, versie 3 of (als je wilt) een latere versie. Je mag het lezen, veranderen en delen.
+
+De lettertypen: MS Sans Serif en Small Fonts uit Wine, onder de GNU LGPL 2.1 of later, en Widget Sans, gemaakt van Liberation Sans, onder de SIL Open Font License 1.1.
+
+Speciaal bedankt:
+
+iedereen die zijn Widget Workshop-cd heeft bewaard
+en iedereen die nog steeds uitvindingen bouwt
+
+Widget Workshop is (c) 1995 Maxis. Widget Workshop en Maxis zijn handelsmerken van hun respectieve eigenaars. OpenWGT is een onofficieel project en is niet aan hen verbonden of door hen goedgekeurd.

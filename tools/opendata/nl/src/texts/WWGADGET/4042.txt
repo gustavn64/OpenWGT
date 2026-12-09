@@ -1,0 +1,2 @@
+Bouwtip:
+Een Luidspreker kan ook een getal spelen: verbind hem meteen met een Schuifregelaar of een Driecijferig getal en hij speelt een toon van zoveel hertz (440 is de A waarop muzikanten stemmen). Een JA-signaal geeft een lage brom zolang het aan staat.

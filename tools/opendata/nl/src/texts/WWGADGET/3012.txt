@@ -1,0 +1,2 @@
+Bouwtip:
+Gebruik een Lichtschakelaar als hoofdschakelaar: verbind hem samen met je signaal met een EN-poort, en het signaal komt alleen door zolang de schakelaar aan staat. Kies “Begin AAN” als hij aan moet staan bij de start.

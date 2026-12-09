@@ -1,0 +1,2 @@
+Bouwtip:
+Wil je drie of meer getallen optellen, stuur dan het antwoord van de ene Opteller naar de volgende Opteller. Elke Opteller doet ongeveer een seconde over zijn som, dus lange kettingen hebben even nodig.

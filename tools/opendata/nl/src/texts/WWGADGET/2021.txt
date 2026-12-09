@@ -1,0 +1,1 @@
+De Vergelijker vergelijkt het getal links (het eerste) met het getal bovenaan (het tweede). Jij kiest de test: gelijk, niet gelijk, groter dan, kleiner dan, groter dan of gelijk aan, of kleiner dan of gelijk aan. Klopt de test, dan stuurt hij WAAR (1) uit, anders ONWAAR (0).

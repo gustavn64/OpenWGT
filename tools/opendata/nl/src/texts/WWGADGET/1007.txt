@@ -1,0 +1,1 @@
+Een getal nodig dat niemand kan raden? De Toevalsgenerator kiest er een voor je. Hij kan één getal maken of steeds nieuwe blijven maken, en jij bepaalt uit welk bereik ze komen.

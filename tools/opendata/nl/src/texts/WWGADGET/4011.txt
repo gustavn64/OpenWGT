@@ -1,0 +1,2 @@
+Bouwtip:
+XOF werkt als het licht in een trappenhuis met een schakelaar aan elk eind: verbind er twee Lichtschakelaars mee en een Gloeilamp met de uitgang, en welke schakelaar je ook omzet, het licht verandert.

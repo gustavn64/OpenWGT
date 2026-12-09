@@ -1,0 +1,2 @@
+Bouwtip:
+Geef een puzzel een tijdslimiet: verbind een Stopwatch op “Seconden” met een Winstcontrole die de uitvinding laat eindigen met het verliesgeluid als het getal 60 bereikt. Een tweede Winstcontrole met het winstgeluid kan op het goede antwoord letten.

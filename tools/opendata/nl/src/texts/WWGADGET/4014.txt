@@ -1,0 +1,2 @@
+Bouwtip:
+Gebruik hem om te zien wanneer iets een doel voorbij gaat, zoals een score die boven de 100 komt. Moet het doel zelf halen ook meetellen, kies dan “groter dan of gelijk aan”.

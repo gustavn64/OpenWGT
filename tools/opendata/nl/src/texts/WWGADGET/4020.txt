@@ -1,0 +1,2 @@
+Bouwtip:
+Het Kanon rekent in meters: zet een Omrekenaar op “Meter naar voet” achter zijn uitgang Afstand of Hoogte, en je krijgt het antwoord in voet. “Kilogram naar pond” doet hetzelfde voor gewichten.

@@ -1,0 +1,2 @@
+Bouwtip:
+Laat het Hart op “AAN als het klopt” staan en verbind het met een Gloeilamp: het hart van een gerbil laat hem flikkeren, dat van een schildpad laat hem nauwelijks knipperen. Zet de uitgang op “Hartslag” of “Gewicht hart (kg)” om de getallen in je rekenwerk te gebruiken.

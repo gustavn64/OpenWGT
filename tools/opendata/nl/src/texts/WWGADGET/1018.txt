@@ -1,0 +1,1 @@
+De Kleurenmenger werkt als één enkele, heel grote stip op je scherm. Stuur getallen van 0 tot 100 naar zijn ingangen voor rood, groen en blauw: hoe groter het getal, hoe meer van die kleur. Meng de drie en je kunt bijna elke kleur maken.

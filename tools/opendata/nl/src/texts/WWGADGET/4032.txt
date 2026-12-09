@@ -1,0 +1,1 @@
+De Muisknop is aan zolang er een muisknop ingedrukt wordt gehouden, waar je ook klikt – zelfs op andere onderdelen. De klik op START telt niet mee: het onderdeel wacht tot je de knop hebt losgelaten voordat het gaat luisteren.

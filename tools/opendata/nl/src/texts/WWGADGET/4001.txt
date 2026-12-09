@@ -1,0 +1,2 @@
+Bouwtip:
+Op “Grootste” of “Kleinste” onthoudt de Totalisator de hoogste of laagste waarde die een veranderend onderdeel heeft bereikt, zoals het grootste getal dat een Toevalsgenerator tot nu toe heeft gekozen. Met een Tweewegverdeler kunnen twee Totalisators hetzelfde onderdeel in de gaten houden.

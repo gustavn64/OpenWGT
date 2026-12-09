@@ -1,0 +1,2 @@
+Bouwtip:
+Een EN-poort maakt een veiligheidsslot met twee toetsen: verbind er twee Toetsaanslagen mee, en hij zegt alleen JA zolang beide toetsen ingedrukt zijn. Voor meer dan twee voorwaarden stuur je de uitgang van de ene poort naar een volgende EN-poort.

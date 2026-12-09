@@ -1,0 +1,1 @@
+De NIET-poort heeft één ingang en één uitgang, en de uitgang zegt altijd het tegenovergestelde van de ingang: JA erin geeft NEE eruit, NEE erin geeft JA eruit. Elk getal behalve 0 telt als JA.
