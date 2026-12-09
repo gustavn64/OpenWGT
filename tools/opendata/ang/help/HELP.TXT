@@ -324,7 +324,7 @@ keywords: sweg, swegbyme, gehlyd, deora stefna, mislice swegas, stefnforca, sweg
 ## Leaf 2
 - **Stefnforca** - sent ut scortne, hlutorne sweg ælce siþe þe his ingang wyrþ on. Þu ceosest þone sweg.
 - **Swegwritere** - pleagaþ eft sweg þe þu sylf write oþþe of .WAV-gewrite hlode. Loca on [Þine agene swegas writan](#recording).
-- **Swegbregdere** - wendeþ sweg þe þurh hine færþ: heahran, lægran oþþe underbæc.
+- **Swegbregdere** - wendeþ sweg þe þurh hine færþ: hyrran, deopran oþþe underbæc.
 
 Þære Swegbyman sweg and þæs weorchuses agen gehlyd magon beon geswigode mid þam Sweg-cnæpe on þam [Steorboxe](#control-box). Loca eac on [Hwæt on wire færþ](#values).
 
