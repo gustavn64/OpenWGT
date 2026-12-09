@@ -271,18 +271,18 @@ keywords: stücke, geziuc, zëdel der stücke
 
 Hie sint diu siben vach des [schrînes](#tray), unde waz dar inne ist:
 
-- [Zeigestücke](#display-parts): Lampe, Varwemischære, Riemenschrift, Bildewërfære, Drîziferzeiger, Zehenziferzeiger unde, ist diu bezzerunge an, der [Swancschouwære](#oscilloscope).
+- [Zeigestücke](#display-parts): Lampe, Varwemischære, Riemenschrift, Bildewërfære, Drîziferzeiger, Zëhenziferzeiger unde, ist diu bezzerunge an, der [Swancschouwære](#oscilloscope).
 - [Zîtstücke](#timer-parts): Ziferûr, Zîtmëzzære, Mâzslac.
 - [Schalstücke](#sound-parts): Schalkêrære, Tierstimmen, Allerhande schal, Schallære, Dôngabel, Merkære, Schalwandelære.
 - [Zalstücke](#number-parts): Ziferbrët, Drîziferzal, Zeler, Kleiniu drîziferzal, Rigel, Zuolegære, Abenëmære, Manecvaltære, Teiler, Phenningwurf, Zalwürfel, Rechenære, Gelîchære, Rechenkünste, Wîte/Rûm, Wandelære unde diu UNDE-, ODER-, EINWËDER- unde NIHT-tor.
 - [Kêrstücke](#switch-parts): Liehtkêrære, Knopfdruc, Mûsknopf, Mûswëcmëzzære, Donerstempfel, Wëhselære unde Zwîgabel, Drîgabel unde Viergabel.
-- [Wortstücke](#text-parts): Schrift, Mærezëdel, Kündebrët unde zehen Klëbebilde.
+- [Wortstücke](#text-parts): Schrift, Mærezëdel, Kündebrët unde zëhen Klëbebilde.
 - [Wunderstücke](#super-parts): Sigeprüevære, Swenkel, Swærekamer, Donerbühse, Hërze, Sunnenrinc unde, ist diu bezzerunge an, [Sendære unde Enphâhære](#network-parts).
 
 Ieglîchez stücke seit ouch sëlbe, waz ez ist: drücke ûf der tavel zwir dar ûf unde lis sîn [vënster Ordenunge](#settings).
 
 = Zeigestücke {#display-parts}
-keywords: zeigen, lampe, varwemischære, varwe, riemenschrift, bilde, bildewërfære, drîziferzeiger, zehenziferzeiger, swancschouwære
+keywords: zeigen, lampe, varwemischære, varwe, riemenschrift, bilde, bildewërfære, drîziferzeiger, zëhenziferzeiger, swancschouwære
 
 Daz vach mit dem spiegel. Disiu stücke zeigent, waz dîn vunt tuot.
 
@@ -294,7 +294,7 @@ Daz vach mit dem spiegel. Disiu stücke zeigent, waz dîn vunt tuot.
 
 ## Daz ander blat
 - **Drîziferzeiger** - zeiget ganze zal von -99 unz 999. Ein rôtez X seit, daz diu zal dar în niht gât.
-- **Zehenziferzeiger** - zeiget grôze zal unde zal mit teilen, unz an zehen buochstaben.
+- **Zëhenziferzeiger** - zeiget grôze zal unde zal mit teilen, unz an zëhen buochstaben.
 - **Swancschouwære** - mit der [bezzerunge](#openwgt-settings) an: zeichent zwêne îngenge als zîlen, die alle zît vür sich gânt. Sich [Der Swancschouwære](#oscilloscope).
 
 Rât: die wîle dû bûwest, bint ein zeigestücke an einen ûzganc, sô sihest dû, waz daz stücke sendet. Sich ouch [Zalstücke](#number-parts) unde [Wortstücke](#text-parts).
@@ -318,7 +318,7 @@ Daz vach mit dem ôren. Gedenke: schal hoeret man niht, ê er ze einem **Schall�
 ## Daz êrste blat
 - **Schalkêrære** - wirt AN, swenne er durch dîn hoerrôr einen lûten schal hoeret, als einen klapf mit den handen, unde blîbet AN, unz der vunt stille stêt. Dû maht kiesen, wie scharpfe er hoeret.
 - **Tierstimmen** - swenne ir înganc an gât, sô sendent si einen hunt, eine katzen, einen hanen oder eine kuo.
-- **Allerhande schal** - daz sëlbe, mit zehen schallen ze kiesen, als ein brummen, eine glocken, einen klapf oder einen gouch.
+- **Allerhande schal** - daz sëlbe, mit zëhen schallen ze kiesen, als ein brummen, eine glocken, einen klapf oder einen gouch.
 - **Schallære** - lât allen schal hoeren, der ze im kumt. Sendest dû im eine zal, sô lât er einen dôn mit sô vil hertz hoeren (440 ist daz A, dar nâch die spilliute ir seiten rihtent).
 
 ## Daz ander blat
@@ -394,7 +394,7 @@ Daz vach mit dem buochstaben A.
 - **Kündebrët** - zeiget ein lengerez mære, daz dû sëlbe schrîbest, die wîle sîn înganc AN ist.
 
 ## Daz ander blat unz an daz vierde
-- **Klëbebilde** - zehen bilde, die dînen vunt niht wan schoene machent. Si sint an niht gebunden.
+- **Klëbebilde** - zëhen bilde, die dînen vunt niht wan schoene machent. Si sint an niht gebunden.
 
 Rætsel nützent Schrift unde Kündebrët, daz si dir sagen, waz dû tuon solt. Sich [Rætsel errâten](#puzzles).
 
@@ -702,7 +702,7 @@ Ist ein **Schallære** an daz ende dîner schalstücke gebunden? Ist der knopf S
 Diu stücke tuont niht wan, die wîle der vunt loufet: drücke ê LOUF. Wil ein stücke sich niht rücken noch liuhten, die wîle dû bûwest, sô ist ez lîhte von einem [rætsel](#puzzles) beslozzen.
 
 ## Ein zeigestücke zeiget ein rôtez X
-Diu zal gât niht dar în, oder ein stücke mohte kein antwurt vinden (teilen durch 0, ze bîspël). Versuoche den Zehenziferzeiger umbe grôze zal.
+Diu zal gât niht dar în, oder ein stücke mohte kein antwurt vinden (teilen durch 0, ze bîspël). Versuoche den Zëhenziferzeiger umbe grôze zal.
 
 ## Ich sihe mînen vunt niht mêr
 Nim die hant (oder halt Ctrl), sô rückest dû in wider hër, oder kius **Wandel > Rihte die tavel ...**.

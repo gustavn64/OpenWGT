@@ -131,7 +131,7 @@ References).
 | Metronome | Mâzslac | stm. |
 | Light Switch | Liehtkêrære | stm. |
 | Three-Digit Display | Drîziferzeiger | stm. |
-| Ten-Digit Display | Zehenziferzeiger | stm. |
+| Ten-Digit Display | Zëhenziferzeiger | stm. |
 | Slider | Rigel | stm. |
 | Light Bulb | Lampe | swf. |
 | Heart | Hërze | swn. |
@@ -777,7 +777,7 @@ rare word may still be missing.
 - **Schallære** stm. 'Speaker (part)': ATTESTED: Lexer 2,643; Lexer: talker, braggart; sense extended to the Speaker part
 - **schalstücke** stn. 'sound part': COINED; glossary folder name: schal + stücke
 - **schalvâhære** stm. 'microphone': COINED; schal + vâhen 'catch' + -ære; recurring, see newterms-texts.md
-- **Schalwandelære** stm. 'Sound Transformer (part)': COINED; schal + wandelære
+- **Schalwandelære** stm. 'Sound Transformer (part)': COINED; schal + wandeln + -ære 'changer' (Lexer's wandelære/wandeler stm. means 'traveller'; here a new agent noun from wandeln)
 - **schar** stf. 'set, group': ATTESTED: Lexer 2,661
 - **scharpf** adj. 'sharp': ATTESTED: Lexer 2,666; extended: sensitive
 - **scheiden** stv. 'decide': ATTESTED: Lexer 2,684; Lexer scheiden stv. red. II.; scheiden stn.; scheiden swv.
@@ -883,7 +883,7 @@ rare word may still be missing.
 - **swanc** stm. 'swing; wave': ATTESTED: Lexer 2,1334; Lexer swanc; swanc -ges -kes stm.; swanc adj.
 - **Swancschouwære** stm. 'Oscilloscope (part)': COINED; swanc + schouwære: swing-viewer
 - **swëben** swv. 'float': ATTESTED: Lexer 2,1347; Lexer swëben, sweben swv.
-- **swëdisch** adj. 'Swedish': COINED; from Swëde (Swede) + -isch, after englisch/walhisch
+- **swëdisch** adj. 'Swedish': COINED; modern adjective in -isch after englisch/walhisch; Lexer has no entry for the Swedes (its swëde stfn. 'eye-salve' is unrelated)
 - **Swenkel** stm. 'Pendulum (part)': ATTESTED: Lexer 2,1360; Lexer: swinging thing (bell clapper); part name for the Pendulum
 - **swenken** swv. 'swing': ATTESTED: Lexer 2,1360; Lexer swenken swv.
 - **swinden** stv. 'wane, vanish': ATTESTED: Lexer 2,1376
@@ -1059,7 +1059,7 @@ rare word may still be missing.
 - **zapfe** swm. 'plug': ATTESTED: Lexer 3,1030; Lexer zapfe swm.
 - **zëdel** stswf. 'note, slip': ATTESTED: Lexer 3,1039; Lexer zëdel stswf. m. n. swm.; extended: menu, list
 - **zehant** adv. 'at once': ATTESTED: Lexer 3,1041; Lexer ze-hant adv.
-- **Zehenziferzeiger** stm. 'Ten-Digit Display (part)': COINED; zëhen + zifer + zeiger
+- **Zëhenziferzeiger** stm. 'Ten-Digit Display (part)': COINED; zëhen + zifer + zeiger
 - **zeichen** stn. 'sign; signal': ATTESTED: Lexer 3,1046; Lexer zeichen stn.; zeichen; zeichen swv.; extended: signal
 - **zeichenen** swv. 'mark': ATTESTED: Lexer 3,1047; Lexer zeichenen swv.
 - **zeigen** swv. 'show': ATTESTED: Lexer 3,1049

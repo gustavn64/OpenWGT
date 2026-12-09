@@ -9,7 +9,7 @@
  ],
  "menu": null,
  "class": null,
- "title": "Zehenziferzeiger ",
+ "title": "Zëhenziferzeiger ",
  "font": [
   8,
   "MS Sans Serif"
@@ -42,7 +42,7 @@
   {
    "id": 101,
    "class": "static",
-   "text": "Zehenziferzeiger ",
+   "text": "Zëhenziferzeiger ",
    "rect": [
     4,
     -58,
