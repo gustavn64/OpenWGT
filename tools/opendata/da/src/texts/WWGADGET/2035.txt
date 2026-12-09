@@ -1,0 +1,1 @@
+Billedprojektoren viser billeder fra et af seks billedsæt, så dine opfindelser får lidt kulør. Hvert billede i et sæt har et nummer: send nummeret ind for at vise billedet.

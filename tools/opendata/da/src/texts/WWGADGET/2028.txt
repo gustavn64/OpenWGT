@@ -1,0 +1,1 @@
+Denne del gemmer fire beskeder, som du selv vælger (ord, udtryk eller korte sætninger), nummereret fra 1 til 4. Send en beskeds nummer ind for at vise beskeden; send 0 (nul) ind for ikke at vise noget.

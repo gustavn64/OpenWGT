@@ -1,0 +1,2 @@
+Byggetip:
+Fortæl en historie en linje ad gangen: forbind et tastetryk med en tæller og tælleren med en beskedliste, så viser hvert tryk den næste af de fire beskeder.

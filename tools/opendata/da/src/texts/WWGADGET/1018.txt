@@ -1,0 +1,1 @@
+Farveblanderen virker som en enkelt, meget stor prik på din skærm. Send tal fra 0 til 100 ind i dens røde, grønne og blå indgang: jo større tallet er, jo mere af den farve. Bland de tre, og du kan lave næsten enhver farve.

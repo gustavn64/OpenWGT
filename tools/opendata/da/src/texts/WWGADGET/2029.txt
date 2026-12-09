@@ -1,0 +1,1 @@
+Denne del måler i centimeter, hvor langt musen bevæger sig, mens du holder en museknap nede. Forbind den med det ticifrede display for også at se dele af en centimeter.

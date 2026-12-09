@@ -1,0 +1,1 @@
+Museknappen er TIL, mens en hvilken som helst museknap holdes nede, uanset hvor du klikker – også på andre dele. Klikket på START tæller ikke: delen venter, til du har sluppet knappen, før den begynder at lytte.

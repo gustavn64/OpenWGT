@@ -1,0 +1,1 @@
+XELLER-gaten (eksklusiv ELLER) har to indgange og én udgang. Udgangen siger JA (1), når præcis én indgang er JA. Når begge er JA, eller begge er NEJ, siger den NEJ (0). Ethvert andet tal end 0 tæller som JA.

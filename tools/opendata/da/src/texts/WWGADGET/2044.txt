@@ -1,0 +1,1 @@
+Kurveskriveren tegner en kurve over et tal, efterhånden som tiden går. Du bestemmer, hvilket talområde den viser, og hvor lang tid det tager at fylde kurven. Et 1 eller SAND på den øverste indgang visker kurven ud og begynder forfra.

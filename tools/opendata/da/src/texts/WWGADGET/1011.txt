@@ -1,0 +1,1 @@
+Metronomen holder en jævn takt og sender en kort TIL-puls ud ved hvert slag. Du vælger, hvor mange slag den slår i minuttet.

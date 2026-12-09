@@ -1,0 +1,2 @@
+Byggetip:
+Forbind tre lyskontakter med den røde, grønne og blå indgang: hver af dem tilføjer sin farve med fuld styrke, så du kan blande otte farver. Til et lysshow kan du fodre indgangene fra tilfældighedsgeneratorer sat til 1-100.

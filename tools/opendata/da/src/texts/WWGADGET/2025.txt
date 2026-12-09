@@ -1,0 +1,1 @@
+Tænk på omskifteren som et sporskifte for data: to spor kommer ind, ét går ud. Normalt slipper det øverste spor igennem. Send et 1 eller JA ind i indgangen foroven, så slipper det nederste spor igennem i stedet.

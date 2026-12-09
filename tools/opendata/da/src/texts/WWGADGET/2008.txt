@@ -1,0 +1,1 @@
+OG-gaten har to indgange og én udgang. Kun når den første indgang OG den anden indgang begge er JA, siger udgangen JA (1); i alle andre tilfælde siger den NEJ (0). Ethvert andet tal end 0 tæller som JA.

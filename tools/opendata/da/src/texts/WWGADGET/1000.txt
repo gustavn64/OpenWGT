@@ -1,0 +1,1 @@
+Med pendulet kan du finde ud af, hvad der bestemmer, hvor lang tid én svingning tager. Skift længden og tyngdekraften, og svingningstiden kan ændre sig meget. Prøv også at skifte vægten: det gør ingen forskel overhovedet.

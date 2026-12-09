@@ -1,0 +1,2 @@
+Byggetip:
+Giv en gåde en tidsgrænse: forbind et stopur sat til Sekunder med en vind/tab-tjekker, der standser opfindelsen med taberlyden, når tallet når 60. En anden tjekker med vinderlyden kan holde øje med det rigtige svar.

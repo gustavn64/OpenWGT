@@ -1,0 +1,2 @@
+Byggetip:
+Hvor hurtigt kan du trykke? Forbind et tastetryk med en tæller og tælleren med en vind/tab-tjekker, der er sat til at vinde, når tallet er større end eller lig med 50. Tælleren viser op til 999.

@@ -1,0 +1,2 @@
+Byggetip:
+Hvert stik kan kun have én ledning, så når en udgang skal to steder hen, sætter du en tovejsfordeler imellem. Begge udgange bærer hele værdien – intet bliver halveret.

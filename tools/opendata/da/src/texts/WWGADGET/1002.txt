@@ -1,0 +1,1 @@
+Affyr kanonen, og udforsk fart, afstand og tyngdekraft. Kuglen skydes lige ud og falder, mens den flyver. Højder og afstande kommer ud i meter, farter i kilometer i timen.

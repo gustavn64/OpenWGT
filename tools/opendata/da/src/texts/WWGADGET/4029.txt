@@ -1,0 +1,2 @@
+Byggetip:
+Den måler kun, mens en museknap holdes nede, så hold en knap nede, og følg en vej på skærmen for at måle den i centimeter. Tilføj en sammenligner og en vind/tab-tjekker for at afslutte spillet, når du har kruset 250 centimeter.

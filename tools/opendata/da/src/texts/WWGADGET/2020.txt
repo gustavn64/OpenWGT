@@ -1,0 +1,1 @@
+Omregneren regner mål om fra amerikanske enheder til metriske og tilbage igen: grader Fahrenheit og Celsius, fod og meter, pund og kilogram.

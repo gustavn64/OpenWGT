@@ -1,0 +1,1 @@
+Minusmaskinen trækker tallet foroven fra tallet til venstre og sender forskellen ud.

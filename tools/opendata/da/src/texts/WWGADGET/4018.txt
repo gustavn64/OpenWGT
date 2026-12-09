@@ -1,0 +1,2 @@
+Byggetip:
+Gang med et fast tal fra et trecifret tal for at skifte enhed, for eksempel med 60 for at lave minutter om til sekunder eller med 100 for at lave meter om til centimeter.

@@ -1,0 +1,1 @@
+Et tal går ind i denne del, og den kan regne på syv måder med det: kvadratrod, kvadrat, fakultet, sinus, cosinus, tangens eller afrunding ned til et helt tal.

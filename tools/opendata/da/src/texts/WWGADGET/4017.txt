@@ -1,0 +1,2 @@
+Byggetip:
+Rækkefølgen betyder noget: minusmaskinen trækker tallet foroven fra tallet på siden. Sæt 10 på siden og 3 foroven for at få 7; byt om på ledningerne, så får du -3.

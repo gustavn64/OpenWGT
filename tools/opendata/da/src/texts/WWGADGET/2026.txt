@@ -1,0 +1,1 @@
+Med optageren kan du optage en lyd eller hente en fra en .WAV-fil, på op til omkring tre et halvt sekund, og så spille den gennem en højttaler. For at optage skal du have et lydkort og en mikrofon eller en anden lydindgang.

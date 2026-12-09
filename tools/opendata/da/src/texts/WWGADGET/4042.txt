@@ -1,0 +1,2 @@
+Byggetip:
+En højttaler kan også spille et tal: forbind den direkte med en skyder eller et trecifret tal, så spiller den en tone på så mange hertz (440 er det A, musikere stemmer efter). Et JA-signal giver en dyb brummen, så længe det er til.

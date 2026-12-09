@@ -1,0 +1,1 @@
+ELLER-gaten har to indgange og én udgang. Hvis mindst én indgang er JA, siger udgangen JA (1); kun når begge indgange er NEJ, siger den NEJ (0). Ethvert andet tal end 0 tæller som JA.

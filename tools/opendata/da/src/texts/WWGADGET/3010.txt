@@ -1,0 +1,2 @@
+Byggetip:
+Giv hver spiller en tast: forbind et tastetryk sat til A og et sat til L med to tællere, og se, hvem der kan trykke hurtigst. Det virker også at klikke på tasten med musen.

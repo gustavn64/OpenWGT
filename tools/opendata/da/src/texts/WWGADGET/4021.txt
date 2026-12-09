@@ -1,0 +1,2 @@
+Byggetip:
+En sammenligner gør ethvert tal til et JA eller NEJ. Sæt en grænse på dens øverste indgang med et trecifret tal, og forbind resultatet med en elpære eller en lyddel, så har du et advarselslys, en alarm eller en målstreg.

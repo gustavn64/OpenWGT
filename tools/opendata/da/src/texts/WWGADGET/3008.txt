@@ -1,0 +1,2 @@
+Byggetip:
+Hver gang indgangen tænder, spiller stemmegaflen en kort tone. Byg et lille klaviatur: flere stemmegafler sat til forskellige toner, hver med sit eget tastetryk og sin egen højttaler.

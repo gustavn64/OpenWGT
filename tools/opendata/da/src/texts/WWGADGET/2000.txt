@@ -1,0 +1,1 @@
+Vælg en af de ni planeter i solsystemet, så sender den fakta om planeten ud som tal, for eksempel dens størrelse, længden af dens døgn og år eller dens afstand til Solen.

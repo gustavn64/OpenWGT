@@ -1,0 +1,1 @@
+Digitaluret læser tiden fra din computers eget ur og kan vise den som 12-timers eller 24-timers tid.

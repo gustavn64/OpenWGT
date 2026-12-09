@@ -1,0 +1,2 @@
+Byggetip:
+Brug den til at advare, når noget falder for lavt, for eksempel når en nedtælling løber ud. Hvis det også skal tælle at nå selve grænsen, så vælg mindre end eller lig med.

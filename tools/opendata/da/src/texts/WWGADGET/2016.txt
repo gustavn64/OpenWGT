@@ -1,0 +1,1 @@
+Plusmaskinen lægger sine to indgangstal sammen og sender summen ud.

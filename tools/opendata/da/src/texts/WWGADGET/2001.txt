@@ -1,0 +1,1 @@
+Sumtælleren holder øje med hvert tal, den får. Den kan fortælle dig deres sum, deres gennemsnit, det største eller det mindste; du vælger hvilket.

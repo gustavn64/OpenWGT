@@ -1,0 +1,2 @@
+Byggetip:
+Kanonen regner i meter: sæt en omregner sat til Meter til fod efter dens udgang Afstand eller Højde for at få svaret i fod. Kilogram til pund gør det samme for vægte.

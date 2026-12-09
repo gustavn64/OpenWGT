@@ -1,0 +1,1 @@
+Få tastaturet med i din opfindelse med tastetrykket. Hvert tastetryk lytter efter én tast, som du vælger, et bogstav eller et ciffer. Du kan også klikke på det med musen.
