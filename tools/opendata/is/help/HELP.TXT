@@ -489,7 +489,7 @@ Dómarinn, í flipanum [Ofurhlutir](#super-parts), lætur uppfinningu enda af sj
 Í stillingunum hans velurðu eftir hverju hann bíður:
 
 - **Sigur ef hún er: Satt eða Ósatt** – hann bíður þess að kveikt (eða slökkt) sé á inntakinu.
-- **Sigur/tap ef hún er:** jöfn, ekki jöfn, stærri en, minni en, stærri en eða jöfn, eða minni en eða jöfn **tölunni** sem þú skrifar.
+- **Sigur/tap ef hún er:** sú sama og, ekki sú sama og, stærri en, minni en, ekki minni en eða ekki stærri en **talan** sem þú skrifar.
 
 og hvað hann spilar:
 

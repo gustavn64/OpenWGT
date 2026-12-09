@@ -162,7 +162,7 @@
   {
    "id": 109,
    "class": "button",
-   "text": "jöfn3",
+   "text": "sú sama og3",
    "rect": [
     11,
     102,
@@ -174,7 +174,7 @@
   {
    "id": 110,
    "class": "button",
-   "text": "ekki jöfn3",
+   "text": "ekki sú sama og3",
    "rect": [
     11,
     113,
@@ -210,7 +210,7 @@
   {
    "id": 113,
    "class": "button",
-   "text": "stærri en eða jöfn3",
+   "text": "ekki minni en3",
    "rect": [
     11,
     146,
@@ -222,7 +222,7 @@
   {
    "id": 114,
    "class": "button",
-   "text": "minni en eða jöfn3",
+   "text": "ekki stærri en3",
    "rect": [
     11,
     157,

@@ -138,7 +138,7 @@
   {
    "id": 108,
    "class": "button",
-   "text": "jöfn1",
+   "text": "sú sama og1",
    "rect": [
     15,
     126,
@@ -150,7 +150,7 @@
   {
    "id": 109,
    "class": "button",
-   "text": "ekki jöfn1",
+   "text": "ekki sú sama og1",
    "rect": [
     98,
     126,
@@ -162,7 +162,7 @@
   {
    "id": 110,
    "class": "button",
-   "text": "minni en eða jöfn1",
+   "text": "ekki stærri en1",
    "rect": [
     98,
     115,
@@ -174,7 +174,7 @@
   {
    "id": 111,
    "class": "button",
-   "text": "stærri en eða jöfn1",
+   "text": "ekki minni en1",
    "rect": [
     98,
     104,

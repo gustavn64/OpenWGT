@@ -1,2 +1,2 @@
 Smíðaráð:
-Stilltu úttakið á „Tímar frá miðnætti“ og tengdu klukkuna við hliðarinntak á Sambera, með Litla þriggja stafa tölu stillta á 21 að ofan. Veldu „stærri en eða jöfn“, og þá getur Ljósaskilti minnt alla á að það sé kominn háttatími.
+Stilltu úttakið á „Tímar frá miðnætti“ og tengdu klukkuna við hliðarinntak á Sambera, með Litla þriggja stafa tölu stillta á 21 að ofan. Veldu „ekki minni en“, og þá getur Ljósaskilti minnt alla á að það sé kominn háttatími.
