@@ -1,0 +1,167 @@
+{
+ "2": {
+  "header": [
+   0,
+   0
+  ],
+  "items": [
+   {
+    "id": 32784,
+    "text": " ",
+    "flags": 1
+   }
+  ]
+ },
+ "3": {
+  "header": [
+   0,
+   0
+  ],
+  "items": [
+   {
+    "popup": "&Brief",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57600,
+      "text": "&Niuwez",
+      "flags": 0
+     },
+     {
+      "id": 57601,
+      "text": "&Tuo ûf...",
+      "flags": 0
+     },
+     {
+      "id": 32771,
+      "text": "Hol ein rætsel...",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57603,
+      "text": "&Behalt",
+      "flags": 1
+     },
+     {
+      "id": 57604,
+      "text": "Behalt &als...",
+      "flags": 0
+     },
+     {
+      "id": 32772,
+      "text": "Kêre wider",
+      "flags": 1
+     },
+     "-",
+     {
+      "id": 32773,
+      "text": "Hol einen lëdigen vunt...",
+      "flags": 0
+     },
+     {
+      "id": 32774,
+      "text": "Behalt als lëdigen vunt",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57608,
+      "text": "Beschouwe die ûzschrift",
+      "flags": 0
+     },
+     {
+      "id": 57606,
+      "text": "Ordenunge der ûzschrift...",
+      "flags": 0
+     },
+     {
+      "id": 57607,
+      "text": "Schrîp ûz",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57665,
+      "text": "&Var hin",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "&Wandel",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57643,
+      "text": "&Nim wider",
+      "flags": 1
+     },
+     "-",
+     {
+      "id": 32777,
+      "text": "Rûme die tavel",
+      "flags": 0
+     },
+     {
+      "id": 32778,
+      "text": "Tilge alle dræte",
+      "flags": 0
+     },
+     {
+      "id": 32779,
+      "text": "Tilge alliu gelenke",
+      "flags": 0
+     },
+     {
+      "id": 32785,
+      "text": "Rihte die tavel ...",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "Wal",
+    "flags": 0,
+    "items": [
+     {
+      "id": 32780,
+      "text": "Slëhter grunt",
+      "flags": 8
+     },
+     {
+      "id": 32781,
+      "text": "Îsenünde",
+      "flags": 0
+     },
+     {
+      "id": 32782,
+      "text": "Rûsch",
+      "flags": 0
+     },
+     {
+      "id": 32783,
+      "text": "Stahel",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "&Hëlfe",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57664,
+      "text": "&Von OpenWGT...",
+      "flags": 0
+     },
+     {
+      "id": 32784,
+      "text": "Begrif\tF1",
+      "flags": 0
+     }
+    ]
+   }
+  ]
+ }
+}
