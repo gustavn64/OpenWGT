@@ -1,0 +1,43 @@
+# A release's notes are docs/releases/<tag>.md. The build's release job
+# takes them when it makes the release; this puts a changed file's words
+# on its release when the release is already there.
+name: release notes
+
+on:
+  push:
+    branches: ['master']
+    paths: ['docs/releases/v*.md']
+
+permissions:
+  contents: write
+
+jobs:
+  notes:
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Put each changed file's words on its release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          # A new branch's first push has no "before": then every file.
+          if git cat-file -e "$BEFORE^{commit}" 2> /dev/null; then
+            files=$(git diff --name-only "$BEFORE" HEAD -- 'docs/releases/v*.md')
+          else
+            files=$(git ls-files 'docs/releases/v*.md')
+          fi
+          for f in $files; do
+            [ -f "$f" ] || continue
+            tag=$(basename "$f" .md)
+            if gh release view "$tag" > /dev/null 2>&1; then
+              gh release edit "$tag" --notes-file "$f"
+              echo "$tag: notes from $f"
+            else
+              echo "$tag: no release yet; the build's release job takes $f"
+            fi
+          done

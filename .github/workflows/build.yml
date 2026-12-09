@@ -377,6 +377,11 @@ jobs:
           ls -l dist
           if gh release view "$TAG" > /dev/null 2>&1; then
             gh release upload "$TAG" dist/* --clobber
+          # The notes are docs/releases/$TAG.md when there is one
+          # (release-notes.yml keeps them up to date), else GitHub's.
+          elif gh api "repos/$GH_REPO/contents/docs/releases/$TAG.md?ref=$TAG" --jq .content > notes.b64 2> /dev/null; then
+            base64 -d notes.b64 > notes.md
+            gh release create "$TAG" dist/* --verify-tag --notes-file notes.md --title "$TAG"
           else
             gh release create "$TAG" dist/* --verify-tag --generate-notes --title "$TAG"
           fi
