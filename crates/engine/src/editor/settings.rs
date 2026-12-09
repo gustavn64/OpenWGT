@@ -510,14 +510,9 @@ impl SettingsBox {
                 grey_check(s, font, r, tr("&Vim keys in the script editor"), on);
             }
         }
-        // A historical language says it's experimental.
-        let name = if self.lang.experimental() {
-            trf("{} (experimental)", &[self.lang.name()])
-        } else {
-            self.lang.name().to_owned()
-        };
+        let name = self.lang.name();
         let language = if self.lang_from == LangFrom::Cd {
-            trf("Language: the CD's ({})", &[&name])
+            trf("Language: the CD's ({})", &[name])
         } else {
             format!("{} {}", tr("&Language:"), name)
         };

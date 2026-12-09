@@ -656,7 +656,7 @@ Förbättringarna är påslagna från början. Kryssa ur **Förbättringar** fö
 Låter OpenWGT fylla hela skärmen, eller går tillbaka till ett fönster. **F11** och **Alt+Enter** gör samma sak.
 
 ## Språk
-Varje klick på språkknappen byter OpenWGT direkt till nästa språk: engelska (English), svenska, franska (français), tyska (Deutsch), isländska (íslenska), danska (dansk), norskt bokmål (norsk bokmål) eller nederländska (Nederlands), och, märkta som experimentella, fornnordiska (dönsk tunga), fornengelska (Englisc), fornhögtyska (diutisk) och medelhögtyska (tiutsch). Uppfinningen blir kvar på arbetsytan som den är; ett pussel laddas om på det nya språket (Redigera > Ångra ger tillbaka det du hade gjort). Med en skiva är knappen grå: då bestämmer skivan språket.
+Varje klick på språkknappen byter OpenWGT direkt till nästa språk: engelska (English), svenska, franska (français), tyska (Deutsch), isländska (íslenska), danska (dansk), norskt bokmål (norsk bokmål), nederländska (Nederlands), fornnordiska (dönsk tunga), fornengelska (Englisc), fornhögtyska (diutisk) eller medelhögtyska (tiutsch). Uppfinningen blir kvar på arbetsytan som den är; ett pussel laddas om på det nya språket (Redigera > Ångra ger tillbaka det du hade gjort). Med en skiva är knappen grå: då bestämmer skivan språket.
 
 ## Byt skiva...
 Väljer en skivavbildning av Widget Workshop (en .iso-fil) som OpenWGT ska använda och startar sedan verkstaden igen med den. Den frågar först om du vill spara uppfinningen. Om datorn inte har något sätt att välja filen ber OpenWGT dig att släppa skivavbildningen på fönstret i stället; i webbläsaren frågar sidan efter den. Se [Med eller utan skivan](#cd).
@@ -671,7 +671,7 @@ Du behöver inte Widget Workshop-skivan för att spela. OpenWGT har allt den beh
 
 - **OpenWGFX** - egna bilder av varje del, knapp och pekare;
 - **OpenWSFX** - egna ljud;
-- **OpenWDATA** - egna texter, inställningsfönster, menyer, pussel, exempeluppfinningar och den här hjälpen, på engelska, svenska, franska, tyska, isländska, danska, norskt bokmål och nederländska, och experimentellt på fornnordiska, fornengelska, fornhögtyska och medelhögtyska.
+- **OpenWDATA** - egna texter, inställningsfönster, menyer, pussel, exempeluppfinningar och den här hjälpen, på engelska, svenska, franska, tyska, isländska, danska, norskt bokmål, nederländska, fornnordiska, fornengelska, fornhögtyska och medelhögtyska.
 
 Varje del har kvar originalets storlek, kontakter och uppgift, så uppfinningar som är gjorda med det ursprungliga Widget Workshop öppnas och fungerar likadant i OpenWGT, och tvärtom.
 

@@ -160,9 +160,8 @@ the tests check every language in `Lang::ALL`. For a language `xx`:
    the Windows primary language id where there is one (none for a
    historical language: leave `langid` out), `aliases: &["..."]` for
    other codes that should pick it (Norwegian: `no` and `nn` pick
-   `nb`), `experimental: true` for one the Settings list marks so, and
-   `numbers: ('.', ',')` if its texts group thousands with something
-   other than a space or don't write a decimal comma (thousands
+   `nb`), and `numbers: ('.', ',')` if its texts group thousands with
+   something other than a space or don't write a decimal comma (thousands
    separator, then decimal separator; the default is `(' ', ',')`, and
    a no-break space always counts as a thousands separator; the test
    `the_packs_presets_say_what_the_tables_hold` reads the presets'

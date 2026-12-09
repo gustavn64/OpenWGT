@@ -656,7 +656,7 @@ Am Anfang sind die Verbesserungen eingeschaltet. Nimm das Häkchen bei **Verbess
 Füllt den ganzen Bildschirm mit OpenWGT oder geht zurück zu einem Fenster. **F11** und **Alt+Enter** machen dasselbe.
 
 ## Sprache
-Jeder Klick auf den Sprachknopf schaltet OpenWGT sofort auf die nächste Sprache um: Englisch (English), Schwedisch (svenska), Französisch (français), Deutsch, Isländisch (íslenska), Dänisch (dansk), Norwegisch-Bokmål (norsk bokmål) oder Niederländisch (Nederlands) und, als experimentell gekennzeichnet, Altnordisch (dönsk tunga), Altenglisch (Englisc), Althochdeutsch (diutisk) und Mittelhochdeutsch (tiutsch). Deine Erfindung bleibt, wie sie ist, auf der Arbeitsfläche; ein Rätsel wird in der neuen Sprache neu geladen (Bearbeiten > Rückgängig holt zurück, was du gemacht hattest). Mit einer CD ist der Knopf grau: Dann bestimmt die CD die Sprache.
+Jeder Klick auf den Sprachknopf schaltet OpenWGT sofort auf die nächste Sprache um: Englisch (English), Schwedisch (svenska), Französisch (français), Deutsch, Isländisch (íslenska), Dänisch (dansk), Norwegisch-Bokmål (norsk bokmål), Niederländisch (Nederlands), Altnordisch (dönsk tunga), Altenglisch (Englisc), Althochdeutsch (diutisk) oder Mittelhochdeutsch (tiutsch). Deine Erfindung bleibt, wie sie ist, auf der Arbeitsfläche; ein Rätsel wird in der neuen Sprache neu geladen (Bearbeiten > Rückgängig holt zurück, was du gemacht hattest). Mit einer CD ist der Knopf grau: Dann bestimmt die CD die Sprache.
 
 ## CD wechseln...
 Wählt ein CD-Abbild von Widget Workshop (eine .iso-Datei) für OpenWGT aus und startet die Werkstatt damit neu. Vorher fragt es, ob du deine Erfindung speichern willst. Wo dein Computer dafür kein Dateiauswahlfenster hat, bittet OpenWGT dich, das CD-Abbild stattdessen auf sein Fenster zu ziehen; im Webbrowser fragt die Seite danach. Siehe [Mit oder ohne CD spielen](#cd).
@@ -671,7 +671,7 @@ Zum Spielen brauchst du die Widget-Workshop-CD nicht. OpenWGT bringt alles mit, 
 
 - **OpenWGFX** – eigene Bilder von jedem Bauteil, jedem Knopf und jedem Mauszeiger;
 - **OpenWSFX** – eigene Geräusche;
-- **OpenWDATA** – eigene Texte, Einstellungsfenster, Menüs, Rätsel, Beispielerfindungen und diese Hilfe, auf Englisch, Schwedisch, Französisch, Deutsch, Isländisch, Dänisch, Norwegisch-Bokmål und Niederländisch und, experimentell, auf Altnordisch, Altenglisch, Althochdeutsch und Mittelhochdeutsch.
+- **OpenWDATA** – eigene Texte, Einstellungsfenster, Menüs, Rätsel, Beispielerfindungen und diese Hilfe, auf Englisch, Schwedisch, Französisch, Deutsch, Isländisch, Dänisch, Norwegisch-Bokmål, Niederländisch, Altnordisch, Altenglisch, Althochdeutsch und Mittelhochdeutsch.
 
 Jedes Bauteil behält die Größe, die Anschlüsse und die Aufgabe aus dem Original. Erfindungen, die mit dem ursprünglichen Widget Workshop gebaut wurden, öffnen sich deshalb in OpenWGT und funktionieren genauso, und umgekehrt.
 

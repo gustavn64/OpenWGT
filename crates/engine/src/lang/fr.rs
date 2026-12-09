@@ -66,7 +66,6 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Play &without the CD" => "Jouer &sans le CD",
         "&Language:" => "&Langue\u{a0}:",
         "Language: the CD's ({})" => "Langue\u{a0}: celle du CD ({})",
-        "{} (experimental)" => "{} (expérimental)",
         "Close" => "Fermer",
         // The port's File menu, Options menu.
         "Save to Do&wnload" => "Enregistrer pour télé&chargement",

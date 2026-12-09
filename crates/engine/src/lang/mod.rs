@@ -31,8 +31,6 @@ pub struct Info {
     /// game came out in: how its CD, and its pack, say their language.
     /// Other packs say it by [`LANG_STRING`] (Bokmål's Cancel is Swedish's).
     pub cancel: Option<&'static str>,
-    /// Whether a list offers it as experimental (a historical language).
-    pub experimental: bool,
     /// How its texts write a number: the thousands separator, then the
     /// decimal one (`8 848`, `1,83`: a space and a comma, the default).
     /// A no-break space U+00A0 always counts as a thousands separator.
@@ -48,7 +46,6 @@ const BLANK: Info = Info {
     name: "",
     langid: None,
     cancel: None,
-    experimental: false,
     numbers: (' ', ','),
     words: |_| None,
 };
@@ -108,13 +105,13 @@ languages! {
 
     // Nl => nl { code: "nl", name: "Nederlands", langid: Some(0x13), numbers: ('.', ',') },
 
-    // Non => non { code: "non", name: "dönsk tunga", experimental: true },
+    // Non => non { code: "non", name: "dönsk tunga" },
 
-    // Ang => ang { code: "ang", name: "Englisc", experimental: true },
+    // Ang => ang { code: "ang", name: "Englisc" },
 
-    // Goh => goh { code: "goh", name: "diutisk", experimental: true },
+    // Goh => goh { code: "goh", name: "diutisk" },
 
-    // Gmh => gmh { code: "gmh", name: "tiutsch", experimental: true },
+    // Gmh => gmh { code: "gmh", name: "tiutsch" },
 }
 
 impl Lang {
@@ -136,12 +133,6 @@ impl Lang {
     #[must_use]
     pub fn numbers(self) -> (char, char) {
         self.info().numbers
-    }
-
-    /// Whether a list should say it's experimental.
-    #[must_use]
-    pub fn experimental(self) -> bool {
-        self.info().experimental
     }
 
     /// The language of a code or locale (`sv`, `sv-SE`, `sv_SE.UTF-8`,
@@ -317,7 +308,6 @@ mod tests {
                 assert_eq!(Lang::of_cancel(c), Some(l));
                 assert_eq!(Lang::of_strings(|id| (id == 0xf221).then(|| c.to_owned())), Some(l));
             }
-            assert!(info.experimental == (info.code.len() == 3) || l == Lang::En);
         }
         set(Lang::En);
     }
