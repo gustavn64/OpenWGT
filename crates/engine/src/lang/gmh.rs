@@ -15,7 +15,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         // The common file dialogs.
         "Load widget" => "Lade einen vunt",
         "Save Widget as" => "Behalt den vunt als",
-        "Download widget" => "Hol einen vunt her abe",
+        "Download widget" => "Hol einen vunt hër abe",
         "Import from self-running widget" => "Nim ûz einem lëdigen vunde",
         "Save Into Stand Alone Widget" => "Behalt als lëdigen vunt",
         "Import from Wave format file" => "Nim ûz einem schalbriefe (Wave)",
@@ -65,7 +65,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Close" => "Tuo zuo",
         // The port's File menu, Options menu.
         "Save to Do&wnload" => "Behalt ze abe&laden",
-        "&Download a Widget..." => "&Hol einen vunt her abe...",
+        "&Download a Widget..." => "&Hol einen vunt hër abe...",
         "Open Widget &Link\tCtrl+V" => "Tuo &daz vuntbant ûf\tCtrl+V",
         "Copy Lin&k to Widget" => "&Schrîp daz vuntbant abe",
         "&Settings..." => "&Ordenunge...",
@@ -90,7 +90,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "{}: the script is applied." => "{}: diu schrift ist an genomen.",
         "&Vim keys in the script editor" => "&Vim-knöpfe in der schrift",
         "&External editor" => "V&remder schrîbære",
-        "{}: saved there, it comes back here." => "{}: behalt ez dort, sô kumt ez her wider.",
+        "{}: saved there, it comes back here." => "{}: behalt ez dort, sô kumt ez hër wider.",
         "{} changed: read again." => "{} wandelte sich: aber gelësen.",
         "on" => "an",
         "off" => "ûz",
@@ -182,7 +182,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "The link could not be copied." => "Daz bant liez sich niht abe schrîben.",
         "The clipboard holds no link to a widget." => "Der hort hât kein bant ze einem vunde.",
         "That link holds no widget." => "In dem bande ist kein vunt.",
-        "The widget could not be downloaded." => "Der vunt liez sich niht her abe laden.",
+        "The widget could not be downloaded." => "Der vunt liez sich niht hër abe laden.",
         // Choosing the CD natively (the widget crate's `pick`), and
         // starting again.
         "Choose the Widget Workshop CD image" => "Kius daz schîbenbilde von Widget Workshop",

@@ -12,7 +12,7 @@ Wis willekomen in der wërcstat von OpenWGT! Kius hie unden ein dinc, oder drüc
 
 ## Vünde bûwen
 - [Diu wërcstat in kurzen worten](#editor)
-- [Daz Rihtebret: LOUF, STANT, lieht unde schal](#control-box)
+- [Daz Rihtebrët: LOUF, STANT, lieht unde schal](#control-box)
 - [Der schrîn](#tray)
 - [Driu geziuc: zeiger, schære unde hant](#tools)
 - [Diu tavel](#worksheet)
@@ -71,7 +71,7 @@ keywords: êrster vunt, lêre, anevanc, lampe, kêrære, niuwe
 Nû bûwen wir eine lampe, die dû an unde ûz kêren maht. Daz wërt wol eine minûte.
 
 ## 1. Nim einen kêrære
-In dem [schrîne](#tray) dâ obene drücke ûf daz vach mit dem kleinen kêrære (die **Kêrstücke**). Drücke den mûsknopf ûf dem **Liehtkêrære**, halt in gedrücket unde ziuch den kêrære her abe ûf die wîze tavel. Lâ in lôs, swâ dir gevellet.
+In dem [schrîne](#tray) dâ obene drücke ûf daz vach mit dem kleinen kêrære (die **Kêrstücke**). Drücke den mûsknopf ûf dem **Liehtkêrære**, halt in gedrücket unde ziuch den kêrære hër abe ûf die wîze tavel. Lâ in lôs, swâ dir gevellet.
 
 ## 2. Nim eine lampe
 Drücke ûf daz vach mit dem spiegel (die **Zeigestücke**). Ziuch die **Lampe** ûf die tavel, ein lützel ze der rëhten hant des kêræres.
@@ -93,25 +93,25 @@ keywords: wërcstat, spiegel, vënster, gestalt, knöpfe
 Daz vënster von OpenWGT hât vier teil:
 
 - **Die zëdel** ganz obene, mit Brief, Wandel, Wal unde Hëlfe. Sich [Die zëdel](#menus).
-- **Daz Rihtebret**, daz kleine brët obene ze der linken hant, mit LOUF, STANT unde den knöpfen Lieht unde Schal. Sich [Daz Rihtebret](#control-box).
+- **Daz Rihtebrët**, daz kleine brët obene ze der linken hant, mit LOUF, STANT unde den knöpfen Lieht unde Schal. Sich [Daz Rihtebrët](#control-box).
 - **Der schrîn**, daz wîte brët dâ bî, mit den geziugen, den vachen unde den stücken sëlben. Sich [Der schrîn](#tray) unde [Driu geziuc](#tools).
 - **Diu tavel**, diu grôze stat, diu daz übrige vënster vüllet: dâ bûwest dû. Sich [Diu tavel](#worksheet).
 
-Daz Rihtebret unde der schrîn swëbent ob der tavel. Wilt dû einez ûz dem wëge tuon, sô ziuch ez bî dem tunkeln balken obene.
+Daz Rihtebrët unde der schrîn swëbent ob der tavel. Wilt dû einez ûz dem wëge tuon, sô ziuch ez bî dem tunkeln balken obene.
 
 Swenne dû ûf einen knopf oder ûf ein stücke in dem schrîne zeigest, sô stêt sîn name in dem strîfen obene an dem schrîne.
 
-= Daz Rihtebret {#control-box}
-keywords: rihtebret, LOUF, STANT, lieht, schal, stille, tunkel
+= Daz Rihtebrët {#control-box}
+keywords: rihtebrët, LOUF, STANT, lieht, schal, stille, tunkel
 
-Daz Rihtebret ist daz kleine brët in dem winkel obene ze der linken hant.
+Daz Rihtebrët ist daz kleine brët in dem winkel obene ze der linken hant.
 
 - **LOUF** lât dînen vunt loufen. Die wîle er loufet, verswindet der schrîn. Enter tuot daz sëlbe. Sich [Einen vunt loufen lâzen](#running).
 - **STANT** heltet in ûf unde setzet ieglîchez stücke wider, als ez was, ê dû LOUF dructest. Esc tuot daz sëlbe.
 - **Lieht** (der knopf mit der lampen) kêret diu lieht in dîner wërcstat ûz unde an. Âne lieht wirt diu tavel tunkel, unde die stücke zeigent sich als in der naht - rëhte guot ze einem liehtspile.
 - **Schal** (der knopf mit dem schallære) kêret allen schal ûz unde an: des vundes eigenen schal unde ouch die klapfe unde daz sûsen der wërcstat.
 
-Dû maht daz Rihtebret bî dem tunkeln balken obene ziehen, swar dû wilt.
+Dû maht daz Rihtebrët bî dem tunkeln balken obene ziehen, swar dû wilt.
 
 = Der schrîn {#tray}
 keywords: schrîn, vach, blat, strâle, stücke nëmen
@@ -145,7 +145,7 @@ Die drî knöpfe ze der linken hant an dem [schrîne](#tray) kiesent, waz diu m�
 ## Der zeiger (der hantschuoch)
 Der grôze knopf. Diz geziuc nützest dû aller meiste. Dâ mite maht dû:
 
-- diu stücke ûf der tavel hin unde her ziehen,
+- diu stücke ûf der tavel hin unde hër ziehen,
 - von einem knoden ziehen unde einen drât machen (sich [Knoden unde dræte](#wires)),
 - ûf einen drât drücken unde ein gelenke dar în setzen (sich [Gelenke an den dræten](#joints)),
 - zwir ûf ein stücke drücken unde sîne [ordenunge](#settings) ûf tuon.
@@ -178,7 +178,7 @@ Dû darft niht drücken, sô dû etwaz erweln wilt. Swaz under dem zeiger ist - 
 In einem [rætsel](#puzzles) blîbent diu beslozzen stücke unde dræte bî disem allem, dâ si sint.
 
 ## Der grunt
-Diu zëdel **Wal** hât vier gründe dîner tavel: Slëhter grunt, Îsenünde, Rûsch unde Stahel. Die gemâlten hânt einen rame von roeren alumbe. Der grunt wirt mit dînem vunde behalten.
+Diu zëdel **Wal** hât vier gründe dîner tavel: Slëhter grunt, Îsenünde, Rûschen unde Stahel. Die gemâlten hânt einen rame von roeren alumbe. Der grunt wirt mit dînem vunde behalten.
 
 = Knoden unde dræte {#wires}
 keywords: knode, drât, binden, înganc, ûzganc, zapfe, bant, gabel
@@ -346,11 +346,11 @@ Daz vach mit dem 1-2-3. Ez ist daz groeste vach, mit vünf blaten.
 - **Manecvaltære** - manecvaltet sîne zwêne îngenge.
 - **Teiler** - teilet die zal an der sîten durch die obern zal. Teilest dû durch 0, sô brichet er.
 
-## Daz dritte blat: gelücke unde vergelîchen
+## Daz dritte blat: gelücke unde gelîchen
 - **Phenningwurf** - wirfet einen phenninc, swenne sîn înganc AN ist: 1 ist daz houbet, 0 diu ander sîte.
 - **Zalwürfel** - kiuset zal, die nieman errâten mac, zwischen zwein zaln, die dû kiusest.
 - **Rechenære** - sihet ieglîche zal, die man im sendet, unde gît ir summe, ir mittel, die groesten oder die minnesten.
-- **Gelîchære** - vergelîchet die zal an der sîten mit der obern zal (gelîch, ungelîch, mêr, minner...) unde sendet JÂ oder NEIN.
+- **Gelîchære** - gelîchet die zal an der sîten gegen der obern zal (gelîch, ungelîch, mêr, minner...) unde sendet JÂ oder NEIN.
 
 ## Daz vierde blat: rechenkunst unde natûre
 - **Rechenkünste** - die wurzel, die zal mit ir sëlber manecvaltet, die zal mit allen kleinern manecvaltet, sinus, cosinus, tangens, oder die ganzen zal under ir.
@@ -528,7 +528,7 @@ Ist dîn vunt ûf einem kleinen spiegel ze wîte zerspreitet, sô biutet dir daz
 Dû maht ouch einen .wgt-brief ûz dînem rechenschrîne ûf daz vënster von OpenWGT ziehen, sô tuot ez in ûf.
 
 ## In einem netzeschouwære
-In dem netzeschouwære gânt Tuo ûf unde Behalt mit des schouwæres eigenem gehalte. **Brief > Behalt ze abeladen** gît dir dînen vunt als einen brief, den dû behalten maht, unde **Brief > Hol einen vunt her abe...** lât dich einen vunt kiesen, der in dem schouwære behalten ist, unde gît in dir her abe. Wilt dû einen brief her în bringen, sô lâ in ûf daz blat vallen.
+In dem netzeschouwære gânt Tuo ûf unde Behalt mit des schouwæres eigenem gehalte. **Brief > Behalt ze abeladen** gît dir dînen vunt als einen brief, den dû behalten maht, unde **Brief > Hol einen vunt hër abe...** lât dich einen vunt kiesen, der in dem schouwære behalten ist, unde gît in dir hër abe. Wilt dû einen brief hër în bringen, sô lâ in ûf daz blat vallen.
 
 Ê OpenWGT einen vunt, den dû gewandelt hâst, mit einem andern wehselt, vrâget ez dich, ob dû in ê behalten wilt. Sich ouch [Diu bîspël](#samples) unde [Bant zuo vünden](#links).
 
@@ -590,7 +590,7 @@ keywords: zëdel, zëdel Brief, zëdel Wandel, zëdel Wal, zëdel Hëlfe, ûz sc
 - **Niuwez**, **Tuo ûf...**, **Behalt**, **Behalt als...**, **Kêre wider** - sich [Vünde behalten unde ûf tuon](#files).
 - **Hol ein rætsel...** - sich [Rætsel errâten](#puzzles).
 - **Hol einen lëdigen vunt...**, **Behalt als lëdigen vunt** - sich [Lëdige vünde](#standalone).
-- **Behalt ze abeladen**, **Hol einen vunt her abe...** - niht wan in dem netzeschouwære.
+- **Behalt ze abeladen**, **Hol einen vunt hër abe...** - niht wan in dem netzeschouwære.
 - **Tuo daz vuntbant ûf**, **Schrîp daz vuntbant abe** - sich [Bant zuo vünden](#links).
 - **Beschouwe die ûzschrift**, **Ordenunge der ûzschrift...**, **Schrîp ûz** - von dem alten behalten, aber OpenWGT schrîbet niht ûz.
 - **Var hin** - besliuzet OpenWGT unde vrâget ê, ob dû dînen vunt behalten wilt.
@@ -600,7 +600,7 @@ keywords: zëdel, zëdel Brief, zëdel Wandel, zëdel Wal, zëdel Hëlfe, ûz sc
 - **Rûme die tavel**, **Tilge alle dræte**, **Tilge alliu gelenke**, **Rihte die tavel ...** - sich [Diu tavel](#worksheet).
 
 ## Wal
-- **Slëhter grunt**, **Îsenünde**, **Rûsch**, **Stahel** - der grunt der tavel.
+- **Slëhter grunt**, **Îsenünde**, **Rûschen**, **Stahel** - der grunt der tavel.
 - **Ordenunge...** - diu groeze der vënster unde der knöpfe, diu bezzerunge, der ganze spiegel, diu sprâche unde diu schîbe. Sich [Daz vënster Ordenunge](#openwgt-settings).
 
 ## Hëlfe
@@ -705,7 +705,7 @@ Diu stücke tuont niht wan, die wîle der vunt loufet: drücke ê LOUF. Wil ein 
 Diu zal gât niht dar în, oder ein stücke mohte kein antwurt vinden (teilen durch 0, ze bîspël). Versuoche den Zehenziferzeiger umbe grôze zal.
 
 ## Ich sihe mînen vunt niht mêr
-Nim die hant (oder halt Ctrl), sô rückest dû in wider her, oder kius **Wandel > Rihte die tavel ...**.
+Nim die hant (oder halt Ctrl), sô rückest dû in wider hër, oder kius **Wandel > Rihte die tavel ...**.
 
 ## Owê!
 **Wandel > Nim wider** (Ctrl+Z) nimet den jungesten wandel wider.

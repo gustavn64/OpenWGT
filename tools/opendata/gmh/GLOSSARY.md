@@ -73,7 +73,7 @@ References).
 | joint (a bend on a wire) | **gelenke** stn. | |
 | input / output | **înganc** / **ûzganc** stm. | |
 | signal / value | **zeichen** stn. / **wërt** stm. | |
-| Control Box | **Rihtebret** stn. | coined: rihten (steer) + brët |
+| Control Box | **Rihtebrët** stn. | coined: rihten (steer) + brët |
 | the tools: Pointer, Cut, Move | **der zeiger**, **diu schære**, **diu hant** | |
 | GO / STOP | **LOUF** / **STANT** | imperatives "run!" / "stand!"; prose: drücke LOUF |
 | ON / OFF | **AN** / **ÛZ** | |
@@ -194,7 +194,7 @@ vëlt stn.; icon bildelîn stn.; property eigenschaft stf.; untitled namelôs.
 | &Automatic (scale) | &Sëlbe (des spiegels) |
 | &Change CD... / Play without the CD | &Wëhsel die schîbe... / Spil âne die schîbe |
 | &Retry | &Versuoche aber |
-| Save to Do&wnload / &Download a Widget... | Behalt ze abe&laden / &Hol einen vunt her abe... |
+| Save to Do&wnload / &Download a Widget... | Behalt ze abe&laden / &Hol einen vunt hër abe... |
 | Open Widget &Link / Copy Lin&k | Tuo &daz vuntbant ûf / &Schrîp daz vuntbant abe |
 | &Debug / &Debugging tools | &Gebrësten / &Gebrësten-geziuc (gebrëste: lack, defect) |
 | &Pause / &Step 1 Tick / Normal Speed / Slow Motion | &Ruowe / &Trit 1 slac / &Gemeiniu snëlle / Træge |
@@ -264,16 +264,23 @@ SENDE/ENPHÂCH.
 
 ## Honest uncertainties
 
-- **No specialist review.** Nothing here has been checked by a scholar of
-  Middle High German, and nobody speaks the language natively; the grammar
-  was checked against Paul's grammar and the dictionaries only, word by
-  word, by the translator.
+- **Review.** Every entry marked ATTESTED was checked a second time,
+  independently of the translation, against Lexer's Handwörterbuch (BMZ
+  where Lexer has no article): headword spelling, gender and class,
+  column, and the sense used. Wrong columns, genders and spellings were
+  corrected, senses beyond the dictionary's are marked "extended", words
+  whose dictionary sense did not fit were replaced (rûschen for rûsch,
+  gelîchen for vergelîchen, wegen for wëgen, wërn for wæren) and two words
+  without the sense in the dictionaries were reclassified as COINED (tërze,
+  zuolegen). The texts were checked against Paul's grammar for case,
+  gender, agreement and verb forms. Nobody speaks the language natively,
+  and the review was done with the dictionaries, not by a specialist.
 - **Extended senses.** Many ATTESTED words are used in a sense they never
   had (Schallære "braggart" for the Speaker, Merkære "watcher" for the
   Recorder, Wandelære "traveller" for the Converter, gebrëste "defect" for a
   bug, tor "gate" for a logic gate, kanâl for a network channel, slac for a
   tick, vunt for a widget). The etymological glossary says so in each case.
-- **Coinages** (117 lemmas, marked COINED below) are transparent compounds
+- **Coinages** (119 lemmas, marked COINED below) are transparent compounds
   and agent nouns from attested elements; their forms (strong/weak, gender)
   follow the last element, which is the usual pattern of MHG compounds.
 - **Loans not found in Lexer:** sëcunde (Latin secunda, formed like
@@ -331,8 +338,8 @@ auxiliaries), names, numerals and the untranslated strings above are left
 out. Completeness was checked by a matching script, not by hand, so a
 rare word may still be missing.
 
-- **abe** adv. 'off, down': ATTESTED: Lexer 1,1; abe schrîben = copy; her abe laden = download (extended)
-- **abenëmen** stv. 'take away': ATTESTED: Lexer 1,9; base of Abenëmære
+- **abe** adv. 'off, down': ATTESTED: Lexer 1,1; abe schrîben = copy; hër abe laden = download (extended)
+- **abenëmen** stv. 'take away': ATTESTED: Lexer 1,9; Lexer abe-nëmen stn. 'decrease' (the verbal noun); the verb is abe (Lexer 1,1, separable with verbs) + nëmen; base of Abenëmære
 - **Abenëmære** stm. 'Subtractor (part)': COINED; abe + nëmen + -ære agent suffix; part name
 - **âbent** stm. 'evening': ATTESTED: Lexer 1,10
 - **abeschrift** stf. 'copy': ATTESTED: Lexer 1,13; Lexer abe-schrift
@@ -345,16 +352,16 @@ rare word may still be missing.
 - **Amerikâ** n. pr. 'America': COINED; proper name in MHG spelling
 - **ander** pron. adj. 'other, second': ATTESTED: Lexer 1,55
 - **anevanc** stm. 'beginning, getting started': ATTESTED: Lexer 1,84; Lexer ane-vanc stm.
-- **antwurt** stf. 'answer': ATTESTED: Lexer 1,82; Lexer antwurt stf.; ant-wurt stf.; antwurt stnf. n. f.
+- **antwurt** stnf. 'answer': ATTESTED: Lexer 1,83; Lexer ant-wurt stnf. (1,82 is another antwurt, 'presence')
 - **antwürte** stnf. 'answer; result': ATTESTED: Lexer 1,83; Lexer ant-würte
 - **art** stf. 'kind, type': ATTESTED: Lexer 1,98; file type
 - **âtem** stm. 'breath': ATTESTED: Lexer 1,103
 - **âventiure** stf. 'story': ATTESTED: Lexer 1,105
 - **bal** stm. 'ball': ATTESTED: Lexer 1,113; Lexer bal adj.; bal; bal stm.
-- **balke** swm. 'bar': ATTESTED: Lexer 1,115; Lexer balke swm.; title bar
+- **balke** swm. 'beam; bar': ATTESTED: Lexer 1,115; extended: title bar
 - **bant** stn. 'band, tie; link': ATTESTED: Lexer 1,123; extended: a link to a widget
 - **bedürfen** v.an. 'need': ATTESTED: Lexer 1,142; Lexer bedürfen an. v.
-- **beginne** stm. 'beginning, start': ATTESTED: Lexer 1,145
+- **beginne** stn. 'beginning, start': ATTESTED: Lexer 1,145
 - **beginnen** stv. 'begin': ATTESTED: Lexer 1,146; Lexer be-ginnen stv. I, 3.
 - **begrif** stm. 'content, scope': ATTESTED: Lexer 1,147; extended: Contents of the help
 - **behalten** stv. 'keep; save': ATTESTED: Lexer 1,151; extended: save a file
@@ -369,13 +376,13 @@ rare word may still be missing.
 - **bieten** stv. 'offer': ATTESTED: Lexer 1,269; Lexer bieten stv. III.
 - **bilde** stn. 'picture, image': ATTESTED: Lexer 1,273; Lexer bilde stn.
 - **bildelîn** stn. 'little picture; icon': ATTESTED: Lexer 1,274; extended: an icon
-- **bilden** swv. 'recreate (nâch bilden)': ATTESTED: Lexer 1,274; Lexer bilden swv.
+- **bilden** swv. 'shape, portray; recreate (nâch bilden)': ATTESTED: Lexer 1,274; nâch bilden is a free combination
 - **bildeschar** stf. 'picture set': COINED; bilde stn. + schar stf.
 - **Bildewërfære** stm. 'Graphic Projector (part)': COINED; bilde + wërfen + -ære: picture-thrower; part name
 - **binden** stv. 'tie, connect': ATTESTED: Lexer 1,278; extended: connect a wire
 - **bîspël** stn. 'example, parable': ATTESTED: Lexer 1,284; sample widgets
 - **bîten** stv. 'wait': ATTESTED: Lexer 1,286
-- **biten** swv. 'ask': ATTESTED: Lexer 1,286; Lexer biten swv.; biten stv. I, 1.; bîten stv. II.
+- **biten** stv. 'ask': ATTESTED: Lexer 1,286; Lexer biten, bitten stv. I,1 (the swv. biten is 'linger')
 - **blâ** adj. 'blue': ATTESTED: Lexer 1,294; Lexer blâ -wes adj.; blâ swf.
 - **blâse** swf. 'speech balloon': ATTESTED: Lexer 1,297; Lexer blâse swf.; extended sense; extended: speech balloon
 - **blat** stn. 'leaf, page': ATTESTED: Lexer 1,298; a page of the parts tray
@@ -391,7 +398,7 @@ rare word may still be missing.
 - **brief** stm. 'letter, document; file': ATTESTED: Lexer 1,352; extended: a computer file
 - **briefname** stm. 'file name': COINED; brief + name
 - **brievevënster** stn. 'file dialog': COINED; brief (pl. brieve) + vënster
-- **bringen** anv. 'bring, fit': ATTESTED: Lexer 1,353; mite bringen 'add'
+- **bringen** an. v. 'bring': ATTESTED: Lexer 1,353; mite bringen 'add'; extended: 'fit' (bringe in)
 - **brûchen** swv. 'use': ATTESTED: Lexer 1,362
 - **brummen** stn. 'buzz': ATTESTED: Lexer 1,365; Lexer brummen swv.; brummen stn.
 - **bû** stmn. 'building, construction': ATTESTED: Lexer 1,375; tip heading Rât ze dem bûwe
@@ -444,12 +451,11 @@ rare word may still be missing.
 - **ergründen** swv. 'study': ATTESTED: Lexer 1,633; Lexer er-gründen swv.
 - **erkennen** swv. 'recognize': ATTESTED: Lexer 1,640; Lexer er-kennen swv.
 - **erklingen** stv. 'sound': ATTESTED: Lexer 1,643; Lexer er-klingen stv. I, 3.
-- **erleschen** stv. 'go out': ATTESTED: Lexer 1,650; Lexer er-lëschen stv. I, 2.; er-leschen swv.
+- **erlëschen** stv. 'go out': ATTESTED: Lexer 1,650; Lexer er-lëschen stv. I,2 (3sg erlischet)
 - **erlouben** swv. 'allow': ATTESTED: Lexer 1,653
 - **errâten** stv. 'guess, solve': ATTESTED: Lexer 1,662; solve a puzzle
 - **erreichen** swv. 'reach': ATTESTED: Lexer 1,663; Lexer er-reichen swv.
 - **êrst** adj. 'first': ATTESTED: Lexer 1,674; Lexer ërst; êrst adj.; êrst adv.
-- **êrste** num. 'first': ATTESTED: Lexer 1,675
 - **ervarn** stv. 'find out': ATTESTED: Lexer 1,688; Lexer er-varn
 - **erweln** swv. 'choose, select': ATTESTED: Lexer 1,698; Lexer er-weln swv.
 - **ëtelich** pron.adj. 'some': ATTESTED: Lexer 1,713; Lexer ëte-lich pron. adj.
@@ -462,20 +468,20 @@ rare word may still be missing.
 - **gëben** stv. 'give': ATTESTED: Lexer 1,749; gegëben
 - **gebrëste** swm. 'lack, defect': ATTESTED: Lexer 1,760; extended: a bug (Gebresten, the Debug menu)
 - **gedanc** stm. 'idea': ATTESTED: Lexer 1,767; Lexer ge-danc -kes stm.
-- **gedanke** swm. 'thought': ATTESTED: Lexer 1,768; Gedankenkarten (card trick)
+- **gedanke** swm. 'thought': ATTESTED: Lexer 1,768; Lexer ge-danke swm., beside the usual gedanc stm. (1,767); only in Gedankenkarten (card trick)
 - **gedenken** swv. 'remember': ATTESTED: Lexer 1,768; Lexer ge-denken swv.; ge-denken stn.
-- **gedinge** stn. 'condition': ATTESTED: Lexer 1,771; Lexer ge-dinge
+- **gedinge** stf. 'condition': ATTESTED: Lexer 1,772; Lexer ge-dinge stf. 'bedingung' (the stn. at 1,771 is 'court')
 - **gedoene** stn. 'noise, sounds': ATTESTED: Lexer 1,773; Lexer gedœne; œ written oe
 - **gedrücket** part. 'held down (drücken)': COINED; part. of drücken swv. (A)
 - **gehalt** stm. 'storage': ATTESTED: Lexer 1,784; Lexer ge-halt stm.; extended: browser storage
 - **gehügede** stf. 'memory': ATTESTED: Lexer 1,793; extended: computer memory
 - **gehügen** swv. 'remember': ATTESTED: Lexer 1,793; Lexer ge-hügen swv.; ge-hügen stn.
 - **gël** adj. 'yellow': ATTESTED: Lexer 1,804; Lexer gel-; gël -wes adj.
-- **gelenke** stn. 'joint': ATTESTED: Lexer 1,810; a bend on a wire
+- **gelenke** stn. 'bend': ATTESTED: Lexer 1,810; Lexer 'biegung'; extended: a bend (joint) on a wire
 - **gelîch** adj. 'equal': ATTESTED: Lexer 1,812; Lexer ge-lîch adj.; ge-lich adj.; ge-lîch adv.
 - **gelîchære** stm. 'Comparer (part)': COINED; gelîchen + -ære; part name
+- **gelîchen** swv. 'compare': ATTESTED: Lexer 1,814; Lexer ge-lîchen swv. 'gleich stellen, vergleichen' (mit dat. od. ze, gegen)
 - **gëlten** stv. 'be worth, count': ATTESTED: Lexer 1,827; 3sg gilt
-- **gelten** stv. 'count as': ATTESTED: Lexer 1,731; Lexer gëlten
 - **gelücke** stn. 'chance': ATTESTED: Lexer 1,829; Lexer ge-lücke stn.
 - **gemâlt** part.adj. 'patterned (mâlen)': COINED; part. of mâlen swv. (A), "patterned"
 - **gemeine** adj. 'common, usual': ATTESTED: Lexer 1,839; Normal Speed: Gemeiniu snëlle
@@ -487,13 +493,13 @@ rare word may still be missing.
 - **geselle** swm. 'companion, friend': ATTESTED: Lexer 1,908
 - **gesigen** swv. 'win': ATTESTED: Lexer 1,912; glossary term
 - **gespræche** stn. 'conversation; console': ATTESTED: Lexer 1,923; extended: the debugging console
-- **gestalt** stf. 'shape; layout; format': ATTESTED: Lexer 1,926; Lexer ge-stalt stf.; ge-stalt; layout
+- **gestalt** stf. 'shape; layout; format': ATTESTED: Lexer 1,926; Lexer ge-stalt stf. 'gestalt, aussehen'; extended: layout, format
 - **getwâs** stn. 'ghost, spook': ATTESTED: Lexer 1,952; assorted sound
 - **gevallen** stv. 'please, suit': ATTESTED: Lexer 1,955; ez gevellet dir
 - **gewahsen** part. adj. 'grown': ATTESTED: Lexer 1,972; gewahsen mensche = adult
 - **gewihte** stn. 'weight': ATTESTED: Lexer 1,990
 - **gewis** adj. 'certain, sure': ATTESTED: Lexer 1,993
-- **gewonheit** stf. 'preference': ATTESTED: Lexer 1,997; Lexer ge-won-heit stf.
+- **gewonheit** stf. 'custom; preference': ATTESTED: Lexer 1,997; Lexer ge-won-heit stf. 'gewohnheit'; extended: preference
 - **gewonlich** adj. 'usual': ATTESTED: Lexer 1,997; Lexer ge-won-lich adj.
 - **gewonlîche** adv. 'normally': ATTESTED: Lexer 1,997; Lexer ge-won-lîche adv.
 - **gezierde** stf. 'decoration': ATTESTED: Lexer 1,1003; Lexer ge-zierde stf.
@@ -507,16 +513,15 @@ rare word may still be missing.
 - **grôz** adj. 'big': ATTESTED: Lexer 1,1093; comp. groezer, sup. groeste
 - **grüene** adj. 'green': ATTESTED: Lexer 1,1097; Lexer grüene adj.; grüene stf.
 - **grüezen** stn. 'greeting': ATTESTED: Lexer 1,1099; Lexer grüezen
-- **grunt** stm. 'ground; background': ATTESTED: Lexer 1,1101; Slëhter grunt
+- **grunt** stm. 'ground; background': ATTESTED: Lexer 1,1101; extended: background (Slëhter grunt)
 - **guot** adj. 'good': ATTESTED: Lexer 1,1121; Lexer guot adj. stv.; guot stn.
 - **haben** swv. 'have; hold (a button down)': ATTESTED: Lexer 1,1131; Lexer hân/haben
-- **hâhen** stv. 'hang, chain': ATTESTED: Lexer 1,1144; imp. hâhe
-- **halbe** adj. 'half': ATTESTED: Lexer 1,1146; halbiu breite = radius
-- **halp** adj. 'half': ATTESTED: Lexer 1,1151; Lexer halp -bes stm.; halp adv.; halp -bes adj.
+- **hâhen** stv. 'hang': ATTESTED: Lexer 1,1144; imp. hâhe; extended: hang (chain) a part on another
+- **halp** adj. 'half': ATTESTED: Lexer 1,1151; Lexer halp -bes adj.; halbiu breite = radius
 - **halten** stv. 'hold': ATTESTED: Lexer 1,1160; Lexer halten stv. red. I, 1.
 - **haltpunct** stm. 'breakpoint': COINED; halten + punct
 - **hane** swm. 'rooster': ATTESTED: Lexer 1,1164; Lexer hane swm.
-- **hangen** stv. 'hang': ATTESTED: Lexer 1,1168; Lexer hangen swv.
+- **hangen** swv. 'hang': ATTESTED: Lexer 1,1168; Lexer hangen swv. (prät. hienc from hâhen)
 - **hant** stf. 'hand': ATTESTED: Lexer 1,1170; the Move tool
 - **hantlich** adj. 'handy': ATTESTED: Lexer 1,1176; Lexer 'by hand'; 'handy' extended
 - **hantschrîn** stm. 'phone, tablet': COINED; hant stf. + schrîn stm., after rechenschrîn (glossary)
@@ -529,7 +534,7 @@ rare word may still be missing.
 - **Hëlfanthërze** stn. 'elephant's heart': COINED; hëlfant + hërze
 - **hëlfe** stf. 'help': ATTESTED: Lexer 1,1229; Lexer hëlfe stf.
 - **hëlfebrief** stm. 'help file': ATTESTED: Lexer 1,1229; Lexer: letter promising aid; sense extended to the help file
-- **her** adv. 'hither': ATTESTED: Lexer 1,1183; her abe = down (download)
+- **hër** adv. 'hither': ATTESTED: Lexer 1,1251; hër abe = down (download)
 - **hêrre** swm. 'owner': ATTESTED: Lexer 1,1259; Lexer hêrre swm.; hërre swm.
 - **hertz** n. 'hertz': COINED; modern unit name
 - **hërze** swn. 'heart': ATTESTED: Lexer 1,1269; part name
@@ -559,7 +564,7 @@ rare word may still be missing.
 - **înganc** stm. 'entrance; input': ATTESTED: Lexer 1,1432; extended: a part's input
 - **inne** adv. 'inside': ATTESTED: Lexer 1,1438
 - **îsenîn** adj. 'iron': ATTESTED: Lexer 1,1456
-- **Îsenünde** stf. 'Metal Waves (background)': COINED; îsen stn. 'iron, metal' + ünde stswf. 'wave' (both Lexer), a background name like Rûsch, Stahel
+- **Îsenünde** stf. 'Metal Waves (background)': COINED; îsen stn. 'iron, metal' + ünde stswf. 'wave' (both Lexer), a background name like Rûschen, Stahel
 - **jâr** stn. 'year': ATTESTED: Lexer 1,1472; Lexer jar; jâr stn.
 - **junc** adj. 'young; sup. jungest, last': ATTESTED: Lexer 1,1487; ze jungest = last
 - **juncvrouwe** swf. 'virgin, maiden': ATTESTED: Lexer 1,1488; Virgo
@@ -596,11 +601,11 @@ rare word may still be missing.
 - **kraft** stf. 'strength, force': ATTESTED: Lexer 1,1701; swærekraft
 - **kranc** adj. 'weak': ATTESTED: Lexer 1,1707; comp. krenker
 - **krëbez** stswm. 'crab, crayfish': ATTESTED: Lexer 1,1714; Cancer
-- **kreiz** stm. 'circle, range': ATTESTED: Lexer 1,1718; number range
+- **kreiz** stm. 'circle': ATTESTED: Lexer 1,1718; Lexer 'kreislinie, umkreis'; extended: number range
 - **krump** adj. 'crooked, bent': ATTESTED: Lexer 1,1755; Lexer krump -bes adj.; krump stm.; krump stf.
 - **küche** f. 'kitchen': ATTESTED: Lexer 1,1761
 - **küchenûr** stf. 'kitchen timer': COINED; küche + ûr
-- **kugel** swstf. 'ball, sphere': ATTESTED: Lexer 1,1113
+- **kugel** swf. 'ball, sphere': ATTESTED: Lexer 1,1765; Lexer kugele, kugel swf. (1,1113 is gugele 'hood')
 - **kugele** swf. 'sphere, ball': ATTESTED: Lexer 1,1765; Lexer kugele swf.
 - **kûme** adv. 'barely': ATTESTED: Lexer 1,1768
 - **Kündebrët** stn. 'Billboard (part)': COINED; künden + brët
@@ -632,8 +637,8 @@ rare word may still be missing.
 - **linie** swstf. 'line': ATTESTED: Lexer 1,1927; the debugging graph; the oscilloscope's lines
 - **lîse** adv. 'softly': ATTESTED: Lexer 1,1935; how sensitive
 - **liuhten** swv. 'shine': ATTESTED: Lexer 1,1941; Lexer liuhten swv.
-- **liute** stn. pl. 'people': ATTESTED: Lexer 1,1943
-- **loben** swv. 'endorse': ATTESTED: Lexer 1,1947; Lexer loben swv.; loben stn.
+- **liute** stn. pl. 'people': ATTESTED: Lexer 1,1942; plural of liut stmn. (1,1943 liute stf. is 'sound')
+- **loben** swv. 'praise; endorse': ATTESTED: Lexer 1,1947; Lexer 'loben, preisen; geloben'; extended: endorse
 - **lôs** adj. 'loose, let go (lâ lôs)': ATTESTED: Lexer 1,1956; Lexer lôs adj.
 - **losen** swv. 'listen': ATTESTED: Lexer 1,1957; Lexer losen swv.; lôsen swv.; lôsen stn.
 - **louf** stm. 'run, course': ATTESTED: Lexer 1,1966; a widget's run
@@ -641,14 +646,14 @@ rare word may still be missing.
 - **lüejen** swv. 'moo': ATTESTED: Lexer 1,1976; used as noun
 - **luft** stmf. 'air': ATTESTED: Lexer 1,1977; Lexer luft stm. stf.
 - **luftschif** stn. 'airship': COINED; luft + schif (Cannon's choices)
-- **lût** adj. 'loud': ATTESTED: Lexer 1,1943; Lexer lût stf.; lût; lût adj. adv.
+- **lût** adj. 'loud': ATTESTED: Lexer 1,1994
 - **lûter** adj. 'pure': ATTESTED: Lexer 1,1996; Lexer luter stn.; luter stf.; lûter adj.
 - **lützel** adj. 'little': ATTESTED: Lexer 1,1999; Lexer lützel adj. neutr. subst.
 - **lære** adj. 'empty': ATTESTED: Lexer 1,1834; Lexer lære adj.
 - **machen** swv. 'make': ATTESTED: Lexer 1,2001; Lexer machen swv.; mâchen swv.; mâchen
-- **mâle** stn. 'time (ze mâle = at once)': ATTESTED: BMZ 2,24a
+- **mâl** stn. 'time (ze mâle = at once)': ATTESTED: Lexer 1,2014; ze mâle 'auf einmal, zugleich'
 - **mâlen** swv. 'paint, draw': ATTESTED: Lexer 1,2017
-- **mân** stm. 'moon': ATTESTED: Lexer 1,2023; Lexer mâne
+- **mân** stm. 'moon': ATTESTED: Lexer 1,2026; Lexer mâne, mân swstm.
 - **man** stm. 'man': ATTESTED: Lexer 1,2021; îsenîn man 'robot', a playful phrase
 - **mâne** swm. 'moon': ATTESTED: Lexer 1,2026; Lexer mane stf. m. swm.; mane fm.; mane stf.
 - **manec** adj. 'many': ATTESTED: Lexer 1,2026; Lexer manec -ges adj.
@@ -667,7 +672,7 @@ rare word may still be missing.
 - **mëter** stm. 'metre': COINED; modern unit (parent's combos write mëter); also centimëter, kilomëter
 - **mëzpunct** stm. 'probe': COINED; mëzzen + punct
 - **mëzzen** stv. 'measure': ATTESTED: Lexer 1,2129; Lexer mëzzen stv. I, 1.; mëzzen stn.; mëzzen swv.
-- **minner** adj. comp. 'less': ATTESTED: Lexer 1,2144; Lexer minner stm.; minner adj. subst. neutr. adv.
+- **minner** adj. comp. 'less': ATTESTED: Lexer 1,2152
 - **minnerzeichen** stn. 'minus sign': COINED; minner 'less' + zeichen
 - **minnest** adj. 'smallest': ATTESTED: Lexer 1,2155; Lexer minnest adj. adv.
 - **minst** adj. sup. 'least': ATTESTED: Lexer 1,2155
@@ -690,7 +695,7 @@ rare word may still be missing.
 - **naht** stf. 'night': ATTESTED: Lexer 2,22; Lexer naht stf.; naht stm.
 - **name** swm. 'name': ATTESTED: Lexer 2,30; Lexer name swm.
 - **namelôs** adj. 'nameless, untitled': ATTESTED: Lexer 2,32
-- **natûre** stf. 'nature, science': ATTESTED: Lexer 2,40; Lexer natûre stf. sw.
+- **natûre** stf. 'nature; science': ATTESTED: Lexer 2,40; Lexer 'natur, beschaffenheit'; extended: science (der natûre wërcstat)
 - **nëmen** stv. 'take': ATTESTED: Lexer 2,52; Lexer nemen swv.; nëmen stv. I, 2. sw.; nëmen stn.
 - **nennen** swv. 'name': ATTESTED: Lexer 2,54
 - **netze** stn. 'net (Internet)': ATTESTED: Lexer 2,59; Lexer netze stf.; netze stn. sw.; extended: the Internet (daz wîte netze)
@@ -716,7 +721,7 @@ rare word may still be missing.
 - **ort** stnm. 'edge': ATTESTED: Lexer 2,169; Lexer ort stnm.
 - **ouch** conj. 'also': ATTESTED: Lexer 2,181
 - **ougenblic** stm. 'moment, glance': ATTESTED: Lexer 2,187
-- **owê** interj. 'oops': ATTESTED: Lexer 2,193; Lexer ôwê; owê; owe
+- **owê** interj. 'alas; oops': ATTESTED: Lexer 2,193; Lexer ôwê 'weh'; extended: oops
 - **phenninc** stm. 'penny': ATTESTED: Lexer 2,238; Phenningwurf
 - **Phenningwurf** stm. 'Coin Toss (part)': COINED; phenninc + wurf
 - **phunt** stn. 'pound': ATTESTED: Lexer 2,267; Lexer phunt; phunt -des stn.
@@ -745,7 +750,7 @@ rare word may still be missing.
 - **Riemenschrift** stf. 'Strip Chart (part)': COINED; riem + schrift
 - **Rigel** stm. 'Slider (part)': ATTESTED: Lexer 2,429; rigel = bolt, bar; extended
 - **rîhe** stf. 'row': ATTESTED: Lexer 2,430
-- **Rihtebret** stn. 'Control Box': COINED; rihten + brët
+- **Rihtebrët** stn. 'Control Box': COINED; rihten + brët
 - **rihten** swv. 'direct, steer, set': ATTESTED: Lexer 2,433; Lexer rihten swv. adj.
 - **rinc** stm. 'ring, circle': ATTESTED: Lexer 2,442; Lexer rinc -ges, stm.
 - **rinne** swf. 'channel': ATTESTED: Lexer 2,451; Lexer rinne swf. sw. st. swm.; extended: channel
@@ -758,9 +763,9 @@ rare word may still be missing.
 - **rûm** stm. 'room, space; volume': ATTESTED: Lexer 2,534; extended: volume
 - **rûmen** swv. 'clear, empty': ATTESTED: Lexer 2,535; Lexer rûmen; rûmen swv.; rûmen stn.
 - **ruof** stm. 'shout': ATTESTED: Lexer 2,546; Lexer ruof stm.
-- **ruofen** stv. 'call': ATTESTED: Lexer 2,526
-- **ruowe** stf. 'rest': ATTESTED: Lexer 2,517; Pause
-- **rûsch** stm. 'rush (plant)': ATTESTED: Lexer 2,555; Options menu theme
+- **ruofen** stv. 'call': ATTESTED: Lexer 2,547
+- **ruowe** stf. 'rest': ATTESTED: Lexer 2,552; Pause
+- **rûschen** stn. 'rushing, noise': ATTESTED: Lexer 2,557; Lexer 'das rauschen, sausen'; Options menu theme Rûschen (Noise)
 - **rætsel** stn. 'riddle; puzzle': ATTESTED: Lexer 2,352; Lexer rætsel stn.
 - **sagen** swv. 'say': ATTESTED: Lexer 2,571
 - **schaffen** stv. 'have to do (with)': ATTESTED: Lexer 2,630
@@ -774,7 +779,7 @@ rare word may still be missing.
 - **schalvâhære** stm. 'microphone': COINED; schal + vâhen 'catch' + -ære; recurring, see newterms-texts.md
 - **Schalwandelære** stm. 'Sound Transformer (part)': COINED; schal + wandelære
 - **schar** stf. 'set, group': ATTESTED: Lexer 2,661
-- **scharpf** adj. 'sharp, sensitive': ATTESTED: Lexer 2,666; Lexer scharpf adj.; scharpf stn.
+- **scharpf** adj. 'sharp': ATTESTED: Lexer 2,666; extended: sensitive
 - **scheiden** stv. 'decide': ATTESTED: Lexer 2,684; Lexer scheiden stv. red. II.; scheiden stn.; scheiden swv.
 - **schîbe** swf. 'disc; the CD': ATTESTED: Lexer 2,715; extended: the CD
 - **schîbenbilde** stn. 'CD image': COINED; schîbe + bilde
@@ -792,15 +797,15 @@ rare word may still be missing.
 - **schrîben** stv. 'write': ATTESTED: Lexer 2,794; ûz schrîben = print (extended)
 - **schrîbære** stm. 'writer; editor': ATTESTED: Lexer 2,793; extended: a text editor
 - **schrift** stf. 'writing; script; label': ATTESTED: Lexer 2,798; extended: a script, a label
-- **schrîn** stm. 'chest; parts tray': ATTESTED: Lexer 2,797; extended: the parts tray
+- **schrîn** stmn. 'chest; parts tray': ATTESTED: Lexer 2,799; extended: the parts tray
 - **schütze** swm. 'archer': ATTESTED: Lexer 2,835; Sagittarius
 - **schuz** stm. 'shot': ATTESTED: Lexer 2,837; Lexer schuz
-- **schære** stswf. 'shears; the Cut tool': ATTESTED: Lexer 2,662; Lexer schære stf.
+- **schære** stf. 'shears; the Cut tool': ATTESTED: Lexer 2,662; extended: the Cut tool
 - **scorpiôn** stm. 'scorpion': ATTESTED: Lexer 2,840; Scorpio
 - **sëcunde** f. 'second': COINED; Latin secunda, formed like minûte
 - **sëhen** stv. 'see, look': ATTESTED: Lexer 2,851; Lexer sêhen; sëhen stv. I, 1.; sëhen stn.
-- **seite** stswf. 'string': ATTESTED: Lexer 2,859; Lexer seite; seite stf.; seite swmf.
-- **selbe** pron. adj. 'self': ATTESTED: Lexer 2,861; Automatic: selbe
+- **seite** swmf. 'string': ATTESTED: Lexer 2,859; Lexer seite swmf. 'saite' (the stf. is 'rope')
+- **sëlbe** pron. adj. 'self': ATTESTED: Lexer 2,867; Lexer sëlp, sëlbe (2,861 is selbe 'sage', the herb); Automatic: Sëlbe
 - **sëlp** pron. 'self, same': ATTESTED: Lexer 2,867; selbe
 - **senden** swv. 'send': ATTESTED: Lexer 2,876; Lexer senden; senden swv.; senden stn.
 - **Sendære** stm. 'Sender (part)': COINED; senden + -ære
@@ -835,7 +840,7 @@ rare word may still be missing.
 - **spîsen** swv. 'feed': ATTESTED: Lexer 2,1100; Lexer spîsen swv.; spîsen stn.
 - **sprâche** stf. 'language': ATTESTED: Lexer 2,1109; Lexer sprâche stswf.; sprâche swm.
 - **sprëchen** stv. 'speak': ATTESTED: Lexer 2,1112; Lexer sprëchen stv. I, 2.; sprëchen stn.
-- **sprengen** swv. 'blast, burst': ATTESTED: Lexer 2,1115
+- **sprengen** swv. 'make leap; blast': ATTESTED: Lexer 2,1115; Lexer 'springen machen'; extended: blast (Donerstempfel)
 - **springen** stv. 'jump': ATTESTED: Lexer 2,1117; Lexer springen stv. I, 3.; springen stn.
 - **spæte** adj. 'later': ATTESTED: Lexer 2,1072
 - **stahel** stm. 'steel': ATTESTED: Lexer 2,1128
@@ -844,7 +849,6 @@ rare word may still be missing.
 - **stat** stf. 'place, area': ATTESTED: Lexer 2,1143; Lexer stat; stat -des stm. n.; stat stm.
 - **steinboc** stm. 'ibex; Capricorn': ATTESTED: Lexer 2,1163; zodiac sign
 - **stempfel** stm. 'pestle, stamp': ATTESTED: Lexer 2,1174; Donerstempfel
-- **stërne** swm. 'star': ATTESTED: Lexer 2,1182; Lexer stërne swm., stërre swm., stërn stm.
 - **stete** stswf. 'place': ATTESTED: Lexer 2,1184
 - **stiege** stswf. 'staircase': ATTESTED: Lexer 2,1189
 - **stier** stm. 'bull': ATTESTED: Lexer 2,1190; Taurus
@@ -878,7 +882,7 @@ rare word may still be missing.
 - **swach** adj. 'weak, slight': ATTESTED: Lexer 2,1330; comp. swecher
 - **swanc** stm. 'swing; wave': ATTESTED: Lexer 2,1334; Lexer swanc; swanc -ges -kes stm.; swanc adj.
 - **Swancschouwære** stm. 'Oscilloscope (part)': COINED; swanc + schouwære: swing-viewer
-- **swëben** stv. 'float': ATTESTED: Lexer 2,1347; Lexer swëben stv. I, 1.; sweben swv.; swëben swv.
+- **swëben** swv. 'float': ATTESTED: Lexer 2,1347; Lexer swëben, sweben swv.
 - **swëdisch** adj. 'Swedish': COINED; from Swëde (Swede) + -isch, after englisch/walhisch
 - **Swenkel** stm. 'Pendulum (part)': ATTESTED: Lexer 2,1360; Lexer: swinging thing (bell clapper); part name for the Pendulum
 - **swenken** swv. 'swing': ATTESTED: Lexer 2,1360; Lexer swenken swv.
@@ -891,16 +895,16 @@ rare word may still be missing.
 - **tac** stm. 'day': ATTESTED: Lexer 2,1384; Lexer tac -ges stm.
 - **tangens** m. 'tangent': COINED; modern Latin; not in Lexer
 - **tât** stf. 'action, deed': ATTESTED: Lexer 2,1408
-- **tavel** swstf. 'board; worksheet': ATTESTED: Lexer 2,1409; Lexer tavel; tavel swstf.; worksheet
+- **tavel** swstf. 'board; worksheet': ATTESTED: Lexer 2,1410; extended: worksheet
 - **teil** stnm. 'part (of a window)': ATTESTED: Lexer 2,1414; Lexer teil stn. m.
 - **teilen** swv. 'share; divide': ATTESTED: Lexer 2,1415; Lexer teilen swv.; teilen stn.
 - **teiler** stm. 'divider': ATTESTED: Lexer 2,1416; Lexer: divider (partitor); part name Teiler
-- **tërze** f. 'third (music)': ATTESTED: Lexer 2,1428; Lexer tërz, tërze (s. tërzje): musical third
+- **tërze** stf. 'third (music)': COINED; the musical sense is not in Lexer (tërze there is the tercel and the hour of terce); formed after quinte stf. (Lexer 2,326 'musikalische quinte') from Latin tertia
 - **tier** stn. 'animal': ATTESTED: Lexer 2,1433; Lexer tier stn.; tier stm.
 - **Tierstimmen** stf. pl. 'Animal Sounds (part)': COINED; tier + stimme
 - **tilgen** swv. 'delete': ATTESTED: Lexer 2,1438; Lexer tilgen swv.
 - **tor** stn. 'gate; logic gate': ATTESTED: Lexer 2,1463; extended: a logic gate
-- **tougen** adj. 'secret': ATTESTED: Lexer 2,1481; Lexer tougen adj.; tougen adv.; tougen stn.
+- **tougen** adj. 'secret': ATTESTED: Lexer 2,1481; Lexer tougen adj. 'dunkel; verborgen, geheim'
 - **tragen** stv. 'carry': ATTESTED: Lexer 2,1489; treit
 - **trit** stm. 'step': ATTESTED: Lexer 2,1517; Trit 1 slac (imp. of trëten)
 - **trumbenslac** stm. 'drum beat': COINED; trumbe swf. + slac stm.
@@ -923,10 +927,10 @@ rare word may still be missing.
 - **unkunt** adj. 'unknown': ATTESTED: Lexer 2,1905
 - **unmüezec** adj. 'busy': ATTESTED: Lexer 2,1917; Lexer un-müezec adj.
 - **unrëht** adj. 'wrong': ATTESTED: Lexer 2,1925
-- **ûr** stf. 'clock, hour': ATTESTED: Lexer 2,1999; Ziferûr
+- **ûr** stswf. 'hour; clock': ATTESTED: Lexer 2,2003; Lexer ûre, ûr stswf. 'stunde' (2,1999 is ûr 'aurochs'); extended: clock (Ziferûr)
 - **urloup** stmn. 'licence': ATTESTED: Lexer 2,2009; Lexer ur-loup -bes stmn.; extended: licence
 - **ursache** stf. 'cause, trigger': ATTESTED: Lexer 2,2011; Lexer ur-sache
-- **ûzgâbe** stf. 'edition; version': ATTESTED: Lexer 2,2040; Lexer ûz-gâbe stf.
+- **ûzgâbe** stf. 'expense; edition, version': ATTESTED: Lexer 2,2040; Lexer 'geldausgabe'; extended: edition, version
 - **ûzganc** stm. 'exit; output': ATTESTED: Lexer 2,2040; extended: a part's output
 - **ûzschrift** stf. 'print (output)': ATTESTED: Lexer 2,2045; Lexer: copy; sense extended to a printout
 - **vach** stn. 'compartment; tray folder': ATTESTED: Lexer 3,1; Lexer vach stn.; vach adj.; vâch stm.; tray folder
@@ -942,14 +946,12 @@ rare word may still be missing.
 - **vënster** stn. 'window': ATTESTED: Lexer 3,65; Lexer vënster stn.
 - **verbërgen** stv. 'hide': ATTESTED: Lexer 3,72; Lexer ver-bërgen stv.
 - **verbinden** stv. 'connect': ATTESTED: Lexer 3,75; Lexer ver-binden stv.
-- **vergelîchen** stv. 'compare': ATTESTED: Lexer 3,111; Lexer ver-gelîchen swv.
 - **vergëzzen** stv. 'forget': ATTESTED: Lexer 3,114; Lexer ver-gëzzen stv.; ver-gëzzen part. adj.
 - **verkêren** swv. 'turn upside down, invert': ATTESTED: Lexer 3,140; participle verkêrt: der verkêrte tac = opposite day
 - **verliesen** stv. 'lose': ATTESTED: Lexer 3,162
 - **verlust** stf. 'loss': ATTESTED: Lexer 3,170; Verlustschal
 - **Verlustschal** stm. 'Lose sound': COINED; verlust stmf. 'loss' + schal stm.
 - **vërre** adj. adv. 'far': ATTESTED: Lexer 3,197; Lexer vërre adj.; vërre adv.; vërre stf.
-- **verre** adv. 'far': ATTESTED: Lexer 3,198
 - **versuoch** stm. 'attempt; experiment': ATTESTED: Lexer 3,259
 - **versuochen** swv. 'try': ATTESTED: Lexer 3,259; Lexer ver-suochen swv.; ver-suochen stn.
 - **verswinden** stv. 'disappear': ATTESTED: Lexer 3,264; Lexer ver-swinden stv.
@@ -966,7 +968,7 @@ rare word may still be missing.
 - **vlëc** stm. 'spot': ATTESTED: Lexer 3,388; Lexer vlëc -ckes stm. swm.
 - **vliegen** stv. 'fly': ATTESTED: Lexer 3,401
 - **vol** adj. 'full': ATTESTED: Lexer 3,432; Lexer vol swm. stn.; vol -lles adj.; vol stm.
-- **volbringen** stv. 'complete': ATTESTED: Lexer 3,435; Lexer vol-bringen v. part. adj.; vol-bringen stn.
+- **volbringen** an. v. 'complete': ATTESTED: Lexer 3,435; Lexer vol-bringen v. (prät. volbrâhte)
 - **volgen** swv. 'follow': ATTESTED: Lexer 3,441; Lexer vol-gên stv.; vol-gên; volgen swv.
 - **vorderst** adj. 'front': ATTESTED: Lexer 3,465; Lexer vorderst adj. adv.
 - **vort** adv. 'forth, onward': ATTESTED: Lexer 3,482
@@ -989,7 +991,7 @@ rare word may still be missing.
 - **wâfen** stn. 'weapon; alarm cry': ATTESTED: Lexer 3,629; assorted sound
 - **wâge** stf. 'scales': ATTESTED: Lexer 3,632; Libra
 - **wahsen** stv. 'grow, wax': ATTESTED: Lexer 3,643
-- **wal** stf. 'choice': ATTESTED: Lexer 3,646; Lexer Wal; wal; wal stm. adv.; used for the Options menu / a choice
+- **wal** stf. 'choice': ATTESTED: Lexer 3,648; used for the Options menu / a choice
 - **wandel** stm. 'change': ATTESTED: Lexer 3,669
 - **wandeln** swv. 'change': ATTESTED: Lexer 3,673; Lexer wandeln swv.; wandeln stn.
 - **Wandelære** stm. 'Converter (part)': ATTESTED: BMZ 4,702b; BMZ: traveller (viator); sense extended to the Converter part, after wandeln
@@ -1002,17 +1004,17 @@ rare word may still be missing.
 - **wazzerman** stm. 'waterman': ATTESTED: Lexer 3,711; Aquarius
 - **wëc** stm. 'way, path': ATTESTED: Lexer 3,719; extended: a file path
 - **wecken** swv. 'wake': ATTESTED: Lexer 3,721; part. gewecket: VOICE ACTIVATED = STIMME GEWECKET
-- **wëgen** swv. 'move': ATTESTED: Lexer 3,725
+- **wegen** swv. 'move, sway': ATTESTED: Lexer 3,728; Lexer 'bewegen, schwingen' (wëgen 3,725 is 'weigh')
 - **wëgescheide** stswf. 'fork in the road (railroad switch)': ATTESTED: Lexer 3,729; Lexer wëge-scheide
-- **wëgewîser** stm. 'contents (guide)': ATTESTED: Lexer 3,730; Lexer wëge-wîser stm.
+- **wëgewîser** stm. 'guide': ATTESTED: Lexer 3,730; Lexer 'wegweiser'; extended: contents (of the help)
 - **wëhsel** stm. 'change': ATTESTED: Lexer 3,731; combo label Des mânen wëhsel (parent)
 - **wëhseln** swv. 'change': ATTESTED: Lexer 3,733; imp. wëhsele
 - **Wëhselære** stm. 'Switcher (part)': ATTESTED: Lexer 3,732; Lexer: one who changes; part name for the Switcher
 - **wëlle** swstf. 'wave': ATTESTED: Lexer 3,752; Lexer wëlle swm.; wëlle stswf. stv.; wave (also in square wave)
-- **wëllen** an. v. 'want': ATTESTED: Lexer 3,753
+- **wellen** an. v. 'want': ATTESTED: Lexer 3,753 (wëllen with ë is 'roll')
 - **wênic** adj. 'little; ein wênic 'a little'': ATTESTED: Lexer 3,761
 - **wërc** stn. 'work; program': ATTESTED: Lexer 3,770; extended: a program
-- **wërcstat** stf. 'workshop, editor window': ATTESTED: Lexer 3,774; Lexer wërc-stat stf.
+- **wërcstat** stf. 'workshop': ATTESTED: Lexer 3,774; extended: the editor window
 - **wërden** stv. I,3 'become': ATTESTED: Lexer 3,775; 3sg wirt
 - **wërfen** stv. 'throw': ATTESTED: Lexer 3,777; Lexer werfen; wërfen; wërfen stv. I, 3.
 - **wërn** swv. 'last': ATTESTED: Lexer 3,787
@@ -1025,7 +1027,7 @@ rare word may still be missing.
 - **winkel** stm. 'corner': ATTESTED: Lexer 3,904; Lexer winkel stm.
 - **winster** adj. 'left': ATTESTED: Lexer 3,913; ze der winstern sîten = on the left
 - **wîs** adj. 'wise': ATTESTED: Lexer 3,936
-- **wîse** stf. 'melody, tune': ATTESTED: Lexer 3,936
+- **wîse** stf. 'melody, tune': ATTESTED: Lexer 3,938
 - **wîsen** swv. 'steer, direct': ATTESTED: Lexer 3,941; Lexer wisen; wîsen stv. II.; wîsen swv. adj.
 - **wîssager** stm. 'soothsayer': ATTESTED: Lexer 3,946; combo Wîssager
 - **wîsunge** stf. 'direction; reference': ATTESTED: Lexer 3,946
@@ -1049,7 +1051,6 @@ rare word may still be missing.
 - **würfeln** swv. 'throw dice': ATTESTED: Lexer 3,1007; Würfele = randomize
 - **würken** swv. 'act on': ATTESTED: Lexer 3,928; Lexer würken swv. an.; würken stn.
 - **wurzel** stf. 'root': ATTESTED: Lexer 3,1012; square root
-- **wæren** swv. 'last': ATTESTED: Lexer 3,689; Lexer wæren swv.
 - **wærlîche** adv. 'truly, really': ATTESTED: Lexer 3,691
 - **zal** stf. 'number': ATTESTED: Lexer 3,1023; Lexer zal adj.; zal stf. stv.; zâl stf.
 - **zalknöpfe** stm.pl. 'number pad': COINED; zal stf. + knopf stm. (pl.)
@@ -1085,7 +1086,7 @@ rare word may still be missing.
 - **zîtvaden** stm. 'timeline': COINED; zît + vaden
 - **zouber** stn. 'magic': ATTESTED: Lexer 3,1154
 - **zünden** swv. 'kindle, light': ATTESTED: Lexer 3,1175; extended: switch on a lamp
-- **zuolegen** stn. 'adding': ATTESTED: Lexer 3,1193; Lexer zuo-legen stn. (verbal noun), as in the title Zuolegen mit 0 unde 1; base of Zuolegære
+- **zuolegen** stn. 'adding': COINED in this sense; zuo + legen (Lexer zuo-legen stn., 3,1193, has only an unrelated sense); as in the title Zuolegen mit 0 unde 1; base of Zuolegære
 - **Zuolegære** stm. 'Adder (part)': COINED; zuo + legen + -ære
 - **zwîc** stnm. 'fork (branch)': ATTESTED: Lexer 3,1213; Lexer zwic -ckes stm.; zwîc -ges stn. m.; extended: software fork
 - **Zwîgabel** stswf. 'Two-way Splitter (part)': COINED; zwî + gabel
