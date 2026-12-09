@@ -1,10 +1,9 @@
 # Old High German (goh): glossary and notes
 
-**EXPERIMENTAL.** This is a historical-language localization made for fun and
-for learning. It is not a reconstruction of how anyone spoke, and **no native
-speaker or specialist has reviewed it** (Old High German has had no speakers
-for about 900 years). Many words had to be coined for modern things; every
-coinage is marked as such below. Corrections are welcome.
+This localization renders the game in one documented variety of Old High
+German (below). Words that the sources attest are checked against the standard
+dictionaries; words for modern things are modern coinages from attested roots,
+and every one is marked as such in the glossary. Corrections are welcome.
 
 ## Period, dialect and spelling
 

@@ -1,4 +1,4 @@
-//! Old High German (`goh`, experimental): the port's own words in the
+//! Old High German (`goh`): the port's own words in the
 //! Alemannic of St. Gallen around the year 1000, after Notker III's
 //! language, in a normalized spelling with his accents (acute on short
 //! stressed vowels, circumflex on long ones), after the goh OpenWDATA
@@ -64,7 +64,6 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Play &without the CD" => "Spílo â&ne scîbûn",
         "&Language:" => "S&prâcha:",
         "Language: the CD's ({})" => "Sprâcha: dero scîbûn ({})",
-        "{} (experimental)" => "{} (ze chórônne)",
         "Close" => "Beslíuz",
         // The port's File menu, Options menu.
         "Save to Do&wnload" => "Behált ze &hólônne",
