@@ -1,12 +1,11 @@
 # OpenWGT in Middle High German (gmh): glossary and notes
 
-**EXPERIMENTAL.** This is an experimental historical localization: the
-port's texts written in a reconstructed literary Middle High German. Nobody
-speaks the language today; many of the game's concepts (a computer, a CD,
-a file, electricity, a logic gate) had no words in it, and the words used
-for them here are modern coinages, marked as such below. It has not been
-reviewed by a specialist in Middle High German. Treat it as a playful
-experiment, not as a reference for the historical language.
+The port's texts in the normalized literary Middle High German of about
+1200. Many of the game's concepts (a computer, a CD, a file, electricity, a
+logic gate) had no words in the language; the words used for them here are
+modern coinages from attested roots, marked as such below. The words marked
+as attested were checked against the standard dictionaries (see
+References).
 
 ## Period, variety and spelling
 
@@ -191,7 +190,7 @@ vëlt stn.; icon bildelîn stn.; property eigenschaft stf.; untitled namelôs.
 | English | Middle High German |
 |---|---|
 | Settings / UI scale / Full screen / Language | Ordenunge / Groeze / Ganzer spiegel / Sprâche |
-| Language: the CD's ({}) / {} (experimental) | Sprâche: der schîben ({}) / {} (ein versuoch) |
+| Language: the CD's ({}) | Sprâche: der schîben ({}) |
 | &Automatic (scale) | &Sëlbe (des spiegels) |
 | &Change CD... / Play without the CD | &Wëhsel die schîbe... / Spil âne die schîbe |
 | &Retry | &Versuoche aber |
@@ -276,7 +275,7 @@ SENDE/ENPHÂCH.
   tick, vunt for a widget). The etymological glossary says so in each case.
 - **Coinages** (117 lemmas, marked COINED below) are transparent compounds
   and agent nouns from attested elements; their forms (strong/weak, gender)
-  follow the last element, which is the usual pattern, but they are guesses.
+  follow the last element, which is the usual pattern of MHG compounds.
 - **Loans not found in Lexer:** sëcunde (Latin secunda, formed like
   minûte), komma, mëter and the other metric units.
 - **willekomen** is attested as a noun, "welcome, greeting" (Lexer 3,890);
@@ -951,7 +950,7 @@ rare word may still be missing.
 - **Verlustschal** stm. 'Lose sound': COINED; verlust stmf. 'loss' + schal stm.
 - **vërre** adj. adv. 'far': ATTESTED: Lexer 3,197; Lexer vërre adj.; vërre adv.; vërre stf.
 - **verre** adv. 'far': ATTESTED: Lexer 3,198
-- **versuoch** stm. 'attempt; experiment': ATTESTED: Lexer 3,259; (experimental): ein versuoch
+- **versuoch** stm. 'attempt; experiment': ATTESTED: Lexer 3,259
 - **versuochen** swv. 'try': ATTESTED: Lexer 3,259; Lexer ver-suochen swv.; ver-suochen stn.
 - **verswinden** stv. 'disappear': ATTESTED: Lexer 3,264; Lexer ver-swinden stv.
 - **veste** adj. 'fixed': ATTESTED: Lexer 3,326

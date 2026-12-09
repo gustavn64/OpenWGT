@@ -1,4 +1,4 @@
-//! Middle High German (`gmh`, experimental): the port's own words in
+//! Middle High German (`gmh`): the port's own words in
 //! a normalized Middle High German of about 1200, after the glossary
 //! `tools/opendata/gmh/GLOSSARY.md`. The game says "dû"; words for
 //! things the language had no word for are coinages, marked there.
@@ -62,7 +62,6 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Play &without the CD" => "Spil &âne die schîbe",
         "&Language:" => "S&prâche:",
         "Language: the CD's ({})" => "Sprâche: der schîben ({})",
-        "{} (experimental)" => "{} (ein versuoch)",
         "Close" => "Tuo zuo",
         // The port's File menu, Options menu.
         "Save to Do&wnload" => "Behalt ze abe&laden",
