@@ -1,0 +1,733 @@
+title: Hëlfe ze OpenWGT
+
+= Wëgewîser {#contents}
+keywords: wëgewîser, hëlfe, dinc
+
+Wis willekomen in der wërcstat von OpenWGT! Kius hie unden ein dinc, oder drücke **Register** unde suoche ein wort.
+
+## Der anevanc
+- [Wis willekomen in OpenWGT](#welcome)
+- [Dîn êrster vunt: ein kêrære unde ein lampe](#first-widget)
+- [Wie dû dise hëlfe nützest](#using-help)
+
+## Vünde bûwen
+- [Diu wërcstat in kurzen worten](#editor)
+- [Daz Rihtebret: LOUF, STANT, lieht unde schal](#control-box)
+- [Der schrîn](#tray)
+- [Driu geziuc: zeiger, schære unde hant](#tools)
+- [Diu tavel](#worksheet)
+- [Knoden unde dræte](#wires)
+- [Gelenke an den dræten](#joints)
+- [Waz ûf einem drâte loufet](#values)
+- [Einen vunt loufen lâzen](#running)
+- [Eines stückes ordenunge wandeln](#settings)
+
+## Diu stücke
+- [Alliu stücke](#parts)
+- [Zeigestücke](#display-parts)
+- [Zîtstücke](#timer-parts)
+- [Schalstücke](#sound-parts)
+- [Zalstücke](#number-parts)
+- [Kêrstücke](#switch-parts)
+- [Wortstücke](#text-parts)
+- [Wunderstücke](#super-parts)
+- [Der Swancschouwære](#oscilloscope)
+- [Sendære unde Enphâhære](#network-parts)
+
+## Rætsel
+- [Rætsel errâten](#puzzles)
+- [Der Sigeprüevære](#win-lose)
+- [Dîniu eigen rætsel machen](#make-puzzles)
+
+## Briefe behalten unde teilen
+- [Vünde behalten unde ûf tuon](#files)
+- [Diu bîspël](#samples)
+- [Bant zuo vünden](#links)
+- [Lëdige vünde](#standalone)
+- [Dînen eigenen schal merken](#recording)
+
+## Zëdel, knöpfe unde ordenunge
+- [Die zëdel](#menus)
+- [Kurze wëge ûf dem schrîbebrëte](#keys)
+- [Daz vënster Ordenunge](#openwgt-settings)
+- [Mit der schîbe oder âne si](#cd)
+- [Guote ræte, swenne ez misselinget](#tips)
+- [Von OpenWGT](#about)
+
+= Wis willekomen in OpenWGT {#welcome}
+keywords: willekomen, anevanc, vunt, waz ist
+
+OpenWGT ist ein wërcstat der vünde. Dû nimest stücke ûz einem schrîne - kêrære, lampen, zîtmëzzære, zalkasten, schallære, eine donerbühse unde vil mêre -, legest si ûf eine grôze, lære tavel unde bindest si mit dræten zesamene. Dar nâch drückest dû **LOUF**, unde dîn niuwez dinc, ein *vunt* geheizen, wirt lëbendic.
+
+Ein vunt mac sô einvalt sîn als ein kêrære, der eine lampe liuhten lât, oder sô kluoc als ein vrâgespil, ein spil der snëlheit oder ein versuoch, der einen hëlfant ûf den mânen vallen lât. Dû maht niht unrëhte bûwen: versuoche allerhande, drücke LOUF unde sich, waz geschiht.
+
+Wilt dû etwaz swæres, sô hol ein [rætsel](#puzzles): ieglîchez ist ein halp gemachter vunt, den dû volbringen solt.
+
+Bist dû niuwe hie? Sô begin mit [dînem êrsten vunde](#first-widget).
+
+= Dîn êrster vunt {#first-widget}
+keywords: êrster vunt, lêre, anevanc, lampe, kêrære, niuwe
+
+Nû bûwen wir eine lampe, die dû an unde ûz kêren maht. Daz wæret wol eine minûte.
+
+## 1. Nim einen kêrære
+In dem [schrîne](#tray) dâ obene drücke ûf daz vach mit dem kleinen kêrære (die **Kêrstücke**). Drücke den mûsknopf ûf dem **Liehtkêrære**, halt in gedrücket unde ziuch den kêrære her abe ûf die wîze tavel. Lâ in lôs, swâ dir gevellet.
+
+## 2. Nim eine lampe
+Drücke ûf daz vach mit dem spiegel (die **Zeigestücke**). Ziuch die **Lampe** ûf die tavel, ein lützel ze der rëhten hant des kêræres.
+
+## 3. Bint si zesamene
+Sich den kêrære wol an: an sînem orte hât er einen kleinen punct. Der punct ist ein *knode*, dâ die dræte în gânt. Zeige dar ûf (der zeiger wirt ein hant mit einem zapfen), drücke den mûsknopf unde ziuch. Ein drât volget dem zeiger. Vüere in über die Lampe: swenne er grüene wirt, sô hât er der lampen knoden vunden. Lâ lôs, sô blîbet der drât. Mêre stêt under [Knoden unde dræte](#wires).
+
+## 4. Drücke LOUF
+Drücke den grüenen knopf **LOUF** ze der linken hant (oder drücke Enter). Der schrîn verswindet, unde dîn vunt loufet. Drücke ûf den kêrære: diu lampe liuhtet! Drücke aber, sô erlischet si.
+
+## 5. Drücke STANT
+Drücke **STANT** (oder Esc), sô bûwest dû wider. Allez wirt wider gesetzet, als ez ze dem anevange was.
+
+Nû versuoche ander dinc: setze ein [NIHT-tor](#number-parts) zwischen den kêrære unde die lampe, oder bint den kêrære an ein [schalstücke](#sound-parts) unde einen Schallære. Swenne dû etwaz gemachet hâst, daz dir gevellet, [behalt ez](#files).
+
+= Diu wërcstat in kurzen worten {#editor}
+keywords: wërcstat, spiegel, vënster, gestalt, knöpfe
+
+Daz vënster von OpenWGT hât vier teil:
+
+- **Die zëdel** ganz obene, mit Brief, Wandel, Wal unde Hëlfe. Sich [Die zëdel](#menus).
+- **Daz Rihtebret**, daz kleine brët obene ze der linken hant, mit LOUF, STANT unde den knöpfen Lieht unde Schal. Sich [Daz Rihtebret](#control-box).
+- **Der schrîn**, daz wîte brët dâ bî, mit den geziugen, den vachen unde den stücken sëlben. Sich [Der schrîn](#tray) unde [Driu geziuc](#tools).
+- **Diu tavel**, diu grôze stat, diu daz übrige vënster vüllet: dâ bûwest dû. Sich [Diu tavel](#worksheet).
+
+Daz Rihtebret unde der schrîn swëbent ob der tavel. Wilt dû einez ûz dem wëge tuon, sô ziuch ez bî dem tunkeln balken obene.
+
+Swenne dû ûf einen knopf oder ûf ein stücke in dem schrîne zeigest, sô stêt sîn name in dem strîfen obene an dem schrîne.
+
+= Daz Rihtebret {#control-box}
+keywords: rihtebret, LOUF, STANT, lieht, schal, stille, tunkel
+
+Daz Rihtebret ist daz kleine brët in dem winkel obene ze der linken hant.
+
+- **LOUF** lât dînen vunt loufen. Die wîle er loufet, verswindet der schrîn. Enter tuot daz sëlbe. Sich [Einen vunt loufen lâzen](#running).
+- **STANT** heltet in ûf unde setzet ieglîchez stücke wider, als ez was, ê dû LOUF dructest. Esc tuot daz sëlbe.
+- **Lieht** (der knopf mit der lampen) kêret diu lieht in dîner wërcstat ûz unde an. Âne lieht wirt diu tavel tunkel, unde die stücke zeigent sich als in der naht - rëhte guot ze einem liehtspile.
+- **Schal** (der knopf mit dem schallære) kêret allen schal ûz unde an: des vundes eigenen schal unde ouch die klapfe unde daz sûsen der wërcstat.
+
+Dû maht daz Rihtebret bî dem tunkeln balken obene ziehen, swar dû wilt.
+
+= Der schrîn {#tray}
+keywords: schrîn, vach, blat, strâle, stücke nëmen
+
+Der schrîn hât alliu stücke, mit den dû bûwen maht, in siben vach geteilet. Drücke obene an dem schrîne ûf ein vach, sô tuot ez sich ûf:
+
+- der spiegel: [Zeigestücke](#display-parts)
+- der zîtmëzzære: [Zîtstücke](#timer-parts)
+- daz ôre: [Schalstücke](#sound-parts)
+- daz 1-2-3: [Zalstücke](#number-parts)
+- der kêrære: [Kêrstücke](#switch-parts)
+- der buochstabe A: [Wortstücke](#text-parts)
+- der stërne: [Wunderstücke](#super-parts)
+
+Diu meisten vach hânt mêr danne ein blat. Die strâle ze der rëhten hant an dem schrîne bringent dich ze dem vordern oder ze dem næhsten blate, unde diu zal enzwischen seit dir, ûf welhem blate dû bist.
+
+## Ein stücke nëmen
+Drücke den mûsknopf ûf ein stücke in dem schrîne, halt in gedrücket unde ziuch daz stücke ûf die tavel. Lâ lôs, dâ dû ez wilt hân. Riuwet ez dich, sô lâ ez wider in den schrîn vallen.
+
+## Zal unde grâwiu stücke
+In einem gewonlichen vunde maht dû von ieglîchem stücke nëmen, als vil dû wilt. In einem [rætsel](#puzzles) gît der schrîn lîhte niht wan etelîchiu: ein kleiniu zal ûf einem stücke seit dir, wie manigiu noch dâ sint, unde ein grâwez stücke ist niht mêr dâ. Tilgest dû ein stücke ûf der tavel, sô kumt ez wider in den schrîn.
+
+## Daz ganze vach mit einander
+Ist **Bezzerunge** an gekêret in [Wal > Ordenunge](#openwgt-settings), sô zeiget der schrîn alliu blat eines vaches mit einander, einez under dem andern, unde dâ sint keine strâle.
+
+= Driu geziuc {#tools}
+keywords: geziuc, zeiger, hantschuoch, schære, snîden, hant, rücken
+
+Die drî knöpfe ze der linken hant an dem [schrîne](#tray) kiesent, waz diu mûs ûf der tavel tuot.
+
+## Der zeiger (der hantschuoch)
+Der grôze knopf. Diz geziuc nützest dû aller meiste. Dâ mite maht dû:
+
+- diu stücke ûf der tavel hin unde her ziehen,
+- von einem knoden ziehen unde einen drât machen (sich [Knoden unde dræte](#wires)),
+- ûf einen drât drücken unde ein gelenke dar în setzen (sich [Gelenke an den dræten](#joints)),
+- zwir ûf ein stücke drücken unde sîne [ordenunge](#settings) ûf tuon.
+
+## Diu schære
+Drücke mit der schære ûf ein stücke, einen drât oder ein gelenke, sô ist ez hin. Ein stücke vert wider in den schrîn, unde alle dræte, die dar în gânt, varent mit im. Heltest dû **Shift** nider, sô hâst dû die schære eine wîle; lâ lôs, sô hâst dû wider dîn geziuc.
+
+## Diu hant (diu offene hant)
+Ziuch mit der hant, swâ dû wilt, sô rückest dû den *ganzen* vunt über die tavel - alliu stücke, dræte unde gelenke varent mit einander. Si mac dînen vunt niht von dem spiegel stôzen. Heltest dû **Ctrl** nider, sô hâst dû die hant eine wîle; daz tuot ez ouch, die wîle der vunt loufet.
+
+Swenne dû ein stücke ûz dem schrîne nimest, LOUF drückest oder einen brief ûf tuost, sô hâst dû wider den zeiger.
+
+= Diu tavel {#worksheet}
+keywords: tavel, wërcstat, grunt, erweln, liuhten, tilgen, wider nëmen
+
+Diu tavel ist diu grôze stat, dâ dû bûwest. Dâ ist kein gitter: diu stücke ligent rëhte, dâ dû si lâzest, unde si mugen einander decken. Ein stücke, ûf daz dû drückest, kumt ze vorderst.
+
+## Waz under dem zeiger ist
+Dû darft niht drücken, sô dû etwaz erweln wilt. Swaz under dem zeiger ist - ein stücke, ein drât oder ein gelenke -, daz liuhtet, unde dâ ûf würket der knopf **Delete** unde diu schære. Ein stücke hât danne einen grüenen rame, ein drât wirt dicker.
+
+## Wider nëmen
+**Wandel > Nim wider** (Ctrl+Z) nimet daz jungeste wider, daz dû getân hâst: rücken, dræte binden, tilgen, eine ordenunge wandeln unde sô vort. Dû maht niht wan einen trit wider nëmen; kiusest dû Nim wider ander stunt, sô kumt der wandel wider.
+
+## Rûmen
+- **Wandel > Rûme die tavel** tilget alliu stücke unde alle dræte.
+- **Wandel > Tilge alle dræte** tilget alle dræte, aber diu stücke blîbent.
+- **Wandel > Tilge alliu gelenke** machet alle dræte slëht.
+- **Wandel > Rihte die tavel ...** rücket diu stücke nâher zesamene, daz dîn vunt ûf einen kleinern spiegel gât. Die groeze des spiegels kiusest dû.
+
+In einem [rætsel](#puzzles) blîbent diu beslozzen stücke unde dræte bî disem allem, dâ si sint.
+
+## Der grunt
+Diu zëdel **Wal** hât vier gründe dîner tavel: Slëhter grunt, Îsenünde, Rûsch unde Stahel. Die gemâlten hânt einen rame von roeren alumbe. Der grunt wirt mit dînem vunde behalten.
+
+= Knoden unde dræte {#wires}
+keywords: knode, drât, binden, înganc, ûzganc, zapfe, bant, gabel
+
+Diu stücke redent mit einander durch dræte. Ieglîch drât gât zwischen zwein *knoden*, den kleinen puncten an den orten der stücke.
+
+## Îngenge unde ûzgenge
+Ieglîch knode ist ein **ûzganc**, dâ ein stücke etwaz ûz sendet, oder ein **înganc**, dâ ein stücke etwaz în nimet. Ein drât gât alle zît von einem ûzgange ze einem îngange. Ein kêrære hât ze bîspël einen ûzganc; ein lampe hât einen înganc. In eines stückes [vënster Ordenunge](#settings) sihest dû sîn bilde, unde sîne knoden sint dar an gezeichent.
+
+## Einen drât machen
+Mit dem zeiger zeige ûf einen vrîen knoden: der zeiger wirt ein hant mit einem zapfen. Drücke den mûsknopf unde ziuch. Der niuwe drât ist rôt, die wîle sîn lôsez ende in dem lufte hanget. Vüere den zeiger über ein ander stücke: der drât springet ze des stückes næhstem vrîen knoden von der rëhten art unde wirt grüene. Lâ lôs, sô ist er gebunden. Lâst dû lôs, dâ niht ist, sô ist der drât hin.
+
+## Ein drât an einem knoden
+Ieglîch knode heltet niht wan einen drât. Wilt dû einen ûzganc an zwô oder mêr stete senden, sô nim eine [gabel](#switch-parts): swaz în kumt, daz gît si ieglîchem ir ûzgenge.
+
+## Einen drât rücken
+Drücke ûf einen knoden, der einen drât hât, sô nimest dû daz ende des drâtes ûf. Lâ ez ûf einen andern vrîen knoden vallen, sô stêt ez dâ în. Lâst dû ez anderswâ vallen, sô springet ez wider.
+
+## Einen drât tilgen
+Drücke mit der schære dar ûf, oder zeige dar ûf unde drücke **Delete**. **Wandel > Tilge alle dræte** tilget si alle. Tilgest dû ein stücke, sô tilgest dû ouch die dræte, die dar în gânt.
+
+Dû maht ouch [gelenke](#joints) in einen drât setzen, daz dîn vunt schône geordent sî. Waz ein drât treit, daz stêt in [Waz ûf einem drâte loufet](#values).
+
+= Gelenke an den dræten {#joints}
+keywords: gelenke, krump, winkel, slëht machen
+
+Ein drât muoz niht slëht sîn. Drücke mit dem zeiger, swâ dû wilt, ûf einen drât, sô kumt dâ ein *gelenke* (ein kleinez, tunkelez dinc mit vier ecken); halt den knopf gedrücket unde ziuch ez, dar dû den winkel wilt hân. Ieglîch drücken ûf einen drât gît ein ander gelenke.
+
+- Wilt dû ein gelenke rücken, sô ziuch ez.
+- Wilt dû einez tilgen, sô drücke mit der schære dar ûf, oder zeige dar ûf unde drücke **Delete**.
+- Wilt dû alle dræte mit einander slëht machen, sô kius **Wandel > Tilge alliu gelenke**.
+
+Rückest dû ein stücke, sô blîbent diu gelenke, dâ dû si saztest; dar umbe solt dû nâch dem rücken lîhte ouch diu gelenke ordenen. Diu hant unde Rihte die tavel rückent si mit allem andern.
+
+= Waz ûf einem drâte loufet {#values}
+keywords: wërt, zeichen, an, ûz, jâ, nein, wâr, valsch, zal, schal
+
+Drîer hande dinc loufent ûf den dræten.
+
+## An unde ûz
+Kêrære, knöpfe, tor unde vil ander stücke sendent ein einvalt **AN oder ÛZ**. Dû sihest ez ouch JÂ unde NEIN geheizen, oder WÂR unde VALSCH: ez ist daz sëlbe. Swâ man einer zal bedarf, dâ ist AN 1 unde ÛZ 0.
+
+## Zal
+Zalstücke, rigel, zîtmëzzære unde wunderstücke sendent **zal**, ouch zal under 0 unde zal mit teilen. Wil ein stücke AN oder ÛZ, sô ist ieglîchiu zal âne 0 AN, unde 0 ist ÛZ. Dar umbe maht dû eine zal rëhte an eine Lampe binden: si liuhtet bî allem wan bî 0.
+
+## Schal
+Schalstücke als die Tierstimmen oder der Merkære sendent einen **schal**. Einen schal hoeret man niht, ê er ze einem [Schallære](#sound-parts) kumt. Ûf dem wëge mac er durch eine gabel, einen Wëhselære oder einen Schalwandelære varn.
+
+## Wenne ez geschiht
+Diu stücke prüevent ir îngenge alle zît, die wîle der vunt loufet; dar umbe gât ein wandel vil nâch zehant durch den vunt. Etelîchiu stücke, als der Zuolegære, bedürfen einer wîle, unz si ir zal vindent.
+
+= Einen vunt loufen lâzen {#running}
+keywords: loufen, LOUF, STANT, beginnen, stân, spiln
+
+Drücke **LOUF** (oder Enter), sô loufet dîn vunt, unde **STANT** (oder Esc), sô stêt er stille.
+
+## Die wîle er loufet
+- Der schrîn ist verborgen, unde dû maht diu stücke niht rücken, binden noch tilgen.
+- Dû maht diu stücke *nützen*: drücke ûf kêrære unde knöpfe, ziuch den knopf des Rigels, schrîp ûf dem Ziferbrëte, drücke ûf die strâle der Drîziferzal unde sô vort.
+- Die Ziferûren gânt, die Mâzslege slahent, der schal erklinget, unde diu wunderstücke tuont ir versuoche.
+- Halt **Ctrl** unde ziuch, sô rückest dû den ganzen vunt.
+- Diu meisten dinc in den zëdeln sint grâ, unz dû STANT drückest.
+
+## Swenne er stêt
+STANT setzet ieglîchez stücke wider, als ez vor LOUF was: Zeler gânt wider ûf 0, kêrære in ir êrste stat, Riemenschrift wirt getilget. Dîn vunt ist aber bereit ze loufen.
+
+Ein [Sigeprüevære](#win-lose) mac einen vunt sëlbe stille stân lâzen.
+
+= Eines stückes ordenunge wandeln {#settings}
+keywords: ordenunge, vënster, zwir drücken, wal, Doc, bûwerât, eigenschaft
+
+Diu meisten stücke maht dû alsô rihten, daz si sich anders gebârent: wie snël der Mâzslac gât, welch tier die Tierstimmen hânt, diu wort ûf einem Kündebrëte.
+
+## Die ordenunge ûf tuon
+Die wîle der vunt niht loufet, drücke mit dem zeiger **zwir** ûf daz stücke. Sô tuot sich sîn vënster Ordenunge ûf. (Drücke zwir ûf daz stücke sëlbe, niht ûf einen drât, der dar über gât.) Ûf einem spiegel, den man mit dem vinger rüeret, halt dînen vinger eine wîle stille ûf dem stücke.
+
+Daz vënster zeiget:
+
+- des stückes bilde mit sînen knoden, unde waz ez ûz sendet,
+- eine blâsen mit rede, diu dir seit, waz daz stücke tuot,
+- des stückes eigen wal: knöpfe, zëdel unde kasten, dâ dû în schrîben maht.
+
+Drücke **OK**, sô behaltest dû dînen wandel, oder **Lâ stân**, sô blîbet daz stücke, als ez was.
+
+## Der knopf Doc
+In dem winkel der blâsen sitzet der meister der wërcstat, Doc. Drücke ûf in, sô sihest dû einen *bûwerât*: einen gedanc, waz dû mit dem stücke bûwen maht. Drücke aber ûf in, sô lisest dû aber, waz daz stücke ist.
+
+= Alliu stücke {#parts}
+keywords: stücke, geziuc, zëdel der stücke
+
+Hie sint diu siben vach des [schrînes](#tray), unde waz dar inne ist:
+
+- [Zeigestücke](#display-parts): Lampe, Varwemischære, Riemenschrift, Bildewërfære, Drîziferzeiger, Zehenziferzeiger unde, ist diu bezzerunge an, der [Swancschouwære](#oscilloscope).
+- [Zîtstücke](#timer-parts): Ziferûr, Zîtmëzzære, Mâzslac.
+- [Schalstücke](#sound-parts): Schalkêrære, Tierstimmen, Allerhande schal, Schallære, Dôngabel, Merkære, Schalwandelære.
+- [Zalstücke](#number-parts): Ziferbrët, Drîziferzal, Zeler, Kleiniu drîziferzal, Rigel, Zuolegære, Abenëmære, Manecvaltære, Teiler, Phenningwurf, Zalwürfel, Rechenære, Gelîchære, Rechenkünste, Wîte/Rûm, Wandelære unde diu UNDE-, ODER-, EINWËDER- unde NIHT-tor.
+- [Kêrstücke](#switch-parts): Liehtkêrære, Knopfdruc, Mûsknopf, Mûswëcmëzzære, Donerstempfel, Wëhselære unde Zwîgabel, Drîgabel unde Viergabel.
+- [Wortstücke](#text-parts): Schrift, Mærezëdel, Kündebrët unde zehen Klëbebilde.
+- [Wunderstücke](#super-parts): Sigeprüevære, Swenkel, Swærekamer, Donerbühse, Hërze, Sunnenrinc unde, ist diu bezzerunge an, [Sendære unde Enphâhære](#network-parts).
+
+Ieglîchez stücke seit ouch sëlbe, waz ez ist: drücke ûf der tavel zwir dar ûf unde lis sîn [vënster Ordenunge](#settings).
+
+= Zeigestücke {#display-parts}
+keywords: zeigen, lampe, varwemischære, varwe, riemenschrift, bilde, bildewërfære, drîziferzeiger, zehenziferzeiger, swancschouwære
+
+Daz vach mit dem spiegel. Disiu stücke zeigent, waz dîn vunt tuot.
+
+## Daz êrste blat
+- **Lampe** - liuhtet, swenne ir înganc AN ist oder ein zal âne 0.
+- **Varwemischære** - ein grôzer vlëc von varwe. Gip zal von 0 unz 100 an sîne îngenge rôt, grüene unde blâ, sô mischest dû vil nâch ieglîche varwe.
+- **Riemenschrift** - schrîbet ûf, wie sich eine zal mit der zît wandelt. Dû kiusest, wie grôz unde wie klein diu zal sîn mac unde wie lange diu schrift wæret; ein AN an ir andern îngange tilget si gar.
+- **Bildewërfære** - zeiget bilde ûz sehs bildescharn, der dû eine kiusest. Sende eines bildes zal în, sô zeiget er ez.
+
+## Daz ander blat
+- **Drîziferzeiger** - zeiget ganze zal von -99 unz 999. Ein rôtez X seit, daz diu zal dar în niht gât.
+- **Zehenziferzeiger** - zeiget grôze zal unde zal mit teilen, unz an zehen buochstaben.
+- **Swancschouwære** - mit der [bezzerunge](#openwgt-settings) an: zeichent zwêne îngenge als zîlen, die alle zît vür sich gânt. Sich [Der Swancschouwære](#oscilloscope).
+
+Rât: die wîle dû bûwest, bint ein zeigestücke an einen ûzganc, sô sihest dû, waz daz stücke sendet. Sich ouch [Zalstücke](#number-parts) unde [Wortstücke](#text-parts).
+
+= Zîtstücke {#timer-parts}
+keywords: zît, ziferûr, zîtmëzzære, mâzslac, slac, stunde
+
+Daz vach mit dem zîtmëzzære.
+
+- **Ziferûr** - zeiget die zît, als dîn rechenschrîn si weiz, mit 12 oder mit 24 stunden. Si mac die sëcunde, die minûten oder die stunde ûz senden.
+- **Zîtmëzzære** - mizzet die zît. An der sîten hât er einen înganc, der in loufen lât, unde einen, der in stille stân lât, unde obene einen, der in wider ûf 0 setzet. Er mac sëcunde, minûten oder niht wan AN ûz senden, die wîle er loufet.
+- **Mâzslac** - sendet bî ieglîchem slage ein kurzez AN, von 1 unz 120 slegen in der minûte. Bint in an einen Zeler, sô zelest dû sëcunde, oder an ein schalstücke, sô hâst dû einen trumbenslac.
+
+Sich ouch [Zalstücke](#number-parts) umbe den Zeler, unde [Schalstücke](#sound-parts).
+
+= Schalstücke {#sound-parts}
+keywords: schal, schallære, lût, tierstimmen, allerhande schal, dôngabel, merkære, schalwandelære, schalkêrære, hoerrôr, klapf
+
+Daz vach mit dem ôren. Gedenke: schal hoeret man niht, ê er ze einem **Schallære** kumt.
+
+## Daz êrste blat
+- **Schalkêrære** - wirt AN, swenne er durch dîn hoerrôr einen lûten schal hoeret, als einen klapf mit den handen, unde blîbet AN, unz der vunt stille stêt. Dû maht kiesen, wie scharpfe er hoeret.
+- **Tierstimmen** - swenne ir înganc an gât, sô sendent si einen hunt, eine katzen, einen hanen oder eine kuo.
+- **Allerhande schal** - daz sëlbe, mit zehen schallen ze kiesen, als ein brummen, eine glocken, einen klapf oder einen gouch.
+- **Schallære** - lât allen schal hoeren, der ze im kumt. Sendest dû im eine zal, sô lât er einen dôn mit sô vil hertz hoeren (440 ist daz A, dar nâch die spilliute ir seiten rihtent).
+
+## Daz ander blat
+- **Dôngabel** - sendet einen kurzen, lûtern dôn, sô ir înganc an gât. Den dôn kiusest dû.
+- **Merkære** - lât einen schal hoeren, den dû sëlbe gemerket hâst oder ûz einem .WAV-briefe geladen. Sich [Dînen eigenen schal merken](#recording).
+- **Schalwandelære** - wandelt einen schal, der dar durch gât: hoeher, nider oder hinder sich.
+
+Des Schallæres schal unde der wërcstat eigen schal maht dû mit dem knopfe Schal an dem [Rihtebrëte](#control-box) stille machen. Sich ouch [Waz ûf einem drâte loufet](#values).
+
+= Zalstücke {#number-parts}
+keywords: zal, rechenen, ziferbrët, drîziferzal, zeler, rigel, zuolegære, abenëmære, manecvaltære, teiler, phenningwurf, zalwürfel, rechenære, gelîchære, rechenkünste, wîte, rûm, wandelære, tor, unde-tor, oder-tor, einwëder-tor, niht-tor
+
+Daz vach mit dem 1-2-3. Ez ist daz groeste vach, mit vünf blaten.
+
+## Daz êrste blat: zal în
+- **Ziferbrët** - schrîp eine zal în, die wîle der vunt loufet, als ûf einem rechenbrëte. Ez mac die zal verbërgen, umbe tougen zeichen.
+- **Drîziferzal** - sendet eine zal von 0 unz 999. Drücke ûf die strâle ob unde under den ziferen, sô wandelst dû si, ouch die wîle der vunt loufet.
+- **Zeler** - zelt ie eines, swenne sîn înganc sich wandelt, unde sendet die summe ûz.
+- **Kleiniu drîziferzal** - ein kleinez stücke, daz alle zît die sëlben zal sendet, von 0 unz 999. Die setzest dû in sîner ordenunge.
+- **Rigel** - ziuch sînen knopf oder drücke ûf sîne strâle, sô sendet er eine zal zwischen zwein zaln, die dû kiusest.
+
+## Daz ander blat: rechenen
+- **Zuolegære** - leget sîne zwêne îngenge zesamene.
+- **Abenëmære** - nimet die obern zal von der zal an der sîten.
+- **Manecvaltære** - manecvaltet sîne zwêne îngenge.
+- **Teiler** - teilet die zal an der sîten durch die obern zal. Teilest dû durch 0, sô brichet er.
+
+## Daz dritte blat: gelücke unde vergelîchen
+- **Phenningwurf** - wirfet einen phenninc, swenne sîn înganc AN ist: 1 ist daz houbet, 0 diu ander sîte.
+- **Zalwürfel** - kiuset zal, die nieman errâten mac, zwischen zwein zaln, die dû kiusest.
+- **Rechenære** - sihet ieglîche zal, die man im sendet, unde gît ir summe, ir mittel, die groesten oder die minnesten.
+- **Gelîchære** - vergelîchet die zal an der sîten mit der obern zal (gelîch, ungelîch, mêr, minner...) unde sendet JÂ oder NEIN.
+
+## Daz vierde blat: rechenkunst unde natûre
+- **Rechenkünste** - die wurzel, die zal mit ir sëlber manecvaltet, die zal mit allen kleinern manecvaltet, sinus, cosinus, tangens, oder die ganzen zal under ir.
+- **Wîte/Rûm** - wie wît ein vierecke vëlt oder ein rinc ist, oder wie vil rûmes ein würfel oder ein kugele hât, von einer sîten oder von dem mittel unz an den ort.
+- **Wandelære** - wandelt Fahrenheit in Celsius, vuoz in m, phunt in kg unde wider.
+
+## Daz vünfte blat: tor
+Tor rechent mit JÂ unde NEIN (AN unde ÛZ). Ieglîchiu zal âne 0 ist JÂ.
+
+- **UNDE-tor** - JÂ niht wan, swenne beide îngenge JÂ sint.
+- **ODER-tor** - JÂ, swenne ze minnest ein înganc JÂ ist.
+- **EINWËDER-tor** - JÂ, swenne rëhte ein înganc JÂ ist.
+- **NIHT-tor** - machet ûz JÂ NEIN unde ûz NEIN JÂ.
+
+Sich ouch [Zeigestücke](#display-parts), dâ mite dû dîne zal zeigest, unde [Kêrstücke](#switch-parts).
+
+= Kêrstücke {#switch-parts}
+keywords: kêrære, liehtkêrære, knopfdruc, schrîbebrët, mûsknopf, mûswëcmëzzære, donerstempfel, wëhselære, gabel
+
+Daz vach mit dem kêrære. Mit disen stücken rihtest dû dînen vunt, unde dâ bî sint diu stücke, diu die dræte wîsent.
+
+## Daz êrste blat: rihten
+- **Liehtkêrære** - drücke ûf in, sô kêret er von AN ze ÛZ unde wider. Dû kiusest, ob er an oder ûz beginnet.
+- **Knopfdruc** - AN, die wîle sîn knopf ûf dem schrîbebrëte nider gedrücket ist. Dû kiusest den buochstaben oder die zifer; ez gât ouch, sô dû mit der mûs dar ûf drückest.
+- **Mûsknopf** - AN, die wîle ein mûsknopf nider gedrücket ist, swâ ez sî in dem vënster.
+- **Mûswëcmëzzære** - mizzet in cm, wie vërre diu mûs vert, die wîle dû einen knopf gedrücket heltest.
+- **Donerstempfel** - stôz in einest, sô wirt er AN unde blîbet AN, unz der vunt stille stêt.
+
+## Daz ander blat: wîsen
+- **Wëhselære** - zwêne îngenge, ein ûzganc. Gewonlîche gât der ober înganc durch; sende AN an den înganc obene, sô gât der under durch.
+- **Zwîgabel**, **Drîgabel**, **Viergabel** - gëbent, swaz în kumt (AN/ÛZ, eine zal oder einen schal), ieglîchem ûzgange. Wan ieglîch [knode niht wan einen drât heltet](#wires), sô spîset ein stücke mit in manigiu ander.
+
+= Wortstücke {#text-parts}
+keywords: wort, schrift, mærezëdel, kündebrët, klëbebilde, überschrift, gezierde
+
+Daz vach mit dem buochstaben A.
+
+## Daz êrste blat
+- **Schrift** - ein name oder ein wort ûf dînem vunde, mit kleinen oder grôzen buochstaben. Si hât keinen knoden.
+- **Mærezëdel** - heltet vier mære. Sende 1, 2, 3 oder 4 în, sô zeiget si daz mære, 0, sô zeiget si keinez.
+- **Kündebrët** - zeiget ein lengerez mære, daz dû sëlbe schrîbest, die wîle sîn înganc AN ist.
+
+## Daz ander blat unz an daz vierde
+- **Klëbebilde** - zehen bilde, die dînen vunt niht wan schoene machent. Si sint an niht gebunden.
+
+Rætsel nützent Schrift unde Kündebrët, daz si dir sagen, waz dû tuon solt. Sich [Rætsel errâten](#puzzles).
+
+= Wunderstücke {#super-parts}
+keywords: wunderstücke, natûre, gesigen, verliesen, sigeprüevære, swenkel, swærekamer, donerbühse, hërze, sunnenrinc, stërne, versuoch
+
+Daz vach mit dem stërnen: der natûre wërcstat unde daz stücke, daz diu spil endet.
+
+## Daz êrste blat
+- **Sigeprüevære** - wartet, unz sîn înganc ein zil erreichet, danne lât er sînen Sigeschal oder Verlustschal hoeren unde heltet den vunt ûf. Sich [Der Sigeprüevære](#win-lose).
+- **Swenkel** - swenket, swenne sîn înganc an gât. Wandel sîne lenge unde die swære, sô sihest dû, wie sich der swanc wandelt; er mac ûz senden, wie lange ein swanc wæret, oder AN ie, sô er durch daz mittel gât.
+- **Swærekamer** - swenne ir înganc an gât, sô lât si eine vëdern, einen hëlfant oder einen bal vallen von einer hoehe, die dû kiusest, ûf dem stërnen, den dû kiusest, unde wirt AN, swenne ez nider kumt.
+- **Donerbühse** - schiuzet eine kugeln, swenne ir înganc an gât. Si mac die wîte, die hoehe, die snëlheit oder AN, sô diu kugele nider kumt, ûz senden. Si rechent mit m unde km/h.
+
+## Daz ander blat
+- **Hërze** - slehet als daz hërze eines tieres, daz dû kiusest, von einer mûs unz an einen hëlfant. Ez sendet AN bî ieglîchem slage, oder wie dicke ez slehet, oder wie swære daz hërze ist.
+- **Sunnenrinc** - kius einen stërnen, sô sendet er ein dinc von im als eine zal: sîne groeze, wie lanc sîn tac oder sîn jâr ist, wie vërre er von der sunnen ist unde mêr.
+
+## Daz dritte blat
+Mit der [bezzerunge](#openwgt-settings) an hât ein jungestez blat zwei stücke, diu OpenWGT sëlbe hât: den **Sendære** unde den **Enphâhære**, mit den vünde über daz wîte netze mit einander redent. Sich [Sendære unde Enphâhære](#network-parts).
+
+Rât: ein [Wandelære](#number-parts) machet ûz der Donerbühsen m vuoz.
+
+= Der Swancschouwære {#oscilloscope}
+keywords: swancschouwære, schouwære, zîle, welle, zeichen, stille, ûf halten, zîtmâze, zalwîte
+
+Ein stücke, daz OpenWGT eigen ist unde niht dem alten Widget Workshop: der Swancschouwære zeichent, waz in sîne zwêne îngenge gât, als zwô zîlen, die alle zît vür sich gânt, die wîle der vunt loufet, als der spiegel eines rëhten swancschouwæres. Er ist daz jungeste der [Zeigestücke](#display-parts), die wîle diu [bezzerunge](#openwgt-settings) an ist.
+
+- **A** (gël) unde **B** (blâ) - bint zal oder zeichen AN/ÛZ dar an. Zal gânt ûf unde nider; ein zeichen AN/ÛZ wirt als ein welle mit ecken gezeichent, A ob B.
+- **Der under înganc** - ein AN heltet daz bilde stille, daz dû ez beschouwen maht; ÛZ lât ez vürbaz gân.
+- **Der ûzganc** - sendet, waz in A gât; sô maht dû den Swancschouwære enmitten in einen drât setzen.
+
+Anders danne diu [Riemenschrift](#display-parts) wirt er nimmer vol: swenne diu zîle die rëhten sîten erreichet, sô rücket daz bilde ze der linken hant, unde daz eltiste teil vert von dem spiegel. Drücke aber LOUF, sô hâst dû einen læren spiegel.
+
+## Ordenunge
+- **Der zalen kreiz** - **Sëlbe** rihtet den spiegel nâch der zal (der spiegel zeiget die obersten unde die minnesten zal in sînen winkeln). Kius **Von** unde schrîp zwô zal, sô blîbet diu wîte stille; zal dar ûzer blîbent an dem orte.
+- **Mâze der zît** - wie snël die zîlen gânt: bî **1×** gât daz bilde einen punct ieglîchen slac (60 in der sëcunde), bî **8×** einen punct ie über aht slege; sô zeiget ez aht stunt sô vil zît.
+- **Niuwan puncte** - zeichent einen punct ze ieglîchem ougenblicke, niht zesamene gebundene zîlen.
+
+Rât: bint einen Mâzslac an B unde einen Zalwürfel an A, unde sich, wie diu zal sich bî ieglîchem slage wandelt.
+
+= Sendære unde Enphâhære {#network-parts}
+keywords: sendære, enphâhære, netze, wîte netze, verbunden, kanâl, kanâlname, vriunt, vërre, bote, unmüezec, lampe, heimlîche
+
+Zwei stücke, diu OpenWGT eigen sint unde niht dem alten Widget Workshop: mit in redent vünde mit einander über daz wîte netze, von einem rechenschrîne ze dem andern. Si sint ûf dem jungesten blate der [Wunderstücke](#super-parts), die wîle diu [bezzerunge](#openwgt-settings) an ist.
+
+- **Sendære** - sendet, waz an in gebunden ist, ein zeichen AN/ÛZ, eine zal oder ein bilde, ieglîchem Enphâhære mit dem sëlben kanâlnamen. Er sendet, swenne dû LOUF drückest, unde dar nâch ie, sô sîn înganc sich wandelt. Ein schal sendet niht.
+- **Enphâhære** - sendet ûz, waz sîn Sendære sendet. Ê iht kumt, unde swenne der Sendære hin vert, sô sendet er ÛZ unde 0.
+
+## Rinnenamen
+Ieglîch niuwer Sendære oder Enphâhære hât einen kanâlnamen von drîn worten, diu daz gelücke kiuset, als *cat-sun-oak*, unde zeiget in ûf sînem spiegel. Drücke zwir ûf daz stücke, sô sihest oder wandelst dû in, oder drücke **Würfele**, sô hâst dû einen niuwen. Sage den namen einem vriunde: ein Enphâhære mit dem namen in sînem vunde enphæhet, waz dîn Sendære sendet. Ein name hât unz an 20 buochstaben, zifer unde strichelîn; grôze buochstaben werdent kleine, unde lære stete werdent strichelîn.
+
+## Diu lampe
+- grâ: niht verbunden (kein netze, oder er versuochet ez aber);
+- rôt: verbunden, aber nieman ist an der andern sîten;
+- gël: diu ander sîte ist dâ, ir vunt stêt stille;
+- grüene: der vunt an der andern sîten loufet.
+
+Eines Sendæres lampe zeiget sîne Enphâhære: grüene, als schiere ir einer loufet. Ein Sendære mac mit vil Enphâhæren reden, aber ein kanâl hât niht wan einen Sendære ze einer zît: ein ander zeiget **UNMÜEZEC** unde nimet die stat, swenne der êrste hin vert.
+
+## Guot ze wizzen
+- Diu stücke verbindent sich, als schiere der vunt offen ist, unde lâzent lôs, swenne er beslozzen wirt, daz stücke getilget wirt oder sîn kanâlname sich wandelt.
+- Waz über daz netze gât: der kanâlname, ob ieglîch vunt loufet, unde des Sendæres wërte. Anders niht von dir noch von dînem vunde, unde der bote dar zwischen behaltet niht.
+- Swer einen kanâlnamen weiz, der mac dar în senden oder dar an losen; dar umbe sende niht tougens, unde kius einen niuwen namen mit **Würfele**, kumt ein vremder dar zuo.
+- Daz alte Widget Workshop erkennet dise stücke niht: ez tuot einen vunt ûf, der si hât, aber âne si.
+
+= Rætsel errâten {#puzzles}
+keywords: rætsel, rætsel holn, swære, errâten, beslozzen
+
+Ein rætsel ist ein vunt, der niht gar gemachet ist. Dû solt in volbringen.
+
+## Ein rætsel holn
+Kius **Brief > Hol ein rætsel...**. Kius ein rætsel ûz der zëdel unde drücke **OK** (oder drücke zwir dar ûf). Rætsel, diu dû ê errâten hâst, hânt ein **+** vor ir namen. **Vergiz die errâtenen** nimet alliu zeichen hin, daz dû aber von êrste beginnen maht.
+
+## Wie ein rætsel gât
+- **Waz dû tuon solt, stêt ûf der tavel**, geschriben ûf Schrift unde Kündebrët. Lis ez ze êrste!
+- **Etelîchiu stücke unde dræte sint beslozzen.** Si liuhtent niht under dem zeiger, unde dû maht si niht rücken, snîden noch anders binden. Si hoerent ze dem rætsel.
+- **Der schrîn ist lîhte karc.** Ein kleiniu zal ûf einem stücke in dem schrîne seit, wie manigiu dû noch nëmen maht; grâwiu stücke maht dû niht nützen. Tilgest dû ein stücke, sô gîst dû ez wider.
+- **Ein Sigeprüevære scheidet ez.** Swenne dîn vunt tuot, des daz rætsel gert, sô lât der [Sigeprüevære](#win-lose) sînen Sigeschal hoeren, heltet den vunt ûf unde zeichent daz rætsel als errâten.
+
+## Von êrste beginnen
+**Brief > Kêre wider** setzet daz rætsel wider, als ez was, dô dû ez holtest.
+
+## Dîn wërc behalten
+**Brief > Behalt als...** behaltet, daz dû errâten hâst, als einen gewonlichen vunt: diu sloz unde des schrînes mâze sint hin, unde ez ist niht mêr ein rætsel. Wilt dû eigeniu rætsel machen? Sich [Dîniu eigen rætsel machen](#make-puzzles).
+
+= Der Sigeprüevære {#win-lose}
+keywords: gesigen, verliesen, sigeprüevære, ende, zil, spil ûz
+
+Der Sigeprüevære in dem vache der [Wunderstücke](#super-parts) lât einen vunt sëlbe enden. Er hât einen înganc.
+
+In sîner ordenunge kiusest dû, des er wartet:
+
+- **Gesige, sô ez ist: Wâr oder Valsch** - er wartet, unz sîn înganc AN (oder ÛZ) ist.
+- **Gesige/verliuse, sô ez ist:** Gelîch, Niht gelîch, Groezer, Minner, Groezer oder gelîch oder Minner oder gelîch **gegen der zal**, die dû schrîbest.
+
+unde waz er hoeren lât:
+
+- **Sigeschal** - ein vroelîchez ende. In einem rætsel zeichent er daz rætsel als errâten.
+- **Verlustschal** - ein trûrigez ende, swenne dir diu zît oder die versuoche zerrinnent.
+
+Als schiere sîn înganc rëhte ist, lât der Sigeprüevære sîn bilde sich regen unde sînen schal hoeren unde heltet den vunt ûf.
+
+Dû maht mêr danne einen in einen vunt setzen: einen mit dem schalle des siges, der ûf die rëhten antwurt wartet, unde einen mit dem schalle der verlust, der ûf einen Zîtmëzzære siht, umbe ein spil wider die zît.
+
+= Dîniu eigen rætsel machen {#make-puzzles}
+keywords: rætsel machen, meister, besliezen, mâze, zal in dem schrîne, zalknöpfe
+
+Ieglîch vunt mac einem vriunde ze rætsel werden. Bûwe diu stücke des vundes, diu gegëben sîn suln, schrîp ûf Schrift oder ein Kündebrët, waz man tuon sol, unde lege einen [Sigeprüevære](#win-lose) dar zuo, der seit, wenne ez errâten ist. Dar nâch:
+
+- **Besliuz stücke unde dræte.** Zeige ûf ein stücke oder einen drât unde drücke **L**. Sô ist ez beslozzen: man mac ez niht mêr rücken, snîden noch anders binden. (Wandel > Nim wider nimet ein sloz wider.)
+- **Mâze den schrîn.** Zeige ûf ein stücke in dem schrîne oder ûf einez der sëlben art ûf der tavel unde drücke **+** oder **-** ûf den zalknöpfen. Daz êrste + ûf einem stücke âne mâze setzet ez ûf 0 (keinez ze nëmen); ieglîch ander + gît einez mêr. Drückest dû - under 0, sô ist ez aber âne mâze.
+- **Behalt ez** mit Brief > Behalt als... Diu sloz unde diu mâze werdent mit im behalten unde koment wider, swenne dîn vriunt den brief ûf tuot.
+
+Ein vunt, den man ûz einem briefe ûf tuot, wirt niht gezelt under diu rætsel, diu in dem wërke sint; dar umbe gît sîn Sigeschal kein + in der zëdel der rætsel - aber der Sigeprüevære endet daz spil dannoch.
+
+= Vünde behalten unde ûf tuon {#files}
+keywords: behalten, ûf tuon, niuwez, wider kêren, brief, wgt, laden, vallen lâzen
+
+Vünde werdent behalten als **.wgt**-briefe, der sëlben art, die daz alte Widget Workshop machet; sô varent vünde beide wëge.
+
+- **Brief > Niuwez** gît dir eine lære tavel.
+- **Brief > Tuo ûf...** tuot einen behalten vunt ûf.
+- **Brief > Behalt** behaltet dînen vunt aber under sînem namen. Ze dem êrsten mâle vrâget ez dich umbe einen.
+- **Brief > Behalt als...** behaltet in under einem niuwen namen.
+- **Brief > Kêre wider** gât wider ze der abeschrift, die dû ze jungest behielte.
+
+Ist dîn vunt ûf einem kleinen spiegel ze wîte zerspreitet, sô biutet dir daz behalten lîhte, diu stücke nâher zesamene ze rücken, daz ouch vriunde mit der Macintosh-ûzgâbe von Widget Workshop in ûf tuon mugen. Dû maht ein zeichen setzen, sô behaltet ez dîne wal.
+
+## Einen brief vallen lâzen
+Dû maht ouch einen .wgt-brief ûz dînem rechenschrîne ûf daz vënster von OpenWGT ziehen, sô tuot ez in ûf.
+
+## In einem netzeschouwære
+In dem netzeschouwære gânt Tuo ûf unde Behalt mit des schouwæres eigenem gehalte. **Brief > Behalt ze abeladen** gît dir dînen vunt als einen brief, den dû behalten maht, unde **Brief > Hol einen vunt her abe...** lât dich einen vunt kiesen, der in dem schouwære behalten ist, unde gît in dir her abe. Wilt dû einen brief her în bringen, sô lâ in ûf daz blat vallen.
+
+Ê OpenWGT einen vunt, den dû gewandelt hâst, mit einem andern wehselt, vrâget ez dich, ob dû in ê behalten wilt. Sich ouch [Diu bîspël](#samples) unde [Bant zuo vünden](#links).
+
+= Diu bîspël {#samples}
+keywords: bîspël, funwidge, vünde, gedanke
+
+OpenWGT hât bereite vünde, mit den dû spiln, die dû zerlegen unde von den dû lërnen maht.
+
+Kius **Brief > Tuo ûf...** unde tuo die zëdel **Suoche in** obene in dem vënster ûf. Under **Bîspël von OpenWGT** vindest dû die laden **FUNWIDGE** mit den bîspëln. Tuo einez ûf, drücke LOUF unde sich, waz ez tuot; dar nâch drücke STANT unde sich, wie ez gebunden ist. Drückest dû zwir ûf ein stücke, sô sihest dû, wie ez gerihtet ist.
+
+Dû maht ein bîspël wandeln, als vil dû wilt. Wilt dû dînen wandel behalten, sô behalt ez mit **Behalt als...** in einer eigenen laden.
+
+Âne die schîbe sint diu bîspël OpenWGT eigen; mit der schîbe sint ez diu alten, under **Diu schîbe von Widget Workshop**.
+
+= Bant zuo vünden {#links}
+keywords: bant, teilen, hort, bant abe schrîben, bant ûf tuon, URL, netze
+
+Ein vunt gât in ein bant in dem netze; sô maht dû in mit einem mære oder einem netzebriefe teilen.
+
+- **Brief > Schrîp daz vuntbant abe** leget ein bant ze dînem vunde in den hort. Lege ez în, swâ dû wilt. Swer ez ûf tuot, der hât dînen vunt in OpenWGT in sînem netzeschouwære.
+- **Brief > Tuo daz vuntbant ûf** (Ctrl+V) tuot den vunt ûf, des bant in dem horte ist.
+
+Bant ze vünden mit vil stücken sint lenger, unde ieglîch Merkære machet ein bant vil lenger, wan er treit allez, daz er gemerket hât. Etelîchiu wërc, dâ man mit einander redet, snîdent lange mære abe.
+
+Ein bant ist niht ein behalten brief: nütze ouch [Brief > Behalt](#files), sô behaltest dû dînen vunt. Schrîp daz vuntbant abe ist niht dâ, die wîle ein rætsel geladen ist.
+
+= Lëdige vünde {#standalone}
+keywords: lëdic, lëdiger vunt, exe, sëlbe loufen, holn
+
+Daz alte Widget Workshop mohte einen vunt in ein eigen wërc behalten, einen *lëdigen vunt*, der âne die wërcstat loufet.
+
+- **Brief > Hol einen lëdigen vunt...** tuot ein sölhez wërc ûf unde nimet den vunt dar ûz, daz dû in beschouwen unde wandeln maht.
+- **Brief > Behalt als lëdigen vunt** ist in OpenWGT niht dâ; ez blîbet grâ. Teile dîne vünde an des stat als [.wgt-briefe](#files) oder als [bant](#links).
+
+= Dînen eigenen schal merken {#recording}
+keywords: merken, merkære, hoerrôr, wav, schalbrief, stimme
+
+Der **Merkære** in dem vache der [Schalstücke](#sound-parts) heltet einen eigenen schal, unz an wol drî sëcunde unde eine halbe.
+
+## Merken
+- Setze einen Merkære ûf die tavel unde drücke zwir dar ûf.
+- Drücke **Merke einen schal** unde sprich (oder singe, oder klapfe mit den handen) in dîn hoerrôr. Der balke zeiget, wie vil zît noch übric ist.
+- Drücke OK.
+
+## Einen .WAV-brief laden
+Drücke an des stat **Lade einen .WAV-brief** unde kius einen schalbrief ûz dînem rechenschrîne. Kurzer, einvalter schal gât aller beste.
+
+## In hoeren
+Bint etwaz an des Merkæres înganc, als einen Knopfdruc oder einen Liehtkêrære, unde bint sînen ûzganc an einen **Schallære**. Die wîle sîn înganc AN ist, lât der Merkære sînen schal hoeren. Dû maht sînen schal ouch ê durch einen Schalwandelære senden, sô wirt er hoeher, nider oder hinder sich.
+
+Der gemerkete schal wirt in dînem vunde behalten. Ein niuwer schal gât zehant in daz stücke; drückest dû dar nâch Lâ stân, sô kumt der alte schal niht wider.
+
+Der **Schalkêrære** loset ouch ûf dîn hoerrôr, daz er an gê bî einem klapfe oder bî einem ruofe. Beide bedürfen eines hoerrôres, unde dîn rechenschrîn oder netzeschouwære vrâget lîhte, ob OpenWGT ez nützen müge.
+
+= Die zëdel {#menus}
+keywords: zëdel, zëdel Brief, zëdel Wandel, zëdel Wal, zëdel Hëlfe, ûz schrîben
+
+## Brief
+- **Niuwez**, **Tuo ûf...**, **Behalt**, **Behalt als...**, **Kêre wider** - sich [Vünde behalten unde ûf tuon](#files).
+- **Hol ein rætsel...** - sich [Rætsel errâten](#puzzles).
+- **Hol einen lëdigen vunt...**, **Behalt als lëdigen vunt** - sich [Lëdige vünde](#standalone).
+- **Behalt ze abeladen**, **Hol einen vunt her abe...** - niht wan in dem netzeschouwære.
+- **Tuo daz vuntbant ûf**, **Schrîp daz vuntbant abe** - sich [Bant zuo vünden](#links).
+- **Beschouwe die ûzschrift**, **Ordenunge der ûzschrift...**, **Schrîp ûz** - von dem alten behalten, aber OpenWGT schrîbet niht ûz.
+- **Var hin** - besliuzet OpenWGT unde vrâget ê, ob dû dînen vunt behalten wilt.
+
+## Wandel
+- **Nim wider** - nimet den jungesten wandel wider; kius ez aber, sô kumt der wandel wider.
+- **Rûme die tavel**, **Tilge alle dræte**, **Tilge alliu gelenke**, **Rihte die tavel ...** - sich [Diu tavel](#worksheet).
+
+## Wal
+- **Slëhter grunt**, **Îsenünde**, **Rûsch**, **Stahel** - der grunt der tavel.
+- **Ordenunge...** - diu groeze der vënster unde der knöpfe, diu bezzerunge, der ganze spiegel, diu sprâche unde diu schîbe. Sich [Daz vënster Ordenunge](#openwgt-settings).
+
+## Hëlfe
+- **Von OpenWGT...** - der name, diu ûzgâbe unde die meister des wërkes. Drücke dar ûf oder drücke Space, sô gât ez zuo.
+- **Wëgewîser** - dise hëlfe (F1).
+
+Die wîle ein vunt loufet, sint diu meisten dinc in den zëdeln grâ. Drücke ê STANT.
+
+= Kurze wëge ûf dem schrîbebrëte {#keys}
+keywords: schrîbebrët, knöpfe, kurze wëge
+
+## Bûwen
+- **Enter** - LOUF: lâ den vunt loufen.
+- **Delete** - tilge daz stücke, den drât oder daz gelenke under dem zeiger.
+- **Shift** (gehalten) - diu schære, unz dû lôs lâst.
+- **Ctrl** (gehalten) - diu hant, unz dû lôs lâst.
+- **L** - besliuz daz stücke oder den drât under dem zeiger (sich [Dîniu eigen rætsel machen](#make-puzzles)).
+- **+** unde **-** ûf den zalknöpfen - wandel, wie manigez eines stückes der schrîn gît.
+
+## Loufen
+- **Esc** - STANT.
+- **Ctrl** (gehalten) - ziuch, sô rückest dû den ganzen vunt.
+- Ieglîch knopf, des ein [Knopfdruc](#switch-parts) wartet.
+
+## Zëdel
+- **Ctrl+N** - Niuwez
+- **Ctrl+O** - Tuo ûf
+- **Ctrl+S** - Behalt
+- **Ctrl+Z** oder **Alt+Backspace** - Nim wider
+- **Ctrl+V** oder **Shift+Insert** - Tuo daz vuntbant ûf
+- **F1** - Hëlfe > Wëgewîser
+- **Alt** oder **F10** - var ze den zëdeln; dar nâch die strâleknöpfe, Enter unde Esc. Alt mit einem buochstaben, dâ ein strich under stêt, tuot die sëlben zëdel ûf.
+
+= Daz vënster Ordenunge {#openwgt-settings}
+keywords: ordenunge, wal, groeze, grôz, klein, bezzerunge, ganzer spiegel, sprâche, englisch, swëdisch, franzeis, ander schîbe, âne schîbe, gewonheit
+
+**Wal > Ordenunge...** tuot daz eigen vënster Ordenunge von OpenWGT ûf. Diu groeze, diu bezzerunge, der ganze spiegel unde diu sprâche wandelnt sich zehant, unde OpenWGT gehüget ir aller ze dem næhsten mâle.
+
+## Groeze
+Wie grôz allez gezeichent wirt. **Sëlbe** volget dînes spiegels eigener ordenunge; ûf einem spiegel, den man mit dem vinger rüeret, werdent diu brët mit den knöpfen sô wît als der spiegel. Nim daz zeichen abe unde nütze **-** unde **+**, sô kiusest dû eine groeze von 1x unz 4x, ie umbe ein vierteil.
+
+## Bezzerunge
+Etelîche wandel, die OpenWGT ein lützel lîhter ze nützen machent danne daz alte:
+
+- der schrîn zeiget ein ganzez vach mit einander, sîniu blat einez under dem andern, âne strâle;
+- diu brët, diu vënster Ordenunge unde diu mærevënster rückent sich ganz, swenne dû si ziuhest, niht als ein blôzer rant;
+- die Zeigestücke hânt ze jungest den [Swancschouwære](#oscilloscope);
+- die Wunderstücke hânt ein jungestez blat mit dem [Sendære unde dem Enphâhære](#network-parts).
+
+Diu bezzerunge ist ze dem êrsten an. Nim daz zeichen von **Bezzerunge**, sô ist allez rëhte als daz alte.
+
+## Ganzer spiegel
+Vüllet den ganzen spiegel mit OpenWGT, oder gât wider ze einem vënster. **F11** unde **Alt+Enter** tuont daz sëlbe.
+
+## Sprâche
+Ieglîch drücken ûf den knopf der sprâche kêret OpenWGT zehant ze der næhsten sprâche: englisch, swëdisch (svenska) oder franzeis (français). Dîn vunt blîbet ûf der tavel, als er ist; ein rætsel wirt aber geladen in der niuwen sprâche (Wandel > Nim wider gît dir wider, waz dû getân hâtest). Mit einer schîbe ist der knopf grâ: diu schîbe kiuset die sprâche.
+
+## Wëhsel die schîbe...
+Kiuset ein schîbenbilde von Widget Workshop (einen .iso-brief), daz OpenWGT ez nütze, unde beginnet dar nâch die wërcstat mit im aber. Ez vrâget ê, ob dû dînen vunt behalten wilt. Hât dîn rechenschrîn dar zuo kein vënster, dâ man briefe kiuset, sô bitet dich OpenWGT, daz schîbenbilde ûf sîn vënster vallen ze lâzen; in dem netzeschouwære vrâget daz blat dar nâch. Sich [Mit der schîbe oder âne si](#cd).
+
+## Spil âne die schîbe
+Mit einer schîbe beginnet ez OpenWGT aber mit sînen eigenen bilden, schallen unde worten, sô ez ê gevrâget hât, ob dû dînen vunt behalten wilt. Ez blîbet âne die schîbe, ouch die næhsten mâle, sô ez beginnet, unz **Wëhsel die schîbe...** eine kiuset. Diu wort koment in der sprâche, die der knopf der sprâche ê kôs, oder anders in dînes rechenschrînes sprâche, unde der knopf kiuset si aber.
+
+= Mit der schîbe oder âne si {#cd}
+keywords: schîbe, iso, âne schîbe, OpenWGFX, OpenWSFX, OpenWDATA, wort, daz alte, sprâche, Uppfinnarverkstan, Eurêka
+
+Dû bedarft der schîbe von Widget Workshop niht, sô dû spiln wilt. OpenWGT hât allez, des ez bedarf, sëlbe:
+
+- **OpenWGFX** - sîniu eigen bilde aller stücke, knöpfe unde zeiger;
+- **OpenWSFX** - sînen eigenen schal;
+- **OpenWDATA** - sîniu eigen wort, vënster Ordenunge, zëdel, rætsel, bîspël unde dise hëlfe, englisch, swëdisch unde franzeis.
+
+Ieglîch stücke heltet des alten groeze, knoden unde ambet; dar umbe tuont sich vünde, die mit dem alten Widget Workshop gemachet sint, in OpenWGT ûf unde gânt al gelîch, unde ouch wider umbe.
+
+## Dîne schîbe nützen
+Hâst dû die alten schîbe (die PC/Mac-schîbe, ir swëdische ûzgâbe Uppfinnarverkstan, ir franzeise ûzgâbe Eurêka, le Laboratoire du savant fou, oder die schîbe von OS/2 Warp), sô mac OpenWGT ir bilde, schal, rætsel, bîspël unde hëlfe an des stat nützen unde sprichet der schîben sprâche. Kius si mit **Wëhsel die schîbe...** in [Wal > Ordenunge](#openwgt-settings). OpenWGT gehüget dîner wal. Ein .iso-brief in der laden, dâ OpenWGT inne beginnet, wirt ouch sëlbe genomen. **Spil âne die schîbe**, in dem sëlben vënster, gât wider ze OpenWGT eigenen dingen, unz dû aber eine schîbe kiusest.
+
+= Wie dû dise hëlfe nützest {#using-help}
+keywords: hëlfe, register, wider, wëgewîser, F1, suochen
+
+Tuo dise hëlfe ze aller zît ûf mit **Hëlfe > Wëgewîser** oder **F1**. Daz vënster der hëlfe swëbet ob der wërcstat; dû maht vürbaz bûwen, die wîle ez offen ist.
+
+- Drücke ûf ieglîch wort, dâ ein strich under stêt, sô springest dû ze dem dinge.
+- **Wëgewîser** bringet dich wider ze der zëdel der dinge.
+- **Register** zeiget diu wort, diu dû suochen maht. Schrîp die êrsten buochstaben eines wortes, kius ez ûz der zëdel unde drücke **Zeige**.
+- **Wider** bringet dich wider ze dem dinge, daz dû ê lâse.
+- **<<** unde **>>** gânt nâch einander durch diu dinc.
+
+= Guote ræte, swenne ez misselinget {#tips}
+keywords: ræte, misselingen, nôt, hëlfe, niht geschiht, kein schal, rôtez X, hantschrîn, vinger, spiegel
+
+## Mîn drât wil sich niht binden
+Ieglîch knode heltet niht wan einen drât, unde dræte gânt niht wan von einem ûzgange ze einem îngange. Ist der knode, den dû wilt, unmüezec, sô rücke oder tilge ê den alten drât, oder nim eine [gabel](#switch-parts).
+
+## Ich hoere niht
+Ist ein **Schallære** an daz ende dîner schalstücke gebunden? Ist der knopf Schal an dem [Rihtebrëte](#control-box) an? Etelîchiu stücke, als die Tierstimmen, lâzent niht wan schal hoeren, swenne ir înganc an gât.
+
+## Niht geschiht, swenne ich ûf ein stücke drücke
+Diu stücke tuont niht wan, die wîle der vunt loufet: drücke ê LOUF. Wil ein stücke sich niht rücken noch liuhten, die wîle dû bûwest, sô ist ez lîhte von einem [rætsel](#puzzles) beslozzen.
+
+## Ein zeigestücke zeiget ein rôtez X
+Diu zal gât niht dar în, oder ein stücke mohte kein antwurt vinden (teilen durch 0, ze bîspël). Versuoche den Zehenziferzeiger umbe grôze zal.
+
+## Ich sihe mînen vunt niht mêr
+Nim die hant (oder halt Ctrl), sô rückest dû in wider her, oder kius **Wandel > Rihte die tavel ...**.
+
+## Owê!
+**Wandel > Nim wider** (Ctrl+Z) nimet den jungesten wandel wider.
+
+## Bûwe trit nâch trite
+Lege ie ein oder zwei stücke an, drücke LOUF, prüeve, ob si gânt, unde lege danne mêr an. Bint einen Drîziferzeiger an einen ûzganc, sô sihest dû, waz ein stücke sendet.
+
+## Ûf einem hantschrîne
+Ein rüeren ist ein drücken, unde ein vinger, der stille ûf einem stücke liget, tuot sîne ordenunge ûf, als zwir drücken tuot. In dem netzeschouwære bringet ein rüeren ûf einen kasten, dâ man în schrîbet, daz schrîbebrët. Kêre den hantschrîn ûf die sîten, sô ist diu wërcstat groezer, unde kêre **Ganzer spiegel** an in [Wal > Ordenunge](#openwgt-settings).
+
+= Von OpenWGT {#about}
+keywords: von, meister, urloup, AGPL, Maxis, Doridian, (c), ûzgâbe, LGPL, OFL, schrift
+
+**OpenWGT** ist ein wërc, des schrift offen ist, ze **Widget Workshop: A Mad Scientist's Laboratory**, dem spil der vünde, daz Maxis in dem jâre 1995 ûz gap (ûf swëdisch Uppfinnarverkstan, ûf franzeis Eurêka, le Laboratoire du savant fou). Ez machet die wërcstat al niuwe ze den rechenschrînen von hiute - Linux, Windows, macOS unde dem netzeschouwære -, daz die vünde unde rætsel des alten vürbaz gânt.
+
+## Meister
+OpenWGT ist ein zwîc von Doridians wërke, daz Widget Workshop nâch bildete (github.com/Doridian/GadgetGenerator) unde des spiles wërc niuwe machete. Diz zwîc gît eigeniu bilde (OpenWGFX), eigenen schal (OpenWSFX) unde eigeniu wort (OpenWDATA: diu wort, vënster Ordenunge, rætsel, bîspël unde dise hëlfe) dar zuo, daz ez âne die alten schîbe loufet, unde dâ bî bezzerunge unde niuwiu dinc als bant zuo vünden unde daz vënster Ordenunge.
+
+## Urloup
+OpenWGT ist vrîez wërc under der GNU Affero General Public License, ûzgâbe 3 oder dar nâch (AGPL-3.0-or-later). Sîniu eigen bilde, schal unde wort stânt under dem sëlben urloube. Dû maht ez nützen, ergründen, teilen unde wandeln nâch dem sëlben urloube. Diu schrift, die ez treit, hât ir eigen urloup: MS Sans Serif unde Small Fonts, von Wine, stânt under der GNU Lesser General Public License, ûzgâbe 2.1 oder dar nâch, unde Widget Sans, ûz Liberation Sans gemachet, under der SIL Open Font License 1.1.
+
+## Widget Workshop
+Widget Workshop ist (c) Maxis, unde sîn name ist ein zeichen sîner hêrren. OpenWGT ist ein wërc, daz niht von Maxis ist: Maxis noch Electronic Arts hânt ez niht gemachet, gelobet noch gestiuret, unde dar inne ist niht von des alten spiles dingen. Wilt dû des alten bilde unde schal nützen, sô bedarft dû dîner eigenen schîben.
+
+Danc allen, die daz alte spil machten, unde allen, die ez lëbendic haltent.
