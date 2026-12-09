@@ -1,0 +1,1 @@
+XOR-porten (eksklusiv ELLER, «enten-eller») har to innganger og én utgang. Utgangen sier JA (1) når nøyaktig én inngang er JA. Når begge er JA, eller begge er NEI, sier den NEI (0). Alle tall som ikke er 0, teller som JA.

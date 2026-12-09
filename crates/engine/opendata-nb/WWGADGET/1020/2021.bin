@@ -1,0 +1,1 @@
+Sammenligneren sjekker tallet til venstre (det første) mot tallet øverst (det andre). Du velger testen: lik, ikke lik, større enn, mindre enn, større enn eller lik, eller mindre enn eller lik. Når testen stemmer, sender den ut SANN (1), ellers USANN (0).

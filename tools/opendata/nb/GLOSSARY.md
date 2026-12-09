@@ -200,7 +200,8 @@ too long for the Strip Chart's side). AVERAGE is **SNITT** (short for
 Norwegian keyboards). HEADS / TAILS are **KRONE** / **MYNT**. A few are a
 letter or two longer than the Swedish and could not be shorter without
 another word: STEMME (VOICE), GÅ INN / HER, Vekten, Steinbukken, Kanskje.
-OpenNet's SEND / RECEIVE are **SEND** / **MOTTA**.
+OpenNet's SEND / RECEIVE are **SENDE** / **MOTTA** (both infinitives, as
+the German SENDEN / EMPFANGEN; the imperative *SEND* would be the English).
 
 ## Intentionally untranslated
 
