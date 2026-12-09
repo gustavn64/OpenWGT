@@ -46,9 +46,9 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
             "&1  Rita fyrstu stafi orðs þess er þú leitar."
         }
         "&2  Click the index entry you want, and then click Display." => {
-            "&2  Drep á orð þat er þú vilt sjá, ok síðan á Sýna."
+            "&2  Drep á orð þat er þú vilt sjá, ok síðan á Sýn."
         }
-        "&Display" => "&Sýna",
+        "&Display" => "&Sýn",
         // The port's Settings window.
         "Settings" => "Skipan",
         "UI scale" => "Stærð",
@@ -77,7 +77,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Pause\tF6" => "&Hvíl\tF6",
         "&Step 1 Tick\tF7" => "&Stíg 1 slag\tF7",
         "Step 1 S&econd" => "Stíg 1 s&ekúndu",
-        "&Normal Speed" => "&Réttr hraði",
+        "&Normal Speed" => "&Réttr gangr",
         "Slow Motion &1/2" => "Hægt &1/2",
         "Slow Motion 1/&4" => "Hægt 1/&4",
         "Slow Motion 1/1&0" => "Hægt 1/1&0",
@@ -87,7 +87,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "paused" => "í hvíld",
         "changed, unread" => "breytt, ólesit",
         "Script: {}" => "Galdr: {}",
-        "&Apply" => "&Beita",
+        "&Apply" => "&Beit",
         "{}: the script is applied." => "{}: galdrinum er beitt.",
         "&Vim keys in the script editor" => "V&im-lyklar í galdraritli",
         "&External editor" => "Ytri &ritill",
@@ -107,7 +107,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "ticks/pixel" => "slög/depill",
         "pixels/tick" => "deplar/slag",
         "Right-click a wire, a knot or a part, then Show Graph." => {
-            "Drep hægra knappi á þráð, knút eða hlut, ok síðan á Sýna feril."
+            "Drep hægra knappi á þráð, knút eða hlut, ok síðan á Sýn feril."
         }
         "Right-click a wire, a knot or a part to watch it, or to hold the run when it changes." => {
             "Drep hægra knappi á þráð, knút eða hlut til at gæta hans, eða til at halda ganginum þá er hann breytisk."
@@ -123,7 +123,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "breakpoints" => "stöðvar",
         "at most {} {}" => "eigi fleiri en {} {}",
         "Held at tick {}: {}" => "Haldit at slagi {}: {}",
-        "Show &Graph" => "Sýna &feril",
+        "Show &Graph" => "Sýn &feril",
         "Add &Probe" => "Bæt við &mæli",
         "&Watch" => "&Gæt",
         "&Break When Changes" => "&Stöðva er breytisk",
@@ -167,7 +167,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "part" => "hlutr",
         "not allowed" => "eigi leyft",
         "This widget comes with scripts." => "Þessi smíð hefir galdra með sér.",
-        "&Show" => "&Sýna",
+        "&Show" => "&Sýn",
         "&Run" => "&Lát ganga",
         "&Don't run" => "Lát &eigi ganga",
         "The widget's scripts are listed above; none of them runs until you start it." => {
@@ -227,7 +227,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "{}\nFile not found.\nPlease verify the correct file name was given." => {
             "{}\nSkráin finnsk eigi.\nGæt at skráarnafnit sé rétt."
         }
-        "Nothing to fit" => "Ekki at þrengja",
+        "Nothing to fit" => "Ekki at minnka",
         "Your widget is already fit to any Windows screen" => {
             "Smíð þín kemsk nú þegar á hvern skjá"
         }
