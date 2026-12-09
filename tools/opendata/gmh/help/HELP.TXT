@@ -37,7 +37,7 @@ Wis willekomen in der wërcstat von OpenWGT! Kius hie unden ein dinc, oder drüc
 ## Rætsel
 - [Rætsel errâten](#puzzles)
 - [Der Sigeprüevære](#win-lose)
-- [Dîniu eigen rætsel machen](#make-puzzles)
+- [Dîniu eigenen rætsel machen](#make-puzzles)
 
 ## Briefe behalten unde teilen
 - [Vünde behalten unde ûf tuon](#files)
@@ -57,7 +57,7 @@ Wis willekomen in der wërcstat von OpenWGT! Kius hie unden ein dinc, oder drüc
 = Wis willekomen in OpenWGT {#welcome}
 keywords: willekomen, anevanc, vunt, waz ist
 
-OpenWGT ist ein wërcstat der vünde. Dû nimest stücke ûz einem schrîne - kêrære, lampen, zîtmëzzære, zalkasten, schallære, eine donerbühse unde vil mêre -, legest si ûf eine grôze, lære tavel unde bindest si mit dræten zesamene. Dar nâch drückest dû **LOUF**, unde dîn niuwez dinc, ein *vunt* geheizen, wirt lëbendic.
+OpenWGT ist eine wërcstat der vünde. Dû nimest stücke ûz einem schrîne - kêrære, lampen, zîtmëzzære, zalkasten, schallære, eine donerbühse unde vil mêre -, legest si ûf eine grôze, lære tavel unde bindest si mit dræten zesamene. Dar nâch drückest dû **LOUF**, unde dîn niuwez dinc, ein *vunt* geheizen, wirt lëbendic.
 
 Ein vunt mac sô einvalt sîn als ein kêrære, der eine lampe liuhten lât, oder sô kluoc als ein vrâgespil, ein spil der snëlheit oder ein versuoch, der einen hëlfant ûf den mânen vallen lât. Dû maht niht unrëhte bûwen: versuoche allerhande, drücke LOUF unde sich, waz geschiht.
 
@@ -68,7 +68,7 @@ Bist dû niuwe hie? Sô begin mit [dînem êrsten vunde](#first-widget).
 = Dîn êrster vunt {#first-widget}
 keywords: êrster vunt, lêre, anevanc, lampe, kêrære, niuwe
 
-Nû bûwen wir eine lampe, die dû an unde ûz kêren maht. Daz wæret wol eine minûte.
+Nû bûwen wir eine lampe, die dû an unde ûz kêren maht. Daz wërt wol eine minûte.
 
 ## 1. Nim einen kêrære
 In dem [schrîne](#tray) dâ obene drücke ûf daz vach mit dem kleinen kêrære (die **Kêrstücke**). Drücke den mûsknopf ûf dem **Liehtkêrære**, halt in gedrücket unde ziuch den kêrære her abe ûf die wîze tavel. Lâ in lôs, swâ dir gevellet.
@@ -289,7 +289,7 @@ Daz vach mit dem spiegel. Disiu stücke zeigent, waz dîn vunt tuot.
 ## Daz êrste blat
 - **Lampe** - liuhtet, swenne ir înganc AN ist oder ein zal âne 0.
 - **Varwemischære** - ein grôzer vlëc von varwe. Gip zal von 0 unz 100 an sîne îngenge rôt, grüene unde blâ, sô mischest dû vil nâch ieglîche varwe.
-- **Riemenschrift** - schrîbet ûf, wie sich eine zal mit der zît wandelt. Dû kiusest, wie grôz unde wie klein diu zal sîn mac unde wie lange diu schrift wæret; ein AN an ir andern îngange tilget si gar.
+- **Riemenschrift** - schrîbet ûf, wie sich eine zal mit der zît wandelt. Dû kiusest, wie grôz unde wie klein diu zal sîn mac unde wie lange diu schrift wërt; ein AN an ir andern îngange tilget si gar.
 - **Bildewërfære** - zeiget bilde ûz sehs bildescharn, der dû eine kiusest. Sende eines bildes zal în, sô zeiget er ez.
 
 ## Daz ander blat
@@ -405,7 +405,7 @@ Daz vach mit dem plânêten: der natûre wërcstat unde daz stücke, daz diu spi
 
 ## Daz êrste blat
 - **Sigeprüevære** - wartet, unz sîn înganc ein zil erreichet, danne lât er sînen Sigeschal oder Verlustschal hoeren unde heltet den vunt ûf. Sich [Der Sigeprüevære](#win-lose).
-- **Swenkel** - swenket, swenne sîn înganc an gât. Wandel sîne lenge unde die swære, sô sihest dû, wie sich der swanc wandelt; er mac ûz senden, wie lange ein swanc wæret, oder AN ie, sô er durch daz mittel gât.
+- **Swenkel** - swenket, swenne sîn înganc an gât. Wandel sîne lenge unde die swære, sô sihest dû, wie sich der swanc wandelt; er mac ûz senden, wie lange ein swanc wërt, oder AN ie, sô er durch daz mittel gât.
 - **Swærekamer** - swenne ir înganc an gât, sô lât si eine vëdern, einen hëlfant oder einen bal vallen von einer hoehe, die dû kiusest, ûf dem plânêten, den dû kiusest, unde wirt AN, swenne ez nider kumt.
 - **Donerbühse** - schiuzet eine kugeln, swenne ir înganc an gât. Si mac die wîte, die hoehe, die snëlheit oder AN, sô diu kugele nider kumt, ûz senden. Si rechent mit m unde km/h.
 
@@ -479,7 +479,7 @@ Kius **Brief > Hol ein rætsel...**. Kius ein rætsel ûz der zëdel unde drück
 **Brief > Kêre wider** setzet daz rætsel wider, als ez was, dô dû ez holtest.
 
 ## Dîn wërc behalten
-**Brief > Behalt als...** behaltet, daz dû errâten hâst, als einen gewonlichen vunt: diu sloz unde des schrînes mâze sint hin, unde ez ist niht mêr ein rætsel. Wilt dû eigeniu rætsel machen? Sich [Dîniu eigen rætsel machen](#make-puzzles).
+**Brief > Behalt als...** behaltet, daz dû errâten hâst, als einen gewonlichen vunt: diu sloz unde des schrînes mâze sint hin, unde ez ist niht mêr ein rætsel. Wilt dû eigeniu rætsel machen? Sich [Dîniu eigenen rætsel machen](#make-puzzles).
 
 = Der Sigeprüevære {#win-lose}
 keywords: gesigen, verliesen, sigeprüevære, ende, zil, spil ûz
@@ -500,7 +500,7 @@ Als schiere sîn înganc rëhte ist, lât der Sigeprüevære sîn bilde sich reg
 
 Dû maht mêr danne einen in einen vunt setzen: einen mit dem schalle des siges, der ûf die rëhten antwurt wartet, unde einen mit dem schalle der verlust, der ûf einen Zîtmëzzære siht, umbe ein spil wider die zît.
 
-= Dîniu eigen rætsel machen {#make-puzzles}
+= Dîniu eigenen rætsel machen {#make-puzzles}
 keywords: rætsel machen, meister, besliezen, mâze, zal in dem schrîne, zalknöpfe
 
 Ieglîch vunt mac einem vriunde ze rætsel werden. Bûwe diu stücke des vundes, diu gegëben sîn suln, schrîp ûf Schrift oder ein Kündebrët, waz man tuon sol, unde lege einen [Sigeprüevære](#win-lose) dar zuo, der seit, wenne ez errâten ist. Dar nâch:
@@ -617,7 +617,7 @@ keywords: schrîbebrët, knöpfe, kurze wëge
 - **Delete** - tilge daz stücke, den drât oder daz gelenke under dem zeiger.
 - **Shift** (gehalten) - diu schære, unz dû lôs lâst.
 - **Ctrl** (gehalten) - diu hant, unz dû lôs lâst.
-- **L** - besliuz daz stücke oder den drât under dem zeiger (sich [Dîniu eigen rætsel machen](#make-puzzles)).
+- **L** - besliuz daz stücke oder den drât under dem zeiger (sich [Dîniu eigenen rætsel machen](#make-puzzles)).
 - **+** unde **-** ûf den zalknöpfen - wandel, wie manigez eines stückes der schrîn gît.
 
 ## Loufen
