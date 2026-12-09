@@ -196,8 +196,8 @@ The page's query string takes the command line's options without their
 `--`: `?no-audio`, `?ui-scale=2`, `?open` (no CD), `?opengfx`,
 `?opensfx` and `?opendata` (the port's own graphics, sounds and data
 with the CD, the built-in packs; a folder after `=` means nothing
-there), `?lang=en`, `?lang=sv` or `?lang=fr` (the packs' language
-without a CD; else the one Settings ▸ Language picked, else the
+there), `?lang=CODE` such as `?lang=en`, `?lang=sv`, `?lang=fr` or
+`?lang=de` (the packs' language without a CD; else the one Settings ▸ Language picked, else the
 browser's), `?relay=URL` (the network parts' relay,
 [net-parts.md](net-parts.md)). A `.WGT` name opens that widget from the
 storage (`?MYWIDGET.WGT`). `--overrides`, `--export` and the window's size mean

@@ -123,6 +123,123 @@ worksheet's labels can't show œ, so the pack writes *oe* throughout
 The French edition's dialogs have layouts of their own; the pack keeps
 OpenWDATA's (shared by every language), with labels that fit them.
 
+## German
+
+The German pack, `crates/engine/opendata-de`, is built the same way from
+`de/`. There was never a German edition: every German text is the
+port's own, translated from the English sources with the Swedish and
+French as references. The game says *du*. The style guide and the
+glossary, shared with OpenWGFX's German pictures
+(`tools/opengfx/words/de.json`) and `engine::lang`, are in
+[de/GLOSSARY.md](de/GLOSSARY.md): widget Erfindung, part Bauteil, puzzle
+Rätsel, parts tray Baukasten, worksheet Arbeitsfläche, wire Kabel, knot
+Anschluss, joint Knotenpunkt, GO/STOP LOS/STOPP, ON/OFF EIN/AUS, UND-,
+ODER-, XOR-, NICHT-Gatter, Preset/Custom Vorgabe/Eigene. The parts reckon
+in meters, km/h and kilograms, as in the Swedish pack, and the texts
+write German numbers: a decimal comma and a no-break space (U+00A0)
+between thousands, 8 848 m, 0,17 g; „…“ quotes and a spaced en dash.
+
+## Adding a language
+
+Every language is a set of folders named by its code (ISO 639-1, such as
+`da`; ISO 639-3 where there's none, such as `non`) and one line in
+`crates/engine/src/lang/mod.rs`. The build scripts find the folders, the
+engine embeds whatever packs are built (`crates/engine/build.rs`), and
+the tests check every language in `Lang::ALL`. For a language `xx`:
+
+1. **The port's own words**: `crates/engine/src/lang/xx.rs`, a copy of
+   `sv.rs` with every right-hand side translated. It holds only
+   `pub(super) fn words(en: &str) -> Option<&'static str>` with the same
+   keys in the same order (the test
+   `lang::tests::every_language_covers_the_same_words` checks
+   that, and that `{}`, `\n`, `\t` and `&` stay).
+2. **The registration**: one line in the `languages!` list in
+   `crates/engine/src/lang/mod.rs`, after the others (the place in the
+   list is the stored index, so it only grows):
+   `Xx => xx { code: "xx", name: "<endonym>", langid: Some(0x..) },` with
+   the Windows primary language id where there is one (none for a
+   historical language: leave `langid` out), `aliases: &["..."]` for
+   other codes that should pick it (Norwegian: `no` and `nn` pick
+   `nb`), `experimental: true` for one the Settings list marks so, and
+   `numbers: ('.', ',')` if its texts group thousands with something
+   other than a space or don't write a decimal comma (thousands
+   separator, then decimal separator; the default is `(' ', ',')`, and
+   a no-break space always counts as a thousands separator; the test
+   `the_packs_presets_say_what_the_tables_hold` reads the presets'
+   numbers by it). A `cancel` word is only for the languages a CD came
+   out in. The name is the language's own, as the Settings window lists
+   it.
+3. **OpenWDATA**: `tools/opendata/xx/` exactly as `sv/`: `src/strings.json`,
+   `src/menus.json`, `src/combos.json`, every dialog in `src/dialogs/`,
+   every text in `src/texts/`, `help/HELP.TXT`, `samples/*.txt` and
+   `puzzles/*.txt` (only `label`, `title` and `text` lines translated),
+   and `GLOSSARY.md`, the language's style guide and glossary. Strings
+   59136 to 59141 stay English (left out of `strings.json`). Every
+   help names the languages in its Settings topic (the keywords, the
+   language button, OpenWDATA): add the new one there in every
+   `HELP.TXT` (English, `sv/`, `fr/`, ...), which changes those packs too.
+4. **The port's parts**: `tools/openparts/xx/src/` and
+   `tools/opennet/xx/src/`, as their `sv/` (the parts' names, dialogs,
+   Doc texts; `opennet` also `words.txt`, the channel names' words).
+5. **The picture words**: `tools/opengfx/words/xx.json`, the keys of
+   `words/sv.json` (a key left out stays English). The pixel fonts
+   (`TINY_FONT` in `sheets/chrome.py`, `GLYPHS` in
+   `sheets/_numbers_kit.py`, `_G` in `sheets/_science_kit.py`) need a
+   glyph for every letter of IN/OUT, ON/OFF and HEADS/TAILS: add the
+   missing ones (that doesn't change the other languages' pictures).
+6. **Build the packs** (in `nix develop`):
+   ```sh
+   python3 tools/opendata/build.py --lang xx
+   cargo run --release -p engine --example recipe -- \
+       --data crates/engine/opendata-xx tools/opendata/xx crates/engine/opendata-xx
+   python3 tools/openparts/build.py
+   python3 tools/opennet/build.py
+   python3 tools/opennet/draw.py
+   tools/opengfx/make.py EXPORT --lang xx
+   cargo run --release -p engine --example render_parts -- EXPORT PARTS-XX \
+       --overlay crates/engine/opengfx-xx --data crates/engine/opendata-xx --lang xx
+   tools/opengfx/make.py EXPORT --lang xx --parts PARTS-XX
+   ```
+   (`EXPORT` as in `tools/opengfx/README.md`). The other languages' packs
+   must come out byte for byte as they were: `git status` shows nothing
+   for them.
+7. **The web page**: `crates/openwgt/src/web.js` (the start form's words
+   `XX` in `WORDS`, and `TURN`, `LANGUAGE`), the `<option>` in
+   `crates/openwgt/web/index.html`, the link and the feature list in
+   `crates/openwgt/web/front.html`, the lists in `README.md` and
+   `docs/web.md`, and a section here.
+8. **Test**: `cargo test --release --locked --workspace`. For every
+   language it checks that each overlay has every text of the English
+   sources and nothing else, none empty; that dialogs keep their
+   controls, ids and layout and only the labels differ; the same
+   `%s %d %1 {}` placeholders and as many `&` mnemonics, with no two
+   alike in one menu or dialog where the English has none; that
+   shortcuts and code-like texts (`Pic1004`, input filters, a radio's
+   group digit) stay; Windows-1252 throughout; that every bundled font
+   draws every character used; that every dialog label fits its control
+   (`editor::dialog::tests::every_label_fits_in_every_language`); and
+   that the built pack loads and says its language. Then look at the
+   game in the language (Settings ▸ Language): the editor with the tray,
+   the parts' settings, the help, a puzzle.
+
+No code names a language but the CD editions' (English, Swedish,
+French). What the code takes from a language comes from its own files:
+the port's parts' names and words (Sender 2565, Receiver 2566,
+Oscilloscope 2567, Scripted Part 2568, BUSY, the channel label in dialog
+2900, Automatic in dialog 2902) from `tools/opennet/xx/src` and
+`tools/openparts/xx/src`, which the tests read back; the number format
+from the registration's `numbers`. The units are metric for every
+language without an edition of its own: the physics (`Physics::of`),
+the mouse's centimeters and the hearts' kilograms are the Swedish
+pack's, so a pack's texts give its numbers as `sv/` does.
+
+Texts are Windows-1252: a letter outside it (ǫ, ƿ, ȝ, macrons, ő) has to
+be written another way; every bundled font draws all of Windows-1252
+(Þ ð Ð Á Ö ...), which the tests check. The picture sheets' small pixel
+fonts have only the letters their words need: step 5. A language without a CD edition says its code in
+string 0x7F00 of its pack (`build.py` writes it), which is how the engine
+knows a pack's language.
+
 ## Rules
 
 - **The numbers are the game's interface.** Knot places, the code's
