@@ -1,0 +1,1 @@
+Telleren legger til én hver gang inngangen endrer seg, og sender ut antallet.

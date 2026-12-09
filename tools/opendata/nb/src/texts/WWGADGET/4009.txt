@@ -1,0 +1,2 @@
+Byggetips:
+Bruk en ELLER-port når en av flere ting skal sette i gang det samme, som et tastetrykk eller museknappen. Koble flere ELLER-porter etter hverandre for flere utløsere.

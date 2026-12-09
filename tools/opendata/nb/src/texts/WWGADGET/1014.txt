@@ -1,0 +1,1 @@
+Dette displayet viser tall som er opptil ti tegn brede, så det har plass til veldig store tall og lange desimaltall.

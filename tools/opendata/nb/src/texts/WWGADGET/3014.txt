@@ -1,0 +1,2 @@
+Byggetips:
+Ta dette displayet når svarene har desimaler eller blir store, som et fakultet fra mattefunksjonene eller kanonens avstand i meter. Det tresifrede displayet viser bare heltall.

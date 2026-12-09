@@ -1,0 +1,1 @@
+ELLER-porten har to innganger og én utgang. Hvis minst én inngang er JA, sier utgangen JA (1); bare når begge inngangene er NEI, sier den NEI (0). Alle tall som ikke er 0, teller som JA.

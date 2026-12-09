@@ -1,0 +1,1 @@
+Send en lyd gjennom lydforvandleren for å gjøre tonehøyden lysere eller mørkere, eller for å spille den baklengs. En lysere tone gjør også lyden kortere. Den trenger en datamaskin som kan spille lyd.

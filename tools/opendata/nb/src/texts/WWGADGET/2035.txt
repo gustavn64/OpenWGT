@@ -1,0 +1,1 @@
+Bildeframviseren viser bilder fra en av seks bildeserier for å lyse opp oppfinnelsene dine. Hvert bilde i en serie har et nummer: send inn nummeret for å vise bildet.

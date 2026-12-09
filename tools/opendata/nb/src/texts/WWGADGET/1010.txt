@@ -1,0 +1,1 @@
+Ta tastaturet med inn i oppfinnelsen med tastetrykket. Hvert tastetrykk lytter etter én tast som du velger, en bokstav eller et siffer. Det går også an å klikke på det med musen.

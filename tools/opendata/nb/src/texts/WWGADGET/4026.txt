@@ -1,0 +1,2 @@
+Byggetips:
+Ta opp din egen stemme som sier «Bra jobbet!» (eller importer en kort 8-bits .WAV-fil) i innstillingene før du trykker på START, og koble så opptakeren etter delen som sjekker svaret, og videre til en høyttaler.

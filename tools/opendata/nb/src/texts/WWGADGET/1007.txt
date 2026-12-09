@@ -1,0 +1,1 @@
+Trenger du et tall som ingen kan gjette? Slumptallgeneratoren velger et for deg. Den kan lage ett enkelt tall eller fortsette å lage nye, og du bestemmer hvilket område de kommer fra.

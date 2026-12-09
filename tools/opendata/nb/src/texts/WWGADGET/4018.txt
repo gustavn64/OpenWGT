@@ -1,0 +1,2 @@
+Byggetips:
+Gang med et fast tall fra et tresifret tall for å bytte enhet, for eksempel med 60 for å gjøre minutter om til sekunder, eller med 100 for å gjøre meter om til centimeter.

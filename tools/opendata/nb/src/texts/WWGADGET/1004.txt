@@ -1,0 +1,1 @@
+Bruk stoppeklokken til å ta tiden på hvor lenge ting varer.

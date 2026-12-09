@@ -1,0 +1,2 @@
+Byggetips:
+Hver kontakt holder bare én ledning, så når en utgang skal til to steder, setter du en toveisfordeler imellom. Begge utgangene får hele verdien – ingenting blir delt i to.

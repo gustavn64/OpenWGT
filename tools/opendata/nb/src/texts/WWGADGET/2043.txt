@@ -1,0 +1,1 @@
+Vinn/tap-sjekkeren lar en oppfinnelse avslutte seg selv. Så snart inngangen får det du ba den vente på, spiller den en vinner- eller taperlyd og stopper oppfinnelsen.

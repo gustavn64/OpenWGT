@@ -1,0 +1,1 @@
+Send lyspæren en PÅ, et JA eller et hvilket som helst tall som ikke er 0, så lyser den. Den er bare på eller av; den kan ikke dimmes.

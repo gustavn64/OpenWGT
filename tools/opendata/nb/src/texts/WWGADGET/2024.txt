@@ -1,0 +1,1 @@
+Fireveisfordeleren kopierer det som kommer inn, enten det er et PÅ/AV-signal, et tall eller en lyd, og sender det samme ut av alle fire utgangene.

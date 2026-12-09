@@ -1,0 +1,2 @@
+Byggetips:
+Hvor fort kan du trykke? Koble et tastetrykk til en teller og telleren til en vinn/tap-sjekker stilt på å vinne når tallet er større enn eller lik 50. Telleren viser opptil 999.

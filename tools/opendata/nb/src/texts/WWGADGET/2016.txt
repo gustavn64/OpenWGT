@@ -1,0 +1,1 @@
+Addereren legger sammen de to tallene som kommer inn, og sender ut summen.

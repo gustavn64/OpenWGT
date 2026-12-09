@@ -1,0 +1,2 @@
+Byggetips:
+Siden du kan klikke på pilene mens oppfinnelsen går, blir det tresifrede tallet en fin dreieknapp: koble det til en høyttaler og klikk deg opp og ned skalaen. Kryss av for Lås tallet når verdien skal ligge stille.

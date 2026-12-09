@@ -1,0 +1,1 @@
+Tenk på veksleren som et sporskifte for data: to spor kommer inn, ett går ut. Vanligvis slipper det øvre sporet gjennom. Send en 1 eller et JA inn i inngangen øverst, så slipper det nedre sporet gjennom i stedet.

@@ -1,0 +1,2 @@
+Byggetips:
+Stilt på Største eller Minste husker summereren den høyeste eller laveste verdien en del som endrer seg, har nådd, som det største tallet en slumptallgenerator har valgt så langt. Med en toveisfordeler kan to summerere holde øye med den samme delen.

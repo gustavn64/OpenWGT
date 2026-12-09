@@ -1,0 +1,2 @@
+Byggetips:
+Still pendelen på PÅ i midten og koble den til en teller for å telle svingningene, eller til en høyttaler for et jevnt pip. Lengre snor eller svakere tyngdekraft gjør takten langsommere, men vekten gjør ingen forskjell i det hele tatt.

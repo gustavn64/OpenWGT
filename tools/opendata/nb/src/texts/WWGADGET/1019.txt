@@ -1,0 +1,1 @@
+Fordeleren lager kopier av det som kommer inn, og sender en ut av hver utgang. Den finnes med 2, 3 eller 4 utganger.

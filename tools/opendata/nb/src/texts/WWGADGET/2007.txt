@@ -1,0 +1,1 @@
+Tast inn tall i oppfinnelsen med talltastaturet, akkurat som på en kalkulator. Skjermen har plass til 10 tegn, minustegnet medregnet. Velg et starttall først, og skriv så inn nye mens oppfinnelsen går.
