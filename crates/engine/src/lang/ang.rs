@@ -1,5 +1,5 @@
 //! The Old English (ang) of the port's own words: Late West Saxon of
-//! about 1000 (an experimental historical localization; see
+//! about 1000 (a historical localization; see
 //! tools/opendata/ang/GLOSSARY.md).
 
 /// The Old English of the port's own words.
@@ -61,7 +61,6 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Play &without the CD" => "&Plega butan disce",
         "&Language:" => "&Geþeode:",
         "Language: the CD's ({})" => "Geþeode: þæs disces ({})",
-        "{} (experimental)" => "{} (fandung)",
         "Close" => "Beluc",
         // The port's File menu, Options menu.
         "Save to Do&wnload" => "Heald and &læd ut",

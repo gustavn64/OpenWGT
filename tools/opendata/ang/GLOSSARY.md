@@ -1,9 +1,10 @@
 # Old English (ang) glossary for OpenWGT
 
-**EXPERIMENTAL.** This is a historical-language localization made for fun and
-for learners. It has not been reviewed by a specialist in Old English, and
-there are no native speakers to review it. Treat every choice below as a
-proposal; corrections are welcome.
+This is a historical-language localization in the Old English of about the
+year 1000. Old English has no native speakers; words for things the period
+did not know are modern coinages from attested roots, and the table at the
+end marks each word as attested or coined, with its reference. Corrections
+are welcome.
 
 ## Period, dialect and spelling
 
@@ -168,7 +169,7 @@ Lytel rim þreora stafa, Writ. OpenWGT's own parts: Yðsceawere
   seconds.
 - **Coined senses**: many attested words are used in a new, technical sense
   (disc 'CD', mus 'mouse', nett 'the Internet', hlenca 'link', cnæp
-  'button', slege 'tick', gesetnessa 'settings', fandung 'experimental'). The
+  'button', slege 'tick', gesetnessa 'settings', fandung 'probe'). The
   status column marks these as "sense COINED".
 - **Imperatives and inflection** were written by hand from the grammars;
   errors in strong/weak adjective forms and in rare inflections are likely.
@@ -422,7 +423,7 @@ headword (spelling variant or compound); treat as coined until checked.
 | fætels | m. | vessel, bag; disk folder | ATTESTED (word); sense COINED | BT #44464; sense C |
 | fag | adj. | patterned, coloured (fancy backgrounds) | ATTESTED | BT #44481 |
 | fandian | v. wk 2 | try, test | ATTESTED | BT #10106 |
-| fandung | f. | trial, test; (here) experimental, probe | ATTESTED (word); sense COINED | BT #10108; sense C |
+| fandung | f. | trial, test; (here) probe | ATTESTED (word); sense COINED | BT #10108; sense C |
 | faran | v. st 6 | go, travel | ATTESTED | BT #10118 |
 | feallan | v. st 7 | fall (læt feallan 'drop') | ATTESTED | BT #44568 |
 | fearr | m. | bull (Taurus) | ATTESTED | BT #44588 |
