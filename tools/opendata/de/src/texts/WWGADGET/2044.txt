@@ -1,1 +1,1 @@
-Der Streifenschreiber zeichnet eine Zahl im Lauf der Zeit als Kurve auf. Du stellst ein, welchen Zahlenbereich er zeigt und wie lange es dauert, bis der Streifen voll ist. Eine 1 oder WAHR am oberen Eingang wischt die Kurve weg, und alles beginnt von vorn.
+Der Linienschreiber zeichnet eine Zahl im Lauf der Zeit als Kurve auf. Du stellst ein, welchen Zahlenbereich er zeigt und wie lange es dauert, bis der Streifen voll ist. Eine 1 oder WAHR am oberen Eingang wischt die Kurve weg, und alles beginnt von vorn.

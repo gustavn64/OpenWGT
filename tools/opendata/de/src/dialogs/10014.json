@@ -54,7 +54,7 @@
   {
    "id": 101,
    "class": "button",
-   "text": "640 x 480 - am sichersten für Macintosh",
+   "text": "640 x 480 – am sichersten für Macintosh",
    "rect": [
     7,
     57,
@@ -66,7 +66,7 @@
   {
    "id": 102,
    "class": "button",
-   "text": "720 x 540 - größtmöglich für Macintosh",
+   "text": "720 x 540 – größtmöglich für Macintosh",
    "rect": [
     7,
     71,

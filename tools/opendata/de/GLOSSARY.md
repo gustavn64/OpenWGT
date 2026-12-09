@@ -80,6 +80,7 @@ copied.
 | run / halt a widget | laufen lassen, starten / anhalten |
 | win / lose | gewinnen / verlieren (Gewonnen! Verloren!) |
 | sound (audio on/off) / a part's noise | Ton / Geräusch; the Sound parts: Klangteile |
+| note names (Tuning Fork) | German: C, Cis, D, Dis, E, F, Fis, G, Gis, A, Ais, H (English B = H) |
 
 ### The parts
 
@@ -100,7 +101,7 @@ Rekorder, Lautsprecher, Mauswegmesser (Mouse Distance Measurer),
 Maustaste, Zähler, Tierstimmen, Allerlei Geräusche (Assorted Sounds),
 Klangverwandler (Sound Transformer), Geräuschschalter (Sound Switch),
 Meldungsliste, Plakatwand (Billboard), Dynamitzünder (Dynamite Plunger),
-Streifenschreiber (Strip Chart), Bildprojektor (Graphic Projector),
+Linienschreiber (Strip Chart), Bildprojektor (Graphic Projector),
 Gewinnprüfer (Win / Lose Checker), Aufkleber, Kleine dreistellige Zahl,
 Beschriftung (Label).
 The port's own parts: Oszilloskop, Skriptbauteil (Scripted Part),
