@@ -635,7 +635,7 @@ keywords: lyklaborð, lyklar, flýtilyklar, hraðlyklar
 - **Alt** eða **F10** - far til valskrárraðarinnar; síðan örvalyklarnir, Enter ok Esc. Alt með undirstrikuðum staf opnar þá valskrá.
 
 = Gluggrinn Skipan {#openwgt-settings}
-keywords: skipan, kostir, stærð, mælikvarði, bætr, allr skjárinn, tunga, enska, sænska, valska, norræna, skipta um skífu, án skífunnar
+keywords: skipan, kostir, stærð, mælikvarði, bætr, allr skjárinn, tunga, English, svenska, français, Deutsch, íslenska, dansk, norsk bokmål, Nederlands, dönsk tunga, Englisc, diutisk, tiutsch, enska, sænska, valska, norræna, skipta um skífu, án skífunnar
 
 **Kostir > Skipan...** opnar glugga OpenWGT sjálfs, Skipan. Stærð, bætr, allr skjárinn ok tunga breytask þegar, ok OpenWGT man þau öll til næsta sinns.
 
@@ -656,7 +656,7 @@ Bætr eru á í fyrstu. Tak merkit af **Bætr** til at gera allt sem í inum for
 Fyllir allan skjáinn með OpenWGT, eða ferr aptr í glugg. **F11** ok **Alt+Enter** gera it sama.
 
 ## Tunga
-Hvert sinn er þú drepr á tungu-knappinn skiptir OpenWGT þegar á næstu tungu: ensku, sænsku, valsku eða aðra, ok þar með norrænu. Smíð þín stendr á smiðjunni sem hon er; gáta er opnuð af nýju á tungunni nýju (Breyta > Tak aptr færir aptr þat er þú hafðir gert). Með skífu er knapprinn grár: skífan ræðr tungunni.
+Hvert sinn er þú drepr á tungu-knappinn skiptir OpenWGT þegar á næstu tungu: English, svenska, français, Deutsch, íslenska, dansk, norsk bokmål, Nederlands, dönsk tunga, Englisc, diutisk eða tiutsch. Smíð þín stendr á smiðjunni sem hon er; gáta er opnuð af nýju á tungunni nýju (Breyta > Tak aptr færir aptr þat er þú hafðir gert). Með skífu er knapprinn grár: skífan ræðr tungunni.
 
 ## Skipt um skífu...
 Velr skífumynd Widget Workshop (.iso-skrá) handa OpenWGT at nota, ok byrjar síðan smiðjuna af nýju með henni. OpenWGT biðr þik fyrst geyma smíð þína. Þar er reiknivél þín hefir engan skrárglugg til þess, biðr OpenWGT þik sleppa skífumyndinni á glugga sinn í staðinn; í vefsjá biðr vefsíðan um hana. Sé [At leika með skífunni eða án hennar](#cd).
@@ -671,7 +671,7 @@ Eigi þarftu skífu Widget Workshop til at leika. OpenWGT hefir sjálft allt er 
 
 - **OpenWGFX** - eignar myndir af hverjum hlut, knappi ok ör;
 - **OpenWSFX** - eigin hljóð;
-- **OpenWDATA** - eigit letr, skipanarglugga, valskrár, gátur, dæmismíðir ok þessa hjálp, á mörgum tungum.
+- **OpenWDATA** - eigit letr, skipanarglugga, valskrár, gátur, dæmismíðir ok þessa hjálp, á tólf tungum: English, svenska, français, Deutsch, íslenska, dansk, norsk bokmål, Nederlands, dönsk tunga, Englisc, diutisk ok tiutsch.
 
 Hverr hlutr heldr stærð, knútum ok verki ins forna leiks, svá at smíðir gerðar í inum forna Widget Workshop opnask ok vinna eins í OpenWGT, ok svá it gagnstæða.
 
