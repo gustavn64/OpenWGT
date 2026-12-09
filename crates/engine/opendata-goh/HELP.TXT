@@ -1,6 +1,6 @@
 title: Hélfa ze OpenWGT
 
-= Ráchâ
+= Ráchâ {#contents}
 keywords: ráchâ, hélfa, díng
 
 Wís kegrûozet in dero wérchstéte OpenWGT! Chíus éina ráchûn hîer níder, álde drúcche **Wórtzála**, táz tû éin wórt sûochêst.
