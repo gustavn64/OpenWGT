@@ -138,7 +138,7 @@ knots' arrows say I and U (indgang, udgang): the arrow has room for two
 tiny letters, so IND would run into its head (Norwegian does the same).
 The Strip Chart's RESET is RYD (clear). AM/PM are FM/EM. The Totaler:
 SUM, MIDDEL, STØRST, MINDST. Coin Toss: KRONE/PLAT. The zodiac's Danish
-names (Vandmanden ... Stenbukken). The network parts draw SEND/MODTAG.
+names (Vandmanden ... Stenbukken). The network parts draw SENDE/MODTAGE (infinitives, as German and French; the imperative SEND would equal the English picture).
 - Everything the README's Rules call code: `%s %d %1 {}`, `&`, `\t`, Pic
   names, input filters, the group digit at the end of a radio label
   (`Liste:2`), drop-down choices by place.
