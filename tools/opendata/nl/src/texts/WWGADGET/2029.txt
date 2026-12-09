@@ -1,1 +1,1 @@
-Dit onderdeel meet in centimeters hoe ver de muis beweegt terwijl je een muisknop ingedrukt houdt. Verbind het met het Tiencijferig display om ook de stukjes van een centimeter te zien.
+Dit onderdeel meet in centimeters hoe ver de muis beweegt terwijl je een muisknop ingedrukt houdt. Verbind het met het Tiencijferig display om ook de cijfers achter de komma te zien.

@@ -1,1 +1,1 @@
-De Verdeler maakt kopieën van alles wat binnenkomt en stuurt er één uit elk van zijn uitgangen. Hij bestaat met 2, 3 of 4 uitgangen.
+De Verdeler maakt kopieën van alles wat binnenkomt en stuurt er één uit elk van zijn uitgangen. Je hebt hem met 2, 3 of 4 uitgangen.
