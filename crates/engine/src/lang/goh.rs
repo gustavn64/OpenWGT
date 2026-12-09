@@ -211,7 +211,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Message One" => "Bóteskáft éin",
         "Message Two" => "Bóteskáft zwô",
         "Message Three" => "Bóteskáft drîo",
-        "Message Four" => "Bóteskáft fîer",
+        "Message Four" => "Bóteskáft fíer",
         // The game's own messages the code has (not its resources).
         "Save changes to {}?" => "Sól ih díe wéhsela in {} behálten?",
         "{} already exists.\nDo you want to replace it?" => "{} íst jû dâr.\nWíle dû íz wéhselôn?",

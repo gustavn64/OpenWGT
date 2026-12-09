@@ -1,3 +1,3 @@
-Dér gelîhho gelîchâri sûochet zwô zálâ mit éinero frâgûn:
+Dér gelîchâri GELÎH sûochet zwô zálâ mit éinero frâgûn:
 Sínt zála 1 únde zála 2 gelîh?
 Íst íz sô, sô séntet ér JÂ (1) ûz; íst íz níeht, NÉIN (0).

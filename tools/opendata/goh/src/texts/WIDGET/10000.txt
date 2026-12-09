@@ -35,6 +35,6 @@ Sîne búohstába: MS Sans Serif únde Small Fonts ûzer Wine, únder GNU LGPL 2
 Sundirîgen dánch állen:
 
 día íro Widget Workshop-scîbûn behíelten
-únde día nóh hiuto giziuga zímberônt
+únde día nóh híuto giziuga zímberônt
 
 Widget Workshop íst (c) 1995 Maxis. Widget Workshop únde Maxis sínt márchzéichen íro hêrrôn. OpenWGT íst éin únhêrlîh wérh únde ne íst níeht mit ín gebúnden nóh fóne ín gelóbôt.
