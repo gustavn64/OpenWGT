@@ -635,7 +635,7 @@ keywords: tastatur, taster, genveje, genvejstaster, hurtigtaster
 - **Alt** eller **F10** – gå til menulinjen; derefter piletasterne, Enter og Esc. Alt sammen med et understreget bogstav åbner den menu.
 
 = Vinduet Indstillinger {#openwgt-settings}
-keywords: indstillinger, valgmuligheder, skalering, skala, zoom, størrelse, forbedringer, fuld skærm, sprog, engelsk, svensk, fransk, skift cd, uden cd'en, præferencer
+keywords: indstillinger, valgmuligheder, skalering, skala, zoom, størrelse, forbedringer, fuld skærm, sprog, engelsk, svensk, fransk, tysk, islandsk, dansk, norsk, bokmål, nederlandsk, hollandsk, oldnordisk, oldengelsk, oldhøjtysk, middelhøjtysk, skift cd, uden cd'en, præferencer
 
 **Valg > Indstillinger...** åbner OpenWGT's eget vindue Indstillinger. Skaleringen, forbedringerne, fuld skærm og sproget skifter med det samme, og OpenWGT husker det hele til næste gang.
 
@@ -656,7 +656,7 @@ Forbedringerne er slået til fra starten. Fjern fluebenet ved **Forbedringer** f
 Lader OpenWGT fylde hele skærmen, eller går tilbage til et vindue. **F11** og **Alt+Enter** gør det samme.
 
 ## Sprog
-Hvert klik på sprogknappen skifter OpenWGT med det samme til det næste sprog: engelsk (English), svensk (svenska) eller fransk (français). Din opfindelse bliver liggende på arbejdsfladen, som den er; en gåde bliver indlæst igen på det nye sprog (Rediger > Fortryd giver dig det tilbage, du havde lavet). Med en cd er knappen grå: så er det cd'en, der bestemmer sproget.
+Hvert klik på sprogknappen skifter OpenWGT med det samme til det næste sprog: engelsk (English), svensk (svenska), fransk (français), tysk (Deutsch), islandsk (íslenska), dansk, norsk bokmål, nederlandsk (Nederlands), oldnordisk (dönsk tunga), oldengelsk (Englisc), oldhøjtysk (diutisk) eller middelhøjtysk (tiutsch). Din opfindelse bliver liggende på arbejdsfladen, som den er; en gåde bliver indlæst igen på det nye sprog (Rediger > Fortryd giver dig det tilbage, du havde lavet). Med en cd er knappen grå: så er det cd'en, der bestemmer sproget.
 
 ## Skift cd...
 Vælger et cd-billede af Widget Workshop (en .iso-fil), som OpenWGT skal bruge, og starter så værkstedet igen med det. Først bliver du spurgt, om du vil gemme din opfindelse. Hvis din computer ikke har en filvælger til det, beder OpenWGT dig om at slippe cd-billedet på vinduet i stedet; i webbrowseren beder siden om det. Se [Spil med eller uden cd'en](#cd).
@@ -671,7 +671,7 @@ Du behøver ikke Widget Workshop-cd'en for at spille. OpenWGT har alt, hvad det 
 
 - **OpenWGFX** – sine egne billeder af hver del, knap og markør;
 - **OpenWSFX** – sine egne lyde;
-- **OpenWDATA** – sine egne tekster, indstillingsvinduer, menuer, gåder, eksempelopfindelser og denne hjælp på engelsk, svensk og fransk.
+- **OpenWDATA** – sine egne tekster, indstillingsvinduer, menuer, gåder, eksempelopfindelser og denne hjælp på engelsk, svensk, fransk, tysk, islandsk, dansk, norsk bokmål, nederlandsk, oldnordisk, oldengelsk, oldhøjtysk og middelhøjtysk.
 
 Hver del beholder originalens størrelse, stik og opgave, så opfindelser, der er lavet med det originale Widget Workshop, åbner og virker på samme måde i OpenWGT, og omvendt.
 
