@@ -109,7 +109,7 @@ languages! {
 
     // Ang => ang { code: "ang", name: "Englisc" },
 
-    // Goh => goh { code: "goh", name: "diutisk" },
+    Goh => goh { code: "goh", name: "diutisk" },
 
     // Gmh => gmh { code: "gmh", name: "tiutsch" },
 }
