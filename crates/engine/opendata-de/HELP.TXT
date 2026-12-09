@@ -1,0 +1,733 @@
+title: OpenWGT-Hilfe
+
+= Inhalt {#contents}
+keywords: Inhalt, Hilfe, Themen
+
+Willkommen in der OpenWGT-Werkstatt! Such dir unten ein Thema aus oder drücke **Index**, um ein Wort nachzuschlagen.
+
+## Los geht's
+- [Willkommen bei OpenWGT](#welcome)
+- [Deine erste Erfindung: ein Schalter und eine Lampe](#first-widget)
+- [So benutzt du diese Hilfe](#using-help)
+
+## Erfindungen bauen
+- [Die Werkstatt auf einen Blick](#editor)
+- [Das Steuerpult: LOS, STOPP, Licht und Ton](#control-box)
+- [Der Baukasten](#tray)
+- [Die drei Werkzeuge: Zeiger, Schere und Hand](#tools)
+- [Die Arbeitsfläche](#worksheet)
+- [Anschlüsse und Kabel](#wires)
+- [Knotenpunkte in Kabeln](#joints)
+- [Was durch ein Kabel fließt](#values)
+- [Eine Erfindung laufen lassen](#running)
+- [Die Einstellungen eines Bauteils ändern](#settings)
+
+## Die Bauteile
+- [Alle Bauteile](#parts)
+- [Anzeigeteile](#display-parts)
+- [Zeitteile](#timer-parts)
+- [Klangteile](#sound-parts)
+- [Zahlenteile](#number-parts)
+- [Schalterteile](#switch-parts)
+- [Textteile](#text-parts)
+- [Superteile](#super-parts)
+- [Das Oszilloskop](#oscilloscope)
+- [Sender und Empfänger](#network-parts)
+
+## Rätsel
+- [Rätsel lösen](#puzzles)
+- [Der Gewinnprüfer](#win-lose)
+- [Eigene Rätsel bauen](#make-puzzles)
+
+## Dateien und Teilen
+- [Erfindungen speichern und öffnen](#files)
+- [Die Beispielerfindungen](#samples)
+- [Links zu Erfindungen](#links)
+- [Eigenständige Erfindungen](#standalone)
+- [Eigene Geräusche aufnehmen](#recording)
+
+## Menüs, Tasten und Einstellungen
+- [Die Menüs](#menus)
+- [Tastenkürzel](#keys)
+- [Das Fenster „Einstellungen“](#openwgt-settings)
+- [Mit oder ohne CD spielen](#cd)
+- [Tipps und Problemlösungen](#tips)
+- [Über OpenWGT](#about)
+
+= Willkommen bei OpenWGT {#welcome}
+keywords: Willkommen, Einführung, Erfindung, was ist
+
+OpenWGT ist eine Werkstatt für Erfindungen. Du nimmst Bauteile aus einem Baukasten – Schalter, Lampen, Uhren, Zahlenkästchen, Lautsprecher, eine Kanone und vieles mehr –, legst sie auf eine große, leere Arbeitsfläche und verbindest sie mit Kabeln. Dann drückst du auf **LOS**, und deine *Erfindung* erwacht zum Leben.
+
+Eine Erfindung kann ganz einfach sein, zum Beispiel ein Schalter, der eine Lampe anknipst, oder richtig raffiniert, wie ein Quiz, ein Reaktionsspiel oder ein Experiment, das einen Elefanten auf den Mond fallen lässt. Falsch bauen kann man nichts: Probiere einfach aus, drücke auf LOS und sieh, was passiert.
+
+Wenn du eine Herausforderung willst, lade eines der [Rätsel](#puzzles): Jedes ist eine halb fertige Erfindung, die du vollenden musst.
+
+Neu hier? Fang mit [deiner ersten Erfindung](#first-widget) an.
+
+= Deine erste Erfindung {#first-widget}
+keywords: erste Erfindung, Anleitung, Einstieg, Lampe, Schalter, Anfänger
+
+Bauen wir eine Lampe, die du ein- und ausschalten kannst. Das dauert etwa eine Minute.
+
+## 1. Hol dir einen Schalter
+Klicke oben im [Baukasten](#tray) auf den Reiter mit dem kleinen Schalter (die **Schalterteile**). Drücke die Maustaste auf dem **Lichtschalter**, halte sie gedrückt und ziehe den Schalter nach unten auf die weiße Arbeitsfläche. Lass ihn los, wo du willst.
+
+## 2. Hol dir eine Lampe
+Klicke auf den Reiter mit dem Bildschirm (die **Anzeigeteile**). Ziehe die **Glühbirne** auf die Arbeitsfläche, ein Stück rechts neben den Schalter.
+
+## 3. Verbinde die beiden
+Sieh dir den Schalter genau an: An seinem Rand sitzt ein kleiner Punkt. Dieser Punkt ist ein *Anschluss*, in den Kabel gesteckt werden. Zeige darauf (der Zeiger wird zu einer Hand mit einem Stecker), drücke die Maustaste und ziehe. Ein Kabel folgt dem Zeiger. Führe es über die Glühbirne: Wenn es grün wird, hat es den Anschluss der Birne gefunden. Lass los, und das Kabel bleibt stecken. Mehr dazu unter [Anschlüsse und Kabel](#wires).
+
+## 4. Drücke auf LOS
+Klicke links auf den grünen **LOS**-Knopf (oder drücke Enter). Der Baukasten verschwindet, und deine Erfindung läuft. Klicke auf den Schalter: Die Birne leuchtet! Klicke noch einmal, und sie geht wieder aus.
+
+## 5. Drücke auf STOPP
+Klicke auf **STOPP** (oder drücke Esc), um weiterzubauen. Alles wird wieder so, wie es am Anfang war.
+
+Jetzt probiere, etwas zu verändern: Setze ein [NICHT-Gatter](#number-parts) zwischen Schalter und Birne, oder verbinde den Schalter mit einem [Klangteil](#sound-parts) und einem Lautsprecher. Wenn dir etwas gefällt, [speichere es](#files).
+
+= Die Werkstatt auf einen Blick {#editor}
+keywords: Werkstatt, Bildschirm, Fenster, Aufbau, Werkzeugleiste
+
+Das OpenWGT-Fenster besteht aus vier Teilen:
+
+- **Die Menüleiste** ganz oben, mit Datei, Bearbeiten, Optionen und Hilfe. Siehe [Die Menüs](#menus).
+- **Das Steuerpult**, das kleine Feld oben links, mit LOS, STOPP und den Knöpfen für Licht und Ton. Siehe [Das Steuerpult](#control-box).
+- **Der Baukasten**, das breite Feld daneben, mit den Werkzeugen, den Reitern und den Bauteilen selbst. Siehe [Der Baukasten](#tray) und [Die drei Werkzeuge](#tools).
+- **Die Arbeitsfläche**, der große Bereich, der den Rest des Fensters füllt. Hier baust du. Siehe [Die Arbeitsfläche](#worksheet).
+
+Steuerpult und Baukasten schweben über der Arbeitsfläche. Wenn eins davon im Weg ist, zieh es an der dunklen Leiste an seiner Oberkante zur Seite.
+
+Wenn du im Baukasten auf einen Knopf oder ein Bauteil zeigst, erscheint sein Name in der Leiste oben im Baukasten.
+
+= Das Steuerpult {#control-box}
+keywords: Steuerpult, LOS, STOPP, Licht, Ton, stumm, dunkel
+
+Das Steuerpult ist das kleine Feld in der oberen linken Ecke.
+
+- **LOS** startet deine Erfindung. Solange sie läuft, ist der Baukasten verschwunden. Die Enter-Taste macht dasselbe. Siehe [Eine Erfindung laufen lassen](#running).
+- **STOPP** hält sie an und stellt jedes Bauteil wieder so hin, wie es vor dem Drücken auf LOS war. Die Esc-Taste macht dasselbe.
+- **Licht** (der Knopf mit der Birne) schaltet das Licht in deiner Werkstatt aus und wieder an. Im Dunkeln wird die Arbeitsfläche finster, und die Bauteile zeigen ihr Nachtgesicht – genau richtig für eine Lichtshow.
+- **Ton** (der Knopf mit dem Lautsprecher) schaltet alle Töne aus und wieder an: die Geräusche deiner Erfindung und auch das Klicken und Zischen der Werkstatt.
+
+Du kannst das Steuerpult an der dunklen Leiste an seiner Oberkante überallhin ziehen.
+
+= Der Baukasten {#tray}
+keywords: Baukasten, Reiter, Seite, Pfeile, Bauteile nehmen
+
+Im Baukasten liegt jedes Bauteil, mit dem du bauen kannst, sortiert in sieben Reiter. Klicke oben im Baukasten auf einen Reiter, um ihn zu öffnen:
+
+- der Bildschirm: [Anzeigeteile](#display-parts)
+- die Stoppuhr: [Zeitteile](#timer-parts)
+- das Ohr: [Klangteile](#sound-parts)
+- die 1-2-3: [Zahlenteile](#number-parts)
+- der Schalter: [Schalterteile](#switch-parts)
+- der Buchstabe A: [Textteile](#text-parts)
+- der Planet: [Superteile](#super-parts)
+
+Die meisten Reiter haben mehr als eine Seite. Mit den Pfeilen am rechten Ende des Baukastens blätterst du zur vorigen oder nächsten Seite, und die Zahl dazwischen sagt dir, auf welcher Seite du bist.
+
+## Ein Bauteil nehmen
+Drücke die Maustaste auf einem Bauteil im Baukasten, halte sie gedrückt und ziehe das Bauteil auf die Arbeitsfläche. Lass es los, wo du es haben willst. Wenn du es dir anders überlegst, wirf es einfach zurück in den Baukasten.
+
+## Zahlen und graue Bauteile
+In einer normalen Erfindung kannst du von jedem Bauteil so viele nehmen, wie du willst. In einem [Rätsel](#puzzles) gibt der Baukasten vielleicht nur wenige heraus: Eine kleine Zahl auf dem Bauteil sagt dir, wie viele noch übrig sind, und ein grau gewordenes Bauteil ist aufgebraucht. Wenn du ein Bauteil von der Arbeitsfläche löschst, kommt es zurück in den Baukasten.
+
+## Der ganze Reiter auf einmal
+Wenn unter [Optionen > Einstellungen](#openwgt-settings) die **Verbesserungen** eingeschaltet sind, zeigt der Baukasten alle Seiten eines Reiters auf einmal, untereinander. Dann gibt es keine Blätterpfeile.
+
+= Die drei Werkzeuge {#tools}
+keywords: Werkzeuge, Zeiger, Handschuh, Schere, schneiden, Hand, verschieben
+
+Die drei Knöpfe am linken Ende des [Baukastens](#tray) bestimmen, was die Maus auf der Arbeitsfläche tut.
+
+## Zeiger (der Handschuh)
+Der große Knopf. Dieses Werkzeug brauchst du am häufigsten. Damit kannst du:
+
+- Bauteile auf der Arbeitsfläche herumziehen,
+- von einem Anschluss aus ziehen, um ein Kabel zu legen (siehe [Anschlüsse und Kabel](#wires)),
+- auf ein Kabel klicken, um einen Knick hineinzumachen (siehe [Knotenpunkte in Kabeln](#joints)),
+- auf ein Bauteil doppelklicken, um seine [Einstellungen](#settings) zu öffnen.
+
+## Schere
+Klicke mit der Schere auf ein Bauteil, ein Kabel oder einen Knotenpunkt, um es zu entfernen. Ein Bauteil kommt zurück in den Baukasten, und alle Kabel, die darin stecken, verschwinden mit. Halte **Umschalt** gedrückt, um kurz mit der Schere zu arbeiten; lässt du los, hast du wieder dein altes Werkzeug.
+
+## Hand (die offene Hand)
+Ziehe irgendwo mit der Hand, um die *ganze* Erfindung über die Arbeitsfläche zu schieben – alle Bauteile, Kabel und Knotenpunkte wandern zusammen. Ganz aus dem Bildschirm schieben kannst du deine Erfindung damit nicht. Halte **Strg** gedrückt, um kurz mit der Hand zu arbeiten; das klappt auch, während die Erfindung läuft.
+
+Wenn du ein Bauteil aus dem Baukasten nimmst, auf LOS drückst oder eine Datei öffnest, hast du danach wieder den Zeiger.
+
+= Die Arbeitsfläche {#worksheet}
+keywords: Arbeitsfläche, Hintergrund, auswählen, hervorheben, löschen, rückgängig
+
+Die Arbeitsfläche ist der große Bereich, auf dem du baust. Es gibt kein Raster: Bauteile bleiben genau da liegen, wo du sie fallen lässt, und sie dürfen sich überlappen. Ein Bauteil, auf das du klickst, kommt nach vorn.
+
+## Was unter dem Zeiger liegt
+Um etwas auszuwählen, musst du nicht klicken. Was gerade unter dem Zeiger liegt – ein Bauteil, ein Kabel oder ein Knotenpunkt –, wird hervorgehoben, und genau darauf wirken die **Entf**-Taste und die Schere. Ein Bauteil bekommt einen grünen Rahmen, ein Kabel wird dicker.
+
+## Rückgängig
+**Bearbeiten > Rückgängig** (Strg+Z) nimmt deinen letzten Schritt zurück: Verschieben, Verkabeln, Löschen, eine geänderte Einstellung und so weiter. Es gibt einen Schritt zum Rückgängigmachen; wählst du Rückgängig ein zweites Mal, ist die Änderung wieder da.
+
+## Aufräumen
+- **Bearbeiten > Arbeitsfläche leeren** entfernt alle Bauteile und Kabel.
+- **Bearbeiten > Alle Verbindungen entfernen** entfernt alle Kabel, behält aber die Bauteile.
+- **Bearbeiten > Alle Knotenpunkte entfernen** macht alle Kabel wieder gerade.
+- **Bearbeiten > Arbeitsfläche einpassen...** schiebt die Bauteile enger zusammen, damit deine Erfindung auf einen kleineren Bildschirm passt. Die Bildschirmgröße wählst du aus.
+
+In einem [Rätsel](#puzzles) bleiben die gesperrten Bauteile und Kabel bei alldem, wo sie sind.
+
+## Hintergründe
+Im Menü **Optionen** gibt es vier Hintergründe für deine Arbeitsfläche: Schlicht, Metallwellen, Rauschen und Stahl. Die gemusterten haben einen Rahmen aus Rohren am Rand. Der Hintergrund wird mit deiner Erfindung gespeichert.
+
+= Anschlüsse und Kabel {#wires}
+keywords: Anschluss, Kabel, verbinden, Eingang, Ausgang, Stecker, Verbindung, Verteiler
+
+Bauteile reden über Kabel miteinander. Jedes Kabel verläuft zwischen zwei *Anschlüssen*, den kleinen Punkten an den Rändern der Bauteile.
+
+## Eingänge und Ausgänge
+Jeder Anschluss ist entweder ein **Ausgang**, an dem ein Bauteil etwas hinausschickt, oder ein **Eingang**, an dem es etwas hereinbekommt. Ein Kabel führt immer von einem Ausgang zu einem Eingang. Ein Schalter hat zum Beispiel einen Ausgang, eine Glühbirne einen Eingang. Im [Einstellungsfenster](#settings) eines Bauteils siehst du sein Bild, auf dem die Anschlüsse eingezeichnet sind.
+
+## Ein Kabel legen
+Zeige mit dem Zeiger auf einen freien Anschluss: Der Zeiger wird zu einer Hand mit einem Stecker. Drücke die Maustaste und ziehe. Das neue Kabel ist rot, solange sein loses Ende in der Luft hängt. Führe den Zeiger über ein anderes Bauteil: Das Kabel springt zum nächsten freien Anschluss der richtigen Art und wird grün. Lass los, um es einzustecken. Lässt du über einer leeren Stelle los, verschwindet das Kabel wieder.
+
+## Ein Kabel pro Anschluss
+In jedem Anschluss steckt nur ein einziges Kabel. Wenn ein Ausgang an zwei oder mehr Stellen gehen soll, nimm einen [Verteiler](#switch-parts): Er kopiert, was hereinkommt, an jeden seiner Ausgänge.
+
+## Ein Kabel umstecken
+Drücke auf einen Anschluss, in dem schon ein Kabel steckt, und du hast dieses Kabelende in der Hand. Lass es auf einem anderen freien Anschluss los, um es dort einzustecken. Lässt du es woanders los, schnellt es zurück.
+
+## Ein Kabel entfernen
+Klicke es mit der Schere an, oder zeige darauf und drücke **Entf**. **Bearbeiten > Alle Verbindungen entfernen** entfernt sie alle. Wenn du ein Bauteil löschst, verschwinden auch die Kabel, die darin stecken.
+
+Du kannst auch [Knotenpunkte](#joints) in ein Kabel setzen, damit deine Erfindung ordentlich aussieht. Was ein Kabel transportiert, steht unter [Was durch ein Kabel fließt](#values).
+
+= Knotenpunkte in Kabeln {#joints}
+keywords: Knick, Knotenpunkt, Ecke, gerade machen
+
+Ein Kabel muss keine gerade Linie sein. Klicke mit dem Zeiger irgendwo auf ein Kabel, und dort erscheint ein *Knotenpunkt* (ein kleines dunkles Quadrat). Halte die Maustaste gedrückt und ziehe ihn dahin, wo die Ecke sein soll. Jeder Klick auf ein Kabel fügt einen weiteren Knotenpunkt hinzu.
+
+- Um einen Knotenpunkt zu verschieben, ziehe ihn.
+- Um einen zu entfernen, klicke ihn mit der Schere an, oder zeige darauf und drücke **Entf**.
+- Um alle Kabel auf einmal gerade zu machen, wähle **Bearbeiten > Alle Knotenpunkte entfernen**.
+
+Knotenpunkte bleiben, wo du sie hingesetzt hast, wenn du ein Bauteil verschiebst. Nachdem du Bauteile herumgeschoben hast, willst du die Knotenpunkte also vielleicht auch aufräumen. Die Hand und „Arbeitsfläche einpassen“ nehmen sie mit allem anderen mit.
+
+= Was durch ein Kabel fließt {#values}
+keywords: Werte, Signal, ein, aus, ja, nein, wahr, falsch, Zahl, Geräusch
+
+Drei Arten von Dingen fließen durch die Kabel.
+
+## Ein und aus
+Schalter, Tasten, Gatter und viele andere Bauteile schicken ein einfaches **EIN oder AUS** hinaus. Manchmal heißt es auch JA und NEIN oder WAHR und FALSCH: Das ist dasselbe. Wenn eine Zahl gebraucht wird, zählt EIN als 1 und AUS als 0.
+
+## Zahlen
+Zahlenteile, Schieberegler, Uhren und Wissenschaftsteile schicken **Zahlen** hinaus, auch negative Zahlen und Kommazahlen. Wenn ein Bauteil EIN oder AUS haben will, zählt jede Zahl außer 0 als EIN, und 0 zählt als AUS. Du kannst also eine Zahl direkt an eine Glühbirne anschließen: Sie leuchtet bei allem außer 0.
+
+## Geräusche
+Klangteile wie die Tierstimmen oder der Rekorder schicken ein **Geräusch** hinaus. Zu hören ist es erst, wenn es bei einem [Lautsprecher](#sound-parts) ankommt. Unterwegs kann es durch einen Verteiler, einen Umschalter oder einen Klangverwandler laufen.
+
+## Wann etwas passiert
+Während die Erfindung läuft, prüfen die Bauteile ständig ihre Eingänge. Eine Änderung breitet sich deshalb fast sofort durch die ganze Erfindung aus. Ein paar Bauteile, wie der Addierer, brauchen einen kleinen Moment, um ihr Ergebnis auszurechnen.
+
+= Eine Erfindung laufen lassen {#running}
+keywords: laufen lassen, LOS, STOPP, starten, anhalten, spielen
+
+Drücke auf **LOS** (oder Enter), um deine Erfindung zu starten, und auf **STOPP** (oder Esc), um sie anzuhalten.
+
+## Während sie läuft
+- Der Baukasten ist ausgeblendet, und du kannst Bauteile weder verschieben noch verkabeln noch löschen.
+- Du kannst die Bauteile *benutzen*: Schalter, Tasten und Knöpfe anklicken, den Knopf am Schieberegler ziehen, auf der Zehnertastatur tippen, die Pfeile der Dreistelligen Zahl anklicken und so weiter.
+- Uhren ticken, Metronome schlagen, Geräusche erklingen, und die Wissenschaftsteile machen ihre Experimente.
+- Halte **Strg** gedrückt und ziehe, um die ganze Erfindung zu verschieben.
+- Die meisten Menüpunkte sind grau, bis du anhältst.
+
+## Wenn sie anhält
+STOPP stellt jedes Bauteil wieder so hin, wie es vor LOS war: Zähler gehen zurück auf 0, Schalter in ihre Anfangsstellung, Streifenschreiber werden gelöscht. Deine Erfindung ist bereit für den nächsten Lauf.
+
+Ein [Gewinnprüfer](#win-lose) kann eine Erfindung von selbst anhalten.
+
+= Die Einstellungen eines Bauteils ändern {#settings}
+keywords: Einstellungen, Dialog, doppelklicken, Optionen, Doc, Bautipp, Eigenschaften
+
+Die meisten Bauteile kannst du so einstellen, dass sie sich unterschiedlich verhalten: das Tempo eines Metronoms, das Tier der Tierstimmen, die Worte auf einer Plakatwand.
+
+## Die Einstellungen öffnen
+Während die Erfindung nicht läuft, **doppelklickst** du mit dem Zeiger auf das Bauteil. Sein Einstellungsfenster geht auf. (Doppelklicke auf das Bauteil selbst, nicht auf ein Kabel, das darüber verläuft.) Auf einem Touchscreen hältst du stattdessen den Finger einen Moment still auf dem Bauteil.
+
+Das Fenster zeigt:
+
+- das Bild des Bauteils mit seinen Anschlüssen und was es hinausschickt,
+- eine Sprechblase, die dir erklärt, was das Bauteil macht,
+- die eigenen Möglichkeiten des Bauteils: Knöpfe, Listen und Felder zum Eintippen.
+
+Klicke auf **OK**, um deine Änderungen zu behalten, oder auf **Abbrechen**, um das Bauteil zu lassen, wie es war.
+
+## Der Doc-Knopf
+In der Ecke der Sprechblase sitzt der Wissenschaftler der Werkstatt, Doc. Klicke ihn an, und du siehst einen *Bautipp*: eine Idee, was du mit dem Bauteil bauen kannst. Klicke ihn noch einmal an, um wieder die Beschreibung zu lesen.
+
+= Alle Bauteile {#parts}
+keywords: Bauteile, Teile, Liste der Bauteile
+
+Das sind die sieben Reiter des [Baukastens](#tray) und was darin steckt:
+
+- [Anzeigeteile](#display-parts): Glühbirne, Farbmischer, Streifenschreiber, Bildprojektor, Dreistellige Anzeige, Zehnstellige Anzeige und, wenn die Verbesserungen eingeschaltet sind, das [Oszilloskop](#oscilloscope).
+- [Zeitteile](#timer-parts): Digitaluhr, Stoppuhr, Metronom.
+- [Klangteile](#sound-parts): Geräuschschalter, Tierstimmen, Allerlei Geräusche, Lautsprecher, Stimmgabel, Rekorder, Klangverwandler.
+- [Zahlenteile](#number-parts): Zehnertastatur, Dreistellige Zahl, Zähler, Kleine dreistellige Zahl, Schieberegler, Addierer, Subtrahierer, Multiplizierer, Dividierer, Münzwurf, Zufallszahlengenerator, Summierer, Vergleicher, Mathefunktionen, Fläche/Volumen, Umrechner sowie UND-, ODER-, XOR- und NICHT-Gatter.
+- [Schalterteile](#switch-parts): Lichtschalter, Tastendruck, Maustaste, Mauswegmesser, Dynamitzünder, Umschalter sowie Zweifach-, Dreifach- und Vierfachverteiler.
+- [Textteile](#text-parts): Beschriftung, Meldungsliste, Plakatwand und zehn Aufkleber.
+- [Superteile](#super-parts): Gewinnprüfer, Pendel, Schwerkraftkammer, Kanone, Herz, Sonnensystem und, wenn die Verbesserungen eingeschaltet sind, [Sender und Empfänger](#network-parts).
+
+Jedes Bauteil erklärt sich übrigens selbst: Doppelklicke auf der Arbeitsfläche darauf und lies sein [Einstellungsfenster](#settings).
+
+= Anzeigeteile {#display-parts}
+keywords: Anzeige, Glühbirne, Lampe, Farbmischer, Farbe, Streifenschreiber, Diagramm, Bildprojektor, Bild, Dreistellige Anzeige, Zehnstellige Anzeige, Oszilloskop
+
+Der Reiter mit dem Bildschirm. Diese Bauteile zeigen, was deine Erfindung gerade tut.
+
+## Seite 1
+- **Glühbirne** – leuchtet, wenn ihr Eingang EIN ist oder eine Zahl außer 0 bekommt.
+- **Farbmischer** – ein großer farbiger Fleck. Schicke Zahlen von 0 bis 100 in seine Eingänge für Rot, Grün und Blau, und du mischst fast jede Farbe.
+- **Streifenschreiber** – zeichnet eine Kurve, wie sich eine Zahl mit der Zeit ändert. Du wählst den Zahlenbereich und wie lange die Aufzeichnung dauert; ein EIN an seinem zweiten Eingang wischt sie weg.
+- **Bildprojektor** – zeigt Bilder aus einem von sechs Bildersätzen. Schicke die Nummer eines Bildes hinein, um es zu zeigen.
+
+## Seite 2
+- **Dreistellige Anzeige** – zeigt ganze Zahlen von -99 bis 999. Ein rotes X bedeutet, dass die Zahl nicht hineinpasst.
+- **Zehnstellige Anzeige** – zeigt große Zahlen und Kommazahlen mit bis zu zehn Zeichen.
+- **Oszilloskop** – wenn die [Verbesserungen](#openwgt-settings) eingeschaltet sind: zeichnet zwei Eingänge als Linien, die immer weiterwandern. Siehe [Das Oszilloskop](#oscilloscope).
+
+Tipp: Schließe beim Bauen eine Anzeige an einen beliebigen Ausgang an, dann siehst du, was dieses Bauteil gerade schickt. Siehe auch [Zahlenteile](#number-parts) und [Textteile](#text-parts).
+
+= Zeitteile {#timer-parts}
+keywords: Zeit, Uhr, Digitaluhr, Stoppuhr, Metronom, Takt
+
+Der Reiter mit der Stoppuhr.
+
+- **Digitaluhr** – zeigt die Uhrzeit deines Computers, im 12- oder 24-Stunden-Format. Sie kann die Sekunden, die Minuten oder die Stunden hinausschicken.
+- **Stoppuhr** – misst Zeiten. Sie hat an der Seite einen START- und einen STOPP-Eingang und oben einen RESET-Eingang. Sie kann Sekunden oder Minuten hinausschicken oder einfach EIN, solange sie läuft.
+- **Metronom** – schickt bei jedem Schlag einen kurzen EIN-Impuls hinaus, 1 bis 120 Schläge pro Minute. Verbinde es mit einem Zähler, um Sekunden zu zählen, oder mit einem Klangteil für einen Trommelrhythmus.
+
+Siehe auch [Zahlenteile](#number-parts) für den Zähler und [Klangteile](#sound-parts).
+
+= Klangteile {#sound-parts}
+keywords: Ton, Geräusch, Lautsprecher, Tierstimmen, Allerlei Geräusche, Stimmgabel, Rekorder, Klangverwandler, Geräuschschalter, Mikrofon, Klatschen
+
+Der Reiter mit dem Ohr. Denk daran: Geräusche sind erst zu hören, wenn sie bei einem **Lautsprecher** ankommen.
+
+## Seite 1
+- **Geräuschschalter** – schaltet auf EIN, wenn er über dein Mikrofon ein lautes Geräusch hört, zum Beispiel ein Klatschen, und bleibt an, bis die Erfindung anhält. Du kannst einstellen, wie empfindlich er ist.
+- **Tierstimmen** – wenn sein Eingang einschaltet, schickt es einen Hund, eine Katze, einen Hahn oder eine Kuh hinaus.
+- **Allerlei Geräusche** – genauso, aber mit zehn Geräuschen zur Auswahl, etwa einem Summer, einem Gong, einem Klatschen oder einem Kuckuck.
+- **Lautsprecher** – spielt jedes Geräusch ab, das bei ihm ankommt. Schickst du ihm stattdessen eine Zahl, spielt er einen Ton mit so vielen Hertz (440 ist das A, nach dem Musiker stimmen).
+
+## Seite 2
+- **Stimmgabel** – schickt jedes Mal, wenn ihr Eingang einschaltet, einen kurzen, reinen Ton hinaus. Welchen Ton, wählst du selbst.
+- **Rekorder** – spielt ein Geräusch ab, das du selbst aufgenommen oder aus einer .WAV-Datei geladen hast. Siehe [Eigene Geräusche aufnehmen](#recording).
+- **Klangverwandler** – verändert ein Geräusch, das durch ihn hindurchläuft: höher, tiefer oder rückwärts.
+
+Den Ton des Lautsprechers und die Geräusche der Werkstatt kannst du mit dem Ton-Knopf am [Steuerpult](#control-box) stummschalten. Siehe auch [Was durch ein Kabel fließt](#values).
+
+= Zahlenteile {#number-parts}
+keywords: Zahl, Mathe, Rechnen, Zehnertastatur, Dreistellige Zahl, Zähler, Schieberegler, Addierer, Subtrahierer, Multiplizierer, Dividierer, Münzwurf, Zufall, Summierer, Vergleicher, Mathefunktionen, Fläche, Volumen, Umrechnung, Umrechner, Logikgatter, UND-Gatter, ODER-Gatter, XOR-Gatter, NICHT-Gatter
+
+Der Reiter mit der 1-2-3. Er ist der größte Reiter, mit fünf Seiten.
+
+## Seite 1: Zahlen eingeben
+- **Zehnertastatur** – hier tippst du eine Zahl ein, während die Erfindung läuft, wie auf einem Taschenrechner. Sie kann die Zahl verbergen, für Geheimcodes.
+- **Dreistellige Zahl** – schickt eine Zahl von 0 bis 999 hinaus. Klicke auf die Pfeile über und unter den Ziffern, um sie zu ändern, sogar während die Erfindung läuft.
+- **Zähler** – zählt jedes Mal eins weiter, wenn sich sein Eingang ändert, und schickt den Zählerstand hinaus.
+- **Kleine dreistellige Zahl** – ein kleines Bauteil, das immer dieselbe Zahl von 0 bis 999 schickt. Du stellst sie in seinen Einstellungen ein.
+- **Schieberegler** – ziehe an seinem Knopf oder klicke auf seine Pfeile, um eine Zahl aus einem Bereich hinauszuschicken, den du selbst wählst.
+
+## Seite 2: Rechnen
+- **Addierer** – zählt seine beiden Eingänge zusammen.
+- **Subtrahierer** – zieht die Zahl von oben von der Zahl an der Seite ab.
+- **Multiplizierer** – multipliziert seine beiden Eingänge.
+- **Dividierer** – teilt die Zahl an der Seite durch die Zahl von oben. Durch 0 teilen kann er nicht.
+
+## Seite 3: Zufall und Vergleichen
+- **Münzwurf** – wirft eine Münze, wenn sein Eingang EIN ist: 1 für Kopf, 0 für Zahl.
+- **Zufallszahlengenerator** – sucht Zahlen aus, die niemand erraten kann, aus einem Bereich, den du wählst.
+- **Summierer** – beobachtet jede Zahl, die er bekommt, und liefert ihre Summe, ihren Durchschnitt, die größte oder die kleinste.
+- **Vergleicher** – vergleicht die Zahl an der Seite mit der Zahl von oben (gleich, ungleich, größer, kleiner …) und schickt JA oder NEIN hinaus.
+
+## Seite 4: Mathe und Wissenschaft
+- **Mathefunktionen** – Quadratwurzel, Quadrat, Fakultät, Sinus, Kosinus, Tangens oder Abrunden auf eine ganze Zahl.
+- **Fläche/Volumen** – die Fläche eines Quadrats oder Kreises oder das Volumen eines Würfels oder einer Kugel, aus einer Seitenlänge oder einem Radius.
+- **Umrechner** – rechnet Fahrenheit in Celsius um, Fuß in Meter, Pfund in Kilogramm und zurück.
+
+## Seite 5: Logikgatter
+Gatter arbeiten mit JA und NEIN (EIN und AUS). Jede Zahl außer 0 zählt als JA.
+
+- **UND-Gatter** – JA nur, wenn beide Eingänge JA sind.
+- **ODER-Gatter** – JA, wenn mindestens ein Eingang JA ist.
+- **XOR-Gatter** – JA, wenn genau ein Eingang JA ist.
+- **NICHT-Gatter** – macht aus JA ein NEIN und aus NEIN ein JA.
+
+Siehe auch [Anzeigeteile](#display-parts), um deine Ergebnisse zu zeigen, und [Schalterteile](#switch-parts).
+
+= Schalterteile {#switch-parts}
+keywords: Schalter, Lichtschalter, Tastendruck, Taste, Tastatur, Maustaste, Mausweg, Dynamitzünder, Umschalter, Verteiler
+
+Der Reiter mit dem Schalter. Mit diesen Bauteilen steuerst du deine Erfindung, und dazu kommen die Bauteile, die Kabel lenken.
+
+## Seite 1: Bedienteile
+- **Lichtschalter** – klicke darauf, um zwischen EIN und AUS zu wechseln. Du wählst, ob er ein- oder ausgeschaltet anfängt.
+- **Tastendruck** – EIN, solange seine Taste auf der Tastatur gedrückt ist. Du wählst den Buchstaben oder die Ziffer; ein Mausklick darauf geht auch.
+- **Maustaste** – EIN, solange eine Maustaste gedrückt ist, egal wo im Fenster.
+- **Mauswegmesser** – misst in Zentimetern, wie weit die Maus wandert, während du eine Taste gedrückt hältst.
+- **Dynamitzünder** – einmal draufdrücken, und er schaltet auf EIN und bleibt an, bis die Erfindung anhält.
+
+## Seite 2: Lenken
+- **Umschalter** – zwei Dateneingänge, ein Ausgang. Normalerweise kommt der obere Eingang durch; schickst du EIN an den Eingang oben drauf, kommt stattdessen der untere durch.
+- **Zweifachverteiler**, **Dreifachverteiler**, **Vierfachverteiler** – kopieren alles, was hereinkommt (EIN/AUS, eine Zahl oder ein Geräusch), an jeden Ausgang. Weil in jedem [Anschluss nur ein Kabel steckt](#wires), versorgt ein Bauteil auf diese Weise mehrere andere.
+
+= Textteile {#text-parts}
+keywords: Text, Beschriftung, Meldungsliste, Plakatwand, Aufkleber, Wörter, Titel, Dekoration
+
+Der Reiter mit dem Buchstaben A.
+
+## Seite 1
+- **Beschriftung** – ein Name oder eine Notiz auf deiner Erfindung, in kleiner oder großer Schrift. Sie hat keine Anschlüsse.
+- **Meldungsliste** – enthält vier Meldungen. Schicke 1, 2, 3 oder 4 hinein, um diese Meldung zu zeigen, und 0, um keine zu zeigen.
+- **Plakatwand** – zeigt eine längere eigene Meldung, solange ihr Eingang EIN ist.
+
+## Seiten 2 bis 4
+- **Aufkleber** – zehn Bilder, die deine Erfindung einfach hübsch machen. Sie werden mit nichts verbunden.
+
+Rätsel geben dir ihre Anleitung über Beschriftungen und Plakatwände. Siehe [Rätsel lösen](#puzzles).
+
+= Superteile {#super-parts}
+keywords: Superteile, Wissenschaft, gewinnen, verlieren, Gewinnprüfer, Pendel, Schwerkraftkammer, Kanone, Herz, Sonnensystem, Planet, Experiment
+
+Der Reiter mit dem Planeten: das Wissenschaftslabor und das Bauteil, das Spiele beendet.
+
+## Seite 1
+- **Gewinnprüfer** – wartet, bis sein Eingang ein Ziel erreicht, spielt dann ein Gewinn- oder Verlierergeräusch und hält die Erfindung an. Siehe [Der Gewinnprüfer](#win-lose).
+- **Pendel** – fängt an zu schwingen, wenn sein Eingang einschaltet. Ändere seine Länge und die Schwerkraft und sieh, wie sich das Schwingen ändert; es kann hinausschicken, wie lange eine Schwingung dauert, oder jedes Mal EIN, wenn es durch die Mitte schwingt.
+- **Schwerkraftkammer** – wenn ihr Eingang einschaltet, lässt sie eine Feder, einen Elefanten oder einen Baseball aus einer Höhe fallen, die du wählst, auf dem Planeten, den du wählst, und schaltet auf EIN, wenn er landet.
+- **Kanone** – schießt eine Kugel ab, wenn ihr Eingang einschaltet. Sie kann die Weite, die Höhe, die Geschwindigkeit hinausschicken oder EIN, wenn die Kugel landet. Sie rechnet in Metern und Kilometern pro Stunde.
+
+## Seite 2
+- **Herz** – schlägt wie das Herz eines Tieres, das du aussuchst, von der Rennmaus bis zum Elefanten. Es schickt bei jedem Schlag EIN, oder den Puls oder das Gewicht des Herzens.
+- **Sonnensystem** – wähle einen Planeten, und es schickt eine Tatsache über ihn als Zahl hinaus: seine Größe, die Länge seines Tages oder Jahres, seine Entfernung von der Sonne und mehr.
+
+## Seite 3
+Wenn die [Verbesserungen](#openwgt-settings) eingeschaltet sind, gibt es noch eine letzte Seite mit zwei Bauteilen, die es nur in OpenWGT gibt: den **Sender** und den **Empfänger**, mit denen Erfindungen über das Internet miteinander reden. Siehe [Sender und Empfänger](#network-parts).
+
+Tipp: Ein [Umrechner](#number-parts) macht aus den Metern der Kanone Fuß.
+
+= Das Oszilloskop {#oscilloscope}
+keywords: Oszilloskop, Scope, Kurve, Spur, Linie, Welle, Rechteckwelle, Signal, einfrieren, anhalten, Zeitskala, Bereich
+
+Ein Bauteil, das es nur in OpenWGT gibt, nicht im Original: Es zeichnet, was in seine beiden Eingänge hineinkommt, als zwei Linien, die immer weiterwandern, solange die Erfindung läuft – wie der Bildschirm eines echten Oszilloskops. Es ist das letzte der [Anzeigeteile](#display-parts), solange die [Verbesserungen](#openwgt-settings) eingeschaltet sind.
+
+- **A** (gelb) und **B** (blau) – schließe Zahlen oder EIN/AUS-Signale daran an. Zahlen gehen auf und ab; ein EIN/AUS-Signal wird als Rechteckwelle gezeichnet, die von A über der von B.
+- **Der untere Eingang** – ein EIN hält das Bild an, damit du es dir in Ruhe ansehen kannst; AUS lässt es weiterlaufen.
+- **Der Ausgang** – schickt hinaus, was in A hineingeht. So kannst du das Oszilloskop mitten in ein Kabel setzen.
+
+Anders als der [Streifenschreiber](#display-parts) wird es nie voll: Sobald die Linie den rechten Rand erreicht, rutscht das Bild nach links, und der älteste Teil verschwindet vom Bildschirm. Drücke noch einmal auf LOS, dann ist der Bildschirm wieder leer.
+
+## Einstellungen
+- **Wertebereich** – **Automatisch** passt den Bildschirm an die Zahlen an (der Bildschirm zeigt die oberste und die unterste Zahl in seinen Ecken). Wähle **Von** und tippe zwei Zahlen ein, damit der Bereich fest bleibt; Zahlen außerhalb bleiben am Rand.
+- **Zeitskala** – wie schnell die Linien wandern: Bei **1×** rückt das Bild bei jedem Tick um einen Punkt weiter (60 pro Sekunde), bei **8×** um einen Punkt alle acht Ticks, dann zeigt es achtmal so viel Zeit.
+- **Nur Punkte** – zeichnet für jeden Moment einen Punkt statt einer durchgehenden Linie.
+
+Tipp: Schließe ein Metronom an B und einen Zufallszahlengenerator an A an und sieh zu, wie sich die Zahlen bei jedem Schlag ändern.
+
+= Sender und Empfänger {#network-parts}
+keywords: Sender, Empfänger, Netzwerk, Internet, online, Kanal, Kanalname, Freund, Freundin, weit weg, Relais, BESETZT, Lampe, Datenschutz
+
+Zwei Bauteile, die es nur in OpenWGT gibt, nicht im Original: Mit ihnen reden Erfindungen über das Internet miteinander, von einem Computer zum anderen. Sie liegen auf der letzten Seite der [Superteile](#super-parts), solange die [Verbesserungen](#openwgt-settings) eingeschaltet sind.
+
+- **Sender** – schickt, was an ihn angeschlossen ist, ein EIN/AUS-Signal, eine Zahl oder ein Bild, an jeden Empfänger mit demselben Kanalnamen. Er sendet, sobald du auf LOS drückst, und danach jedes Mal, wenn sich sein Eingang ändert. Ein Geräusch sendet er nicht.
+- **Empfänger** – schickt hinaus, was sein Sender sendet. Bis etwas ankommt, und nachdem der Sender gegangen ist, schickt er AUS und 0.
+
+## Kanalnamen
+Jeder neue Sender und Empfänger bekommt einen Kanalnamen aus drei zufälligen Wörtern, zum Beispiel *cat-sun-oak*, und zeigt ihn in seiner Anzeige. Doppelklicke auf das Bauteil, um ihn zu sehen oder zu ändern, oder klicke auf **Zufall** für einen neuen. Sag den Namen einem Freund oder einer Freundin: Ein Empfänger mit diesem Namen in ihrer Erfindung bekommt, was dein Sender schickt. Ein Name hat bis zu 20 Buchstaben (a bis z), Ziffern und Bindestriche; Großbuchstaben werden zu Kleinbuchstaben und Leerzeichen zu Bindestrichen.
+
+## Die Lampe
+- grau: nicht verbunden (kein Internet, oder er versucht es gerade noch einmal);
+- rot: verbunden, aber auf der anderen Seite ist niemand;
+- gelb: die andere Seite ist da, aber ihre Erfindung ist angehalten;
+- grün: die Erfindung auf der anderen Seite läuft.
+
+Die Lampe eines Senders zeigt seine Empfänger: grün, sobald einer von ihnen läuft. Ein Sender kann mit vielen Empfängern reden, aber ein Kanal hat immer nur einen Sender: Ein zweiter zeigt **BESETZT** und übernimmt, wenn der erste geht.
+
+## Gut zu wissen
+- Die Bauteile verbinden sich, sobald die Erfindung geöffnet ist, und trennen sich, wenn sie geschlossen wird, wenn das Bauteil gelöscht wird oder wenn sich sein Kanalname ändert.
+- Was über das Internet geht: der Kanalname, ob die jeweilige Erfindung läuft, und die Werte des Senders. Sonst nichts über dich oder deine Erfindung, und das Relais dazwischen speichert nichts.
+- Wer einen Kanalnamen kennt, kann darauf senden oder mithören. Schicke also keine Geheimnisse, und such dir mit **Zufällig** einen neuen Namen, wenn Fremde mitmachen.
+- Das ursprüngliche Widget Workshop kennt diese Bauteile nicht: Es öffnet eine Erfindung, die sie enthält, aber ohne sie.
+
+= Rätsel lösen {#puzzles}
+keywords: Rätsel, Rätsel laden, Herausforderung, gelöst, gesperrt
+
+Ein Rätsel ist eine Erfindung, die noch nicht ganz fertig ist. Deine Aufgabe ist, sie fertigzubauen.
+
+## Ein Rätsel laden
+Wähle **Datei > Rätsel laden...**. Such dir ein Rätsel aus der Liste aus und klicke auf **OK** (oder doppelklicke darauf). Rätsel, die du schon gelöst hast, haben ein **+** vor ihrem Namen. **Gelöste Rätsel zurücksetzen** nimmt alle Markierungen weg, damit du von vorn anfangen kannst.
+
+## So funktioniert ein Rätsel
+- **Die Anleitung steht auf der Arbeitsfläche**, auf Beschriftungen und Plakatwänden. Lies sie zuerst!
+- **Manche Bauteile und Kabel sind gesperrt.** Sie leuchten unter dem Zeiger nicht auf, und du kannst sie nicht verschieben, zerschneiden oder umstecken. Sie gehören zum Rätsel.
+- **Der Baukasten ist vielleicht begrenzt.** Eine kleine Zahl auf einem Bauteil im Baukasten sagt dir, wie viele du noch nehmen darfst; graue Bauteile kannst du gar nicht benutzen. Wenn du ein Bauteil löschst, bekommst du es zurück.
+- **Ein Gewinnprüfer entscheidet.** Wenn deine Erfindung tut, was das Rätsel verlangt, spielt der [Gewinnprüfer](#win-lose) sein Gewinngeräusch, hält die Erfindung an und markiert das Rätsel als gelöst.
+
+## Von vorn anfangen
+**Datei > Gespeicherte Version laden** stellt das Rätsel wieder so her, wie es beim Laden war.
+
+## Deine Arbeit behalten
+**Datei > Speichern unter...** speichert deine Lösung als normale Erfindung: Die Sperren und Grenzen im Baukasten fallen weg, und es ist kein Rätsel mehr. Willst du eigene Rätsel bauen? Siehe [Eigene Rätsel bauen](#make-puzzles).
+
+= Der Gewinnprüfer {#win-lose}
+keywords: gewinnen, verlieren, Gewinnprüfer, Stopper, Spiel vorbei, Ende, Ziel
+
+Mit dem Gewinnprüfer aus dem Reiter [Superteile](#super-parts) kann eine Erfindung von selbst zu Ende gehen. Er hat einen Eingang.
+
+In seinen Einstellungen wählst du, worauf er wartet:
+
+- **Gewinnen, wenn er ist: WAHR oder FALSCH** – er wartet, bis sein Eingang EIN (oder AUS) ist.
+- **Gewinnen oder verlieren, wenn er ist:** gleich, ungleich, größer als, kleiner als, größer oder gleich oder kleiner oder gleich **der Zahl**, die du eintippst.
+
+und was er spielt:
+
+- **Gewinngeräusch** – ein fröhliches Ende. In einem Rätsel markiert es das Rätsel als gelöst.
+- **Verlierergeräusch** – ein trauriges Ende, wenn die Zeit oder die Versuche ausgehen.
+
+Sobald sein Eingang passt, spielt der Prüfer seine Animation und sein Geräusch ab und hält die Erfindung an.
+
+Du kannst auch mehrere in eine Erfindung setzen: einen mit dem Gewinngeräusch, der auf die richtige Antwort wartet, und einen mit dem Verlierergeräusch, der eine Stoppuhr beobachtet – fertig ist ein Spiel gegen die Uhr.
+
+= Eigene Rätsel bauen {#make-puzzles}
+keywords: Rätsel bauen, Autor, sperren, begrenzen, Anzahl im Baukasten, Ziffernblock
+
+Jede Erfindung kann ein Rätsel für einen Freund oder eine Freundin werden. Baue die Teile der Erfindung, die vorgegeben sein sollen, schreibe die Anleitung auf Beschriftungen oder eine Plakatwand und füge einen [Gewinnprüfer](#win-lose) hinzu, der merkt, wann das Rätsel gelöst ist. Dann:
+
+- **Sperre Bauteile und Kabel.** Zeige auf ein Bauteil oder ein Kabel und drücke **L**. Jetzt ist es gesperrt: Es lässt sich nicht mehr verschieben, zerschneiden oder umstecken. (Bearbeiten > Rückgängig hebt eine Sperre wieder auf.)
+- **Begrenze den Baukasten.** Zeige auf ein Bauteil im Baukasten oder auf eines dieser Art auf der Arbeitsfläche und drücke **+** oder **-** auf dem Ziffernblock. Das erste + auf einem unbegrenzten Bauteil setzt es auf 0 (keins zu nehmen); jedes weitere + gibt eins mehr. Drückst du - unter 0, ist es wieder unbegrenzt.
+- **Speichere es** mit Datei > Speichern unter... Die Sperren und Grenzen werden mitgespeichert und sind wieder da, wenn dein Freund oder deine Freundin die Datei öffnet.
+
+Eine Erfindung, die aus einer Datei geöffnet wurde, zählt nicht als eines der eingebauten Rätsel. Ihr Gewinngeräusch setzt also kein + in die Rätselliste – aber der Gewinnprüfer beendet das Spiel trotzdem.
+
+= Erfindungen speichern und öffnen {#files}
+keywords: speichern, öffnen, neu, zurücksetzen, Datei, wgt, laden, hineinziehen
+
+Erfindungen werden als **.wgt**-Dateien gespeichert, dieselbe Art, die auch das ursprüngliche Widget Workshop macht. So wandern Erfindungen in beide Richtungen.
+
+- **Datei > Neu** gibt dir eine leere Arbeitsfläche.
+- **Datei > Öffnen...** öffnet eine gespeicherte Erfindung.
+- **Datei > Speichern** speichert deine Erfindung wieder unter ihrem Namen. Beim ersten Mal fragt es nach einem.
+- **Datei > Speichern unter...** speichert sie unter einem neuen Namen.
+- **Datei > Gespeicherte Version laden** geht zurück zu der Fassung, die du zuletzt gespeichert hast.
+
+Wenn deine Erfindung für einen kleinen Bildschirm zu weit verteilt ist, bietet dir OpenWGT beim Speichern vielleicht an, die Bauteile enger zusammenzuschieben, damit auch Freunde mit der Macintosh-Fassung von Widget Workshop sie öffnen können. Du kannst das Kästchen ankreuzen, damit deine Antwort gemerkt wird.
+
+## Eine Datei hineinziehen
+Du kannst auch eine .wgt-Datei von deinem Computer auf das OpenWGT-Fenster ziehen, um sie zu öffnen.
+
+## Im Webbrowser
+Im Browser arbeiten Öffnen und Speichern mit dem eigenen Speicher des Browsers. **Datei > Zum Herunterladen speichern** gibt dir deine Erfindung als Datei zum Aufbewahren, und mit **Datei > Erfindung herunterladen...** suchst du eine im Browser gespeicherte Erfindung aus und bekommst sie als Download. Um eine Datei hineinzubringen, lass sie auf der Seite fallen.
+
+Bevor OpenWGT eine Erfindung ersetzt, die du verändert hast, fragt es, ob du sie vorher speichern willst. Siehe auch [Die Beispielerfindungen](#samples) und [Links zu Erfindungen](#links).
+
+= Die Beispielerfindungen {#samples}
+keywords: Beispiele, Beispielerfindungen, funwidge, Ideen
+
+Zu OpenWGT gehören fertige Erfindungen zum Spielen, Auseinandernehmen und Lernen.
+
+Wähle **Datei > Öffnen...** und klappe oben im Fenster die Liste **Suchen in** auf. Unter **OpenWGT-Beispiele** findest du den Ordner **FUNWIDGE** mit den Beispielen. Öffne eins, drücke auf LOS und sieh, was es tut; drücke dann auf STOPP und sieh dir an, wie es verkabelt ist. Ein Doppelklick auf ein Bauteil zeigt, wie es eingestellt ist.
+
+Du kannst ein Beispiel so viel verändern, wie du willst. Wenn du deine Änderungen behalten möchtest, speichere es mit **Speichern unter...** in einem eigenen Ordner.
+
+Ohne CD sind die Beispiele OpenWGTs eigene; mit CD sind es die des Originals, unter **Widget-Workshop-CD**.
+
+= Links zu Erfindungen {#links}
+keywords: Link, teilen, Zwischenablage, Link kopieren, Erfindungslink öffnen, URL, Web
+
+Eine Erfindung passt in einen Weblink. So kannst du sie in einer Nachricht oder einer E-Mail teilen.
+
+- **Datei > Link zur Erfindung kopieren** legt einen Link zu deiner Erfindung in die Zwischenablage. Füge ihn ein, wo du willst. Wer ihn öffnet, bekommt deine Erfindung in OpenWGT in seinem Webbrowser.
+- **Datei > Erfindungslink öffnen** (Strg+V) öffnet die Erfindung, deren Link in der Zwischenablage liegt.
+
+Links zu Erfindungen mit vielen Bauteilen sind länger, und jeder Rekorder macht einen Link viel länger, weil er seine ganze Aufnahme mitnimmt. Manche Chatprogramme schneiden lange Nachrichten ab.
+
+Ein Link ist keine gespeicherte Datei: Nimm zusätzlich [Datei > Speichern](#files), um deine Erfindung zu behalten. Solange ein Rätsel geladen ist, gibt es „Link kopieren“ nicht.
+
+= Eigenständige Erfindungen {#standalone}
+keywords: eigenständig, eigenständige Erfindung, exe, selbstlaufend, importieren
+
+Das ursprüngliche Widget Workshop konnte eine Erfindung in ein eigenes Programm packen, eine *eigenständige Erfindung*, die ohne die Werkstatt läuft.
+
+- **Datei > Eigenständige Erfindung importieren...** öffnet so ein Programm und holt die Erfindung heraus, damit du sie dir ansehen und verändern kannst.
+- **Datei > Als eigenständige Erfindung speichern** gibt es in OpenWGT nicht; der Menüpunkt bleibt grau. Teile deine Erfindungen stattdessen als [.wgt-Dateien](#files) oder [Links](#links).
+
+= Eigene Geräusche aufnehmen {#recording}
+keywords: aufnehmen, Rekorder, Mikrofon, wav, Tondatei, Stimme
+
+Der **Rekorder** aus dem Reiter [Klangteile](#sound-parts) speichert ein eigenes Geräusch von bis zu etwa dreieinhalb Sekunden.
+
+## Aufnehmen
+- Lege einen Rekorder auf die Arbeitsfläche und doppelklicke darauf.
+- Klicke auf **Ton aufnehmen** und sprich (oder sing oder klatsch) in dein Mikrofon. Der Balken zeigt, wie viel Zeit noch übrig ist.
+- Klicke auf OK.
+
+## Eine .WAV-Datei laden
+Klicke stattdessen auf **.WAV-Datei laden** und wähle eine Tondatei von deinem Computer. Kurze, einfache Geräusche klingen am besten.
+
+## Abspielen
+Schließe etwas an den Eingang des Rekorders an, zum Beispiel einen Tastendruck oder einen Lichtschalter, und verbinde seinen Ausgang mit einem **Lautsprecher**. Solange sein Eingang EIN ist, spielt der Rekorder. Du kannst sein Geräusch auch erst durch einen Klangverwandler schicken, damit es höher, tiefer oder rückwärts klingt.
+
+Die Aufnahme wird in deiner Erfindung gespeichert. Eine neue Aufnahme landet sofort im Bauteil. Wenn du danach auf Abbrechen klickst, kommt das alte Geräusch also nicht zurück.
+
+Auch der **Geräuschschalter** hört auf dein Mikrofon, um bei einem Klatschen oder Rufen einzuschalten. Beide brauchen ein Mikrofon, und dein Computer oder Browser fragt vielleicht, ob OpenWGT es benutzen darf.
+
+= Die Menüs {#menus}
+keywords: Menü, Menüs, Menü Datei, Menü Bearbeiten, Menü Optionen, Menü Hilfe, drucken
+
+## Datei
+- **Neu**, **Öffnen...**, **Speichern**, **Speichern unter...**, **Gespeicherte Version laden** – siehe [Erfindungen speichern und öffnen](#files).
+- **Rätsel laden...** – siehe [Rätsel lösen](#puzzles).
+- **Eigenständige Erfindung importieren...**, **Als eigenständige Erfindung speichern** – siehe [Eigenständige Erfindungen](#standalone).
+- **Zum Herunterladen speichern**, **Erfindung herunterladen...** – nur im Webbrowser.
+- **Erfindungslink öffnen**, **Link zur Erfindung kopieren** – siehe [Links zu Erfindungen](#links).
+- **Seitenansicht**, **Druckeinrichtung...**, **Drucken** – aus dem Original übernommen, aber OpenWGT druckt nicht.
+- **Beenden** – schließt OpenWGT und fragt vorher, ob du deine Erfindung speichern willst.
+
+## Bearbeiten
+- **Rückgängig** – nimmt die letzte Änderung zurück; wählst du es noch einmal, ist die Änderung wieder da.
+- **Arbeitsfläche leeren**, **Alle Verbindungen entfernen**, **Alle Knotenpunkte entfernen**, **Arbeitsfläche einpassen...** – siehe [Die Arbeitsfläche](#worksheet).
+
+## Optionen
+- **Schlichter Hintergrund**, **Metallwellen**, **Rauschen**, **Stahl** – der Hintergrund der Arbeitsfläche.
+- **Einstellungen...** – die Skalierung, die Verbesserungen, der Vollbildmodus, die Sprache und die CD. Siehe [Das Fenster „Einstellungen“](#openwgt-settings).
+
+## Hilfe
+- **Über OpenWGT...** – der Titel, die Version und die Mitwirkenden. Klicke oder drücke die Leertaste, um es zu schließen.
+- **Inhalt** – diese Hilfe (F1).
+
+Während eine Erfindung läuft, sind die meisten Menüpunkte grau. Drücke zuerst auf STOPP.
+
+= Tastenkürzel {#keys}
+keywords: Tastatur, Tasten, Tastenkürzel, Kurzbefehle, Abkürzungen
+
+## Beim Bauen
+- **Enter** – LOS: die Erfindung starten.
+- **Entf** – das Bauteil, das Kabel oder den Knotenpunkt unter dem Zeiger entfernen.
+- **Umschalt** (gedrückt halten) – die Schere, bis du loslässt.
+- **Strg** (gedrückt halten) – die Hand, bis du loslässt.
+- **L** – das Bauteil oder Kabel unter dem Zeiger sperren (siehe [Eigene Rätsel bauen](#make-puzzles)).
+- **+** und **-** auf dem Ziffernblock – ändern, wie viele von einem Bauteil der Baukasten herausgibt.
+
+## Während die Erfindung läuft
+- **Esc** – STOPP.
+- **Strg** (gedrückt halten) – ziehen, um die ganze Erfindung zu verschieben.
+- Jede Taste, auf die ein [Tastendruck](#switch-parts) hört.
+
+## Menüs
+- **Strg+N** – Neu
+- **Strg+O** – Öffnen
+- **Strg+S** – Speichern
+- **Strg+Z** oder **Alt+Rücktaste** – Rückgängig
+- **Strg+V** oder **Umschalt+Einfg** – Erfindungslink öffnen
+- **F1** – Hilfe: Inhalt
+- **Alt** oder **F10** – zur Menüleiste springen; dann weiter mit den Pfeiltasten, Enter und Esc. Alt zusammen mit einem unterstrichenen Buchstaben öffnet das passende Menü.
+
+= Das Fenster „Einstellungen“ {#openwgt-settings}
+keywords: Einstellungen, Optionen, Skalierung, Zoom, Größe, Verbesserungen, Vollbild, Sprache, Englisch, Schwedisch, Französisch, Deutsch, Isländisch, Dänisch, Norwegisch, Bokmål, Niederländisch, Holländisch, Altnordisch, Altenglisch, Althochdeutsch, Mittelhochdeutsch, CD wechseln, ohne CD, Voreinstellungen
+
+**Optionen > Einstellungen...** öffnet das eigene Einstellungsfenster von OpenWGT. Skalierung, Verbesserungen, Vollbild und Sprache ändern sich sofort, und OpenWGT merkt sie sich alle für das nächste Mal.
+
+## Skalierung
+Wie groß alles gezeichnet wird. **Automatisch** richtet sich nach der Einstellung deines Bildschirms; auf einem Touchscreen werden die Werkzeugleisten so breit wie der Bildschirm. Nimm das Häkchen weg und wähle mit **-** und **+** eine Größe von 1x bis 4x, in Vierterschritten.
+
+## Verbesserungen
+Ein paar Änderungen, die OpenWGT ein bisschen leichter bedienbar machen als das Original:
+
+- Der Baukasten zeigt einen ganzen Reiter auf einmal, seine Seiten untereinander, ohne Blätterpfeile;
+- Werkzeugleisten, Einstellungsfenster und Meldungsfenster bewegen sich beim Ziehen ganz mit, nicht nur als Umriss;
+- die Anzeigeteile bekommen am Ende das [Oszilloskop](#oscilloscope);
+- die Superteile bekommen eine letzte Seite mit [Sender und Empfänger](#network-parts).
+
+Am Anfang sind die Verbesserungen eingeschaltet. Nimm das Häkchen bei **Verbesserungen** weg, damit alles genau wie im Original ist.
+
+## Vollbild
+Füllt den ganzen Bildschirm mit OpenWGT oder geht zurück zu einem Fenster. **F11** und **Alt+Enter** machen dasselbe.
+
+## Sprache
+Jeder Klick auf den Sprachknopf schaltet OpenWGT sofort auf die nächste Sprache um: Englisch (English), Schwedisch (svenska), Französisch (français), Deutsch, Isländisch (íslenska), Dänisch (dansk), Norwegisch-Bokmål (norsk bokmål), Niederländisch (Nederlands), Altnordisch (dönsk tunga), Altenglisch (Englisc), Althochdeutsch (diutisk) oder Mittelhochdeutsch (tiutsch). Deine Erfindung bleibt, wie sie ist, auf der Arbeitsfläche; ein Rätsel wird in der neuen Sprache neu geladen (Bearbeiten > Rückgängig holt zurück, was du gemacht hattest). Mit einer CD ist der Knopf grau: Dann bestimmt die CD die Sprache.
+
+## CD wechseln...
+Wählt ein CD-Abbild von Widget Workshop (eine .iso-Datei) für OpenWGT aus und startet die Werkstatt damit neu. Vorher fragt es, ob du deine Erfindung speichern willst. Wo dein Computer dafür kein Dateiauswahlfenster hat, bittet OpenWGT dich, das CD-Abbild stattdessen auf sein Fenster zu ziehen; im Webbrowser fragt die Seite danach. Siehe [Mit oder ohne CD spielen](#cd).
+
+## Ohne CD spielen
+Startet OpenWGT, wenn eine CD gewählt ist, stattdessen mit seinen eigenen Bildern, Geräuschen und Texten neu, nachdem es gefragt hat, ob du deine Erfindung speichern willst. Es bleibt ohne CD, auch bei den nächsten Starts, bis du mit **CD wechseln...** eine auswählst. Die Texte kommen in der Sprache, die der Sprachknopf vorher gewählt hatte, sonst in der deines Computers, und der Knopf wählt sie wieder.
+
+= Mit oder ohne CD spielen {#cd}
+keywords: CD, iso, keine CD, ohne CD, OpenWGFX, OpenWSFX, OpenWDATA, Daten, Original, Sprache, Uppfinnarverkstan, Eurêka
+
+Zum Spielen brauchst du die Widget-Workshop-CD nicht. OpenWGT bringt alles mit, was es braucht:
+
+- **OpenWGFX** – eigene Bilder von jedem Bauteil, jedem Knopf und jedem Mauszeiger;
+- **OpenWSFX** – eigene Geräusche;
+- **OpenWDATA** – eigene Texte, Einstellungsfenster, Menüs, Rätsel, Beispielerfindungen und diese Hilfe, auf Englisch, Schwedisch, Französisch, Deutsch, Isländisch, Dänisch, Norwegisch-Bokmål, Niederländisch, Altnordisch, Altenglisch, Althochdeutsch und Mittelhochdeutsch.
+
+Jedes Bauteil behält die Größe, die Anschlüsse und die Aufgabe aus dem Original. Erfindungen, die mit dem ursprünglichen Widget Workshop gebaut wurden, öffnen sich deshalb in OpenWGT und funktionieren genauso, und umgekehrt.
+
+## Deine CD benutzen
+Wenn du die Original-CD hast (die PC/Mac-CD, ihre schwedische Ausgabe Uppfinnarverkstan, ihre französische Ausgabe Eurêka, le Laboratoire du savant fou, oder die CD für OS/2 Warp), kann OpenWGT stattdessen ihre Bilder, Geräusche, Rätsel, Beispiele und Hilfe benutzen und spricht die Sprache der CD. Wähle sie mit **CD wechseln...** unter [Optionen > Einstellungen](#openwgt-settings). OpenWGT merkt sich deine Wahl. Eine .iso-Datei in dem Ordner, in dem OpenWGT startet, wird auch von selbst gefunden. **Ohne CD spielen** im selben Fenster schaltet zurück auf OpenWGTs eigene Sachen, bis du wieder eine CD wählst.
+
+= So benutzt du diese Hilfe {#using-help}
+keywords: Hilfe, Index, zurück, Inhalt, F1, suchen
+
+Du kannst diese Hilfe jederzeit mit **Hilfe > Inhalt** oder **F1** öffnen. Das Hilfefenster schwebt über der Werkstatt; du kannst weiterbauen, während es offen ist.
+
+- Klicke auf ein unterstrichenes Wort, um zu diesem Thema zu springen.
+- **Inhalt** bringt dich zurück zur Liste der Themen.
+- **Index** zeigt die Wörter, die du nachschlagen kannst. Tippe die ersten Buchstaben eines Wortes, wähle es in der Liste aus und klicke auf **Anzeigen**.
+- **Zurück** bringt dich zu dem Thema, das du vorher gelesen hast.
+- **<<** und **>>** blättern der Reihe nach durch die Themen.
+
+= Tipps und Problemlösungen {#tips}
+keywords: Tipps, Problemlösungen, Probleme, Hilfe, nichts passiert, kein Ton, rotes X, Handy, Tablet, Touchscreen
+
+## Mein Kabel lässt sich nicht einstecken
+In jedem Anschluss steckt nur ein Kabel, und Kabel führen nur von einem Ausgang zu einem Eingang. Wenn der Anschluss, den du willst, schon belegt ist, verschiebe oder entferne zuerst das alte Kabel, oder nimm einen [Verteiler](#switch-parts).
+
+## Ich höre nichts
+Hängt am Ende deiner Klangteile ein **Lautsprecher**? Ist der Ton-Knopf am [Steuerpult](#control-box) eingeschaltet? Manche Bauteile, wie die Tierstimmen, spielen nur, wenn ihr Eingang einschaltet.
+
+## Nichts passiert, wenn ich auf ein Bauteil klicke
+Bauteile reagieren nur, während die Erfindung läuft: Drücke zuerst auf LOS. Wenn sich ein Bauteil beim Bauen nicht verschieben lässt oder nicht aufleuchtet, ist es vielleicht von einem [Rätsel](#puzzles) gesperrt.
+
+## Eine Anzeige zeigt ein rotes X
+Die Zahl passt nicht hinein, oder ein Bauteil konnte kein Ergebnis ausrechnen (zum Beispiel beim Teilen durch 0). Für große Zahlen probiere die Zehnstellige Anzeige.
+
+## Ich sehe meine Erfindung nicht mehr
+Schiebe sie mit der Hand (oder mit gedrückter Strg-Taste) zurück ins Bild, oder wähle **Bearbeiten > Arbeitsfläche einpassen...**.
+
+## Hoppla!
+**Bearbeiten > Rückgängig** (Strg+Z) nimmt die letzte Änderung zurück.
+
+## Schritt für Schritt bauen
+Füge immer nur ein oder zwei Bauteile hinzu, drücke auf LOS, prüfe, ob sie funktionieren, und baue dann weiter. Schließe eine Dreistellige Anzeige an einen Ausgang an, dann siehst du, was ein Bauteil schickt.
+
+## Auf dem Handy oder Tablet
+Antippen ist wie Klicken, und ein Finger, den du still auf einem Bauteil hältst, öffnet seine Einstellungen wie ein Doppelklick. Im Webbrowser bringt das Antippen eines Eingabefelds die Tastatur hervor. Dreh das Handy quer, dann wird die Werkstatt größer, und schalte unter [Optionen > Einstellungen](#openwgt-settings) **Vollbild** ein.
+
+= Über OpenWGT {#about}
+keywords: über, Mitwirkende, Lizenz, AGPL, Maxis, Doridian, Copyright, Version, LGPL, OFL, Schriftarten
+
+**OpenWGT** ist eine Open-Source-Engine für **Widget Workshop: A Mad Scientist's Laboratory**, den Erfinderbaukasten, den Maxis 1995 herausgebracht hat (auf Schwedisch Uppfinnarverkstan, auf Französisch Eurêka, le Laboratoire du savant fou). Es baut die Werkstatt von Grund auf neu für heutige Computer – Linux, Windows, macOS und den Webbrowser –, damit die Erfindungen und Rätsel des Originals weiter funktionieren.
+
+## Mitwirkende
+OpenWGT ist ein Fork von Doridians Portierung von Widget Workshop (github.com/Doridian/GadgetGenerator), die nachgebaut hat, wie das Spiel funktioniert. Dieser Fork fügt eigene Bilder (OpenWGFX), Geräusche (OpenWSFX) und Daten hinzu (OpenWDATA: die Texte, Einstellungsfenster, Rätsel, Beispielerfindungen und diese Hilfe), damit es ohne die Original-CD läuft, dazu Fehlerkorrekturen und neue Funktionen wie Links zu Erfindungen und das Fenster „Einstellungen“.
+
+## Lizenz
+OpenWGT ist freie Software unter der GNU Affero General Public License, Version 3 oder später (AGPL-3.0-or-later). Seine eigenen Bilder, Geräusche und Daten stehen unter derselben Lizenz. Du darfst es unter den Bedingungen dieser Lizenz benutzen, untersuchen, weitergeben und verändern. Die mitgelieferten Schriftarten haben eigene Lizenzen: MS Sans Serif und Small Fonts aus Wine stehen unter der GNU Lesser General Public License, Version 2.1 oder später, und Widget Sans, gemacht aus Liberation Sans, unter der SIL Open Font License 1.1.
+
+## Widget Workshop
+Widget Workshop ist (c) Maxis, und sein Name ist eine Marke seiner Inhaber. OpenWGT ist ein inoffizielles Projekt, nicht von Maxis oder Electronic Arts gemacht, unterstützt oder befürwortet, und es enthält keine Daten des Originalspiels. Um die Bilder und Geräusche des Originals zu benutzen, brauchst du deine eigene CD.
+
+Danke an alle, die das ursprüngliche Spielzeug gemacht haben, und an alle, die es am Leben halten.

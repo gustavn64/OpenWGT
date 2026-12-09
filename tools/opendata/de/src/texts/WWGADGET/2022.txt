@@ -1,0 +1,1 @@
+Der Zweifachverteiler kopiert alles, was hereinkommt – ein EIN/AUS-Signal, eine Zahl oder ein Geräusch –, und schickt dasselbe aus seinen beiden Ausgängen hinaus.

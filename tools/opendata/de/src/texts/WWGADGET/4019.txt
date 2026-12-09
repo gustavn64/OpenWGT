@@ -1,0 +1,2 @@
+Bautipp:
+Die Reihenfolge zählt: Die seitliche Zahl wird durch die obere geteilt, also ergeben 12 an der Seite und 4 oben 3. Teilen durch 0 legt den Dividierer lahm, und er gibt 0 aus.

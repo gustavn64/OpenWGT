@@ -10,7 +10,7 @@ OpenWGT is a fork of Doridian's port,
 [Doridian/GadgetGenerator](https://github.com/Doridian/GadgetGenerator),
 under the same licence (AGPL-3.0-or-later). This fork adds the port's
 own graphics, sounds and data ([below](#without-the-cd-openwgfx-openwsfx-openwdata)),
-Swedish and French, touch screens, fixes, a Nix flake and tools that
+more languages, touch screens, fixes, a Nix flake and tools that
 compare it with the original running in an emulator (`tools/compare/`).
 
 This repository contains **none of the game's pictures, sounds or
@@ -157,7 +157,7 @@ the window and the sound load, and the Python tools' packages; `nix run
 . -- CD.iso` builds and starts it (`flake.nix`).
 
 Options: `--open`, `--opengfx`, `--opensfx` and `--opendata`
-([below](#without-the-cd-openwgfx-openwsfx-openwdata)), `--lang=en|sv|fr`,
+([below](#without-the-cd-openwgfx-openwsfx-openwdata)), `--lang=CODE`,
 `--no-audio`, `--window-size=WxH`, `--fullscreen`, `--windowed`,
 `--ui-scale=N|auto` (remembered in the settings file), `--overrides=DIR`
 (resources that replace or add to the CD's), `--export=DIR` (writes
@@ -206,18 +206,24 @@ OpenWGT speaks English, Swedish and French: as far as is known, the
 languages Widget Workshop itself came out in, as Widget Workshop: A Mad
 Scientist's Laboratory, Uppfinnarverkstan and Eurêka, le Laboratoire du
 savant fou. (If you know of another edition, please say so in an
-issue.) With a CD it plays in the
+issue.) Its own packs speak more, in texts of their own:
+
+- English (`en`), Swedish (`sv`), French (`fr`)
+- German (`de`)
+
+With a CD it plays in the
 CD's language (the Swedish edition, Uppfinnarverkstan, and the French
 one, Eurêka, le Laboratoire du savant fou, as well: the Swedish puzzle
 file is read too); the port's own words, what the original took from
 Windows and what the port adds, follow it (`engine::lang`). Without a CD
-the packs come in the language chosen: `--lang=sv` or `--lang=fr`
-(`?lang=sv`, `?lang=fr` in the browser, whose start page has a list for
-it), else the one picked in Options ▸ Settings, else the system's. Swedish OpenWDATA is `tools/opendata/sv`
-(`crates/engine/opendata-sv`), Swedish OpenWGFX the pictures with words,
-`crates/engine/opengfx-sv`, over the English ones; French OpenWDATA is
-`tools/opendata/fr` (`crates/engine/opendata-fr`) and French OpenWGFX
-`crates/engine/opengfx-fr`.
+the packs come in the language chosen: `--lang=CODE`, such as
+`--lang=sv` (`?lang=sv` in the browser, whose start page has a list for
+it), else the one picked in Options ▸ Settings, else the system's. A
+language's OpenWDATA is `tools/opendata/<code>` (built into
+`crates/engine/opendata-<code>`), its OpenWGFX the pictures with words,
+`crates/engine/opengfx-<code>`, over the English ones;
+[tools/opendata/README.md](tools/opendata/README.md#adding-a-language)
+says how to add a language.
 
 ## Tools
 
@@ -272,7 +278,7 @@ licence. The bundled fonts have their own
 
 None of the game's pictures, sounds or code is included, nor its prose:
 the parts' descriptions and tips, the messages, the help, the puzzles and
-the samples are written anew, in English, Swedish and French alike.
+the samples are written anew, in every language alike.
 OpenWDATA keeps the numbers the code and saved widgets rely on (where the
 knots are, the dialogs' layouts and ids, the palette), so that widgets
 made with the original work the same; the parts' plain names, the

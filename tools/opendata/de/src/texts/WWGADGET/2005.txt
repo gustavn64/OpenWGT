@@ -1,0 +1,1 @@
+Eine Zahl geht in dieses Bauteil hinein, und es kann sieben Rechenarten damit anstellen: Quadratwurzel, Quadrat, Fakultät, Sinus, Kosinus, Tangens oder Abrunden auf eine ganze Zahl.
