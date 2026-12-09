@@ -116,6 +116,7 @@ the dictionaries listed under References. Corrections are welcome.
 | channel / Channel name: | **rás** f. / **Rásarnafn:** | |
 | BUSY | **Í ÖNNUM** | "in the midst of work" |
 | SEND / RECEIVE (picture words) | **SEND** / **TAK VIÐ** | imperatives |
+| IN / OUT (knot arrows) | **Í** / **ÚT** | *inn* is too wide for the down arrow |
 | Random (channel button) | **Kasta hlut** | "cast a lot" |
 | Timing: | **Tímamál:** | |
 | Dots only | **Deplar einir** | |
