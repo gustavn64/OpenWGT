@@ -6,7 +6,7 @@
 //! modern coinages. The game says "dû".
 
 /// The Old High German of the port's own words.
-#[allow(clippy::too_many_lines)]
+#[allow(clippy::too_many_lines, clippy::match_same_arms)] // one word for two English ones
 pub(super) fn words(en: &str) -> Option<&'static str> {
     Some(match en {
         // Message boxes (Windows' buttons).
@@ -50,7 +50,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&2  Click the index entry you want, and then click Display." => {
             "&2  Chlápho dáz wórt, táz tû wíle, únde dára nâh Zéigo."
         }
-        "&Display" | "&Show" => "&Zéigo",
+        "&Display" => "&Zéigo",
         // The port's Settings window.
         "Settings" => "Kesézzeda",
         "UI scale" => "Mâza",
@@ -73,7 +73,8 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Settings..." => "&Kesézzeda...",
         // The debugging tools (Settings, the Debug menu, the status, the
         // pointer's note).
-        "&Debugging tools" | "&Debug" => "&Írresûocha",
+        "&Debugging tools" => "&Írresûocha",
+        "&Debug" => "&Írresûocha",
         "&Pause\tF6" => "&Rásto\tF6",
         "&Step 1 Tick\tF7" => "&Fúre 1 slág\tF7",
         "Step 1 S&econd" => "Fúre 1 s&écunda",
@@ -163,6 +164,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "part" => "téil",
         "not allowed" => "níeht erlóubet",
         "This widget comes with scripts." => "Tísêr giziug prínget kebót mit ímo.",
+        "&Show" => "&Zéigo",
         "&Run" => "&Lâz lóufen",
         "&Don't run" => "Ne lâz &níeht lóufen",
         "The widget's scripts are listed above; none of them runs until you start it." => {

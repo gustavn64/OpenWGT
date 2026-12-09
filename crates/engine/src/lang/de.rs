@@ -4,7 +4,7 @@
 //! German for the plain words Windows said.
 
 /// The German of the port's own words.
-#[allow(clippy::too_many_lines)]
+#[allow(clippy::too_many_lines, clippy::match_same_arms)] // one word for two English ones
 pub(super) fn words(en: &str) -> Option<&'static str> {
     Some(match en {
         // Message boxes (Windows' buttons).
@@ -25,7 +25,8 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Save &in:" => "Speichern &in:",
         "Look &in:" => "Suchen &in:",
         "File &name:" => "Datei&name:",
-        "Save as &type:" | "Files of &type:" => "Datei&typ:",
+        "Save as &type:" => "Datei&typ:",
+        "Files of &type:" => "Datei&typ:",
         "&Save" => "&Speichern",
         "&Open" => "&Öffnen",
         "Widget Workshop CD" => "Widget-Workshop-CD",
@@ -62,7 +63,8 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Settings..." => "&Einstellungen...",
         // The debugging tools (Settings, the Debug menu, the status, the
         // pointer's note).
-        "&Debugging tools" | "&Debug" => "&Fehlersuche",
+        "&Debugging tools" => "&Fehlersuche",
+        "&Debug" => "&Fehlersuche",
         "&Pause\tF6" => "&Pause\tF6",
         "&Step 1 Tick\tF7" => "1 Tick &vor\tF7",
         "Step 1 S&econd" => "1 S&ekunde vor",
@@ -97,12 +99,15 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "pixels/tick" => "Pixel/Tick",
         "Right-click a wire, a knot or a part, then Show Graph." => "Rechtsklick auf ein Kabel, einen Anschluss oder ein Bauteil, dann Graph zeigen.",
         "Right-click a wire, a knot or a part to watch it, or to hold the run when it changes." => "Rechtsklick auf ein Kabel, einen Anschluss oder ein Bauteil, um es zu beobachten oder den Lauf anzuhalten, wenn es sich ändert.",
-        "Probes" | "probes" => "Messpunkte",
-        "Watches" | "watches" => "Beobachtungen",
-        "Breakpoints" | "breakpoints" => "Haltepunkte",
+        "Probes" => "Messpunkte",
+        "Watches" => "Beobachtungen",
+        "Breakpoints" => "Haltepunkte",
         "{} changes" => "{} Änderungen",
         "when" => "wenn",
         "held {}" => "angehalten: {}",
+        "probes" => "Messpunkte",
+        "watches" => "Beobachtungen",
+        "breakpoints" => "Haltepunkte",
         "at most {} {}" => "höchstens {} {}",
         "Held at tick {}: {}" => "Angehalten bei Tick {}: {}",
         "Show &Graph" => "&Graph zeigen",
