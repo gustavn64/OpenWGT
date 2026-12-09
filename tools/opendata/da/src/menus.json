@@ -1,0 +1,167 @@
+{
+ "2": {
+  "header": [
+   0,
+   0
+  ],
+  "items": [
+   {
+    "id": 32784,
+    "text": " ",
+    "flags": 1
+   }
+  ]
+ },
+ "3": {
+  "header": [
+   0,
+   0
+  ],
+  "items": [
+   {
+    "popup": "&Filer",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57600,
+      "text": "&Ny",
+      "flags": 0
+     },
+     {
+      "id": 57601,
+      "text": "&Åbn...",
+      "flags": 0
+     },
+     {
+      "id": 32771,
+      "text": "Hent gåde...",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57603,
+      "text": "&Gem",
+      "flags": 1
+     },
+     {
+      "id": 57604,
+      "text": "Gem &som...",
+      "flags": 0
+     },
+     {
+      "id": 32772,
+      "text": "Gendan",
+      "flags": 1
+     },
+     "-",
+     {
+      "id": 32773,
+      "text": "Importér selvstændig opfindelse...",
+      "flags": 0
+     },
+     {
+      "id": 32774,
+      "text": "Gem som selvstændig opfindelse",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57608,
+      "text": "Vis udskrift",
+      "flags": 0
+     },
+     {
+      "id": 57606,
+      "text": "Indstil printer...",
+      "flags": 0
+     },
+     {
+      "id": 57607,
+      "text": "Udskriv",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57665,
+      "text": "&Afslut",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "&Rediger",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57643,
+      "text": "&Fortryd",
+      "flags": 1
+     },
+     "-",
+     {
+      "id": 32777,
+      "text": "Ryd arbejdsfladen",
+      "flags": 0
+     },
+     {
+      "id": 32778,
+      "text": "Fjern alle ledninger",
+      "flags": 0
+     },
+     {
+      "id": 32779,
+      "text": "Fjern alle knudepunkter",
+      "flags": 0
+     },
+     {
+      "id": 32785,
+      "text": "Tilpas arbejdsfladen...",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "Valg",
+    "flags": 0,
+    "items": [
+     {
+      "id": 32780,
+      "text": "Ensfarvet baggrund",
+      "flags": 8
+     },
+     {
+      "id": 32781,
+      "text": "Metalbølger",
+      "flags": 0
+     },
+     {
+      "id": 32782,
+      "text": "Støj",
+      "flags": 0
+     },
+     {
+      "id": 32783,
+      "text": "Stål",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "&Hjælp",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57664,
+      "text": "&Om OpenWGT...",
+      "flags": 0
+     },
+     {
+      "id": 32784,
+      "text": "Indhold\tF1",
+      "flags": 0
+     }
+    ]
+   }
+  ]
+ }
+}
