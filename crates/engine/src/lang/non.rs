@@ -1,6 +1,6 @@
 //! The Old Norse (Old Icelandic, c. 1200-1250) of the port's own words:
 //! an experimental historical localization (see tools/opendata/non/GLOSSARY.md).
-//! Normalized spelling as in Íslenzk fornrit (ö for ǫ and ø, æ for œ). The game says
+//! Normalized spelling as in Íslenzk fornrit (o-ogonek and o-slash written ö, oe-ligature written æ). The game says
 //! "þú"; commands are imperatives.
 
 /// The Old Norse of the port's own words.
