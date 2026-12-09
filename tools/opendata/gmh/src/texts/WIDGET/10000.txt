@@ -1,0 +1,40 @@
+OpenWGT - ein offen wërc vür Widget Workshop
+
+Ein vrîer unde offener wëc, ûf den rechenschrînen von hiute ie noch vünde ze bûwenne. Diz sint die liute unde diu stücke, diu ez ûf den spiegel bringent:
+
+
+OpenWGT:
+
+gustavn64
+gustavn.se/openwgt
+
+Daz wërc, dâ ûf ez bûwet:
+
+Doridian
+github.com/Doridian/GadgetGenerator
+
+OpenWGT bringet eigeniu vrîiu teil mite, elliu vür daz wërc gemachet:
+
+OpenWGFX
+diu bilde
+
+OpenWSFX
+die schalle
+
+OpenWDATA
+diu wort
+
+Gebûwen in Rust, mit winit, wgpu unde cpal
+
+Vrîez wërc:
+
+OpenWGT ist vrî gegëben under der GNU Affero General Public License, ûzgâbe 3 oder (ob dû wilt) ieglîcher spæter ûzgâbe. Dû maht ez lësen, wandeln unde teilen.
+
+Sîne schrift: MS Sans Serif unde Small Fonts von Wine, under der GNU LGPL 2.1 oder spæter, unde Widget Sans, gemachet ûz Liberation Sans, under der SIL Open Font License 1.1.
+
+Sunderlîchen danc:
+
+allen, die ir schîben von Widget Workshop behalten hânt,
+unde allen, die noch vünde bûwent
+
+Widget Workshop ist (c) 1995 Maxis. Widget Workshop unde Maxis sint wârzeichen ir hêrren. OpenWGT ist niht von in gemachet, hât niht mit in ze schaffenne unde wirt von in niht gelobet.

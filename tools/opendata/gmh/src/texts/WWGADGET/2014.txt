@@ -1,0 +1,3 @@
+Dirre Gelîchære vrâget umbe zwô zale niuwan eine vrâge:
+Ist zal 1 groezer dan zal 2?
+Ist ez sô, sô sendet er JÂ (1); ist ez niht sô, NEIN (0).

@@ -1,0 +1,1 @@
+Der Drîziferzeiger zeiget ganze zale von -99 unz 999. Zale mit komma machet er ze der næhsten ganzen zal, unde ein rôtez X kumt, swenne ein zal niht drîn gât.

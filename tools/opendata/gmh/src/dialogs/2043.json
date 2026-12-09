@@ -90,7 +90,7 @@
   {
    "id": 116,
    "class": "static",
-   "text": "diu zal:",
+   "text": "gegen der zal:",
    "rect": [
     5,
     171,
@@ -162,7 +162,7 @@
   {
    "id": 109,
    "class": "button",
-   "text": "als vil als3",
+   "text": "Gelîch3",
    "rect": [
     11,
     102,
@@ -174,7 +174,7 @@
   {
    "id": 110,
    "class": "button",
-   "text": "niht als vil als3",
+   "text": "Niht gelîch3",
    "rect": [
     11,
     113,
@@ -186,7 +186,7 @@
   {
    "id": 111,
    "class": "button",
-   "text": "mêr danne3",
+   "text": "Groezer3",
    "rect": [
     11,
     124,
@@ -198,7 +198,7 @@
   {
    "id": 112,
    "class": "button",
-   "text": "minner danne3",
+   "text": "Minner3",
    "rect": [
     11,
     135,
@@ -210,7 +210,7 @@
   {
    "id": 113,
    "class": "button",
-   "text": "mêr oder als vil als3",
+   "text": "Groezer oder gelîch3",
    "rect": [
     11,
     146,
@@ -222,7 +222,7 @@
   {
    "id": 114,
    "class": "button",
-   "text": "minner oder als vil als3",
+   "text": "Minner oder gelîch3",
    "rect": [
     11,
     157,
