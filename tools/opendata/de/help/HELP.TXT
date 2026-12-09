@@ -154,7 +154,7 @@ Der große Knopf. Dieses Werkzeug brauchst du am häufigsten. Damit kannst du:
 Klicke mit der Schere auf ein Bauteil, ein Kabel oder einen Knotenpunkt, um es zu entfernen. Ein Bauteil kommt zurück in den Baukasten, und alle Kabel, die darin stecken, verschwinden mit. Halte **Umschalt** gedrückt, um kurz mit der Schere zu arbeiten; lässt du los, hast du wieder dein altes Werkzeug.
 
 ## Hand (die offene Hand)
-Ziehe irgendwo mit der Hand, um die *ganze* Erfindung über die Arbeitsfläche zu schieben – alle Bauteile, Kabel und Knotenpunkte wandern zusammen. Ganz aus dem Bildschirm schieben kannst du deine Erfindung damit nicht. Halte **Strg** gedrückt, um kurz mit der Hand zu arbeiten; das klappt auch, während die Erfindung läuft.
+Ziehe irgendwo mit der Hand, um die *ganze* Erfindung über die Arbeitsfläche zu schieben – alle Bauteile, Kabel und Knotenpunkte wandern zusammen. Ganz vom Bildschirm schieben kannst du deine Erfindung damit nicht. Halte **Strg** gedrückt, um kurz mit der Hand zu arbeiten; das klappt auch, während die Erfindung läuft.
 
 Wenn du ein Bauteil aus dem Baukasten nimmst, auf LOS drückst oder eine Datei öffnest, hast du danach wieder den Zeiger.
 
@@ -171,14 +171,14 @@ Um etwas auszuwählen, musst du nicht klicken. Was gerade unter dem Zeiger liegt
 
 ## Aufräumen
 - **Bearbeiten > Arbeitsfläche leeren** entfernt alle Bauteile und Kabel.
-- **Bearbeiten > Alle Verbindungen entfernen** entfernt alle Kabel, behält aber die Bauteile.
+- **Bearbeiten > Alle Kabel entfernen** entfernt alle Kabel, behält aber die Bauteile.
 - **Bearbeiten > Alle Knotenpunkte entfernen** macht alle Kabel wieder gerade.
-- **Bearbeiten > Arbeitsfläche einpassen...** schiebt die Bauteile enger zusammen, damit deine Erfindung auf einen kleineren Bildschirm passt. Die Bildschirmgröße wählst du aus.
+- **Bearbeiten > Arbeitsfläche anpassen...** schiebt die Bauteile enger zusammen, damit deine Erfindung auf einen kleineren Bildschirm passt. Die Bildschirmgröße wählst du aus.
 
 In einem [Rätsel](#puzzles) bleiben die gesperrten Bauteile und Kabel bei alldem, wo sie sind.
 
 ## Hintergründe
-Im Menü **Optionen** gibt es vier Hintergründe für deine Arbeitsfläche: Schlicht, Metallwellen, Rauschen und Stahl. Die gemusterten haben einen Rahmen aus Rohren am Rand. Der Hintergrund wird mit deiner Erfindung gespeichert.
+Im Menü **Optionen** gibt es vier Hintergründe für deine Arbeitsfläche: Einfach, Metallwellen, Rauschen und Stahl. Die gemusterten haben einen Rahmen aus Rohren am Rand. Der Hintergrund wird mit deiner Erfindung gespeichert.
 
 = Anschlüsse und Kabel {#wires}
 keywords: Anschluss, Kabel, verbinden, Eingang, Ausgang, Stecker, Verbindung, Verteiler
@@ -198,7 +198,7 @@ In jedem Anschluss steckt nur ein einziges Kabel. Wenn ein Ausgang an zwei oder 
 Drücke auf einen Anschluss, in dem schon ein Kabel steckt, und du hast dieses Kabelende in der Hand. Lass es auf einem anderen freien Anschluss los, um es dort einzustecken. Lässt du es woanders los, schnellt es zurück.
 
 ## Ein Kabel entfernen
-Klicke es mit der Schere an, oder zeige darauf und drücke **Entf**. **Bearbeiten > Alle Verbindungen entfernen** entfernt sie alle. Wenn du ein Bauteil löschst, verschwinden auch die Kabel, die darin stecken.
+Klicke es mit der Schere an, oder zeige darauf und drücke **Entf**. **Bearbeiten > Alle Kabel entfernen** entfernt sie alle. Wenn du ein Bauteil löschst, verschwinden auch die Kabel, die darin stecken.
 
 Du kannst auch [Knotenpunkte](#joints) in ein Kabel setzen, damit deine Erfindung ordentlich aussieht. Was ein Kabel transportiert, steht unter [Was durch ein Kabel fließt](#values).
 
@@ -211,7 +211,7 @@ Ein Kabel muss keine gerade Linie sein. Klicke mit dem Zeiger irgendwo auf ein K
 - Um einen zu entfernen, klicke ihn mit der Schere an, oder zeige darauf und drücke **Entf**.
 - Um alle Kabel auf einmal gerade zu machen, wähle **Bearbeiten > Alle Knotenpunkte entfernen**.
 
-Knotenpunkte bleiben, wo du sie hingesetzt hast, wenn du ein Bauteil verschiebst. Nachdem du Bauteile herumgeschoben hast, willst du die Knotenpunkte also vielleicht auch aufräumen. Die Hand und „Arbeitsfläche einpassen“ nehmen sie mit allem anderen mit.
+Knotenpunkte bleiben, wo du sie hingesetzt hast, wenn du ein Bauteil verschiebst. Nachdem du Bauteile herumgeschoben hast, willst du die Knotenpunkte also vielleicht auch aufräumen. Die Hand und „Arbeitsfläche anpassen“ nehmen sie mit allem anderen mit.
 
 = Was durch ein Kabel fließt {#values}
 keywords: Werte, Signal, ein, aus, ja, nein, wahr, falsch, Zahl, Geräusch
@@ -237,7 +237,7 @@ Drücke auf **LOS** (oder Enter), um deine Erfindung zu starten, und auf **STOPP
 
 ## Während sie läuft
 - Der Baukasten ist ausgeblendet, und du kannst Bauteile weder verschieben noch verkabeln noch löschen.
-- Du kannst die Bauteile *benutzen*: Schalter, Tasten und Knöpfe anklicken, den Knopf am Schieberegler ziehen, auf der Zehnertastatur tippen, die Pfeile der Dreistelligen Zahl anklicken und so weiter.
+- Du kannst die Bauteile *benutzen*: Schalter, Tasten und Knöpfe anklicken, den Knopf am Schieberegler ziehen, auf der Zehnertastatur tippen, die Pfeile der dreistelligen Zahl anklicken und so weiter.
 - Uhren ticken, Metronome schlagen, Geräusche erklingen, und die Wissenschaftsteile machen ihre Experimente.
 - Halte **Strg** gedrückt und ziehe, um die ganze Erfindung zu verschieben.
 - Die meisten Menüpunkte sind grau, bis du anhältst.
@@ -290,7 +290,7 @@ Der Reiter mit dem Bildschirm. Diese Bauteile zeigen, was deine Erfindung gerade
 - **Glühbirne** – leuchtet, wenn ihr Eingang EIN ist oder eine Zahl außer 0 bekommt.
 - **Farbmischer** – ein großer farbiger Fleck. Schicke Zahlen von 0 bis 100 in seine Eingänge für Rot, Grün und Blau, und du mischst fast jede Farbe.
 - **Linienschreiber** – zeichnet eine Kurve, wie sich eine Zahl mit der Zeit ändert. Du wählst den Zahlenbereich und wie lange die Aufzeichnung dauert; ein EIN an seinem zweiten Eingang wischt sie weg.
-- **Bildprojektor** – zeigt Bilder aus einem von sechs Bildersätzen. Schicke die Nummer eines Bildes hinein, um es zu zeigen.
+- **Bildprojektor** – zeigt Bilder aus einer von sechs Bildserien. Schicke die Nummer eines Bildes hinein, um es zu zeigen.
 
 ## Seite 2
 - **Dreistellige Anzeige** – zeigt ganze Zahlen von -99 bis 999. Ein rotes X bedeutet, dass die Zahl nicht hineinpasst.
@@ -317,12 +317,12 @@ Der Reiter mit dem Ohr. Denk daran: Geräusche sind erst zu hören, wenn sie bei
 
 ## Seite 1
 - **Geräuschschalter** – schaltet auf EIN, wenn er über dein Mikrofon ein lautes Geräusch hört, zum Beispiel ein Klatschen, und bleibt an, bis die Erfindung anhält. Du kannst einstellen, wie empfindlich er ist.
-- **Tierstimmen** – wenn sein Eingang einschaltet, schickt es einen Hund, eine Katze, einen Hahn oder eine Kuh hinaus.
-- **Allerlei Geräusche** – genauso, aber mit zehn Geräuschen zur Auswahl, etwa einem Summer, einem Gong, einem Klatschen oder einem Kuckuck.
+- **Tierstimmen** – wenn sein Eingang auf EIN geht, schickt es einen Hund, eine Katze, einen Hahn oder eine Kuh hinaus.
+- **Allerlei Geräusche** – genauso, aber mit zehn Geräuschen zur Auswahl, etwa einem Summer, einem Glockenspiel, einem Klatschen oder einem Kuckuck.
 - **Lautsprecher** – spielt jedes Geräusch ab, das bei ihm ankommt. Schickst du ihm stattdessen eine Zahl, spielt er einen Ton mit so vielen Hertz (440 ist das A, nach dem Musiker stimmen).
 
 ## Seite 2
-- **Stimmgabel** – schickt jedes Mal, wenn ihr Eingang einschaltet, einen kurzen, reinen Ton hinaus. Welchen Ton, wählst du selbst.
+- **Stimmgabel** – schickt jedes Mal, wenn ihr Eingang auf EIN geht, einen kurzen, reinen Ton hinaus. Welchen Ton, wählst du selbst.
 - **Rekorder** – spielt ein Geräusch ab, das du selbst aufgenommen oder aus einer .WAV-Datei geladen hast. Siehe [Eigene Geräusche aufnehmen](#recording).
 - **Klangverwandler** – verändert ein Geräusch, das durch ihn hindurchläuft: höher, tiefer oder rückwärts.
 
@@ -404,10 +404,10 @@ keywords: Superteile, Wissenschaft, gewinnen, verlieren, Gewinnprüfer, Pendel, 
 Der Reiter mit dem Planeten: das Wissenschaftslabor und das Bauteil, das Spiele beendet.
 
 ## Seite 1
-- **Gewinnprüfer** – wartet, bis sein Eingang ein Ziel erreicht, spielt dann ein Gewinn- oder Verlierergeräusch und hält die Erfindung an. Siehe [Der Gewinnprüfer](#win-lose).
-- **Pendel** – fängt an zu schwingen, wenn sein Eingang einschaltet. Ändere seine Länge und die Schwerkraft und sieh, wie sich das Schwingen ändert; es kann hinausschicken, wie lange eine Schwingung dauert, oder jedes Mal EIN, wenn es durch die Mitte schwingt.
-- **Schwerkraftkammer** – wenn ihr Eingang einschaltet, lässt sie eine Feder, einen Elefanten oder einen Baseball aus einer Höhe fallen, die du wählst, auf dem Planeten, den du wählst, und schaltet auf EIN, wenn er landet.
-- **Kanone** – schießt eine Kugel ab, wenn ihr Eingang einschaltet. Sie kann die Weite, die Höhe, die Geschwindigkeit hinausschicken oder EIN, wenn die Kugel landet. Sie rechnet in Metern und Kilometern pro Stunde.
+- **Gewinnprüfer** – wartet, bis sein Eingang ein Ziel erreicht, spielt dann ein Gewinn- oder Verlustton und hält die Erfindung an. Siehe [Der Gewinnprüfer](#win-lose).
+- **Pendel** – fängt an zu schwingen, wenn sein Eingang auf EIN geht. Ändere seine Länge und die Schwerkraft und sieh, wie sich das Schwingen ändert; es kann hinausschicken, wie lange eine Schwingung dauert, oder jedes Mal EIN, wenn es durch die Mitte schwingt.
+- **Schwerkraftkammer** – wenn ihr Eingang auf EIN geht, lässt sie eine Feder, einen Elefanten oder einen Baseball aus einer Höhe fallen, die du wählst, auf dem Planeten, den du wählst, und schaltet beim Aufprall auf EIN.
+- **Kanone** – schießt eine Kugel ab, wenn ihr Eingang auf EIN geht. Sie kann die Weite, die Höhe oder das Tempo hinausschicken oder EIN, wenn die Kugel landet. Sie rechnet in Metern und Kilometern pro Stunde.
 
 ## Seite 2
 - **Herz** – schlägt wie das Herz eines Tieres, das du aussuchst, von der Rennmaus bis zum Elefanten. Es schickt bei jedem Schlag EIN, oder den Puls oder das Gewicht des Herzens.
@@ -430,8 +430,8 @@ Ein Bauteil, das es nur in OpenWGT gibt, nicht im Original: Es zeichnet, was in 
 Anders als der [Linienschreiber](#display-parts) wird es nie voll: Sobald die Linie den rechten Rand erreicht, rutscht das Bild nach links, und der älteste Teil verschwindet vom Bildschirm. Drücke noch einmal auf LOS, dann ist der Bildschirm wieder leer.
 
 ## Einstellungen
-- **Wertebereich** – **Automatisch** passt den Bildschirm an die Zahlen an (der Bildschirm zeigt die oberste und die unterste Zahl in seinen Ecken). Wähle **Von** und tippe zwei Zahlen ein, damit der Bereich fest bleibt; Zahlen außerhalb bleiben am Rand.
-- **Zeitskala** – wie schnell die Linien wandern: Bei **1×** rückt das Bild bei jedem Tick um einen Punkt weiter (60 pro Sekunde), bei **8×** um einen Punkt alle acht Ticks, dann zeigt es achtmal so viel Zeit.
+- **Zahlenbereich** – **Automatisch** passt den Bildschirm an die Zahlen an (der Bildschirm zeigt die oberste und die unterste Zahl in seinen Ecken). Wähle **Von** und tippe zwei Zahlen ein, damit der Bereich fest bleibt; Zahlen außerhalb bleiben am Rand.
+- **Zeitmaßstab** – wie schnell die Linien wandern: Bei **1×** rückt das Bild bei jedem Tick um einen Punkt weiter (60 pro Sekunde), bei **8×** um einen Punkt alle acht Ticks, dann zeigt es achtmal so viel Zeit.
 - **Nur Punkte** – zeichnet für jeden Moment einen Punkt statt einer durchgehenden Linie.
 
 Tipp: Schließe ein Metronom an B und einen Zufallszahlengenerator an A an und sieh zu, wie sich die Zahlen bei jedem Schlag ändern.
@@ -445,7 +445,7 @@ Zwei Bauteile, die es nur in OpenWGT gibt, nicht im Original: Mit ihnen reden Er
 - **Empfänger** – schickt hinaus, was sein Sender sendet. Bis etwas ankommt, und nachdem der Sender gegangen ist, schickt er AUS und 0.
 
 ## Kanalnamen
-Jeder neue Sender und Empfänger bekommt einen Kanalnamen aus drei zufälligen Wörtern, zum Beispiel *cat-sun-oak*, und zeigt ihn in seiner Anzeige. Doppelklicke auf das Bauteil, um ihn zu sehen oder zu ändern, oder klicke auf **Zufall** für einen neuen. Sag den Namen einem Freund oder einer Freundin: Ein Empfänger mit diesem Namen in ihrer Erfindung bekommt, was dein Sender schickt. Ein Name hat bis zu 20 Buchstaben (a bis z), Ziffern und Bindestriche; Großbuchstaben werden zu Kleinbuchstaben und Leerzeichen zu Bindestrichen.
+Jeder neue Sender und Empfänger bekommt einen Kanalnamen aus drei zufälligen Wörtern, zum Beispiel *cat-sun-oak*, und zeigt ihn in seiner Anzeige. Doppelklicke auf das Bauteil, um ihn zu sehen oder zu ändern, oder klicke auf **Zufällig** für einen neuen. Sag den Namen einem Freund oder einer Freundin: Ein Empfänger mit diesem Namen in ihrer Erfindung bekommt, was dein Sender schickt. Ein Name hat bis zu 20 Buchstaben (a bis z), Ziffern und Bindestriche; Großbuchstaben werden zu Kleinbuchstaben und Leerzeichen zu Bindestrichen.
 
 ## Die Lampe
 - grau: nicht verbunden (kein Internet, oder er versucht es gerade noch einmal);
@@ -467,13 +467,13 @@ keywords: Rätsel, Rätsel laden, Herausforderung, gelöst, gesperrt
 Ein Rätsel ist eine Erfindung, die noch nicht ganz fertig ist. Deine Aufgabe ist, sie fertigzubauen.
 
 ## Ein Rätsel laden
-Wähle **Datei > Rätsel laden...**. Such dir ein Rätsel aus der Liste aus und klicke auf **OK** (oder doppelklicke darauf). Rätsel, die du schon gelöst hast, haben ein **+** vor ihrem Namen. **Gelöste Rätsel zurücksetzen** nimmt alle Markierungen weg, damit du von vorn anfangen kannst.
+Wähle **Datei > Rätsel laden...**. Such dir ein Rätsel aus der Liste aus und klicke auf **OK** (oder doppelklicke darauf). Rätsel, die du schon gelöst hast, haben ein **+** vor ihrem Namen. **Gelöste vergessen** nimmt alle Markierungen weg, damit du von vorn anfangen kannst.
 
 ## So funktioniert ein Rätsel
 - **Die Anleitung steht auf der Arbeitsfläche**, auf Beschriftungen und Plakatwänden. Lies sie zuerst!
 - **Manche Bauteile und Kabel sind gesperrt.** Sie leuchten unter dem Zeiger nicht auf, und du kannst sie nicht verschieben, zerschneiden oder umstecken. Sie gehören zum Rätsel.
 - **Der Baukasten ist vielleicht begrenzt.** Eine kleine Zahl auf einem Bauteil im Baukasten sagt dir, wie viele du noch nehmen darfst; graue Bauteile kannst du gar nicht benutzen. Wenn du ein Bauteil löschst, bekommst du es zurück.
-- **Ein Gewinnprüfer entscheidet.** Wenn deine Erfindung tut, was das Rätsel verlangt, spielt der [Gewinnprüfer](#win-lose) sein Gewinngeräusch, hält die Erfindung an und markiert das Rätsel als gelöst.
+- **Ein Gewinnprüfer entscheidet.** Wenn deine Erfindung tut, was das Rätsel verlangt, spielt der [Gewinnprüfer](#win-lose) sein Gewinnton, hält die Erfindung an und markiert das Rätsel als gelöst.
 
 ## Von vorn anfangen
 **Datei > Gespeicherte Version laden** stellt das Rätsel wieder so her, wie es beim Laden war.
@@ -488,17 +488,17 @@ Mit dem Gewinnprüfer aus dem Reiter [Superteile](#super-parts) kann eine Erfind
 
 In seinen Einstellungen wählst du, worauf er wartet:
 
-- **Gewinnen, wenn er ist: WAHR oder FALSCH** – er wartet, bis sein Eingang EIN (oder AUS) ist.
-- **Gewinnen oder verlieren, wenn er ist:** gleich, ungleich, größer als, kleiner als, größer oder gleich oder kleiner oder gleich **der Zahl**, die du eintippst.
+- **Gewinn, wenn: Wahr oder Falsch** – er wartet, bis sein Eingang EIN (oder AUS) ist.
+- **Gewinn/Verlust, wenn:** gleich, ungleich, größer als, kleiner als, größer oder gleich oder kleiner oder gleich **der Zahl**, die du eintippst.
 
 und was er spielt:
 
-- **Gewinngeräusch** – ein fröhliches Ende. In einem Rätsel markiert es das Rätsel als gelöst.
-- **Verlierergeräusch** – ein trauriges Ende, wenn die Zeit oder die Versuche ausgehen.
+- **Gewinnton** – ein fröhliches Ende. In einem Rätsel markiert es das Rätsel als gelöst.
+- **Verlustton** – ein trauriges Ende, wenn die Zeit oder die Versuche ausgehen.
 
 Sobald sein Eingang passt, spielt der Prüfer seine Animation und sein Geräusch ab und hält die Erfindung an.
 
-Du kannst auch mehrere in eine Erfindung setzen: einen mit dem Gewinngeräusch, der auf die richtige Antwort wartet, und einen mit dem Verlierergeräusch, der eine Stoppuhr beobachtet – fertig ist ein Spiel gegen die Uhr.
+Du kannst auch mehrere in eine Erfindung setzen: einen mit dem Gewinnton, der auf die richtige Antwort wartet, und einen mit dem Verlustton, der eine Stoppuhr beobachtet – fertig ist ein Spiel gegen die Uhr.
 
 = Eigene Rätsel bauen {#make-puzzles}
 keywords: Rätsel bauen, Autor, sperren, begrenzen, Anzahl im Baukasten, Ziffernblock
@@ -509,16 +509,16 @@ Jede Erfindung kann ein Rätsel für einen Freund oder eine Freundin werden. Bau
 - **Begrenze den Baukasten.** Zeige auf ein Bauteil im Baukasten oder auf eines dieser Art auf der Arbeitsfläche und drücke **+** oder **-** auf dem Ziffernblock. Das erste + auf einem unbegrenzten Bauteil setzt es auf 0 (keins zu nehmen); jedes weitere + gibt eins mehr. Drückst du - unter 0, ist es wieder unbegrenzt.
 - **Speichere es** mit Datei > Speichern unter... Die Sperren und Grenzen werden mitgespeichert und sind wieder da, wenn dein Freund oder deine Freundin die Datei öffnet.
 
-Eine Erfindung, die aus einer Datei geöffnet wurde, zählt nicht als eines der eingebauten Rätsel. Ihr Gewinngeräusch setzt also kein + in die Rätselliste – aber der Gewinnprüfer beendet das Spiel trotzdem.
+Eine Erfindung, die aus einer Datei geöffnet wurde, zählt nicht als eines der eingebauten Rätsel. Ihr Gewinnton setzt also kein + in die Rätselliste – aber der Gewinnprüfer beendet das Spiel trotzdem.
 
 = Erfindungen speichern und öffnen {#files}
 keywords: speichern, öffnen, neu, zurücksetzen, Datei, wgt, laden, hineinziehen
 
-Erfindungen werden als **.wgt**-Dateien gespeichert, dieselbe Art, die auch das ursprüngliche Widget Workshop macht. So wandern Erfindungen in beide Richtungen.
+Erfindungen werden als **.wgt**-Dateien gespeichert, dasselbe Format, das auch das ursprüngliche Widget Workshop verwendet. So wandern Erfindungen in beide Richtungen.
 
 - **Datei > Neu** gibt dir eine leere Arbeitsfläche.
 - **Datei > Öffnen...** öffnet eine gespeicherte Erfindung.
-- **Datei > Speichern** speichert deine Erfindung wieder unter ihrem Namen. Beim ersten Mal fragt es nach einem.
+- **Datei > Speichern** speichert deine Erfindung wieder unter ihrem Namen. Beim ersten Mal wirst du nach einem Namen gefragt.
 - **Datei > Speichern unter...** speichert sie unter einem neuen Namen.
 - **Datei > Gespeicherte Version laden** geht zurück zu der Fassung, die du zuletzt gespeichert hast.
 
@@ -581,7 +581,7 @@ Schließe etwas an den Eingang des Rekorders an, zum Beispiel einen Tastendruck 
 
 Die Aufnahme wird in deiner Erfindung gespeichert. Eine neue Aufnahme landet sofort im Bauteil. Wenn du danach auf Abbrechen klickst, kommt das alte Geräusch also nicht zurück.
 
-Auch der **Geräuschschalter** hört auf dein Mikrofon, um bei einem Klatschen oder Rufen einzuschalten. Beide brauchen ein Mikrofon, und dein Computer oder Browser fragt vielleicht, ob OpenWGT es benutzen darf.
+Auch der **Geräuschschalter** hört auf dein Mikrofon, um sich bei einem Klatschen oder Rufen einzuschalten. Beide brauchen ein Mikrofon, und dein Computer oder Browser fragt vielleicht, ob OpenWGT es benutzen darf.
 
 = Die Menüs {#menus}
 keywords: Menü, Menüs, Menü Datei, Menü Bearbeiten, Menü Optionen, Menü Hilfe, drucken
@@ -597,10 +597,10 @@ keywords: Menü, Menüs, Menü Datei, Menü Bearbeiten, Menü Optionen, Menü Hi
 
 ## Bearbeiten
 - **Rückgängig** – nimmt die letzte Änderung zurück; wählst du es noch einmal, ist die Änderung wieder da.
-- **Arbeitsfläche leeren**, **Alle Verbindungen entfernen**, **Alle Knotenpunkte entfernen**, **Arbeitsfläche einpassen...** – siehe [Die Arbeitsfläche](#worksheet).
+- **Arbeitsfläche leeren**, **Alle Kabel entfernen**, **Alle Knotenpunkte entfernen**, **Arbeitsfläche anpassen...** – siehe [Die Arbeitsfläche](#worksheet).
 
 ## Optionen
-- **Schlichter Hintergrund**, **Metallwellen**, **Rauschen**, **Stahl** – der Hintergrund der Arbeitsfläche.
+- **Einfacher Hintergrund**, **Metallwellen**, **Rauschen**, **Stahl** – der Hintergrund der Arbeitsfläche.
 - **Einstellungen...** – die Skalierung, die Verbesserungen, der Vollbildmodus, die Sprache und die CD. Siehe [Das Fenster „Einstellungen“](#openwgt-settings).
 
 ## Hilfe
@@ -696,22 +696,22 @@ keywords: Tipps, Problemlösungen, Probleme, Hilfe, nichts passiert, kein Ton, r
 In jedem Anschluss steckt nur ein Kabel, und Kabel führen nur von einem Ausgang zu einem Eingang. Wenn der Anschluss, den du willst, schon belegt ist, verschiebe oder entferne zuerst das alte Kabel, oder nimm einen [Verteiler](#switch-parts).
 
 ## Ich höre nichts
-Hängt am Ende deiner Klangteile ein **Lautsprecher**? Ist der Ton-Knopf am [Steuerpult](#control-box) eingeschaltet? Manche Bauteile, wie die Tierstimmen, spielen nur, wenn ihr Eingang einschaltet.
+Hängt am Ende deiner Klangteile ein **Lautsprecher**? Ist der Ton-Knopf am [Steuerpult](#control-box) eingeschaltet? Manche Bauteile, wie die Tierstimmen, spielen nur, wenn ihr Eingang auf EIN geht.
 
 ## Nichts passiert, wenn ich auf ein Bauteil klicke
 Bauteile reagieren nur, während die Erfindung läuft: Drücke zuerst auf LOS. Wenn sich ein Bauteil beim Bauen nicht verschieben lässt oder nicht aufleuchtet, ist es vielleicht von einem [Rätsel](#puzzles) gesperrt.
 
 ## Eine Anzeige zeigt ein rotes X
-Die Zahl passt nicht hinein, oder ein Bauteil konnte kein Ergebnis ausrechnen (zum Beispiel beim Teilen durch 0). Für große Zahlen probiere die Zehnstellige Anzeige.
+Die Zahl passt nicht hinein, oder ein Bauteil konnte kein Ergebnis ausrechnen (zum Beispiel beim Teilen durch 0). Für große Zahlen probiere die zehnstellige Anzeige.
 
 ## Ich sehe meine Erfindung nicht mehr
-Schiebe sie mit der Hand (oder mit gedrückter Strg-Taste) zurück ins Bild, oder wähle **Bearbeiten > Arbeitsfläche einpassen...**.
+Schiebe sie mit der Hand (oder mit gedrückter Strg-Taste) zurück ins Bild, oder wähle **Bearbeiten > Arbeitsfläche anpassen...**.
 
 ## Hoppla!
 **Bearbeiten > Rückgängig** (Strg+Z) nimmt die letzte Änderung zurück.
 
 ## Schritt für Schritt bauen
-Füge immer nur ein oder zwei Bauteile hinzu, drücke auf LOS, prüfe, ob sie funktionieren, und baue dann weiter. Schließe eine Dreistellige Anzeige an einen Ausgang an, dann siehst du, was ein Bauteil schickt.
+Füge immer nur ein oder zwei Bauteile hinzu, drücke auf LOS, prüfe, ob sie funktionieren, und baue dann weiter. Schließe eine dreistellige Anzeige an einen Ausgang an, dann siehst du, was ein Bauteil schickt.
 
 ## Auf dem Handy oder Tablet
 Antippen ist wie Klicken, und ein Finger, den du still auf einem Bauteil hältst, öffnet seine Einstellungen wie ein Doppelklick. Im Webbrowser bringt das Antippen eines Eingabefelds die Tastatur hervor. Dreh das Handy quer, dann wird die Werkstatt größer, und schalte unter [Optionen > Einstellungen](#openwgt-settings) **Vollbild** ein.
