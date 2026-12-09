@@ -45,9 +45,9 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
             "&1  Skrifaðu fyrstu stafina í orðinu sem þú leitar að."
         }
         "&2  Click the index entry you want, and then click Display." => {
-            "&2  Smelltu á atriðið sem þú vilt sjá og svo á Sýna."
+            "&2  Smelltu á atriðið sem þú vilt sjá og svo á Birta."
         }
-        "&Display" => "&Sýna",
+        "&Display" => "&Birta",
         // The port's Settings window.
         "Settings" => "Stillingar",
         "UI scale" => "Stærð",

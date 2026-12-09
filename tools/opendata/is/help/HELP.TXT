@@ -685,7 +685,7 @@ keywords: hjálp, atriðaskrá, til baka, efnisyfirlit, F1, leita
 
 - Smelltu á undirstrikað orð til að hoppa á það efni.
 - **Efnisyfirlit** fer með þig aftur á listann yfir efnin.
-- **Atriðaskrá** sýnir orðin sem þú getur flett upp. Skrifaðu fyrstu stafina í orði, veldu það af listanum og smelltu á **Sýna**.
+- **Atriðaskrá** sýnir orðin sem þú getur flett upp. Skrifaðu fyrstu stafina í orði, veldu það af listanum og smelltu á **Birta**.
 - **Til baka** fer aftur á efnið sem þú last á undan.
 - **<<** og **>>** fletta í gegnum efnin í réttri röð.
 

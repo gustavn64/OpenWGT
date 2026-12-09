@@ -1,0 +1,1 @@
+Samberinn ber töluna til vinstri (þá fyrri) saman við töluna að ofan (þá seinni). Þú velur prófið: hvort fyrri talan er sú sama og sú seinni, ekki sú sama, stærri, minni, ekki minni eða ekki stærri. Þegar prófið stenst sendir hann frá sér SATT (1), annars ÓSATT (0).

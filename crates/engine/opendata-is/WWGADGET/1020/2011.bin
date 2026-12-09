@@ -1,0 +1,1 @@
+XEÐA-gáttin (útilokandi EÐA) hefur tvö inntök og eitt úttak. Úttakið segir JÁ (1) þegar nákvæmlega annað inntakið er JÁ. Þegar bæði eru JÁ, eða bæði NEI, segir það NEI (0). Allar tölur aðrar en 0 teljast JÁ.
