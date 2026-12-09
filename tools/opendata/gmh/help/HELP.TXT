@@ -658,11 +658,11 @@ Vüllet den ganzen spiegel mit OpenWGT, oder gât wider ze einem vënster. **F11
 ## Sprâche
 Ieglîch drücken ûf den knopf der sprâche kêret OpenWGT zehant ze der næhsten sprâche, als ieglîchiu sich sëlbe nennet: English, svenska, français, Deutsch, íslenska, dansk, norsk bokmål, Nederlands, dönsk tunga, Englisc, diutisk oder tiutsch. Dîn vunt blîbet ûf der tavel, als er ist; ein rætsel wirt aber geladen in der niuwen sprâche (Wandel > Nim wider gît dir wider, waz dû getân hâtest). Mit einer schîbe ist der knopf grâ: diu schîbe kiuset die sprâche.
 
-## Wëhsel die schîbe...
+## Ander schîbe...
 Kiuset ein schîbenbilde von Widget Workshop (einen .iso-brief), daz OpenWGT ez nütze, unde beginnet dar nâch die wërcstat mit im aber. Ez vrâget ê, ob dû dînen vunt behalten wilt. Hât dîn rechenschrîn dar zuo kein vënster, dâ man briefe kiuset, sô bitet dich OpenWGT, daz schîbenbilde ûf sîn vënster vallen ze lâzen; in dem netzeschouwære vrâget daz blat dar nâch. Sich [Mit der schîbe oder âne si](#cd).
 
 ## Spil âne die schîbe
-Mit einer schîbe beginnet ez OpenWGT aber mit sînen eigenen bilden, schallen unde worten, sô ez ê gevrâget hât, ob dû dînen vunt behalten wilt. Ez blîbet âne die schîbe, ouch die næhsten mâle, sô ez beginnet, unz **Wëhsel die schîbe...** eine kiuset. Diu wort koment in der sprâche, die der knopf der sprâche ê kôs, oder anders in dînes rechenschrînes sprâche, unde der knopf kiuset si aber.
+Mit einer schîbe beginnet ez OpenWGT aber mit sînen eigenen bilden, schallen unde worten, sô ez ê gevrâget hât, ob dû dînen vunt behalten wilt. Ez blîbet âne die schîbe, ouch die næhsten mâle, sô ez beginnet, unz **Ander schîbe...** eine kiuset. Diu wort koment in der sprâche, die der knopf der sprâche ê kôs, oder anders in dînes rechenschrînes sprâche, unde der knopf kiuset si aber.
 
 = Mit der schîbe oder âne si {#cd}
 keywords: schîbe, iso, âne schîbe, OpenWGFX, OpenWSFX, OpenWDATA, wort, daz alte, sprâche, Uppfinnarverkstan, Eurêka
@@ -676,7 +676,7 @@ Dû bedarft der schîbe von Widget Workshop niht, sô dû spiln wilt. OpenWGT h�
 Ieglîch stücke heltet des alten groeze, knoden unde ambet; dar umbe tuont sich vünde, die mit dem alten Widget Workshop gemachet sint, in OpenWGT ûf unde gânt al gelîch, unde ouch wider umbe.
 
 ## Dîne schîbe nützen
-Hâst dû die alten schîbe (die PC/Mac-schîbe, ir swëdische ûzgâbe Uppfinnarverkstan, ir franzeise ûzgâbe Eurêka, le Laboratoire du savant fou, oder die schîbe von OS/2 Warp), sô mac OpenWGT ir bilde, schal, rætsel, bîspël unde hëlfe an des stat nützen unde sprichet der schîben sprâche. Kius si mit **Wëhsel die schîbe...** in [Wal > Ordenunge](#openwgt-settings). OpenWGT gehüget dîner wal. Ein .iso-brief in der laden, dâ OpenWGT inne beginnet, wirt ouch sëlbe genomen. **Spil âne die schîbe**, in dem sëlben vënster, gât wider ze OpenWGT eigenen dingen, unz dû aber eine schîbe kiusest.
+Hâst dû die alten schîbe (die PC/Mac-schîbe, ir swëdische ûzgâbe Uppfinnarverkstan, ir franzeise ûzgâbe Eurêka, le Laboratoire du savant fou, oder die schîbe von OS/2 Warp), sô mac OpenWGT ir bilde, schal, rætsel, bîspël unde hëlfe an des stat nützen unde sprichet der schîben sprâche. Kius si mit **Ander schîbe...** in [Wal > Ordenunge](#openwgt-settings). OpenWGT gehüget dîner wal. Ein .iso-brief in der laden, dâ OpenWGT inne beginnet, wirt ouch sëlbe genomen. **Spil âne die schîbe**, in dem sëlben vënster, gât wider ze OpenWGT eigenen dingen, unz dû aber eine schîbe kiusest.
 
 = Wie dû dise hëlfe nützest {#using-help}
 keywords: hëlfe, register, wider, wëgewîser, F1, suochen

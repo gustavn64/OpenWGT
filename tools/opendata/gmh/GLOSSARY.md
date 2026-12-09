@@ -197,7 +197,7 @@ vëlt stn.; icon bildelîn stn.; property eigenschaft stf.; untitled namelôs.
 | Settings / UI scale / Full screen / Language | Ordenunge / Groeze / Ganzer spiegel / Sprâche |
 | Language: the CD's ({}) | Sprâche: der schîben ({}) |
 | &Automatic (scale) | &Sëlbe (des spiegels) |
-| &Change CD... / Play without the CD | &Wëhsel die schîbe... / Spil âne die schîbe |
+| &Change CD... / Play without the CD | &Ander schîbe... / Spil âne die schîbe |
 | &Retry | &Versuoche aber |
 | Save to Do&wnload / &Download a Widget... | Behalt ze abe&laden / &Hol einen vunt hër abe... |
 | Open Widget &Link / Copy Lin&k | Tuo &daz vuntbant ûf / &Schrîp daz vuntbant abe |
