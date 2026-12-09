@@ -61,7 +61,7 @@ OpenWGT er verkstæði fyrir uppfinningar. Þú tekur hluti úr verkfærakassa �
 
 Uppfinning getur verið jafneinföld og rofi sem kveikir ljós, eða jafnsnjöll og spurningaleikur, viðbragðsleikur eða vísindatilraun sem lætur fíl detta á tunglinu. Það er engin röng leið til að smíða hana: prófaðu þig áfram, ýttu á RÆSA og sjáðu hvað gerist.
 
-Þegar þig langar í áskorun skaltu sækja eina af [þrautunum](#puzzles): hver þeirra er hálfkláruð uppfinning sem þú átt að ljúka við.
+Þegar þig langar í áskorun skaltu opna eina af [þrautunum](#puzzles): hver þeirra er hálfkláruð uppfinning sem þú átt að ljúka við.
 
 Í fyrsta sinn hér? Byrjaðu á [fyrstu uppfinningunni þinni](#first-widget).
 
@@ -329,7 +329,7 @@ Flipinn með eyranu. Mundu: hljóð heyrast aðeins þegar þau komast að **Há
 Hægt er að þagga hljóð Hátalarans og hljóð verkstæðisins sjálfs með Hljóð-hnappnum á [Stjórnborðinu](#control-box). Sjá líka [Það sem fer eftir vírunum](#values).
 
 = Talnahlutir {#number-parts}
-keywords: tala, stærðfræði, reikningur, talnaborð, þriggja stafa tala, teljari, sleði, samleggjari, frádragari, margfaldari, deilir, krónukast, slembitala, tölusafnari, samberi, stærðfræðiföll, flatarmál, rúmmál, umreikningur, breytir, rökhlið, OG-gátt, EÐA-gátt, XEÐA-gátt, EKKI-gátt
+keywords: tala, stærðfræði, reikningur, talnaborð, þriggja stafa tala, teljari, sleði, samleggjari, frádragari, margfaldari, deilir, krónukast, slembitala, tölusafnari, samberi, stærðfræðiföll, flatarmál, rúmmál, umreikningur, breytir, rökhlið, OG-gátt, EÐA-gátt, XEÐA-gátt, aðeins-eða-gátt, EKKI-gátt
 
 Flipinn með 1-2-3. Þetta er stærsti flipinn, með fimm síðum.
 
@@ -405,7 +405,7 @@ Flipinn með reikistjörnunni: vísindastofan, og hluturinn sem bindur enda á l
 
 ## Síða 1
 - **Dómari** – bíður þess að inntakið nái markmiði, spilar svo sigur- eða taphljóð og stöðvar uppfinninguna. Sjá [Dómarinn](#win-lose).
-- **Pendúll** – byrjar að sveiflast þegar kveikt er á inntakinu. Breyttu lengdinni og þyngdarkraftinum til að sjá hvernig sveiflan breytist; hann getur sent frá sér hve langan tíma ein sveifla tekur, eða kveikt í hvert sinn sem hann fer fram hjá miðjunni.
+- **Pendúll** – byrjar að sveiflast þegar kveikt er á inntakinu. Breyttu lengdinni og þyngdaraflinu til að sjá hvernig sveiflan breytist; hann getur sent frá sér hve langan tíma ein sveifla tekur, eða kveikt í hvert sinn sem hann fer fram hjá miðjunni.
 - **Þyngdarklefi** – þegar kveikt er á inntakinu lætur hann fjöður, fíl eða hafnabolta detta úr hæð sem þú velur, á reikistjörnunni sem þú velur, og sendir kveikt þegar hluturinn lendir.
 - **Fallbyssa** – skýtur kúlu þegar kveikt er á inntakinu. Hún getur sent frá sér vegalengdina, hæðina, hraðann, eða kveikt þegar kúlan lendir. Hún reiknar í metrum og kílómetrum á klukkustund.
 
@@ -462,12 +462,12 @@ Ljósið á Sendi sýnir Viðtækin hans: grænt um leið og eitt þeirra er í 
 - Upprunalega Widget Workshop þekkir ekki þessa hluti: það opnar uppfinningu sem hefur þá, en án þeirra.
 
 = Að leysa þrautir {#puzzles}
-keywords: þraut, þrautir, sækja þraut, áskorun, leyst, læst
+keywords: þraut, þrautir, opna þraut, áskorun, leyst, læst
 
 Þraut er uppfinning sem er ekki alveg tilbúin. Þitt verkefni er að klára hana.
 
-## Að sækja þraut
-Veldu **Skrá > Sækja þraut...**. Veldu þraut af listanum og smelltu á **Í lagi** (eða tvísmelltu á hana). Þrautir sem þú hefur þegar leyst eru með **+** fyrir framan nafnið. **Gleyma leystum þrautum** tekur öll merkin burt svo þú getir byrjað upp á nýtt.
+## Að opna þraut
+Veldu **Skrá > Opna þraut...**. Veldu þraut af listanum og smelltu á **Í lagi** (eða tvísmelltu á hana). Þrautir sem þú hefur þegar leyst eru með **+** fyrir framan nafnið. **Gleyma leystum þrautum** tekur öll merkin burt svo þú getir byrjað upp á nýtt.
 
 ## Hvernig þraut virkar
 - **Fyrirmælin eru á vinnusvæðinu**, skrifuð á Miða og Ljósaskilti. Lestu þau fyrst!
@@ -476,7 +476,7 @@ Veldu **Skrá > Sækja þraut...**. Veldu þraut af listanum og smelltu á **Í 
 - **Dómarinn sker úr.** Þegar uppfinningin þín gerir það sem þrautin biður um spilar [Dómarinn](#win-lose) sigurhljóðið sitt, stöðvar uppfinninguna og merkir þrautina sem leysta.
 
 ## Að byrja upp á nýtt
-**Skrá > Snúa aftur** setur þrautina aftur í sama horf og þegar þú sóttir hana.
+**Skrá > Snúa aftur** setur þrautina aftur í sama horf og þegar þú opnaðir hana.
 
 ## Að halda vinnunni
 **Skrá > Vista sem...** vistar lausnina þína sem venjulega uppfinningu: lásarnir og takmarkanir kassans eru teknar af, og hún er ekki lengur þraut. Langar þig að búa til þínar eigin þrautir? Sjá [Að búa til eigin þrautir](#make-puzzles).
@@ -588,11 +588,11 @@ keywords: valmynd, valmyndir, Skrá, Breyta, Valkostir, Hjálp, prenta
 
 ## Skrá
 - **Nýtt**, **Opna...**, **Vista**, **Vista sem...**, **Snúa aftur** – sjá [Að vista og opna uppfinningar](#files).
-- **Sækja þraut...** – sjá [Að leysa þrautir](#puzzles).
+- **Opna þraut...** – sjá [Að leysa þrautir](#puzzles).
 - **Flytja inn sjálfstæða uppfinningu...**, **Vista sem sjálfstæða uppfinningu** – sjá [Sjálfstæðar uppfinningar](#standalone).
 - **Vista til niðurhals**, **Sækja uppfinningu...** – aðeins í vafranum.
 - **Opna uppfinningartengil**, **Afrita tengil á uppfinninguna** – sjá [Tenglar á uppfinningar](#links).
-- **Prentsýn**, **Prentuppsetning...**, **Prenta** – haldið eftir úr upprunalega leiknum, en OpenWGT prentar ekki.
+- **Prentforskoðun**, **Prentuppsetning...**, **Prenta** – haldið eftir úr upprunalega leiknum, en OpenWGT prentar ekki.
 - **Hætta** – lokar OpenWGT og spyr fyrst hvort þú viljir vista uppfinninguna.
 
 ## Breyta

@@ -60,7 +60,7 @@ listed at the end; the open questions are listed there too.
 | YES / NO | **JÁ** / **NEI** | |
 | TRUE / FALSE | **SATT** / **ÓSATT** | |
 | AND / OR / XOR / NOT | **OG** / **EÐA** / **XEÐA** / **EKKI** | |
-| AND Gate, OR Gate, XOR Gate, NOT Gate | **OG-gátt**, **EÐA-gátt**, **XEÐA-gátt**, **EKKI-gátt** | Tölvuorðasafnið's *og-gátt*, *eða-gátt*, *ekki-gátt*; XEÐA is formed on the same pattern |
+| AND Gate, OR Gate, XOR Gate, NOT Gate | **OG-gátt**, **EÐA-gátt**, **XEÐA-gátt**, **EKKI-gátt** | Tölvuorðasafnið's *og-gátt*, *eða-gátt*, *ekki-gátt*; XEÐA is formed on the same pattern (Tölvuorðasafnið's term is *aðeins-eða-gátt*, too long for the labels) |
 | logic gate | **rökhlið** (n.) | Tölvuorðasafnið |
 | Preset / Custom | **Forstillt** / **Eigið** | |
 | the scientist Doc | **Doc** | a name, not inflected |
@@ -91,7 +91,7 @@ listed at the end; the open questions are listed there too.
 | link | **tengill** (m.) | |
 | download | **sækja** (*hala niður*) | |
 | debugging | **kembing**; debug **kemba** | Tölvuorðasafnið |
-| probe / watch / breakpoint | **mælipunktur** / **vakt** / **stöðvunarpunktur** | |
+| probe / watch / breakpoint | **mælipunktur** / **vakt** / **rofstaður** (m., pl. rofstaðir) | *rofstaður*: Tölvuorðasafnið, Hugbúnaðarþýðingar |
 | tick (the simulation's step) | **tif** (n.) | |
 | timeline | **tímalína** (f.) | Tölvuorðasafnið |
 | script | **skrifta** (f., pl. skriftur) | from Tölvuorðasafnið's *skriftumál* |
@@ -240,9 +240,10 @@ short as the Swedish ones where Icelandic allows:
 
 ## Open uncertainties
 
-- *XEÐA* / *XEÐA-gátt* is formed after *og-gátt*, *eða-gátt*; no
-  attestation was found for an exclusive-or gate (*útilokandi eða* is
-  the logic term in prose).
+- *XEÐA* / *XEÐA-gátt* is formed after *og-gátt*, *eða-gátt*;
+  Tölvuorðasafnið calls the exclusive-or gate *aðeins-eða-gátt* (also
+  *misgildisgátt*), which is too long for the part's labels and picture;
+  the help's index lists it as a keyword.
 - *RÆSA* for GO is a choice (a verb, as on Icelandic machines' start
   buttons); *AF STAÐ* was the alternative.
 - The Coin Toss's sides: Icelandic coins show the land spirits
@@ -260,6 +261,6 @@ short as the Swedish ones where Icelandic allows:
 - Labels still more than a fifth longer than both English and Swedish,
   with no shorter word that keeps the meaning: *Í lagi* and *Hætta við*
   (OK, Cancel: the Icelandic Windows words), *Forstillt*, *Skipanagluggi*
-  (Console), *Stöðvunarpunktar* (Breakpoints), *Af handahófi* (Random),
+  (Console), *Af handahófi* (Random),
   *Flatarmál/rúmmál*, *Afturkalla*, *Efnisyfirlit*, *Snúa aftur*
   (Revert), *Niður um fimmund*, *Annað veldi*. All fit their controls.
