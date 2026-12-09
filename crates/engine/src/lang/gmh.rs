@@ -99,15 +99,15 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "sound {} s" => "schal {} s",
         "no object" => "kein dinc",
         "&Console\tF8" => "Ges&præche\tF8",
-        "&Graph" => "&Lînie",
+        "&Graph" => "&Linie",
         "&Watch List" => "&Huotezëdel",
-        "Graph" => "Lînie",
+        "Graph" => "Linie",
         "Watch List" => "Huotezëdel",
         "Follow" => "Volge",
         "ticks/pixel" => "slege/punct",
         "pixels/tick" => "puncte/slac",
         "Right-click a wire, a knot or a part, then Show Graph." => {
-            "Drücke mit dem rëhten mûsknopfe einen drât, einen knoden oder ein stücke, dar nâch Zeige die lînie."
+            "Drücke mit dem rëhten mûsknopfe einen drât, einen knoden oder ein stücke, dar nâch Zeige die linie."
         }
         "Right-click a wire, a knot or a part to watch it, or to hold the run when it changes." => {
             "Drücke mit dem rëhten mûsknopfe einen drât, einen knoden oder ein stücke, daz dû ez behüetest oder daz der louf stille stê, swenne ez sich wandelt."
@@ -123,7 +123,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "breakpoints" => "haltpuncte",
         "at most {} {}" => "ze meiste {} {}",
         "Held at tick {}: {}" => "Gehalten bî slage {}: {}",
-        "Show &Graph" => "Zeige die &lînie",
+        "Show &Graph" => "Zeige die &linie",
         "Add &Probe" => "Setze einen &mëzpunct",
         "&Watch" => "&Behüete",
         "&Break When Changes" => "&Halt, sô ez sich wandelt",
