@@ -1,0 +1,2 @@
+Smíðaráð:
+Kveiktu á kembitólunum (Stillingar), veldu hlutinn og slepptu .js-skrá með definePart-falli þínu á gluggann. Ef skriftan fer úrskeiðis bilar hluturinn þangað til þú ýtir á STOPP; skipanaglugginn segir hvers vegna.
