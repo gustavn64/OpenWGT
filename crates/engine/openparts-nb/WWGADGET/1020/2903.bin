@@ -1,0 +1,1 @@
+Skriptdelen gjør det skriptet sier. Skriptet, i JavaScript, kaller definePart: det gir delen navn, sier hvilke innganger og utganger den har (opptil fire av hver) og hva utgangene gir hvert tikk ut fra det som kommer inn på inngangene. Et skript fra en annens oppfinnelse kjører først når du tillater det; til da gjør delen ingenting.
