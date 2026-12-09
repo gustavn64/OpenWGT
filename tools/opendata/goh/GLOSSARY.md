@@ -83,7 +83,7 @@ The player is addressed with **dû** (singular), and commands are imperatives:
 |---|---|
 | widget | giziug m. (pl. giziuga) |
 | part | teil m. (pl. teila) |
-| parts tray | teilchasto m. |
+| parts tray | téilchásto m. |
 | tray page | blat n. (*Êrera blat*, *Nâhesta blat*) |
 | worksheet | wérchtávela f. |
 | wire | drât m. |
@@ -613,7 +613,7 @@ names and code are not listed.
 | mínûta | minute | COINED | Latin minuta, used as a loan; no OHG headword in Köbler |
 | míscen | mix | ATTESTED | *misken* (N, B, GB) |
 | mísselîh | various, assorted | ATTESTED | *missilih* (N, B, GB) |
-| míttelôdo | middle | ATTESTED | *mittilodi* (Gl, T, WH) |
+| míttel | middle, medium | ATTESTED | *mittil* (N, O, LF) |
 | míttemâza | average | COINED | from *mitti* + *maza*: mitti "middle" + maza "measure": calque of "middle measure" |
 | mítti | middle | ATTESTED | *mitti* (N, Gl, HM) |
 | mû | moo | COINED | onomatopoeia, modern play |
@@ -674,6 +674,7 @@ names and code are not listed.
 | ríemenbílde | filmstrip picture (part) | COINED | from *riomo* + *bilidi*: compound riomo "strap, band" + bilidi "picture": a strip of pictures |
 | ríemo | strip (bar along a window edge) | COINED | from *riomo*: new sense of attested riomo "strap, band": the bar along a part's top edge |
 | rîga | row, line | ATTESTED | *riga* (N, Gl) |
+| rîga | row, series (of pictures) | ATTESTED | *riga* (N, Gl) |
 | ríng | ring, circle; orbit | ATTESTED | *hring* (N, Gl) |
 | rîso | giant | ATTESTED | *riso* (N, Gl) |
 | rôr | reed, tube | ATTESTED | *ror* (N, Gl, ON) |
@@ -823,7 +824,7 @@ names and code are not listed.
 | távela | board, tablet | ATTESTED | *tavala* (N, Gl) |
 | téil | part | ATTESTED | *teil* (N, Gl) |
 | téilâri | Divider (part) | COINED | from *teilari*: new sense of attested teilari "divider, distributor": the part that divides |
-| téilchasto | parts tray | COINED | from *teil* + *kasto*: compound teil "part" + kasto "box, chest": calque of "parts box" |
+| téilchásto | parts tray | COINED | from *teil* + *kasto*: compound teil "part" + kasto "box, chest": calque of "parts box" |
 | téilen | divide | ATTESTED | *teilen* (N, Gl) |
 | téilôn | divide | ATTESTED | *teilon* (N, Gl) |
 | tîer | animal | ATTESTED | *tior* (N, Gl) |

@@ -52,7 +52,7 @@ label eq 0 "= A + B"
 part t1 TxLb 470 110
 label t1 0 "Trúcche LÓUF, chlápho dánne"
 part t2 TxLb 470 128
-label t2 0 "tîa wéhsela."
+label t2 0 "tîe wéhsela."
 part t3 TxLb 470 160
 label t3 0 "Îogelîh wéhsel íst éin zéichen:"
 part t4 TxLb 470 178

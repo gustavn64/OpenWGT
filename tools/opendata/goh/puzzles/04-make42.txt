@@ -9,7 +9,7 @@ radio title 0 1
 part t1 TxLb 16 135
 label t1 0 "Tér spîegel sól 42 zéigôn!"
 part t2 TxLb 16 160
-label t2 0 "Ním dîa drî zálâ únde zwêne"
+label t2 0 "Ním dîe drî zálâ únde zwêne"
 part t3 TxLb 16 177
 label t3 0 "zálatéila ûzer démo chásten."
 part t4 TxLb 300 135

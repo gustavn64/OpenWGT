@@ -57,7 +57,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Automatic (the display's)" => "&Sélbo (tes spîegeles)",
         "&Enhancements" => "&Pézzerunga",
         "The parts tray shows a whole folder at once; windows drag whole." => {
-            "Dér teilchasto zéigôt éin gánz fah ze éinemo mâle; fénster zíehent sih gánz."
+            "Dér téilchásto zéigôt éin gánz fah ze éinemo mâle; fénster zíehent sih gánz."
         }
         "&Full screen" => "&Kánzêr spîegel",
         "&Change CD..." => "&Wéhselo scîbûn...",

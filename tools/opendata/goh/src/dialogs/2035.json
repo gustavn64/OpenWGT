@@ -90,7 +90,7 @@
   {
    "id": 106,
    "class": "static",
-   "text": "Píldo réiga:",
+   "text": "Píldo rîga:",
    "rect": [
     7,
     96,
@@ -114,7 +114,7 @@
   {
    "id": 108,
    "class": "button",
-   "text": "Zéigo réiga éinêst1",
+   "text": "Zéigo rîga éinêst1",
    "rect": [
     10,
     124,
@@ -126,7 +126,7 @@
   {
    "id": 109,
    "class": "button",
-   "text": "Zéigo réiga îo áber1",
+   "text": "Zéigo rîga îo áber1",
    "rect": [
     10,
     135,

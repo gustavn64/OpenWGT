@@ -21,7 +21,7 @@ label t5 0 "tén swéibel, táz tû ín wéhselôst."
 part t6 TxLb 330 135
 label t6 0 "Éin chúrzera snûor swéibôt"
 part t7 TxLb 330 152
-label t7 0 "snélleren, únde sô tûot óuh"
+label t7 0 "snéllôr, únde sô tûot óuh"
 part t8 TxLb 330 169
 label t8 0 "éin stárchera swârî."
 part t9 TxLb 330 194
