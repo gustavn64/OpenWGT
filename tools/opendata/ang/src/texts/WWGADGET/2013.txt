@@ -1,0 +1,3 @@
+Þes Wiðmetere afandaþ twa rim mid anre axunge:
+Sindon Rim 1 and Rim 2 ungelic?
+Gif hit swa is, he sendeþ ut GEA (1); gif hit swa nis, he sendeþ ut NESE (0).

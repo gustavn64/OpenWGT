@@ -1,0 +1,1 @@
+Þæt AND-geat hæfþ twegen ingangas and anne utgang. Se utgang segþ GEA (1) ana þonne se forma ingang AND se oþer ingang beoþ begen GEA; elles he segþ NESE (0). Ælc rim butan 0 biþ geteald swa GEA.
