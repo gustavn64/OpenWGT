@@ -1,0 +1,1 @@
+EÐA-hliðit hefir tvá innganga ok einn útgang. Ef annarrhvárr inngangr er JÁ, eða báðir, segir útgangrinn JÁ (1); því at eins at báðir eru NEI segir hann NEI (0). Hver tala önnur en 0 telsk JÁ.
