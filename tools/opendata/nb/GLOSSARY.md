@@ -4,7 +4,7 @@ The Norwegian Bokmål pack is built from the English sources with `nb/`
 over them, in the same way as `sv/` and `fr/` (see `../README.md`). Its
 words follow this glossary, which the port's own words
 (`crates/engine/src/lang/nb.rs`), the pictures' words
-(`tools/opengfx/words/nb.json`, `tools/opennet/words/nb.json`) and the
+(`tools/opengfx/words/nb.json`, OpenNet's among them) and the
 overlays of OpenParts and OpenNet (`tools/openparts/nb`,
 `tools/opennet/nb`) share.
 
@@ -191,7 +191,7 @@ Bryterdeler, Tekstdeler, Superdeler.
 
 ## The pictures' words
 
-`tools/opengfx/words/nb.json` and `tools/opennet/words/nb.json` keep to the
+`tools/opengfx/words/nb.json` (OpenNet's SEND / RECEIVE too) keeps to the
 Swedish lengths. The knots' arrows have room for two tiny letters, so IN /
 OUT are **I** / **U** (*inn* / *ut*; like the German pack's E / A), as
 *INN* does not fit. RESET is **NULL** (the Swedish NOLLA; *NULLSTILL* is

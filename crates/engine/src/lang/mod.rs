@@ -101,7 +101,7 @@ languages! {
 
     // Da => da { code: "da", name: "dansk", langid: Some(0x06), numbers: ('.', ',') },
 
-    // Nb => nb { code: "nb", aliases: &["no", "nn"], name: "norsk bokmål", langid: Some(0x14) },
+    Nb => nb { code: "nb", aliases: &["no", "nn"], name: "norsk bokmål", langid: Some(0x14) },
 
     // Nl => nl { code: "nl", name: "Nederlands", langid: Some(0x13), numbers: ('.', ',') },
 
