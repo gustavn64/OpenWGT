@@ -1,0 +1,2 @@
+Byggetip:
+Sæt det ind mellem to dele: det, der kommer ind i A, fortsætter ud af udgangen. Automatisk tilpasser tallene til skærmen; vælg Fra og til for at holde dem stille. Ved 8× bevæger stregerne sig otte gange langsommere end ved 1×, så du ser mere tid.

@@ -1,0 +1,2 @@
+Byggetip:
+Slå fejlsøgningsværktøjerne til (Indstillinger), markér delen, og slip en .js-fil med din definePart på vinduet. Går scriptet galt, går delen i stykker, indtil du trykker på STOP; konsollen fortæller hvorfor.
