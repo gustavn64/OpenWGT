@@ -1,0 +1,1 @@
+De OF-poort heeft twee ingangen en één uitgang. Is minstens één ingang JA, dan zegt de uitgang JA (1); alleen als beide ingangen NEE zijn, zegt hij NEE (0). Elk getal behalve 0 telt als JA.

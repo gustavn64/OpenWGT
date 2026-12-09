@@ -1,0 +1,1 @@
+De EXOF-poort (exclusieve OF) heeft twee ingangen en één uitgang. De uitgang zegt JA (1) als precies één ingang JA is. Zijn ze allebei JA, of allebei NEE, dan zegt hij NEE (0). Elk getal behalve 0 telt als JA.
