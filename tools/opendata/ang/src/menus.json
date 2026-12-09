@@ -1,0 +1,167 @@
+{
+ "2": {
+  "header": [
+   0,
+   0
+  ],
+  "items": [
+   {
+    "id": 32784,
+    "text": " ",
+    "flags": 1
+   }
+  ]
+ },
+ "3": {
+  "header": [
+   0,
+   0
+  ],
+  "items": [
+   {
+    "popup": "&Gewrit",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57600,
+      "text": "&Niwe",
+      "flags": 0
+     },
+     {
+      "id": 57601,
+      "text": "&Opena...",
+      "flags": 0
+     },
+     {
+      "id": 32771,
+      "text": "Hlad rædels...",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57603,
+      "text": "&Heald",
+      "flags": 1
+     },
+     {
+      "id": 57604,
+      "text": "Heald &swa...",
+      "flags": 0
+     },
+     {
+      "id": 32772,
+      "text": "Hwyrf eft",
+      "flags": 1
+     },
+     "-",
+     {
+      "id": 32773,
+      "text": "Inlæd anstandende searu...",
+      "flags": 0
+     },
+     {
+      "id": 32774,
+      "text": "Heald on anstandendum searwe",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57608,
+      "text": "Foresceawung",
+      "flags": 0
+     },
+     {
+      "id": 57606,
+      "text": "Gearwa þrycing...",
+      "flags": 0
+     },
+     {
+      "id": 57607,
+      "text": "Þrycing",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57665,
+      "text": "Ga &ut",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "&Betung",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57643,
+      "text": "&Undo",
+      "flags": 1
+     },
+     "-",
+     {
+      "id": 32777,
+      "text": "Clænsa weorcbred",
+      "flags": 0
+     },
+     {
+      "id": 32778,
+      "text": "Do aweg ealle wiras",
+      "flags": 0
+     },
+     {
+      "id": 32779,
+      "text": "Do aweg ealle liðu",
+      "flags": 0
+     },
+     {
+      "id": 32785,
+      "text": "Gefeg weorcbred ...",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "Cyras",
+    "flags": 0,
+    "items": [
+     {
+      "id": 32780,
+      "text": "Anfeald grund",
+      "flags": 8
+     },
+     {
+      "id": 32781,
+      "text": "Isene yða",
+      "flags": 0
+     },
+     {
+      "id": 32782,
+      "text": "Gehlyd",
+      "flags": 0
+     },
+     {
+      "id": 32783,
+      "text": "Style",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "&Fultum",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57664,
+      "text": "&Be OpenWGT...",
+      "flags": 0
+     },
+     {
+      "id": 32784,
+      "text": "Innung\tF1",
+      "flags": 0
+     }
+    ]
+   }
+  ]
+ }
+}

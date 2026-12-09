@@ -1,0 +1,127 @@
+{
+ "style": "0x90c800c0",
+ "ex_style": "0x00000000",
+ "rect": [
+  44,
+  46,
+  198,
+  119
+ ],
+ "menu": null,
+ "class": null,
+ "title": "OpenWGT",
+ "font": [
+  8,
+  "MS Sans Serif"
+ ],
+ "items": [
+  {
+   "id": 6,
+   "class": "button",
+   "text": "&Gea",
+   "rect": [
+    17,
+    98,
+    41,
+    14
+   ],
+   "style": "0x50030001"
+  },
+  {
+   "id": 7,
+   "class": "button",
+   "text": "&Nese",
+   "rect": [
+    77,
+    98,
+    41,
+    14
+   ],
+   "style": "0x50010000"
+  },
+  {
+   "id": 2,
+   "class": "button",
+   "text": "&Forlæt",
+   "rect": [
+    140,
+    98,
+    41,
+    14
+   ],
+   "style": "0x50010000"
+  },
+  {
+   "id": 13,
+   "class": "button",
+   "text": "&Heald þas andsware",
+   "rect": [
+    8,
+    61,
+    106,
+    12
+   ],
+   "style": "0x50030003"
+  },
+  {
+   "id": 65535,
+   "class": "static",
+   "text": "Þis searu is mare þonne Widget Workshop",
+   "rect": [
+    8,
+    10,
+    164,
+    11
+   ],
+   "style": "0x50020000"
+  },
+  {
+   "id": 65535,
+   "class": "static",
+   "text": "on Macintosh openian mæg.",
+   "rect": [
+    8,
+    21,
+    185,
+    11
+   ],
+   "style": "0x50020000"
+  },
+  {
+   "id": 65535,
+   "class": "static",
+   "text": "Wilt þu his dælas near tosomne settan,",
+   "rect": [
+    8,
+    32,
+    185,
+    11
+   ],
+   "style": "0x50020000"
+  },
+  {
+   "id": 65535,
+   "class": "static",
+   "text": "þæt Mac-menn hit eac openian mægen?",
+   "rect": [
+    8,
+    43,
+    137,
+    11
+   ],
+   "style": "0x50020000"
+  },
+  {
+   "id": 65535,
+   "class": "static",
+   "text": " and ne axa eft",
+   "rect": [
+    17,
+    75,
+    118,
+    8
+   ],
+   "style": "0x50020000"
+  }
+ ]
+}

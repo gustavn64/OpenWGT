@@ -1,0 +1,590 @@
+{
+ "1000": [
+  [
+   107,
+   "8 848 m (Mount Everest)"
+  ],
+  [
+   107,
+   "1 280 m (fyrbeorg Vesuvius)"
+  ],
+  [
+   107,
+   "448 m (Empire State Building)"
+  ],
+  [
+   107,
+   "300 m (Eiffels stypel)"
+  ],
+  [
+   107,
+   "6 m (T. rex)"
+  ],
+  [
+   107,
+   "1.8 m (heah mann)"
+  ],
+  [
+   109,
+   "Sunne (28 g)"
+  ],
+  [
+   109,
+   "Iupiter (2.36 g)"
+  ],
+  [
+   109,
+   "Eorþe (1 g)"
+  ],
+  [
+   109,
+   "Mona (0.17 g)"
+  ],
+  [
+   111,
+   "Eorþe (5.99E+24 kg)"
+  ],
+  [
+   111,
+   "Micel ylpend (5 900 kg)"
+  ],
+  [
+   111,
+   "Geweaxen mann (79 kg)"
+  ],
+  [
+   111,
+   "Husfleoge (0.00014 kg)"
+  ]
+ ],
+ "1001": [
+  [
+   107,
+   "Sunne (28 g)"
+  ],
+  [
+   107,
+   "Iupiter (2.36 g)"
+  ],
+  [
+   107,
+   "Eorþe (1 g)"
+  ],
+  [
+   107,
+   "Mona (0.17 g)"
+  ],
+  [
+   109,
+   "8 848 m (Mount Everest)"
+  ],
+  [
+   109,
+   "1 280 m (fyrbeorg Vesuvius)"
+  ],
+  [
+   109,
+   "448 m (Empire State Building)"
+  ],
+  [
+   109,
+   "300 m (Eiffels stypel)"
+  ],
+  [
+   109,
+   "6 m (T. rex)"
+  ],
+  [
+   109,
+   "1.8 m (heah mann)"
+  ],
+  [
+   111,
+   "Feþer"
+  ],
+  [
+   111,
+   "Ylpend"
+  ],
+  [
+   111,
+   "Þoðer"
+  ]
+ ],
+ "1002": [
+  [
+   107,
+   "Apollo 10 (27 200 km/h)"
+  ],
+  [
+   107,
+   "Scotlead (1 100 km/h)"
+  ],
+  [
+   107,
+   "Lyftscip (600 km/h)"
+  ],
+  [
+   107,
+   "Swift geweorp (100 km/h)"
+  ],
+  [
+   107,
+   "Nan"
+  ],
+  [
+   109,
+   "Sunne (28 g)"
+  ],
+  [
+   109,
+   "Iupiter (2.36 g)"
+  ],
+  [
+   109,
+   "Eorþe (1 g)"
+  ],
+  [
+   109,
+   "Mona (0.17 g)"
+  ],
+  [
+   111,
+   "8 848 m (Mount Everest)"
+  ],
+  [
+   111,
+   "1 280 m (fyrbeorg Vesuvius)"
+  ],
+  [
+   111,
+   "448 m (Empire State Building)"
+  ],
+  [
+   111,
+   "300 m (Eiffels stypel)"
+  ],
+  [
+   111,
+   "6 m (T. rex)"
+  ],
+  [
+   111,
+   "1.8 m (heah mann)"
+  ]
+ ],
+ "1003": [
+  [
+   107,
+   "Hund"
+  ],
+  [
+   107,
+   "Catt"
+  ],
+  [
+   107,
+   "Hana"
+  ],
+  [
+   107,
+   "Cu"
+  ]
+ ],
+ "1007": [
+  [
+   108,
+   "1-10"
+  ],
+  [
+   108,
+   "1-100"
+  ]
+ ],
+ "1008": [
+  [
+   109,
+   "A (440 Hz)"
+  ],
+  [
+   109,
+   "G#(415.30 Hz)"
+  ],
+  [
+   109,
+   "G (392 Hz)"
+  ],
+  [
+   109,
+   "F#(369.99 Hz)"
+  ],
+  [
+   109,
+   "F (349.23 Hz)"
+  ],
+  [
+   109,
+   "E (329.63 Hz)"
+  ],
+  [
+   109,
+   "D#(311.13 Hz)"
+  ],
+  [
+   109,
+   "D (293.66 Hz)"
+  ],
+  [
+   109,
+   "C#(277.18 Hz)"
+  ],
+  [
+   109,
+   "C (261.63 Hz)"
+  ],
+  [
+   109,
+   "B (246.94 Hz)"
+  ],
+  [
+   109,
+   "A#(233.08 Hz)"
+  ],
+  [
+   109,
+   "A (220 Hz)"
+  ]
+ ],
+ "1009": [],
+ "1010": [],
+ "1011": [
+  [
+   107,
+   "1   /  60 s"
+  ],
+  [
+   107,
+   "2   /  30 s"
+  ],
+  [
+   107,
+   "5   /  12 s"
+  ],
+  [
+   107,
+   "10  /   6 s"
+  ],
+  [
+   107,
+   "30  /   2 s"
+  ],
+  [
+   107,
+   "60  /   1 s"
+  ],
+  [
+   107,
+   "120 / 0.5 s"
+  ]
+ ],
+ "1015": [
+  [
+   108,
+   "0-10"
+  ],
+  [
+   108,
+   "0-100"
+  ]
+ ],
+ "1017": [
+  [
+   107,
+   "Geweaxen mann"
+  ],
+  [
+   107,
+   "Cild"
+  ],
+  [
+   107,
+   "Hara"
+  ],
+  [
+   107,
+   "Sceldtadige"
+  ],
+  [
+   107,
+   "Ylpend"
+  ],
+  [
+   107,
+   "Catt"
+  ],
+  [
+   107,
+   "Hund"
+  ],
+  [
+   107,
+   "Westenmus"
+  ]
+ ],
+ "2000": [
+  [
+   107,
+   "Mercurius"
+  ],
+  [
+   107,
+   "Venus"
+  ],
+  [
+   107,
+   "Eorþe"
+  ],
+  [
+   107,
+   "Mars"
+  ],
+  [
+   107,
+   "Iupiter"
+  ],
+  [
+   107,
+   "Saturnus"
+  ],
+  [
+   107,
+   "Uranus"
+  ],
+  [
+   107,
+   "Neptunus"
+  ],
+  [
+   107,
+   "Pluto"
+  ],
+  [
+   109,
+   "Brædu (km)"
+  ],
+  [
+   109,
+   "Dæges lengu (eorþtida)"
+  ],
+  [
+   109,
+   "Geares lengu (eorþdaga)"
+  ],
+  [
+   109,
+   "Fyrlen to sunnan (þusend þusenda km)"
+  ],
+  [
+   109,
+   "Gewiht (x 1 000 000 000 000 Gt)"
+  ],
+  [
+   109,
+   "Þicnes (wæter = 1)"
+  ],
+  [
+   109,
+   "Hefignes (eorþe = 1)"
+  ],
+  [
+   109,
+   "Ymbrynes swiftnes (x 1 000 km/h)"
+  ]
+ ],
+ "2005": [
+  [
+   107,
+   "Wyrttruma"
+  ],
+  [
+   107,
+   "Feowerscyte"
+  ],
+  [
+   107,
+   "Stæprim"
+  ],
+  [
+   107,
+   "Sin"
+  ],
+  [
+   107,
+   "Cos"
+  ],
+  [
+   107,
+   "Tan"
+  ],
+  [
+   107,
+   "Ansund rim"
+  ]
+ ],
+ "2020": [
+  [
+   107,
+   "°Celsius to °Fahrenheit"
+  ],
+  [
+   107,
+   "°Fahrenheit to °Celsius"
+  ],
+  [
+   107,
+   "Metras to fotum"
+  ],
+  [
+   107,
+   "Fet to metrum"
+  ],
+  [
+   107,
+   "Kilogram to pundum"
+  ],
+  [
+   107,
+   "Pund to kilogram"
+  ]
+ ],
+ "2035": [
+  [
+   107,
+   "Monan hiw"
+  ],
+  [
+   107,
+   "Hygebretu"
+  ],
+  [
+   107,
+   "Tungla tacn"
+  ],
+  [
+   107,
+   "Wiglere"
+  ],
+  [
+   107,
+   "Rim"
+  ],
+  [
+   107,
+   "Gleoman"
+  ]
+ ],
+ "2038": [
+  [
+   109,
+   "Up þone þriddan"
+  ],
+  [
+   109,
+   "Up þone fiftan"
+  ],
+  [
+   109,
+   "Up þone eahtoðan"
+  ],
+  [
+   109,
+   "Niþer þone þriddan"
+  ],
+  [
+   109,
+   "Niþer þone fiftan"
+  ],
+  [
+   109,
+   "Niþer þone eahtoðan"
+  ]
+ ],
+ "2040": [
+  [
+   107,
+   "Hund"
+  ],
+  [
+   107,
+   "Catt"
+  ],
+  [
+   107,
+   "Hana"
+  ],
+  [
+   107,
+   "Cu"
+  ]
+ ],
+ "2041": [
+  [
+   107,
+   "Dyne"
+  ],
+  [
+   107,
+   "Warnung"
+  ],
+  [
+   107,
+   "Bellan"
+  ],
+  [
+   107,
+   "Handslege"
+  ],
+  [
+   107,
+   "Æþm"
+  ],
+  [
+   107,
+   "Hleahtor"
+  ],
+  [
+   107,
+   "Geac"
+  ],
+  [
+   107,
+   "Wundorlic"
+  ],
+  [
+   107,
+   "Scinlic"
+  ],
+  [
+   107,
+   "Samsweg\u0000"
+  ]
+ ],
+ "2044": [
+  [
+   113,
+   "10 bearhtmas"
+  ],
+  [
+   113,
+   "1 minute"
+  ],
+  [
+   113,
+   "10 minutan"
+  ],
+  [
+   113,
+   "1 tid"
+  ]
+ ]
+}
