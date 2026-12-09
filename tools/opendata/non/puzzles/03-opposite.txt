@@ -16,7 +16,7 @@ label t3 0 "eru Á. En önnur tveggja"
 part t4 TxLb 16 186
 label t4 0 "talnanna er jafnan AF (0)!"
 part t5 TxLb 330 135
-label t5 0 "Bind þær saman ok kveik"
+label t5 0 "Teng þær saman ok kveik"
 part t6 TxLb 330 152
 label t6 0 "ljósit með einum hlut ór"
 part t7 TxLb 330 169

@@ -13,7 +13,7 @@ label t2 0 "Drag Ljósrofa ór"
 part t3 TxLb 16 177
 label t3 0 "hlutakistunni á smiðjuna."
 part t4 TxLb 16 202
-label t4 0 "Bind hann við kvíslina: drag"
+label t4 0 "Teng hann við kvíslina: drag"
 part t5 TxLb 16 219
 label t5 0 "frá knúti rofans til"
 part t6 TxLb 16 236

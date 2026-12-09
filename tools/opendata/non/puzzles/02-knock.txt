@@ -13,7 +13,7 @@ label t2 0 "eptir réttum sjau höggum."
 part t3 TxLb 16 177
 label t3 0 "Tak Lykildrep ór"
 part t4 TxLb 16 194
-label t4 0 "kistunni ok bind þat við"
+label t4 0 "kistunni ok teng þat við"
 part t5 TxLb 16 211
 label t5 0 "Teljara."
 part t6 TxLb 16 236
