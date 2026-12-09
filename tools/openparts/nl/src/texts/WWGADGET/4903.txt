@@ -1,0 +1,2 @@
+Bouwtip:
+Zet de hulpmiddelen voor foutopsporing aan (Instellingen), selecteer het onderdeel en sleep een .js-bestand met jouw definePart naar het venster. Gaat het script mis, dan gaat het onderdeel kapot tot je op STOP drukt; de console vertelt waarom.
