@@ -326,8 +326,11 @@ with volume and column, and the dictionary's own headword spelling in
 brackets where it differs (hyphens, the tailed z, here written z); a note says where the sense is
 extended. **COINED**: a modern word not in the dictionaries; the note gives
 its formation from attested elements and why. Inflected forms are listed
-under their lemma; names, numbers and the untranslated strings above are
-left out.
+under their lemma (compounds of listed words under their parts, unless
+coined); function words (articles, pronouns, prepositions, conjunctions,
+auxiliaries), names, numerals and the untranslated strings above are left
+out. Completeness was checked by a matching script, not by hand, so a
+rare word may still be missing.
 
 - **abe** adv. 'off, down': ATTESTED: Lexer 1,1; abe schrîben = copy; her abe laden = download (extended)
 - **abenëmen** stv. 'take away': ATTESTED: Lexer 1,9; base of Abenëmære
