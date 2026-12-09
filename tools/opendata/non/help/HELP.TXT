@@ -156,7 +156,7 @@ Drep á hlut, þráð eða lið með skærunum til at taka þat brott. Hlutr fer
 ## Hönd (opin hönd)
 Drag hvar sem er með hendinni til at færa *alla* smíðina um smiðjuna - hverr hlutr, þráðr ok liðr ferr saman. Hon getr eigi ýtt smíð þinni út af skjánum. Halt **Ctrl** niðri til at nota höndina litla stund; þat má ok meðan smíðin gengr.
 
-At taka hlut ór kistunni, at ýta á GAKK ok at opna skrá setja allt Örina aptr.
+At taka hlut ór kistunni, at ýta á GAKK ok at opna skrá setja öll Örina aptr.
 
 = Smiðjan {#worksheet}
 keywords: smiðja, svæði, grunnr, velja, lýsa, eyða, taka aptr
@@ -164,7 +164,7 @@ keywords: smiðja, svæði, grunnr, velja, lýsa, eyða, taka aptr
 Smiðjan er svæðit mikla þar er þú smíðar. Þar er ekki rúðunet: hlutir standa þar sem þú sleppir þeim, ok mega liggja hverr yfir öðrum. Hlutr er þú drepr á kemr fram.
 
 ## Hvat er undir örinni
-Eigi þarftu at drepa á til at velja. Hvat er undir örinni er - hlutr, þráðr eða liðr - þat lýsisk, ok á þat verkar **Delete**-lykillinn ok skærin. Hlutr fær grænan ramma, þráðr verðr digrari.
+Eigi þarftu at drepa á til at velja. Hvat sem undir örinni er - hlutr, þráðr eða liðr - þat lýsisk, ok til þess ná **Delete**-lykillinn ok skærin. Hlutr fær grænan ramma, þráðr verðr digrari.
 
 ## Tak aptr
 **Breyta > Tak aptr** (Ctrl+Z) tekr aptr þat er þú gerðir síðast: færslu, þráð, eyðing, breytta skipan ok svá framvegis. Eitt spor má aptr taka; ef þú velr Tak aptr í annat sinn kemr breytingin aptr.
@@ -183,13 +183,13 @@ Valskráin **Kostir** hefir fjóra grunna fyrir smiðju þína: Sléttr grunnr, 
 = Knútar ok þræðir {#wires}
 keywords: knútr, þráðr, tengja, inngangr, útgangr, tengill, tenging, kvísl
 
-Hlutir tala hverr við annan um þræði. Hverr þráðr liggr milli tveggja *knúta*, litlu deplanna á jöðrum hlutanna.
+Hlutir tala hverr við annan um þræði. Hverr þráðr liggr milli tveggja *knúta*, deplanna litlu á jöðrum hlutanna.
 
 ## Inngangar ok útgangar
 Hverr knútr er annat hvárt **útgangr**, þar er hlutr sendir nökkut út, eða **inngangr**, þar er hlutr tekr nökkut inn. Þráðr liggr æ frá útgangi til inngangs. Rofi hefir t.d. einn útgang; ljósker hefir einn inngang. Í [skipan](#settings) hlutar sér þú mynd hans með knútunum merktum.
 
 ## At gera þráð
-Með Örinni, bend á lausan knút: örin verðr at hendi er heldr á tengli. Ýt á músarknappinn ok drag. Nýr þráðr er rauðr meðan lausi endinn hangir í lopti. Fær örina yfir annan hlut: þráðrinn hleypr á næsta lausan knút hans af réttu kyni ok verðr grænn. Slepp til at tengja. Ef þú sleppir yfir auðu rúmi hverfr þráðrinn.
+Með Örinni, bend á lausan knút: örin verðr at hendi er heldr á tengli. Ýt á músarknappinn ok drag. Nýr þráðr er rauðr meðan endinn lausi hangir í lopti. Fær örina yfir annan hlut: þráðrinn hleypr á næsta lausan knút hans af réttu kyni ok verðr grænn. Slepp til at tengja. Ef þú sleppir yfir auðu rúmi hverfr þráðrinn.
 
 ## Einn þráðr á knút
 Hverr knútr heldr einum þræði. Til at senda einn útgang til tveggja staða eða fleiri, nota [Kvísl](#switch-parts): hon ritar þat er inn kemr á hvern útgang sinn.
@@ -211,7 +211,7 @@ keywords: liðr, horn, beygja, rétta
 - Til at taka hann brott, drep á hann með skærunum, eða bend á hann ok ýt á **Delete**.
 - Til at rétta alla þræði í senn, vel **Breyta > Tak brott alla liðu**.
 
-Liðir standa þar er þú settir þá þótt þú færir hlut, svá at eptir þat vill þú ef til vill snyrta liðuna. Höndin ok Minnka smiðjuna færa þá með öllu öðru.
+Liðir standa þar er þú settir þá þótt þú færir hlut, svá at eptir þat kann vera at þú viljir snyrta liðuna. Höndin ok Minnka smiðjuna færa þá með öllu öðru.
 
 = Hvat ferr eptir þræði {#values}
 keywords: gildi, merki, á, af, já, nei, satt, ósatt, tala, hljóð
@@ -222,7 +222,7 @@ keywords: gildi, merki, á, af, já, nei, satt, ósatt, tala, hljóð
 Rofar, lyklar, hlið ok margir aðrir hlutir senda út einfalt **Á eða AF**. Þat kallask ok JÁ ok NEI, eða SATT ok ÓSATT: þat er allt it sama. Þá er tölu þarf, telsk Á sem 1 ok AF sem 0.
 
 ## Tölur
-Talnahlutir, sleðar, klukkur ok vísindahlutir senda út **tölur**, ok þar með tölur undir núlli ok brot. Þá er hlutr vill Á eða AF, telsk hver tala önnur en 0 sem Á, en 0 sem AF. Því mátt þú tengja tölu beint við Ljósker: þat lýsir fyrir hvat annat en 0.
+Talnahlutir, sleðar, klukkur ok vísindahlutir senda út **tölur**, ok þar með tölur minni en 0 ok brot. Þá er hlutr vill Á eða AF, telsk hver tala önnur en 0 sem Á, en 0 sem AF. Því mátt þú tengja tölu beint við Ljósker: þat lýsir við hverja tölu aðra en 0.
 
 ## Hljóð
 Hljóðhlutir, svá sem Dýrahljóð eða Hljóðgeymir, senda út **hljóð**. Hljóð heyrisk eigi fyrr en þat kemr til [Lúðrs](#sound-parts). Á leiðinni má þat fara um Kvísl, Skipti eða Hljóðbreyti.
@@ -243,7 +243,7 @@ keywords: gangr, GAKK, STÖÐVA, ganga, byrja, stöðva, leikr
 - Flest atriði valskránna eru grá þar til þú stöðvar.
 
 ## Þá er hon stöðvask
-STÖÐVA setr hvern hlut aptr sem hann var fyrir GAKK: teljarar fara aptr á 0, rofar í upphafsstöðu, línurit eru hreinsuð. Smíð þín er búin at ganga aptr.
+STÖÐVA setr hvern hlut aptr sem hann var fyrir GAKK: teljarar fara aptr á 0, rofar í upphafsstöðu, línurit eru hreinsuð. Smíð þín er búin at ganga af nýju.
 
 [Sigrdómari](#win-lose) má stöðva smíð af sjálfum sér.
 
@@ -264,7 +264,7 @@ Glugginn sýnir:
 Drep á **Gott** til at halda breytingum þínum, eða á **Hætt við** til at láta hlutinn vera sem hann var.
 
 ## Doc-knappr
-Í horni blöðrunnar sitr spekingr smiðjunnar, Doc. Drep á hann til at sjá *smíðarráð*: hugmynd um hvat smíða má með hlutnum. Drep aptr á hann til at lesa lýsinguna af nýju.
+Í horni blöðrunnar sitr spekingr smiðjunnar, Doc. Drep á hann til at sjá *smíðarráð*: hvat smíða mætti með hlutnum. Drep annat sinn á hann til at lesa lýsinguna af nýju.
 
 = Allir hlutir {#parts}
 keywords: hlutir, tól, skrá hluta
@@ -342,15 +342,15 @@ Hólfit með 1-2-3 á merkinu. Þat er mest hólfa, með fimm blöðum.
 
 ## Blað 2: reikningr
 - **Samleggjari** - leggr saman tvá innganga sína.
-- **Frádragari** - dregr efri töluna frá hliðartölunni.
+- **Frádragari** - dregr ina efri tölu frá hliðartölunni.
 - **Margfaldari** - margfaldar tvá innganga sína.
-- **Deilari** - deilir hliðartölunni með efri tölunni. At deila með 0 brýtr hann.
+- **Deilari** - deilir hliðartölunni með inni efri tölu. At deila með 0 brýtr hann.
 
 ## Blað 3: hending ok samjöfnuðr
 - **Peningskast** - kastar peningi þá er inngangr hans er Á: 1 fyrir aðra hlið hans, 0 fyrir hina.
 - **Hlutfall** - velr tölur er engi má geta, af bili er þú velr.
 - **Samteljari** - gætir hverrar tölu er honum er send ok gefr samtölu þeirra, meðaltal, ina hæstu eða ina lægstu.
-- **Samjafnari** - jafnar hliðartölunni við efri töluna (jafnhá, eigi jafnhá, meiri, minni...) ok sendir út JÁ eða NEI.
+- **Samjafnari** - jafnar hliðartölunni við ina efri tölu (jafnhá, eigi jafnhá, meiri, minni...) ok sendir út JÁ eða NEI.
 
 ## Blað 4: reikningr ok vísindi
 - **Reiknibrögð** - ferningsrót, ferningr, aðfeldi, sínus, kósínus, tangens, eða at færa niðr til heillar tölu.
@@ -360,7 +360,7 @@ Hólfit með 1-2-3 á merkinu. Þat er mest hólfa, með fimm blöðum.
 ## Blað 5: hlið
 Hlið vinna með JÁ ok NEI (Á ok AF). Hver tala önnur en 0 telsk sem JÁ.
 
-- **OK-hlið** - JÁ þá eina er báðir inngangar eru JÁ.
+- **OK-hlið** - JÁ því at eins at báðir inngangar eru JÁ.
 - **EÐA-hlið** - JÁ þá er minnst einn inngangr er JÁ.
 - **XEÐA-hlið** - JÁ þá er einn inngangr ok eigi fleiri er JÁ.
 - **EIGI-hlið** - gerir JÁ at NEI ok NEI at JÁ.
@@ -380,7 +380,7 @@ Hólfit með rofanum á merkinu. Þetta eru hlutirnir er þú stýrir smíð þi
 - **Sprengikveikir** - ýt einu sinni á hann ok verðr hann Á, ok er á þar til smíðin stöðvask.
 
 ## Blað 2: stýring
-- **Skiptir** - tveir inngangar, einn útgangr. Venjuliga kemsk efri inngangrinn um; send Á á inngang efst, ok kemsk inn neðri um í staðinn.
+- **Skiptir** - tveir inngangar, einn útgangr. Venjuliga kemsk inngangrinn efri um; send Á á inngang efst, ok kemsk inn neðri um í staðinn.
 - **Tvíkvísl**, **Þríkvísl**, **Fjórkvísl** - rita hvat er inn kemr (Á/AF, tölu eða hljóð) á hvern útgang. Með því at [hverr knútr heldr einum þræði](#wires), gefr einn hlutr mörgum öðrum með þessum.
 
 = Letrhlutir {#text-parts}
@@ -424,14 +424,14 @@ keywords: sveiflusjá, ferill, lína, bylgja, ferningsbylgja, merki, festa, hald
 Hlutr er OpenWGT á sjálft, eigi inn forni leikr: hann dregr þat er í tvá innganga hans ferr sem tvær línur er sí ok æ hreyfask meðan smíðin gengr, sem skjár sannrar sveiflusjár. Hann er síðastr [Sýnihluta](#display-parts) meðan [bætr](#openwgt-settings) eru á.
 
 - **A** (gult) ok **B** (blátt) - teng tölur eða Á/AF-merki við þá. Tölur fara upp ok niðr; Á/AF-merki er dregit sem ferningsbylgja, A ofar en B.
-- **Nezti inngangr** - Á heldr myndinni kyrri, svá at þú megir sjá á hana; AF lætr hana halda áfram.
+- **Inn nezti inngangr** - Á heldr myndinni kyrri, svá at þú megir sjá á hana; AF lætr hana halda áfram.
 - **Útgangrinn** - sendir út þat er í A ferr, svá at þú mátt setja Sveiflusjána á miðjan þráð.
 
-Ólíkt [Línuriti](#display-parts) fyllisk hann aldri: þá er línan nær hægri hlið, rennr myndin til vinstri ok elzti hlutinn hverfr af skjánum. Ýt aptr á GAKK fyrir auðan skjá.
+Ólíkt [Línuriti](#display-parts) fyllisk hann aldri: þá er línan nær hægri hlið, rennr myndin til vinstri ok inn ellzti hlutr hverfr af skjánum. Ýt af nýju á GAKK fyrir auðan skjá.
 
 ## Skipan
 - **Talnabil** - **Sjálfgengt** lætr tölurnar komask fyrir á skjánum (skjárinn sýnir efstu ok neztu tölu í hornum sínum). Vel **Frá** ok rita tvær tölur til at halda bilinu kyrru; tölur utan þess standa við jaðarinn.
-- **Tímamál** - hversu hratt línurnar fara: við **1×** ferr myndin einn depil hvert slag (60 á sekúndu), við **8×** einn depil hvert átta slög, svá at hann sýnir átta sinnum lengri tíma.
+- **Tímamál** - hversu hratt línurnar fara: við **1×** ferr myndin einn depil hvert slag (60 á sekúndu), við **8×** einn depil hver átta slög, svá at hann sýnir átta sinnum lengri tíma.
 - **Deplar einir** - dregr depil fyrir hverja stund í stað samfelldra lína.
 
 Ráð: teng Slagmæli við B ok Hlutfall við A, ok sé tölurnar breytask við hvert slag.
@@ -458,7 +458,7 @@ Ljósker Sendis sýnir Viðtakendr hans: grænt þegar er einn þeirra gengr. Ei
 ## Gott at vita
 - Hlutirnir tengjask þegar er smíðin er opin, ok sleppa þá er henni er lokat, hlutnum eytt eða rásarnafni hans breytt.
 - Hvat ferr um Netit: rásarnafnit, hvárt hver smíð gengr, ok gildi Sendisins. Ekki annat um þik eða smíð þína, ok millimaðrinn geymir ekki.
-- Hverr er kann rásarnafn má senda á hana eða hlýða á, svá at send eigi leyndarmál, ok vel nýtt nafn með **Kasta hlut** ef ókunnir menn koma til.
+- Hverr er kann rásarnafn má senda á þá rás eða hlýða á, svá at send eigi leyndarmál, ok vel nýtt nafn með **Kasta hlut** ef ókunnir menn koma til.
 - Inn forni Widget Workshop kann eigi þessa hluti: hann opnar smíð er hefir þá, en án þeirra.
 
 = At ráða gátur {#puzzles}
@@ -484,7 +484,7 @@ Vel **Skrá > Opna gátu...**. Vel gátu af skránni ok drep á **Gott** (eða d
 = Sigrdómarinn {#win-lose}
 keywords: sigr, ósigr, dómari, stöðvari, leiks lok, endir, mark
 
-Sigrdómarinn, í hólfinu [Ofrhlutir](#super-parts), lætr smíð enda af sjálfri sér. Hann hefir einn inngang.
+Sigrdómarinn, í hólfinu [Ofrhlutir](#super-parts), lætr smíð endask af sjálfri sér. Hann hefir einn inngang.
 
 Í skipan hans velr þú hvers hann bíðr:
 
@@ -509,16 +509,16 @@ Hver smíð má verða gáta fyrir vin. Smíða þá hluti smíðarinnar er gefn
 - **Takmarka kistuna.** Bend á hlut í kistunni, eða á einn af því kyni á smiðjunni, ok ýt á **+** eða **-** á talnalyklunum. It fyrsta + á ótakmörkuðum hlut setr hann á 0 (engan at taka); hvert + eptir þat gefr einn til. Ef þú ýtir á - undir 0 verðr hann ótakmarkaðr aptr.
 - **Geym hana** með Skrá > Geym sem... Lásar ok takmörk geymask með, ok koma aptr þá er vinr þinn opnar skrána.
 
-Smíð er opnuð er ór skrá telsk eigi með gátum leiksins, svá at Sigrhljóð hennar setr ekki + á gátuskrána - en dómarinn endar þó leikinn.
+Smíð er ór skrá er opnuð telsk eigi með gátum leiksins, svá at Sigrhljóð hennar setr ekki + á gátuskrána - en dómarinn endar þó leikinn.
 
 = At geyma ok opna smíðir {#files}
 keywords: geyma, opna, nýtt, hverfa aptr, skrá, wgt, sækja, sleppa
 
-Smíðir geymask sem **.wgt**-skrár, af sama kyni sem inn forni Widget Workshop gerir, svá at smíðir fara hvárra tveggja vegna.
+Smíðir geymask sem **.wgt**-skrár, af sama kyni sem inn forni Widget Workshop gerir, svá at smíðir fara hvárntveggja veg.
 
 - **Skrá > Nýtt** gefr þér auða smiðju.
 - **Skrá > Opna...** opnar geymda smíð.
-- **Skrá > Geym** geymir smíð þína aptr undir nafni hennar. It fyrsta sinn spyrr hon um nafn.
+- **Skrá > Geym** geymir smíð þína aptr undir nafni hennar. It fyrsta sinn er spurt um nafn.
 - **Skrá > Geym sem...** geymir hana undir nýju nafni.
 - **Skrá > Hverf aptr** ferr aptr til þess er þú geymdir síðast.
 
@@ -579,9 +579,9 @@ Drep á **Sæk .WAV-skrá** í staðinn ok vel hljóðskrá ór reiknivél þinn
 ## At leika þat
 Teng nökkut við inngang Hljóðgeymis, svá sem Lykildrep eða Ljósrofa, ok teng útgang hans við **Lúðr**. Meðan inngangr hans er Á, leikr Hljóðgeymirinn. Þú mátt ok senda hljóð hans fyrst um Hljóðbreyti til at gera þat hærra, lægra eða öfugt.
 
-Upptakan geymisk í smíð þinni. Ný upptaka ferr þegar í hlutinn, svá at ef þú drepr síðan á Hætt við kemr it forna hljóð eigi aptr.
+Upptakan geymisk í smíð þinni. Ný upptaka ferr þegar í hlutinn, svá at ef þú drepr síðan á Hætt við kemr it fyrra hljóð eigi aptr.
 
-**Hljóðrofinn** hlýðir ok á hljóðnema þinn, til at verða Á við klapp eða óp. Báðir þurfa hljóðnema, ok reiknivél þín eða vefsjá spyrr ef til vill hvárt OpenWGT megi nota hann.
+**Hljóðrofinn** hlýðir ok á hljóðnema þinn, til at verða Á við klapp eða óp. Báðir þurfa hljóðnema, ok kann vera at reiknivél þín eða vefsjá spyrji hvárt OpenWGT megi nota hann.
 
 = Valskrárnar {#menus}
 keywords: valskrá, valskrár, skrá, breyta, kostir, hjálp, rita út
@@ -596,7 +596,7 @@ keywords: valskrá, valskrár, skrá, breyta, kostir, hjálp, rita út
 - **Hætt** - lokar OpenWGT, ok spyrr fyrst hvárt geyma skal smíð þína.
 
 ## Breyta
-- **Tak aptr** - tekr aptr síðustu breyting; vel þat aptr til at fá breytinguna aptr.
+- **Tak aptr** - tekr aptr síðustu breyting; vel þat annat sinn til at fá breytinguna aptr.
 - **Hreinsa smiðjuna**, **Tak brott alla þræði**, **Tak brott alla liðu**, **Minnka smiðjuna ...** - sé [Smiðjan](#worksheet).
 
 ## Kostir
@@ -646,7 +646,7 @@ Hversu stórt allt er dregit. **Eptir skjánum** fylgir skipan skjás þíns; á
 Fáar breytingar er gera OpenWGT nökkuru hægra at nota en inn forna leik:
 
 - hlutakistan sýnir heilt hólf í senn, blöð þess hvert undir öðru, án örva;
-- tólaraðir, skipanargluggar ok orðsendingagluggar dragask heilir þá er þú dregr þá, eigi sem umgjörð ein;
+- tólaraðir, skipanargluggar ok orðsendingagluggar dragask heil þá er þú dregr þau, eigi sem umgjörð ein;
 - Sýnihlutir fá [Sveiflusjá](#oscilloscope) at lokum;
 - Ofrhlutir fá síðasta blað með [Sendi ok Viðtakanda](#network-parts).
 
@@ -656,27 +656,27 @@ Bætr eru á í fyrstu. Tak merkit af **Bætr** til at gera allt sem í inum for
 Fyllir allan skjáinn með OpenWGT, eða ferr aptr í glugg. **F11** ok **Alt+Enter** gera it sama.
 
 ## Tunga
-Hvert sinn er þú drepr á tungu-knappinn skiptir OpenWGT þegar á næstu tungu: ensku, sænsku, valsku eða aðra, ok þar með norrænu. Smíð þín stendr á smiðjunni sem hon er; gáta er opnuð aptr á nýju tungunni (Breyta > Tak aptr færir aptr þat er þú hafðir gert). Með skífu er knappinn grár: skífan ræðr tungunni.
+Hvert sinn er þú drepr á tungu-knappinn skiptir OpenWGT þegar á næstu tungu: ensku, sænsku, valsku eða aðra, ok þar með norrænu. Smíð þín stendr á smiðjunni sem hon er; gáta er opnuð af nýju á tungunni nýju (Breyta > Tak aptr færir aptr þat er þú hafðir gert). Með skífu er knapprinn grár: skífan ræðr tungunni.
 
 ## Skipt um skífu...
-Velr skífumynd Widget Workshop (.iso-skrá) handa OpenWGT at nota, ok byrjar síðan smiðjuna aptr með henni. Hon biðr þik fyrst geyma smíð þína. Þar er reiknivél þín hefir engan skráaglugg til þess, biðr OpenWGT þik sleppa skífumyndinni á glugga sinn í staðinn; í vefsjá biðr vefsíðan um hana. Sé [At leika með skífunni eða án hennar](#cd).
+Velr skífumynd Widget Workshop (.iso-skrá) handa OpenWGT at nota, ok byrjar síðan smiðjuna af nýju með henni. OpenWGT biðr þik fyrst geyma smíð þína. Þar er reiknivél þín hefir engan skrárglugg til þess, biðr OpenWGT þik sleppa skífumyndinni á glugga sinn í staðinn; í vefsjá biðr vefsíðan um hana. Sé [At leika með skífunni eða án hennar](#cd).
 
 ## Leik án skífunnar
-Með skífu byrjar OpenWGT aptr á sínum eigin myndum, hljóðum ok letri í staðinn, eptir at hafa spurt hvárt geyma skal smíð þína. Þat helzk án skífunnar, ok næstu sinn er þat byrjar, þar til **Skipt um skífu...** velr eina. Letrit kemr á þeirri tungu er tungu-knappinn valdi áðr, ella á tungu reiknivélar þinnar, ok knappinn velr hana aptr.
+Með skífu byrjar OpenWGT af nýju á sínum eignum myndum, hljóðum ok letri í staðinn, er þat hefir spurt hvárt geyma skal smíð þína. Þat helzk án skífunnar, ok næstu sinn er þat byrjar, þar til **Skipt um skífu...** velr eina. Letrit kemr á þeirri tungu er tungu-knapprinn valdi áðr, ella á tungu reiknivélar þinnar, ok knapprinn velr hana aptr.
 
 = At leika með skífunni eða án hennar {#cd}
 keywords: skífa, iso, engi skífa, án skífu, OpenWGFX, OpenWSFX, OpenWDATA, gögn, inn forni leikr, tunga, Uppfinnarverkstan, Eurêka
 
-Eigi þarftu skífu Widget Workshop til at leika. OpenWGT hefir allt er þat þarf af sínu eigin:
+Eigi þarftu skífu Widget Workshop til at leika. OpenWGT hefir sjálft allt er þat þarf:
 
-- **OpenWGFX** - eigin myndir af hverjum hlut, knappi ok ör;
+- **OpenWGFX** - eignar myndir af hverjum hlut, knappi ok ör;
 - **OpenWSFX** - eigin hljóð;
 - **OpenWDATA** - eigit letr, skipanarglugga, valskrár, gátur, dæmismíðir ok þessa hjálp, á mörgum tungum.
 
 Hverr hlutr heldr stærð, knútum ok verki ins forna leiks, svá at smíðir gerðar í inum forna Widget Workshop opnask ok vinna eins í OpenWGT, ok svá it gagnstæða.
 
 ## At nota skífu þína
-Ef þú átt forna skífuna (PC/Mac-skífuna, sænsku gerð hennar Uppfinnarverkstan, valsku gerð hennar Eurêka, le Laboratoire du savant fou, eða OS/2 Warp-skífuna), má OpenWGT nota myndir hennar, hljóð, gátur, dæmi ok hjálp í staðinn, ok mælir á tungu skífunnar. Vel hana með **Skipt um skífu...** í [Kostir > Skipan](#openwgt-settings). OpenWGT man val þitt. .iso-skrá í hirzlunni er OpenWGT byrjar í finnsk ok af sjálfri sér. **Leik án skífunnar**, í sama glugga, ferr aptr til eigin hluta OpenWGT þar til þú velr skífu aptr.
+Ef þú átt skífuna fornu (PC/Mac-skífuna, ina sænsku gerð hennar Uppfinnarverkstan, ina valsku gerð hennar Eurêka, le Laboratoire du savant fou, eða OS/2 Warp-skífuna), má OpenWGT nota myndir hennar, hljóð, gátur, dæmi ok hjálp í staðinn, ok mælir á tungu skífunnar. Vel hana með **Skipt um skífu...** í [Kostir > Skipan](#openwgt-settings). OpenWGT man val þitt. .iso-skrá í hirzlunni er OpenWGT byrjar í finnsk ok af sjálfri sér. **Leik án skífunnar**, í sama glugga, ferr aptr til hluta OpenWGT sjálfs þar til þú velr skífu aptr.
 
 = Svá notar þú hjálpina {#using-help}
 keywords: hjálp, orðaskrá, aptr, efni, F1, leita
@@ -693,13 +693,13 @@ Opna þessa hjálp hvenær sem er með **Hjálp > Efni** eða **F1**. Hjálpargl
 keywords: ráð, villuleit, vandi, hjálp, ekki gerisk, ekki hljóð, rautt X, sími, spjaldtölva, snertiskjár
 
 ## Þráðr minn vill eigi festask
-Hverr knútr heldr einum þræði, ok þræðir liggja at eins frá útgangi til inngangs. Ef knútr sá er þú vilt er tekinn, fær eða tak brott inn forna þráð fyrst, eða nota [Kvísl](#switch-parts).
+Hverr knútr heldr einum þræði, ok þræðir liggja at eins frá útgangi til inngangs. Ef knútr sá er þú vilt er tekinn, fær eða tak brott inn fyrra þráð fyrst, eða nota [Kvísl](#switch-parts).
 
 ## Ek heyri ekki
-Er **Lúðr** tengdr við enda hljóðhluta þinna? Er Hljóð-knappinn á [Stjórnborðinu](#control-box) á? Sumir hlutir, svá sem Dýrahljóð, leika eigi fyrr en inngangr þeirra verðr Á.
+Er **Lúðr** tengdr við enda hljóðhluta þinna? Er Hljóð-knapprinn á [Stjórnborðinu](#control-box) á? Sumir hlutir, svá sem Dýrahljóð, leika eigi fyrr en inngangr þeirra verðr Á.
 
 ## Ekki gerisk er ek drep á hlut
-Hlutir svara at eins meðan smíðin gengr: ýt fyrst á GAKK. Ef hlutr vill eigi færask né lýsask meðan þú smíðar, er hann ef til vill læstr í [gátu](#puzzles).
+Hlutir svara at eins meðan smíðin gengr: ýt fyrst á GAKK. Ef hlutr vill eigi færask né lýsask meðan þú smíðar, kann vera at hann sé læstr í [gátu](#puzzles).
 
 ## Skjár sýnir rautt X
 Talan kemsk eigi fyrir, eða hlutr mátti eigi finna svar (t.d. at deila með 0). Reyn Tístafaskjá fyrir stórar tölur.
@@ -722,12 +722,12 @@ keywords: um, þeir er at unnu, leyfi, AGPL, Maxis, Doridian, höfundarréttr, g
 **OpenWGT** er vél með opnum frumkóða fyrir **Widget Workshop: A Mad Scientist's Laboratory**, uppfinningaleikinn er Maxis gaf út 1995 (á sænsku Uppfinnarverkstan, á valsku Eurêka, le Laboratoire du savant fou). Hon gerir smiðjuna af nýju fyrir reiknivélar várra daga - Linux, Windows, macOS ok vefsjána - svá at smíðir ok gátur ins forna leiks vinni enn.
 
 ## Þeir er at unnu
-OpenWGT er kvísl af gerð Doridians af Widget Workshop (github.com/Doridian/GadgetGenerator), er gerði verk leiksins af nýju. Þessi kvísl bætir við eigin myndum (OpenWGFX), hljóðum (OpenWSFX) ok gögnum (OpenWDATA: letri, skipanargluggum, gátum, dæmismíðum ok þessi hjálp), svá at hon gengr án forna skífunnar, ok þar með bótum ok nýjungum svá sem hlekkjum til smíða ok glugganum Skipan.
+OpenWGT er kvísl af gerð Doridians af Widget Workshop (github.com/Doridian/GadgetGenerator), er gerði verk leiksins af nýju. Þessi kvísl bætir við eignum myndum (OpenWGFX), hljóðum (OpenWSFX) ok gögnum (OpenWDATA: letri, skipanargluggum, gátum, dæmismíðum ok þessi hjálp), svá at hon gengr án skífunnar fornu, ok þar með bótum ok nýjungum svá sem hlekkjum til smíða ok glugganum Skipan.
 
 ## Leyfi
-OpenWGT er frjálst forrit undir GNU Affero General Public License, gerð 3 eða síðari (AGPL-3.0-or-later). Eigin myndir þess, hljóð ok gögn eru undir sama leyfi. Þú mátt nota þat, nema af því, deila því ok breyta því at skilmálum þess leyfis. Letrgerðirnar er þat berr hafa eigin leyfi: MS Sans Serif ok Small Fonts, ór Wine, eru undir GNU Lesser General Public License, gerð 2.1 eða síðari, ok Widget Sans, gert af Liberation Sans, undir SIL Open Font License 1.1.
+OpenWGT er frjálst forrit undir GNU Affero General Public License, gerð 3 eða síðari (AGPL-3.0-or-later). Eignar myndir þess, hljóð ok gögn eru undir sama leyfi. Þú mátt nota þat, nema af því, deila því ok breyta því at skilmálum þess leyfis. Letrgerðirnar er þat berr hafa eigin leyfi: MS Sans Serif ok Small Fonts, ór Wine, eru undir GNU Lesser General Public License, gerð 2.1 eða síðari, ok Widget Sans, gert af Liberation Sans, undir SIL Open Font License 1.1.
 
 ## Widget Workshop
-Widget Workshop er (c) Maxis, ok nafn þess er vörumerki eigenda sinna. OpenWGT er óopinbert verk, eigi gert, samþykkt né stutt af Maxis eða Electronic Arts, ok í því er ekki af gögnum ins forna leiks. Til at nota myndir ok hljóð ins forna leiks þarftu eigin skífu.
+Widget Workshop er (c) Maxis, ok nafn þess er vörumerki eigenda sinna. OpenWGT er óopinbert verk, eigi gert, samþykkt né stutt af Maxis eða Electronic Arts, ok í því er ekki af gögnum ins forna leiks. Til at nota myndir ok hljóð ins forna leiks þarftu eigna skífu.
 
 Þökk öllum er gerðu inn forna leik, ok öllum er halda honum á lífi.

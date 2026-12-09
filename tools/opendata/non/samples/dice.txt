@@ -76,4 +76,4 @@ label t3 0 "at kasta teningunum."
 part t4 TxLb 16 370
 label t4 0 "Kasta 7, þá er þér fagnat!"
 part t5 TxLb 16 387
-label t5 0 "Hald R at kasta optar."
+label t5 0 "Halt R at kasta optar."
