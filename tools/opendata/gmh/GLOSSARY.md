@@ -16,6 +16,11 @@ References).
   normalized language is an editorial standard (Lachmann's normalization),
   not the speech of one town; it is used here because it is the one form of
   the language with a complete, citable reference description.
+- **Name:** the language calls itself **tiutsch** (Lexer 1,443 diutisch,
+  diutsch adj., "auch tiutsch"; 1,444 diutsch, tiutsch stn. "die deutsche
+  sprache"), the name in the Settings window's list of languages. The
+  help names the other languages by their own names, as that list does
+  (English, svenska, français, ...).
 - **Spelling:** the normalized spelling of Matthias Lexer's dictionaries;
   words are written as Lexer's headwords write them, with these mappings to
   Windows-1252, the game's character set:
