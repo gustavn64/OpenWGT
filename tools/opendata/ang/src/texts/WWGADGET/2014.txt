@@ -1,0 +1,3 @@
+Þes Wiðmetere afandaþ twa rim mid anre axunge:
+Is Rim 1 mare þonne Rim 2?
+Gif hit swa is, he sendeþ ut GEA (1); gif hit swa nis, he sendeþ ut NESE (0).

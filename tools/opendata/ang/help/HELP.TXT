@@ -1,0 +1,733 @@
+title: OpenWGT fultum
+
+= Innung {#contents}
+keywords: innung, fultum, intingan
+
+Wilcume to þam OpenWGT-weorchuse! Ceos ænne intingan her beneoðan, oþþe drep **Getæl** þæt þu word sece.
+
+## Æt fruman
+- [Wilcume to OpenWGT](#welcome)
+- [Þin forme searu: wendel and leohtfæt](#first-widget)
+- [Hu þu þisses fultumes brucst](#using-help)
+
+## Searu wyrcan
+- [Þæt eagþyrl on anre gesihþe](#editor)
+- [Se Steorbox: GA, STAND, Leoht and Sweg](#control-box)
+- [Seo dæla cyst](#tray)
+- [Þa þreo tol: Tæcnend, Sceara and Hand](#tools)
+- [Þæt weorcbred](#worksheet)
+- [Cnottan and wiras](#wires)
+- [Liðu on wirum](#joints)
+- [Hwæt on wire færþ](#values)
+- [Searu gan lætan](#running)
+- [Dæles gesetnessa wendan](#settings)
+
+## Þa dælas
+- [Ealle þa dælas](#parts)
+- [Ætywdælas](#display-parts)
+- [Tiddælas](#timer-parts)
+- [Swegdælas](#sound-parts)
+- [Rimdælas](#number-parts)
+- [Wendeldælas](#switch-parts)
+- [Worddælas](#text-parts)
+- [Oferdælas](#super-parts)
+- [Se Yðsceawere](#oscilloscope)
+- [Sendend and Onfangend](#network-parts)
+
+## Rædelsas
+- [Rædelsas rædan](#puzzles)
+- [Se Sigesceawere](#win-lose)
+- [Agene rædelsas wyrcan](#make-puzzles)
+
+## Gewritu and gemænsumung
+- [Searu healdan and openian](#files)
+- [Þa bysnsearu](#samples)
+- [Searwa hlencan](#links)
+- [Anstandende searu](#standalone)
+- [Agene swegas writan](#recording)
+
+## Bebodtala, cæga and gesetnessa
+- [Þa bebodtala](#menus)
+- [Cæga bebodu](#keys)
+- [Þæt eagþyrl Gesetnessa](#openwgt-settings)
+- [Plegian mid þam disce oþþe butan him](#cd)
+- [Rædas and bota](#tips)
+- [Be OpenWGT](#about)
+
+= Wilcume to OpenWGT {#welcome}
+keywords: wilcume, forespræc, searu, hwæt is
+
+OpenWGT is weorchus searwa. Þu nimst dælas of anre cyste - wendlas, leohtfatu, dægmælu, rimbredu, swegbyman, ænne ligliðere and micle ma - and legst hi on micel æmtig weorcbred and fegst hi togædere mid wirum. Þonne drepst þu **GA**, and þin *searu* wyrþ cwic.
+
+Searu mæg beon swa anfeald swa wendel þe leohtfæt ontent, oþþe swa searolic swa ascungplega, hrædnesse plega oþþe uðwitan fandung þe ylp on þone monan feallan læt. Nis nan woh wise hit to wyrcenne: fanda, drep GA, and loca hwæt gelimpe.
+
+Gif þu wille þe sylfne fandian, hlad ænne þara [rædelsa](#puzzles): ælc is healf geworht searu þe þu fulfremman scealt.
+
+Eart þu niwe her? Onginn mid [þinum forman searwe](#first-widget).
+
+= Þin forme searu {#first-widget}
+keywords: forme searu, lar, onginn, leohtfæt, leohtwendel, leornere
+
+Uton wyrcan leohtfæt þe þu ontendan and adwæscan miht. Hit nimþ embe ane minutan.
+
+## 1. Nim wendel
+On þære [dæla cyste](#tray) ufan drep þæt fæc þe se lytla wendel on stent (þa **Wendeldælas**). Drep þone muscnæp ofer þam **Leohtwendle**, heald hine ofdune, and teoh þone wendel adune on þæt hwite weorcbred. Forlæt hine swa hwær swa þe licige.
+
+## 2. Nim leohtfæt
+Drep þæt fæc þe þæt sceawbred on stent (þa **Ætywdælas**). Teoh þæt **Leohtfæt** on þæt weorcbred, hwæthwega on þa swiðran healfe þæs wendles.
+
+## 3. Feg hi togædere
+Loca georne on þone wendel: he hæfþ lytelne prican on his ecge. Se prica is *cnotta*, þær wiras on sittaþ. Tæcn þærto (se tæcnend wyrþ to handa þe pinn hylt), drep þone muscnæp and teoh. Wir fylgþ þam tæcnende. Teoh hine ofer þæt Leohtfæt: þonne he grene wyrþ, hæfþ he þæs leohtfætes cnottan gemeted. Forlæt hine, and se wir belifþ. Loca on [Cnottan and wiras](#wires) for mare.
+
+## 4. Drep GA
+Drep þone grenan **GA**-cnæp on þære wynstran healfe (oþþe drep Enter). Seo cyst gewit, and þin searu gæþ. Drep þone wendel: þæt leohtfæt lyht! Drep hine eft, and hit acwincþ.
+
+## 5. Drep STAND
+Drep **STAND** (oþþe drep Esc), þonne miht þu eft wyrcan. Eall bið eft geset swa hit æt fruman wæs.
+
+Nu fanda and wend þing: sete [NA-geat](#number-parts) betwux þam wendle and þam leohtfæte, oþþe feg þone wendel to anum [swegdæle](#sound-parts) and anre Swegbyman. Þonne þu hwæt geworht hæbbe þe þe licige, [heald hit](#files).
+
+= Þæt eagþyrl on anre gesihþe {#editor}
+keywords: eagþyrl, sceawbred, endebyrdnes, tolbred, bebodbred
+
+Þæt OpenWGT-eagþyrl hæfþ feower stowa:
+
+- **Þæt bebodbred** ealra ufemest, mid Gewrit, Betung, Cyras and Fultum. Loca on [Þa bebodtala](#menus).
+- **Se Steorbox**, þæt lytle bred ufan on þa wynstran healfe, mid GA, STAND and þam cnæpum Leoht and Sweg. Loca on [Se Steorbox](#control-box).
+- **Seo dæla cyst**, þæt brade bred him onemn, mid þam tolum, þam facum and þam dælum sylfum. Loca on [Seo dæla cyst](#tray) and [Þa þreo tol](#tools).
+- **Þæt weorcbred**, seo micle stow þe þone oþerne dæl þæs eagþyrles fylþ, þær þu wyrcst. Loca on [Þæt weorcbred](#worksheet).
+
+Se Steorbox and seo dæla cyst fleotaþ ofer þam weorcbrede. Gif þu oþer of wege don wille, teoh hit be þam deorcan stæfe on his ufeweardan ecge.
+
+Þonne þu on cnæp oþþe on dæl on þære cyste tæcnest, his nama ætywþ on þam smalan stæfe ufan on þære cyste.
+
+= Se Steorbox {#control-box}
+keywords: steorbox, GA, STAND, leoht, sweg, swige, deorc
+
+Se Steorbox is þæt lytle bred on þam wynstran hwamme ufan.
+
+- **GA** onstyreþ þin searu. Seo dæla cyst gewit þa hwile þe hit gæþ. Seo Enter-cæg deþ þæt ylce. Loca on [Searu gan lætan](#running).
+- **STAND** stilleþ hit and setteþ ælcne dæl eft swa he wæs ær þu GA dræpe. Seo Esc-cæg deþ þæt ylce.
+- **Leoht** (se cnæp mid þam leohtfæte) adwæsceþ þa leoht on þinum weorchuse and ontent hi eft. Butan leohte wyrþ þæt weorcbred deorc, and þa dælas ætywaþ hira nihthiw - eall swa hit gerist to leohtplegan.
+- **Sweg** (se cnæp mid þære swegbyman) stilleþ ealne sweg and lyfþ hine eft: þæs searwes agene swegas and eac þa cnyllas and hwistlunga þæs weorcbredes.
+
+Þu miht þone Steorbox teon swa hwider swa þu wilt be þam deorcan stæfe ufan.
+
+= Seo dæla cyst {#tray}
+keywords: cyst, dæla cyst, fæc, leaf, flanas, dælas niman
+
+Seo dæla cyst hylt ælcne dæl þe þu mid wyrcan miht, todæled on seofon facu. Drep on fæc ufan on þære cyste to openienne hit:
+
+- þæt sceawbred: [Ætywdælas](#display-parts)
+- þæt tidgemet: [Tiddælas](#timer-parts)
+- þæt eare: [Swegdælas](#sound-parts)
+- þæt 1-2-3: [Rimdælas](#number-parts)
+- se wendel: [Wendeldælas](#switch-parts)
+- se stæf A: [Worddælas](#text-parts)
+- þæt tungol: [Oferdælas](#super-parts)
+
+Manig fæc hæfþ ma þonne an leaf. Þa flanas on þam swiðran ende þære cyste wendaþ to þam ærran oþþe to þam æfteran leafe, and þæt rim betwux him segþ þe on hwylcum leafe þu eart.
+
+## Dæl niman
+Drep þone muscnæp ofer dæle on þære cyste and, þa hwile þe þu hine gyt healdest, teoh þone dæl on þæt weorcbred. Forlæt hine þær þær þu hine habban wilt. Gif þu þin mod wendst, lege hine eft on þa cyste.
+
+## Rim and græge dælas
+On gewunelicum searwe miht þu niman swa fela swa þu wilt ælces dæles. On [rædelse](#puzzles) mæg seo cyst feawa ane syllan: lytel rim on dæle segþ þe hu manige þær gyt syndon, and dæl þe græg is, se is ateorod. Gif þu dæl of þam weorcbrede adilgast, gæþ he eft on þa cyste.
+
+## Eall þæt fæc ætgædere
+Gif þa **Eacan** on beoþ on [Cyras > Gesetnessa](#openwgt-settings), ætywþ seo cyst ælc leaf anes fæces ætgædere, an under oþrum, swa þæt þær nane flanas ne beoþ.
+
+= Þa þreo tol {#tools}
+keywords: tol, tæcnend, glof, sceara, ceorfan, hand, styrian
+
+Þa þreo cnæpas on þam wynstran ende þære [dæla cyste](#tray) ceosaþ hwæt seo mus on þam weorcbrede deþ.
+
+## Tæcnend (seo glof)
+Se micla cnæp. Þis tol hæfst þu oftost on handa. Mid him miht þu:
+
+- dælas teon geond þæt weorcbred,
+- fram cnottan teon to wyrcenne wir (loca on [Cnottan and wiras](#wires)),
+- on wir drepan to settenne lið on him (loca on [Liðu on wirum](#joints)),
+- twiwa drepan on dæl to openienne his [gesetnessa](#settings).
+
+## Sceara
+Drep mid þam scearum on dæl, on wir oþþe on lið, and hit bið aweg. Se dæl gæþ eft on þa cyste, and ælc wir þe on him sit gæþ mid. Heald **Shift** ofdune, þonne hæfst þu þa sceara for hwile; forlæt hine, and þu hæfst eft þin tol.
+
+## Hand (seo opene hand)
+Teoh mid þære handa swa hwær swa þu wilt to scufenne *eall* þæt searu ofer þæt weorcbred - ælc dæl, wir and lið færþ ætgædere. Heo ne mæg þin searu of þam sceawbrede ascufan. Heald **Ctrl** ofdune, þonne hæfst þu þa hand for hwile; þis deþ eac þa hwile þe þæt searu gæþ.
+
+Gif þu dæl of þære cyste nimst, GA drepst oþþe gewrit openast, hæfst þu eft þone Tæcnend.
+
+= Þæt weorcbred {#worksheet}
+keywords: weorcbred, weorcstow, grund, ceosan, scinan, adilgian, undon
+
+Þæt weorcbred is seo micle stow þær þu wyrcst. Nis þær nan net of strican: dælas standaþ þær þær þu hi forlætst, and hi magon ofer oþrum licgan. Dæl þe þu on drepst cymþ foreweard.
+
+## Hwæt under þam tæcnende is
+Ne þearft þu drepan to ceosenne hwæt. Swa hwæt swa under þam tæcnende is - dæl, wir oþþe lið - þæt scinþ, and on þæt doþ seo **Delete**-cæg and þa sceara. Dæl hæfþ grenne rand, wir wyrþ þiccra.
+
+## Undo
+**Betung > Undo** (Ctrl+Z) nimþ eft þæt æftemeste þæt þu dydest: styrunge, feginge, adilgunge, gesetnesse wendinge and swa forð. Þær is an stæpe to undonne; gif þu Undo oþre siþe ceosest, cymþ seo wending eft.
+
+## Clænsian
+- **Betung > Clænsa weorcbred** deþ ælcne dæl and wir aweg.
+- **Betung > Do aweg ealle wiras** deþ ælcne wir aweg, ac healt þa dælas.
+- **Betung > Do aweg ealle liðu** gerihteþ ælcne wir.
+- **Betung > Gefeg weorcbred...** styreþ þa dælas near togædere, þæt þin searu on læssan sceawbred becume. Þu ceosest þæs sceawbredes micelnesse.
+
+On [rædelse](#puzzles) belifaþ þa belocenan dælas and wiras on stowe þurh ealle þas.
+
+## Grundas
+Seo **Cyras**-bebodtalu hæfþ feower grundas for þin weorcbred: Anfeald, Isene yða, Gehlyd and Style. Þa fagan habbaþ rand pipena ymbe þa ecge. Se grund bið gehealden mid þinum searwe.
+
+= Cnottan and wiras {#wires}
+keywords: cnotta, wir, fegan, ingang, utgang, pinn, gefeg, toscead
+
+Dælas sprecaþ him betweonan þurh wiras. Ælc wir ligþ betwux twam *cnottum*, þam lytlum pricum on þara dæla ecgum.
+
+## Ingangas and utgangas
+Ælc cnotta is oþþe **utgang**, þær dæl hwæt ut sent, oþþe **ingang**, þær dæl hwæt in nimþ. Wir ligþ æfre fram utgange to ingange. Leohtwendel, to bysne, hæfþ anne utgang; leohtfæt hæfþ anne ingang. On dæles [gesetnessa eagþyrle](#settings) miht þu his biliþ geseon mid his cnottum gemearcodum.
+
+## Wir wyrcan
+Mid þam Tæcnende tæcn on æmtigne cnottan: se tæcnend wyrþ to handa þe pinn hylt. Drep þone muscnæp and teoh. Se niwa wir is read þa hwile þe his oþer ende on lyfte hangaþ. Teoh þone tæcnend ofer oþerne dæl: se wir hleapþ to þæs dæles nyhstan æmtigan cnottan þæs rihtan cynnes and wyrþ grene. Forlæt hine, þonne bið he gefeged. Gif þu hine ofer idelre stowe forlætst, gæþ se wir to nahte.
+
+## An wir on cnottan
+Ælc cnotta hylt ænne wir ana. Gif þu wilt þæt an utgang to twam stowum oþþe ma fare, nim [Toscead](#switch-parts): hit sent þæt þe in cymþ to ælcum his utganga.
+
+## Wir styrian
+Drep on cnottan þe gyt wir hæfþ, þonne nimst þu þone ende þæs wires up. Lege hine on oþerne æmtigne cnottan, þonne bið he þær gefeged. Gif þu hine elles hwær forlætst, springþ he eft.
+
+## Wir adilgian
+Drep on hine mid þam scearum, oþþe tæcn on hine and drep **Delete**. **Betung > Do aweg ealle wiras** deþ hi ealle aweg. Gif þu dæl adilgast, adilgast þu eac þa wiras þe on him sittaþ.
+
+Þu miht eac [liðu](#joints) on wir settan, þæt þin searu clæne sy. Hwæt wir bireþ, þæt is gesæd on [Hwæt on wire færþ](#values).
+
+= Liðu on wirum {#joints}
+keywords: lið, byge, hwamm, gerihtan
+
+Wir ne þearf beon riht strica. Drep swa hwær swa þu wilt on wir mid þam Tæcnende, and *lið* (lytel deorc feowerscyte prica) ætywþ þær; heald þone cnæp ofdune and teoh hit þider þær þu þone hwamm habban wilt. Ælc drepe on wire ecþ oþer lið.
+
+- To styrigenne lið, teoh hit.
+- To adilgienne hit, drep on hit mid þam scearum, oþþe tæcn on hit and drep **Delete**.
+- To gerihtenne ealle wiras ætgædere, ceos **Betung > Do aweg ealle liðu**.
+
+Liðu belifaþ þær þær þu hi settest, þonne þu dæl styrast; forþi wilt þu wenunga, æfter þam þe þu dælas styredest, eac þa liðu clænsian. Seo Hand and Gefeg weorcbred styriaþ hi mid eallum oþrum.
+
+= Hwæt on wire færþ {#values}
+keywords: weorþ, tacn, on, of, gea, nese, soð, leas, rim, sweg
+
+Þreo cynn þinga faraþ on wirum.
+
+## On and of
+Wendlas, cæga, gatu and manige oþre dælas sendaþ ut anfeald **ON oþþe OF**. Þu gesihst hit eac gehaten GEA and NESE, oþþe SOÐ and LEAS: hit is þæt ylce þing. Þær þær rim behofaþ, telþ ON swa 1 and OF swa 0.
+
+## Rim
+Rimdælas, slideras, dægmælu and uðwitan dælas sendaþ ut **rim**, eac rim læssan þonne 0 and rim mid pricum. Þonne dæl wile ON oþþe OF, telþ ælc rim butan 0 swa ON, and 0 swa OF. Swa miht þu rim gerihte on Leohtfæt fegan: hit lyht for ælcum rime butan 0.
+
+## Swegas
+Swegdælas, swa swa þa Deora stefna oþþe se Swegwritere, sendaþ ut **sweg**. Sweg bið gehyred ana þonne he to [Swegbyman](#sound-parts) becymþ. On wege he mæg faran þurh Toscead, Wendere oþþe Swegbregdere.
+
+## Hwænne þing gelimpaþ
+Dælas sceawiaþ hira ingangas ealne weg þa hwile þe þæt searu gæþ, swa þæt ælc wending færþ þurh þæt searu swiðe hraþe. Sume dælas, swa swa se Ecere, behofiaþ lytle hwile ær þan þe hi hira andsware findaþ.
+
+= Hu searu gæþ {#running}
+keywords: gan, GA, STAND, yrnan, onginnan, stillan, plegan
+
+Drep **GA** (oþþe Enter) to onginnenne þin searu, and **STAND** (oþþe Esc) to stillenne hit.
+
+## Þa hwile þe hit gæþ
+- Seo dæla cyst bið behyd, and þu ne miht dælas styrian, fegan ne adilgian.
+- Þu miht þa dælas *brucan*: drep wendlas, cæga and cnæpas, teoh þone cnæp þæs Slideres, writ on þam Rimcægum, drep þa flanas þæs Rimes þreora stafa, and swa forð.
+- Dægmælu tellaþ, Tidslegas sleaþ, swegas hlynnaþ, and þa uðwitan dælas doþ hira fandunga.
+- Heald **Ctrl** ofdune and teoh, þonne scufst þu eall þæt searu.
+- Manig þing on þam bebodtalum bið græg oþ þæt þu STAND drepst.
+
+## Þonne hit stent
+STAND bringþ ælcne dæl eft swa he wæs ær GA: Rimeras gaþ eft to 0, wendlas to hira forman stede, and Stricwriteras beoþ geclænsode. Þin searu is gearu to gande eft.
+
+Se [Sigesceawere](#win-lose) mæg searu stillan be him sylfum.
+
+= Dæles gesetnessa wendan {#settings}
+keywords: gesetnessa, eagþyrl, drep twiwa, cyras, Doc, timbrunge ræd, gecynd
+
+Manige dælas magon beon gesette to dondenne on mislice wisan: þæs Tidsleges hrædnes, þæt deor þæra Deora stefna, þa word on þam Bodungbrede.
+
+## Þa gesetnessa openian
+Þa hwile þe þæt searu ne gæþ, drep **twiwa** on þone dæl mid þam Tæcnende. His gesetnessa eagþyrl bið geopenod. (Drep twiwa on þone dæl sylfne, na on wir þe ofer him ligþ.) On hrinendum sceawbrede heald þinne finger stille on þam dæle sume hwile.
+
+Þæt eagþyrl ætywþ:
+
+- þæs dæles biliþ, mid his cnottum, and hwæt he ut sent,
+- spræcbelg þe þe segþ hwæt se dæl deþ,
+- þæs dæles agene cyras: cnæpas, tala and cysta to writenne on.
+
+Drep **Sy swa** to healdenne þine wendinga, oþþe **Forlæt** to lætenne þone dæl swa swa he wæs.
+
+## Se Doc-cnæp
+On þæs spræcbelges hwamme sit þæs weorchuses uðwita, Doc. Drep on hine, þonne gesihst þu *timbrunge ræd*: geþoht be sumum þinge to wyrcenne mid þam dæle. Drep on hine eft to rædenne eft hwæt se dæl deþ.
+
+= Ealle þa dælas {#parts}
+keywords: dælas, searu, dæla talu
+
+Her syndon þa seofon facu þære [dæla cyste](#tray) and hwæt on him is:
+
+- [Ætywdælas](#display-parts): Leohtfæt, Bleomengung, Stricwritere, Biliþweorpere, Þreora stafa ætywend, Tyn stafa ætywend, and, gif þa eacan on beoþ, se [Yðsceawere](#oscilloscope).
+- [Tiddælas](#timer-parts): Rimdægmæl, Tidgemet, Tidslege.
+- [Swegdælas](#sound-parts): Swegwendel, Deora stefna, Mislice swegas, Swegbyme, Stefnforca, Swegwritere, Swegbregdere.
+- [Rimdælas](#number-parts): Rimcæga, Rim þreora stafa, Rimere, Lytel rim þreora stafa, Slidere, Ecere, Wanere, Manigfealdere, Dælere, Peninghlot, Hlotrimwyrhta, Eallrimere, Wiðmetere, Rimcræftas, Bradnes/Rum, Awendere, and þa AND-, OÐÞE-, AWÞER- and NA-gatu.
+- [Wendeldælas](#switch-parts): Leohtwendel, Cægþrycc, Muscnæp, Musfyrlenmetend, Ontendere, Wendere, and Toscead on twa, on þreo and on feower.
+- [Worddælas](#text-parts): Writ, Ærendtalu, Bodungbred and tyn Clifmearca.
+- [Oferdælas](#super-parts): Sigesceawere, Wagiend, Hefignescofa, Ligliðere, Heorte, Sunnan hwyrfel, and, gif þa eacan on beoþ, se [Sendend and se Onfangend](#network-parts).
+
+Ælc dæl eac sylf segþ hwæt he is: drep twiwa on hine on þam weorcbrede and ræd his [gesetnessa eagþyrl](#settings).
+
+= Ætywdælas {#display-parts}
+keywords: ætywan, leohtfæt, leoht, bleomengung, bleo, stricwritere, stric, biliþweorpere, biliþ, þreora stafa ætywend, tyn stafa ætywend, yðsceawere
+
+Þæt fæc mid þam sceawbrede on his biliþe. Þas dælas ætywaþ hwæt þin searu deþ.
+
+## Leaf 1
+- **Leohtfæt** - lyht þonne his ingang is ON oþþe ænig rim butan 0.
+- **Bleomengung** - an micel gebleod prica. Sete rim fram 0 oþ 100 on hire readan, grenan and hæwenan ingang, and þu miht fulneah ælc bleo mengan.
+- **Stricwritere** - writ stric þe ætywþ hu an rim wendeþ on tide. Þu ceosest hwilce rim he ætywþ and hu lange se stric læst; ON on his æfteran ingange clænsaþ hine.
+- **Biliþweorpere** - ætywþ biliþ of anum of six biliþheapum. Send in biliþes rim, and hit bið ætywed.
+
+## Leaf 2
+- **Þreora stafa ætywend** - ætywþ rim butan pricum fram -99 oþ 999. Read X segþ þæt þæt rim þær nan rum næfþ.
+- **Tyn stafa ætywend** - ætywþ micel rim and rim mid pricum, oþ tyn stafas.
+- **Yðsceawere** - gif þa [eacan](#openwgt-settings) on beoþ: writ twegen ingangas swa strican þe æfre forþ faraþ. Loca on [Se Yðsceawere](#oscilloscope).
+
+Ræd: þa hwile þe þu timbrast, feg ætywdæl to swa hwilcum utgange swa þu wilt, and þu gesihst hwæt se dæl sent. Loca eac on [Rimdælas](#number-parts) and [Worddælas](#text-parts).
+
+= Tiddælas {#timer-parts}
+keywords: tid, tima, dægmæl, rimdægmæl, tidgemet, tidslege, slege
+
+Þæt fæc mid þam Tidgemete on his biliþe.
+
+- **Rimdægmæl** - ætywþ þa tid of þæs rimsearwes dægmæle, on 12 tida oþþe on 24 tida. Hit mæg ut sendan þa bearhtmas, þa minutan oþþe þa tida.
+- **Tidgemet** - meteþ hu lange þing beoþ. Hit hæfþ GA-ingang and STAND-ingang on his sidan, and NAHT-ingang ufan. Hit mæg ut sendan bearhtmas, minutan, oþþe anfeald ON þa hwile þe hit gæþ.
+- **Tidslege** - sent ut scortne ON-slege on ælcum slege, fram 1 oþ 120 slegum on minutan. Feg hine to Rimere to rimenne bearhtmas, oþþe to swegdæle for timpanan slegum.
+
+Loca eac on [Rimdælas](#number-parts) for þone Rimere, and on [Swegdælas](#sound-parts).
+
+= Swegdælas {#sound-parts}
+keywords: sweg, swegbyme, gehlyd, deora stefna, mislice swegas, stefnforca, swegwritere, swegbregdere, swegwendel, hlystend, handa slege
+
+Þæt fæc mid þam eare on his biliþe. Gemune: swegas beoþ gehyrde ana þonne hi to **Swegbyman** becumaþ.
+
+## Leaf 1
+- **Swegwendel** - wyrþ ON þonne he hlud sweg gehyrþ þurh þinne hlystend, swa swa handa slege, and belifþ on oþ þæt þæt searu stent. Þu miht settan hu scearp his eare sy.
+- **Deora stefna** - þonne his ingang wyrþ on, sent he ut hund, catt, hana oþþe cu.
+- **Mislice swegas** - þæt ylce, mid tyn swegum to ceosenne, swa swa dyne, cluggan, handa slege oþþe geacas sang.
+- **Swegbyme** - pleagaþ ælcne sweg þe hire tocymþ. Send hire rim ma, and heo singþ stefne swa manigra Hz (440 is se A-sweg to þam þe gleomenn hira hearpan gerihtaþ).
+
+## Leaf 2
+- **Stefnforca** - sent ut scortne, hlutorne sweg ælce siþe þe his ingang wyrþ on. Þu ceosest þone sweg.
+- **Swegwritere** - pleagaþ eft sweg þe þu sylf write oþþe of .WAV-gewrite hlode. Loca on [Þine agene swegas writan](#recording).
+- **Swegbregdere** - wendeþ sweg þe þurh hine færþ: hyrran, deopran oþþe underbæc.
+
+Þære Swegbyman sweg and þæs weorchuses agen gehlyd magon beon geswigode mid þam Sweg-cnæpe on þam [Steorboxe](#control-box). Loca eac on [Hwæt on wire færþ](#values).
+
+= Rimdælas {#number-parts}
+keywords: rim, rimcræft, rimcæga, rim þreora stafa, rimere, slidere, ecere, wanere, manigfealdere, dælere, peninghlot, hlot, eallrimere, wiðmetere, rimcræftas, bradnes, rum, awendan, awendere, gatu, and-geat, oþþe-geat, awþer-geat, na-geat
+
+Þæt fæc mid 1-2-3 on his biliþe. Hit is þæt mæste fæc, mid fif leafum.
+
+## Leaf 1: rim in
+- **Rimcæga** - writ rim in þa hwile þe þæt searu gæþ. Heo mæg þæt rim behydan, for digolum wordum.
+- **Rim þreora stafa** - sent ut rim fram 0 oþ 999. Drep þa flanas ofer and under þam stafum to wendenne hit, ge eac þa hwile þe þæt searu gæþ.
+- **Rimere** - telþ an ælce siþe þe his ingang wendeþ, and sent ut þæt getel.
+- **Lytel rim þreora stafa** - lytel dæl þe æfre sent þæt ylce rim, fram 0 oþ 999. Þu setst hit on his gesetnessum.
+- **Slidere** - teoh his cnæp, oþþe drep his flanas, to sendenne ut rim of þam fæce þe þu ceosest.
+
+## Leaf 2: rimcræft
+- **Ecere** - ecþ his twegen ingangas togædere.
+- **Wanere** - nimþ þæt ufere rim of þam rime on þære sidan.
+- **Manigfealdere** - manigfealdaþ his twegen ingangas.
+- **Dælere** - dælþ þæt rim on þære sidan mid þam uferan rime. Dælan mid 0 tobrycþ hine.
+
+## Leaf 3: hlot and wiðmeting
+- **Peninghlot** - wyrpþ pening þonne his ingang is ON: 1 for heafod, 0 for tægl.
+- **Hlotrimwyrhta** - ceosþ rim þe nan man ne mæg wenan, of þam fæce þe þu ceosest.
+- **Eallrimere** - sceawaþ ælc rim þe him bið sended and gifþ hira ealra getel, hira middel, þæt mæste oþþe þæt læste.
+- **Wiðmetere** - wiðmet þæt rim on þære sidan wiþ þæt ufere rim (gelic, ungelic, mare, læsse...) and sent ut GEA oþþe NESE.
+
+## Leaf 4: rimcræft and uðwitigung
+- **Rimcræftas** - feowerscyte wyrttruma, rim mid him sylfum gemanigfealdod, ealle rim fram 1 oþ him gemanigfealdod, sinus, cosinus, tangens, oþþe rim ofdune gebroht to fullum rime.
+- **Bradnes/Rum** - seo bradnes feowerscytes bredes oþþe hringes, oþþe þæt rum feowerscytre cyste oþþe þoþres, of sidan lenge oþþe of þære lenge fram middan to ecge.
+- **Awendere** - awent Fahrenheit to Celsius, fet to metrum, pund to kilogrammum, and eft.
+
+## Leaf 5: gatu
+Gatu wyrcaþ mid GEA and NESE (ON and OF). Ælc rim butan 0 telþ swa GEA.
+
+- **AND-geat** - GEA ana þonne begen ingangas beoþ GEA.
+- **OÐÞE-geat** - GEA þonne huru an ingang is GEA.
+- **AWÞER-geat** - GEA þonne an ingang ana is GEA.
+- **NA-geat** - wendeþ GEA to NESE and NESE to GEA.
+
+Loca eac on [Ætywdælas](#display-parts) to ætywenne þine andswara, and on [Wendeldælas](#switch-parts).
+
+= Wendeldælas {#switch-parts}
+keywords: wendel, leohtwendel, cægþrycc, cæg, cægbred, muscnæp, fyrlen, ontendere, wendere, toscead
+
+Þæt fæc þe hæfþ leohtwendel on his læppan. Her sindon þa dælas þe þu mid wealdest þinum searwe, and eac þa dælas þe wiras wissiaþ.
+
+## Leaf 1: to wealdenne
+- **Leohtwendel** - drep hine, and he wendeþ betwux ON and OF. Þu cyst hwæþer he onginne on ON oþþe on OF.
+- **Cægþrycc** - ON þa hwile þe his cæg on þam cægbrede bið adune gehealden. Þu cyst þone stæf oþþe þone rimstæf; gif þu hine mid þære muse drepst, þæt gæþ eac.
+- **Muscnæp** - ON þa hwile þe cnæp on þære muse bið adune gehealden, ahwær on þam eagþyrle.
+- **Musfyrlenmetend** - meteþ on cm hu feor seo mus færþ þa hwile þe þu cnæp adune healdest.
+- **Ontendere** - scuf hine æne, and he wyrþ ON, and bið swa oþ þæt þæt searu ætstent.
+
+## Leaf 2: to wissienne
+- **Wendere** - twegen ingangas, an utgang, and an ingang ufan. Gewunelice gæþ se ufera ingang þurh; send ON on þone ingang ufan, and þonne gæþ se niþera þurh.
+- **Toscead on twa**, **Toscead on þreo**, **Toscead on feower** - hi sendaþ swa hwæt swa in cymþ (ON/OF, rim oþþe sweg) ut on ælcum utgange. Forþon þe [ælc cnotta hylt anne wir ana](#wires), mid þissum fet an dæl manige oþre.
+
+= Worddælas {#text-parts}
+keywords: word, writ, ærendtalu, bodungbred, clifmearc, oferwrit, frætwung
+
+Þæt fæc þe hæfþ þone stæf A on his læppan.
+
+## Leaf 1
+- **Writ** - nama oþþe sum word on þinum searwe, on lytlum oþþe on miclum stafum. Hit næfþ nænne cnottan.
+- **Ærendtalu** - hylt feower ærendu. Send in 1, 2, 3 oþþe 4 to ætywenne þæt ærende, 0 to ætywenne nan.
+- **Bodungbred** - ætywþ lengre ærende þe þu sylf writst, þa hwile þe his ingang bið ON.
+
+## Leaf 2 oþ 4
+- **Clifmearca** - tyn anlicnessa þe þin searu fægriaþ, and naht elles. Hi ne beoþ to nanum þinge gefegde.
+
+Rædelsas brucaþ Writa and Bodungbreda to sellenne þe hira lare. Loca on [Rædelsas rædan](#puzzles).
+
+= Oferdælas {#super-parts}
+keywords: oferdælas, uðwitigung, sige, lyre, sigesceawere, wagiend, hefignescofa, ligliðere, heorte, sunnan hwyrfel, tungol, fandung
+
+Þæt fæc þe hæfþ tungol on his læppan: þæs uðwitan weorchus, and se dæl þe plegan geendaþ.
+
+## Leaf 1
+- **Sigesceawere** - abit oþ þæt his ingang becume to his gemearce, and þonne læt hlynnan Siges sweg oþþe Lyres sweg and gestilleþ þæt searu. Loca on [Se Sigesceawere](#win-lose).
+- **Wagiend** - ongynþ to wagienne þonne his ingang wyrþ ON. Wend his lengþe and þa hefignesse, and loca hu seo wagung wendeþ; he mæg ut sendan hu lange an wagung læst, oþþe ON ælce siþe þe he færþ þurh þone middel.
+- **Hefignescofa** - þonne his ingang wyrþ ON, he læt feallan feþer, ylp oþþe þoðer of þære heahþe þe þu cyst, on þam tungle þe þu cyst, and wyrþ ON þonne hit to grunde cymþ.
+- **Ligliðere** - scyt þoðer þonne his ingang wyrþ ON. He mæg ut sendan þæt fyrlen, þa heahþe, þa swiftnesse, oþþe ON þonne se þoðer to grunde cymþ. He rimþ on m and on km/h.
+
+## Leaf 2
+- **Heorte** - beateþ swa swa þæs deores heorte þe þu cyst, fram lytelre mys oþ ylp. Heo sendeþ ON æt ælcum slege, oþþe hu oft heo slihþ on minutan, oþþe hu hefig seo heorte is.
+- **Sunnan hwyrfel** - ceos tungol, and he sendeþ ut sum þing be him swa swa rim: his micelnesse, þa lengþe his dæges oþþe his geares, his fyrlen fram þære Sunnan, and ma.
+
+## Leaf 3
+Gif þa [eacan](#openwgt-settings) beoþ on, hæfþ an æftemest leaf twegen OpenWGTes agene dælas: þone **Sendend** and þone **Onfangend**, þe lætaþ searu sprecan him betweonan ofer þæt nett. Loca on [Sendend and Onfangend](#network-parts).
+
+Ræd: an [Awendere](#number-parts) awent þæs Ligliðeres m on fet.
+
+= Se Yðsceawere {#oscilloscope}
+keywords: yðsceawere, sceawere, line, yð, feowerscyte yð, tacn, stille, healdan, tidmæl, gemære
+
+Dæl þe is OpenWGTes agen, na þæs ealdan Widget Workshop: he writ þæt þe on his twegen ingangas gæþ swa twa linan þe forð faraþ þa hwile þe þæt searu gæþ, swa swa þæt sceawbred soþes yðsceaweres. He is se æftemesta þara [Ætywdæla](#display-parts) þa hwile þe þa [eacan](#openwgt-settings) beoþ on.
+
+- **A** (geolo) and **B** (hæwen) - feg rim oþþe ON/OF tacn to him. Rim stigaþ and feallaþ; ON/OF tacn bið gewriten swa feowerscyte yð, A-es ofer B-es.
+- **Se niþemesta ingang** - ON hylt þa anlicnesse stille, þæt þu hi sceawian mæge; OF læt hi forð faran.
+- **Se utgang** - sendeþ ut þæt þe on A gæþ, þæt þu mæge þone Yðsceawere settan on middum wire.
+
+Na swa swa se [Stricwritere](#display-parts), ne wyrþ he næfre full: syþþan seo line becymþ to þære swiðran healfe, glit seo anlicnes to þære wynstran, and se ealdesta dæl gæþ of þam sceawbrede. Drep eft GA, and þæt sceawbred bið æmtig.
+
+## Gesetnessa
+- **Rimgemæru** - **Be him sylfum** gefegþ þæt gemære to þam rimum (þæt sceawbred ætywþ þæt hyhste and þæt niþemeste rim on his hyrnum). Ceos **Fram** and writ twa rim, þæt þæt gemære stille stande; rim þe him buton beoþ standaþ æt þære ecge.
+- **Tide gemet** - hu swiftlice þa linan faraþ: æt **1×** færþ seo anlicnes ænne prican on ælcum slege (60 on anum bearhtme), æt **8×** ænne prican æfter eahta slegum, swa þæt heo ætywþ eahta siþum swa micle tide.
+- **Prican ana** - writ ænne prican for ælcne slege, na tosomne gefegde linan.
+
+Ræd: feg Tidslege to B and Hlotrimwyrhtan to A, and loca hu þa rim wendaþ æt ælcum slege.
+
+= Sendend and Onfangend {#network-parts}
+keywords: sendend, onfangend, nett, ryne, rynenama, freond, feorr, ærendraca, bysig, leoht, digolnes
+
+Twegen dælas þe sindon OpenWGTes agene, na þæs ealdan: hi lætaþ searu sprecan him betweonan ofer þæt nett, fram anum rimsearwe to oþrum. Hi sindon on þam æftemestan leafe þara [Oferdæla](#super-parts) þa hwile þe þa [eacan](#openwgt-settings) beoþ on.
+
+- **Sendend** - sendeþ þæt þe to him gefegd is, ON/OF tacn, rim oþþe biliþ, to ælcum Onfangende þe hæfþ þone ylcan rynenaman. He sendeþ þonne þu GA drepst, and siþþan ælce siþe þe his ingang wendeþ. Sweg ne sendeþ naht.
+- **Onfangend** - sendeþ ut þæt þæt his Sendend sendeþ. Oþ þæt hwæt cume, and æfter þam þe se Sendend gewit, he sendeþ OF and 0.
+
+## Rynenaman
+Ælc niwe Sendend oþþe Onfangend underfehþ rynenaman of þrim hlotwordum, swa swa *cat-sun-oak*, and ætywþ hine on his ætywnesse. Drep twiwa on þone dæl hine to geseonne oþþe to wendenne, oþþe drep **Hlot** for niwne. Sege þone naman freonde: Onfangend mid þam naman on his searwe underfehþ þæt þæt þin Sendend sendeþ. Nama hæfþ oþ 20 stafa, rimstafa and strica; micle stafas weorþaþ lytle, and idele stowa weorþaþ strican.
+
+## Þæt leoht
+- græg: na gefegd (nan nett, oþþe he fandaþ eft);
+- read: gefegd, ac nan man on þære oþre healfe;
+- geolo: seo oþer healf is þær, ac hire searu stent stille;
+- grene: þære oþre healfe searu gæþ.
+
+Sendendes leoht ætywþ his Onfangendas: grene sona swa hira an gæþ. An Sendend mæg sprecan to manigum Onfangendum, ac an ryne hæfþ ænne Sendend ana on ane tid: se oþer ætywþ **BYSIG** and nimþ his stede þonne se forma gewit.
+
+## God to witenne
+- Þa dælas gefegaþ hi sona swa þæt searu open bið, and forlætaþ eft þonne hit belocen bið, þonne se dæl adilgod bið, oþþe þonne his rynenama wendeþ.
+- Hwæt færþ ofer þæt nett: se rynenama, hwæþer ælc searu gæþ, and þæt þæt se Sendend sendeþ. Naht elles be þe oþþe be þinum searwe, and se ærendraca betwux him ne hylt naht.
+- Ælc þe rynenaman cann mæg sendan to him oþþe hlystan, forþy ne send þu digolnessa, and ceos niwne naman mid **Be hlote** gif fremde men cumaþ to.
+- Se ealda Widget Workshop ne cann þas dælas: he openaþ searu þe hi hæfþ, ac butan him.
+
+= Rædelsas rædan {#puzzles}
+keywords: rædels, rædelsas, hlad rædels, fandung, aræd, belocen
+
+Rædels is searu þe nis eallunga geendod. Þin weorc is þæt þu hit geendige.
+
+## Rædels to hladenne
+Ceos **Gewrit > Hlad rædels...**. Ceos rædels of þære tæle and drep **Sy swa** (oþþe drep twiwa on hine). Rædelsas þe þu ær arædde hæfst habbaþ **+** beforan hira naman. **Forgit arædde rædelsas** nimþ ealle þa mearca aweg, þæt þu mæge niwe onginnan.
+
+## Hu rædels gæþ
+- **Seo lar is on þam weorcbrede**, gewriten on Writum and Bodungbredum. Ræd hi ærest!
+- **Sume dælas and wiras sindon belocene.** Hi ne lyhtaþ under þam Tæcnende, and þu ne miht hi styrian, ceorfan ne eft fegan. Hi sindon dæl þæs rædelses.
+- **Seo cyst mæg beon gemetgod.** Lytel rim on dæle on þære cyste segþ hu manige þu giet niman most; græga dæla ne mæg man brucan. Gif þu dæl adilgast, he cymþ eft to þære cyste.
+- **Sigesceawere demþ.** Þonne þin searu deþ þæt þæt se rædels bit, læt se [Sigesceawere](#win-lose) hlynnan his Siges sweg, gestilleþ þæt searu and mearcaþ þone rædels swa arædne.
+
+## Eft onginnan
+**Gewrit > Hwyrf eft** set þone rædels eft swa he wæs þa þu hine hlode.
+
+## Þin weorc to healdenne
+**Gewrit > Heald swa...** hylt þin weorc swa gewunelic searu: þa locu and þære cyste gemearc beoþ afyrred, and hit nis na leng rædels. Wilt þu wyrcan agene rædelsas? Loca on [Agene rædelsas wyrcan](#make-puzzles).
+
+= Se Sigesceawere {#win-lose}
+keywords: sige, lyre, sigesceawere, gestillend, plegan ende, ende, gemearc
+
+Se Sigesceawere, on þam fæce [Oferdælas](#super-parts), læt searu geendian be him sylfum. He hæfþ ænne ingang.
+
+On his gesetnessum þu cyst hwæs he abit:
+
+- **Sige þonne hit is: Soð oþþe Leas** - he abit oþ þæt his ingang sy ON (oþþe OF).
+- **Sige oþþe lyre þonne hit is:** gelic, ungelic, mare þonne, læsse þonne, mare oþþe gelic, oþþe læsse oþþe gelic **þam rime** þe þu writst.
+
+and hwæt he læt hlynnan:
+
+- **Siges sweg** - bliþe ende. On rædelse he mearcaþ þone rædels swa arædne.
+- **Lyres sweg** - unrot ende, þonne seo tid oþþe þa fandunga ateoriaþ.
+
+Sona swa his ingang to þam gemearce becymþ, ætywþ se Sigesceawere his styrigende biliþ, læt his sweg hlynnan and gestilleþ þæt searu.
+
+Þu miht settan ma þonne ænne on an searu: ænne mid Siges swege, þe abit þære rihtan andsware, and oþerne mid Lyres swege, þe behylt Tidgemet, to plegan ongean þa tid.
+
+= Agene rædelsas wyrcan {#make-puzzles}
+keywords: rædels wyrcan, wyrhta, loc, belucan, gemearc, cyste getæl, rimcægbred
+
+Ælc searu mæg weorþan rædels for freond. Timbra þa dælas þæs searwes þe gegifene beon sceolon, writ þa lare on Writum oþþe on Bodungbrede, and do to [Sigesceawere](#win-lose) þe segþ hwonne hit aræd bið. Þonne:
+
+- **Beluc dælas and wiras.** Sete þone Tæcnend ofer dæl oþþe wir and drep **L**. Nu is he belocen: man ne mæg hine na leng styrian, ceorfan ne eft fegan. (Betung > Undo nimþ þæt loc eft aweg.)
+- **Gemetga þa cyste.** Sete þone Tæcnend ofer dæl on þære cyste, oþþe ofer ænne þæs cynnes on þam weorcbrede, and drep **+** oþþe **-** on þam rimcægbrede. Se forma + on ungemetgodum dæle set hine to 0 (nan to nimanne); ælc oþer + sylþ ænne ma. Gif þu drepst - under 0, bið he eft ungemetgod.
+- **Heald hit** mid Gewrit > Heald swa... Þa locu and þa gemearc beoþ mid him gehealden, and cumaþ eft þonne þin freond þæt gewrit openaþ.
+
+Searu þe of gewrite geopenod bið ne bið geteald to þam rædelsum þe mid OpenWGT cumaþ, forþy ne deþ his Siges sweg nænne + on þære rædelsa tæle - ac se Sigesceawere geendaþ þone plegan swa þeah.
+
+= Searu healdan and openian {#files}
+keywords: healdan, openian, niwe, hwyrfan eft, gewrit, wgt, hladan, lecgan
+
+Searu beoþ gehealden swa **.wgt**-gewritu, þæt ylce cynn þe se ealda Widget Workshop wyrcþ, forþy faraþ searu on ægþerne weg.
+
+- **Gewrit > Niwe** sylþ þe æmtig weorcbred.
+- **Gewrit > Opena...** openaþ gehealden searu.
+- **Gewrit > Heald** hylt þin searu eft under his naman. Æt þam forman siþe hit acsaþ æfter naman.
+- **Gewrit > Heald swa...** hylt hit under niwum naman.
+- **Gewrit > Hwyrf eft** gæþ eft to þam þe þu æt nyhstan heolde.
+
+Gif þin searu is to wide tostenced for lytlum sceawbrede, mæg Heald beodan þæt hit his dælas near tosomne styrige, þæt þine freond þe habbaþ þa Macintosh-fadunge Widget Workshopes hit eac openian magon. Þu miht þone lytlan feld mearcian, þæt þin andswaru gehealden sy.
+
+## Gewrit lecgan
+Þu miht eac teon .wgt-gewrit of þinum rimsearwe on þæt OpenWGT-eagþyrl, hit to openienne.
+
+## On nettsceawere
+On nettsceawere wyrcaþ Opena and Heald mid þæs nettsceaweres agenum horde. **Gewrit > Heald and læd ut** sylþ þe þin searu swa gewrit to healdenne, and **Gewrit > Hlad searu of nette...** læt þe ceosan searu þe on þam nettsceawere gehealden is, and sylþ hit þe swa niþerhlad. Gif þu gewrit in bringan wilt, lege hit on þæt leaf.
+
+Ær þam þe OpenWGT oþer searu set on þæs stede þe þu awendest, hit acsaþ hwæþer hit þæt ærest healdan scyle. Loca eac on [Þa bysnsearu](#samples) and [Searwa hlencan](#links).
+
+= Þa bysnsearu {#samples}
+keywords: bysnsearu, bysna, funwidge, geþancas
+
+OpenWGT cymþ mid gearwum searwum þe þu mid plegan, tolysan and of leornian miht.
+
+Ceos **Gewrit > Opena...** and opena þa tæle **Loca on** ufan on þam eagþyrle. Under **OpenWGT-bysna** þu findest þone fætels **FUNWIDGE** mid þam bysnum. Opena an, drep GA and loca hwæt hit deþ; drep þonne STAND and loca hu hit gefegd is. Gif þu twiwa on dæl drepst, ætywþ he hu he geset is.
+
+Þu miht bysne awendan swa swiþe swa þu wilt. Gif þu þine wendinga healdan wilt, heald hit mid **Heald swa...** on agenum fætelse.
+
+Butan þam disce sindon þa bysna OpenWGTes agene; mid þam disce hi sindon þa ealdan, under **Widget Workshop-disc**.
+
+= Searwa hlencan {#links}
+keywords: hlenca, dælan, hordbred, awrit hlencan, opena searwes hlencan, URL, nett
+
+Searu gæþ on anne netthlencan, forþy miht þu hit dælan on ærende oþþe on ærendgewrite.
+
+- **Gewrit > Awrit hlencan to searwe** legþ hlencan to þinum searwe on þæt hordbred. Sete hine swa hwær swa þu wilt. Ælc þe hine openaþ hæfþ þin searu on OpenWGT on his nettsceawere.
+- **Gewrit > Opena searwes hlencan** (Ctrl+V) openaþ þæt searu þe his hlenca on þam hordbrede is.
+
+Hlencan to searwum mid manegum dælum beoþ lengran, and ælc Swegwritere ecþ micel to hlencan, forþon þe he ealne his writenan sweg mid him berþ. Sume spræccræftgewritu forceorfaþ lange ærendu.
+
+Hlenca nis gehealden gewrit: bruc eac [Gewrit > Heald](#files), þæt þu þin searu healde. **Awrit hlencan to searwe** ne bið geboden þa hwile þe rædels hladen is.
+
+= Anstandende searu {#standalone}
+keywords: anstandende, sylfgangende, exe, inlædan
+
+Se ealda Widget Workshop mihte healdan searu on agenum cræftgewrite, *anstandendum searwe*, þe gæþ butan þam weorchuse.
+
+- **Gewrit > Inlæd anstandende searu...** openaþ swylc cræftgewrit and nimþ þæt searu of him, þæt þu hit sceawian and awendan mæge.
+- **Gewrit > Heald on anstandendum searwe** nis on OpenWGT; þæt bebod stent græg. Dæl þine searu swa [.wgt-gewritu](#files) oþþe [hlencan](#links).
+
+= Agene swegas writan {#recording}
+keywords: writan, swegwritere, swegnimend, wav, sweggewrit, stefn
+
+Se **Swegwritere**, on þam fæce [Swegdælas](#sound-parts), hylt agenne sweg oþ ymbe 3.5 bearhtmas.
+
+## Writan
+- Sete Swegwritere on þæt weorcbred and drep twiwa on hine.
+- Drep **Writ sweg** and sprec (oþþe sing, oþþe clæppa) on þinne swegnimend. Seo gyrd ætywþ hu micel tid to lafe is.
+- Drep **Sy swa**.
+
+## .WAV-gewrit hladan
+Drep **Hlad .WAV-gewrit** on þæs stede and ceos sweggewrit of þinum rimsearwe. Sceorte, anfealde swegas gaþ selest.
+
+## Hine hlynnan lætan
+Feg hwæt to þæs Swegwriteres ingange, swa swa Cægþrycc oþþe Leohtwendel, and feg his utgang to **Swegbyman**. Þa hwile þe his ingang bið ON, læt se Swegwritere his sweg hlynnan. Þu miht eac his sweg ærest sendan þurh Swegbregdere, hine to donne hyhran, deoppran oþþe underbæc.
+
+Se writena sweg bið gehealden innan þinum searwe. Niwe sweg gæþ sona on þone dæl, forþy ne bringþ **Forlæt** siþþan þone ealdan sweg eft.
+
+Se **Swegwendel** hlyst eac þinum swegnimende, þæt he wyrþ ON þonne þu clæppast oþþe hrymst. Begen behofiaþ swegnimendes, and þin rimsearu oþþe nettsceawere mæg acsian hwæþer OpenWGT his brucan mote.
+
+= Þa bebodtala {#menus}
+keywords: bebodtalu, gewrit, betung, cyras, fultum, þrycing
+
+## Gewrit
+- **Niwe**, **Opena...**, **Heald**, **Heald swa...**, **Hwyrf eft** - loca on [Searu healdan and openian](#files).
+- **Hlad rædels...** - loca on [Rædelsas rædan](#puzzles).
+- **Inlæd anstandende searu...**, **Heald on anstandendum searwe** - loca on [Anstandende searu](#standalone).
+- **Heald and læd ut**, **Hlad searu of nette...** - on nettsceawere ana.
+- **Opena searwes hlencan**, **Awrit hlencan to searwe** - loca on [Searwa hlencan](#links).
+- **Foresceawung**, **Gearwa þrycing...**, **Þrycing** - gehealden of þam ealdan, ac OpenWGT ne þrycþ.
+- **Ga ut** - belycþ OpenWGT, and acsaþ ærest hwæþer hit þin searu healdan scyle.
+
+## Betung
+- **Undo** - nimþ þa æftemestan wendinge eft; ceos hit eft, and seo wending cymþ eft.
+- **Clænsa weorcbred**, **Do aweg ealle wiras**, **Do aweg ealle liðu**, **Gefeg weorcbred...** - loca on [Þæt weorcbred](#worksheet).
+
+## Cyras
+- **Anfeald grund**, **Isene yða**, **Gehlyd**, **Style** - þæs weorcbredes grund.
+- **Gesetnessa...** - seo micelnes, þa eacan, eall sceawbred, þæt geþeode and se disc. Loca on [Þæt eagþyrl Gesetnessa](#openwgt-settings).
+
+## Fultum
+- **Be OpenWGT...** - se nama, seo fadung and þa þancas. Drep hit oþþe drep Space hit to belucenne.
+- **Innung** - þes fultum (F1).
+
+Þa hwile þe searu gæþ, beoþ þa mæstan bebodu græg. Drep STAND ærest.
+
+= Cæga bebodu {#keys}
+keywords: cægbred, cæga, bebodu, hrædbebodu
+
+## Þonne þu timbrast
+- **Enter** - GA: þæt searu ongynþ to ganne.
+- **Delete** - adilgaþ þone dæl, þone wir oþþe þæt lið under þam Tæcnende.
+- **Shift** (gehealden) - þa Sceara, oþ þæt þu forlætst.
+- **Ctrl** (gehealden) - seo Hand, oþ þæt þu forlætst.
+- **L** - belycþ þone dæl oþþe þone wir under þam Tæcnende (loca on [Agene rædelsas wyrcan](#make-puzzles)).
+- **+** and **-** on þam rimcægbrede - wendaþ hu manige þæs dæles seo cyst sylþ.
+
+## Þonne hit gæþ
+- **Esc** - STAND.
+- **Ctrl** (gehealden) - teoh, and eall þæt searu glit.
+- Ælc cæg þe [Cægþrycc](#switch-parts) æfter hlyst.
+
+## Bebodtala
+- **Ctrl+N** - Niwe
+- **Ctrl+O** - Opena
+- **Ctrl+S** - Heald
+- **Ctrl+Z** oþþe **Alt+Backspace** - Undo
+- **Ctrl+V** oþþe **Shift+Insert** - Opena searwes hlencan
+- **F1** - Fultum: Innung
+- **Alt** oþþe **F10** - ga to þære bebodtala ræwe; þonne þa strælcæga, Enter and Esc. Alt mid þam stæfe þe strica under stent openaþ þa bebodtalu.
+
+= Þæt eagþyrl Gesetnessa {#openwgt-settings}
+keywords: gesetnessa, cyras, micelnes, mæl, eacan, eall sceawbred, geþeode, Englisc, Sweona gereord, Frencisc, wrixl disc, butan disce, cyre
+
+**Cyras > Gesetnessa...** openaþ OpenWGTes agen eagþyrl Gesetnessa. Seo micelnes, þa eacan, eall sceawbred and þæt geþeode wendaþ sona, and OpenWGT gemon hi ealle oþ þone æfteran siþ.
+
+## Micelnes
+Hu micel eall bið gewriten. **Sylfwilles** fylgþ þæs sceawbredes agenre gesetnesse; on hrinsceawbrede weorþaþ þa tolbredu swa brad swa þæt sceawbred. Do þæt mearc aweg and bruc **-** and **+** to ceosenne micelnesse fram 1x oþ 4x, be feorþan dælum.
+
+## Eacan
+Feawa wendinga þe doþ OpenWGT hwæthwega leohtran to brucenne þonne þone ealdan:
+
+- seo dæla cyst ætywþ eall fæc on ane tid, his leaf an under oþrum, butan leafa strælum;
+- þa tolbredu, gesetnessa eagþyrl and ærenda eagþyrl faraþ ealle swa hi sindon þonne þu hi tihst, na swa idel ymbhwyrft;
+- þa Ætywdælas habbaþ æt ende þone [Yðsceawere](#oscilloscope);
+- þa Oferdælas habbaþ æftemest leaf mid þam [Sendende and þam Onfangende](#network-parts).
+
+Æt fruman beoþ þa eacan on. Do þæt mearc of **Eacan** aweg, and eall bið eallunga swa se ealda.
+
+## Eall sceawbred
+Fylþ eall þæt sceawbred mid OpenWGT, oþþe gæþ eft to eagþyrle. **F11** and **Alt+Enter** doþ þæt ylce.
+
+## Geþeode
+Ælce siþe þe þu þone geþeodes cnæp drepst, wendeþ OpenWGT sona to þam æfteran geþeode: Englisc (English), Sweona gereord (svenska) oþþe Frencisc (français). Þin searu stent on þam weorcbrede swa hit is; rædels bið eft hladen on þam niwan geþeode (Betung > Undo bringþ eft þæt þu ær dydest). Mid disce is se cnæp græg: se disc demþ þæt geþeode.
+
+## Wrixl disc...
+Cyst disces anlicnesse (.iso-gewrit) þe OpenWGT brucan sceal, and ongynþ þonne þæt weorchus eft mid hire. Hit acsaþ ærest þæt þu þin searu healde. Þær þin rimsearu nafaþ nænne gewritceosend, biddeþ OpenWGT þæt þu lecge þa disces anlicnesse on his eagþyrl; on nettsceawere biddeþ þæt leaf hire. Loca on [Plegian mid þam disce oþþe butan him](#cd).
+
+## Plega butan disce
+Mid disce ongynþ OpenWGT eft on his agenum biliþum, swegum and wordum, æfter þam þe hit acsode hwæþer hit þin searu healdan scyle. Hit bið butan disce, eac þa æfteran siþas þe hit ongynþ, oþ þæt **Wrixl disc...** ænne cyst. Þa word cumaþ on þam geþeode þe se geþeodes cnæp ær geceas, elles on þines rimsearwes, and se cnæp hit cyst eft.
+
+= Plegian mid þam disce oþþe butan him {#cd}
+keywords: CD, disc, iso, nan disc, butan disce, OpenWGFX, OpenWSFX, OpenWDATA, gewritu, eald, geþeode, Uppfinnarverkstan, Eurêka
+
+Þu ne þearft þone Widget Workshop-disc to plegienne. OpenWGT cymþ mid eallum þam þe hit behofaþ of his agenum:
+
+- **OpenWGFX** - his agene biliþ ælces dæles, cnæpes and Tæcnendes;
+- **OpenWSFX** - his agene swegas;
+- **OpenWDATA** - his agene word, gesetnessa eagþyrl, bebodtala, rædelsas, bysnsearu and þes fultum, on Englisc, on Sweona gereorde and on Frencisc.
+
+Ælc dæl hylt þæs ealdan micelnesse, cnottan and weorc, forþy openiaþ and gaþ searu þe mid þam ealdan Widget Workshop geworht wæron on OpenWGT swa ilce, and eft on oþerne weg.
+
+## Þines disces brucan
+Gif þu hæfst þone ealdan disc (þone PC/Mac-disc, his Sweona fadunge Uppfinnarverkstan, his Frencisce fadunge Eurêka, le Laboratoire du savant fou, oþþe þone OS/2 Warp-disc), mæg OpenWGT brucan his biliþa, swega, rædelsa, bysna and fultumes on þæs stede, and sprecþ þæs disces geþeode. Ceos hine mid **Wrixl disc...** on [Cyras > Gesetnessa](#openwgt-settings). OpenWGT gemon þinne cyre. .iso-gewrit on þam fætelse þe OpenWGT on ongynþ bið eac be him sylfum genumen. **Plega butan disce**, on þam ylcan eagþyrle, gæþ eft to OpenWGTes agenum, oþ þæt þu eft disc cyst.
+
+= Hu þu þisses fultumes brucst {#using-help}
+keywords: fultum, getæl, eft, innung, F1, secan
+
+Opena þisne fultum on ælce tid mid **Fultum > Innung** oþþe **F1**. Þæs fultumes eagþyrl flyt ofer þam weorchuse; þu miht forþ timbrian þa hwile þe hit open bið.
+
+- Drep ælc word þe strica under stent, and þu hleapst to þam intingan.
+- **Innung** bringþ þe eft to þære tæle þara intingena.
+- **Getæl** ætywþ þa word þe þu secan miht. Writ þa forman stafas þæs wordes, ceos hit of þære tæle and drep **Ætyw**.
+- **Eft** bringþ þe to þam intingan þe þu ær rædde.
+- **<<** and **>>** stæppaþ þurh þa intingan on endebyrdnesse.
+
+= Rædas and bota {#tips}
+keywords: rædas, bota, earfoþu, fultum, naht ne gelimpþ, nan sweg, read X, feorsprecend, tæfl, hrinsceawbred
+
+## Min wir ne fegþ
+Ælc cnotta hylt anne wir ana, and wiras gaþ ana fram utgange to ingange. Gif se cnotta þe þu wilt is genumen, styra oþþe do aweg þone ealdan wir ærest, oþþe bruc [Tosceades](#switch-parts).
+
+## Ic ne gehyre naht
+Is **Swegbyme** gefegd to þam ende þinra Swegdæla? Is se Sweg-cnæp on þam [Steorboxe](#control-box) on? Sume dælas, swa swa Deora stefna, hlynnaþ ana þonne hira ingang wyrþ ON.
+
+## Naht ne gelimpþ þonne ic dæl drepe
+Dælas doþ ana hwæt þa hwile þe þæt searu gæþ: drep ærest GA. Gif dæl nele styrian ne lyhtan þa hwile þe þu timbrast, wen is þæt he belocen sy fram [rædelse](#puzzles).
+
+## Ætywend ætywþ read X
+Þæt rim ne gæþ on, oþþe dæl ne mihte andsware findan (gif þu dælst þurh 0, to bysne). Fanda Tyn stafa ætywend for miclum rimum.
+
+## Ic ne geseo min searu na leng
+Bruc þære Handa (oþþe heald Ctrl), þæt þu hit eft on gesihþe teo, oþþe ceos **Betung > Gefeg weorcbred...**.
+
+## Eala!
+**Betung > Undo** (Ctrl+Z) nimþ þa æftemestan wendinge eft.
+
+## Timbra stæpmælum
+Do to an oþþe twegen dælas on ane tid, drep GA, loca þæt hi wyrcen, and do þonne ma to. Feg Þreora stafa ætywend to utgange, þæt þu geseo hwæt dæl sendeþ.
+
+## On feorsprecende oþþe on tæfle
+Hrine is drepe, and finger þe stille ligþ on dæle openaþ his gesetnessa, swa swa drepe twiwa deþ. On nettsceawere, gif þu hrinst feld þe þu on writst, cymþ þæt cægbred up. Wend þone feorsprecend on sidan for maran weorchus, and sete **Eall sceawbred** on on [Cyras > Gesetnessa](#openwgt-settings).
+
+= Be OpenWGT {#about}
+keywords: be, þancas, lyfnes, AGPL, Maxis, Doridian, agnung, fadung, LGPL, OFL, stafhiw
+
+**OpenWGT** is open cræftgewrit, þe ælc man sceawian mot, for **Widget Workshop: A Mad Scientist's Laboratory**, þæt searuplega þe Maxis ut sende on þam geare 1995 (on Sweona gereorde Uppfinnarverkstan, on Frencisc Eurêka, le Laboratoire du savant fou). Hit timbraþ þæt weorchus eft fram grunde for nu-dæges rimsearu - Linux, Windows, macOS and þone nettsceawere - þæt þa searu and þa rædelsas þæs ealdan forþ gan.
+
+## Þancas
+OpenWGT is twig of Doridianes wendinge of Widget Workshop (github.com/Doridian/GadgetGenerator), þe þæs plegan weorc eft worhte. Þis twig ecþ his agene biliþ (OpenWGFX), swegas (OpenWSFX) and gewritu (OpenWDATA: þa word, gesetnessa eagþyrl, rædelsas, bysnsearu and þisne fultum), þæt hit gæþ butan þam ealdan disce, and eac bota and niwe þing swa swa searwa hlencan and þæt eagþyrl Gesetnessa.
+
+## Lyfnes
+OpenWGT is freo cræftgewrit under þære GNU Affero General Public License, fadung 3 oþþe æfterra (AGPL-3.0-or-later). His agene biliþ, swegas and gewritu sindon under þære ylcan lyfnesse. Þu most his brucan, hit smeagan, dælan and awendan be þære lyfnesse wordum. Þa stafhiw þe hit berþ habbaþ agene lyfnessa: MS Sans Serif and Small Fonts, of Wine, sindon under þære GNU Lesser General Public License, fadung 2.1 oþþe æfterra, and Widget Sans, geworht of Liberation Sans, under þære SIL Open Font License 1.1.
+
+## Widget Workshop
+Widget Workshop is (c) Maxis, and his nama is ceapmearc þara þe hine agon. OpenWGT nis Maxises weorc: Maxis ne Electronic Arts hit ne worhton, ne ne geþafodon, ne ne fultumiaþ, and hit ne hæfþ nan þing of þæs ealdan plegan gewritum. Gif þu þæs ealdan biliþa and swega brucan wilt, þu behofast agenes disces.
+
+Þanc sy eallum þe þone ealdan plegan worhton, and eallum þe hine cucune healdaþ.
