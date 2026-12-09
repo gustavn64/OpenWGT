@@ -1,0 +1,1 @@
+Þessi skjár sýnir heilar tölur frá -99 upp í 999. Tölur með aukastöfum eru námundaðar að næstu heilu tölu, og rautt X birtist þegar tala kemst ekki fyrir.

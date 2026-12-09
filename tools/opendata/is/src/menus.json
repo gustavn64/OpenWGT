@@ -1,0 +1,167 @@
+{
+ "2": {
+  "header": [
+   0,
+   0
+  ],
+  "items": [
+   {
+    "id": 32784,
+    "text": " ",
+    "flags": 1
+   }
+  ]
+ },
+ "3": {
+  "header": [
+   0,
+   0
+  ],
+  "items": [
+   {
+    "popup": "&Skrá",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57600,
+      "text": "&Nýtt",
+      "flags": 0
+     },
+     {
+      "id": 57601,
+      "text": "&Opna...",
+      "flags": 0
+     },
+     {
+      "id": 32771,
+      "text": "Opna þraut...",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57603,
+      "text": "&Vista",
+      "flags": 1
+     },
+     {
+      "id": 57604,
+      "text": "Vista &sem...",
+      "flags": 0
+     },
+     {
+      "id": 32772,
+      "text": "Snúa aftur",
+      "flags": 1
+     },
+     "-",
+     {
+      "id": 32773,
+      "text": "Flytja inn sjálfstæða uppfinningu...",
+      "flags": 0
+     },
+     {
+      "id": 32774,
+      "text": "Vista sem sjálfstæða uppfinningu",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57608,
+      "text": "Prentforskoðun",
+      "flags": 0
+     },
+     {
+      "id": 57606,
+      "text": "Prentuppsetning...",
+      "flags": 0
+     },
+     {
+      "id": 57607,
+      "text": "Prenta",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57665,
+      "text": "&Hætta",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "&Breyta",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57643,
+      "text": "&Afturkalla",
+      "flags": 1
+     },
+     "-",
+     {
+      "id": 32777,
+      "text": "Tæma vinnusvæðið",
+      "flags": 0
+     },
+     {
+      "id": 32778,
+      "text": "Fjarlægja alla víra",
+      "flags": 0
+     },
+     {
+      "id": 32779,
+      "text": "Fjarlægja alla hnúta",
+      "flags": 0
+     },
+     {
+      "id": 32785,
+      "text": "Aðlaga vinnusvæðið ...",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "Valkostir",
+    "flags": 0,
+    "items": [
+     {
+      "id": 32780,
+      "text": "Látlaus bakgrunnur",
+      "flags": 8
+     },
+     {
+      "id": 32781,
+      "text": "Málmbylgjur",
+      "flags": 0
+     },
+     {
+      "id": 32782,
+      "text": "Suð",
+      "flags": 0
+     },
+     {
+      "id": 32783,
+      "text": "Stál",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "&Hjálp",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57664,
+      "text": "&Um OpenWGT...",
+      "flags": 0
+     },
+     {
+      "id": 32784,
+      "text": "Efnisyfirlit\tF1",
+      "flags": 0
+     }
+    ]
+   }
+  ]
+ }
+}

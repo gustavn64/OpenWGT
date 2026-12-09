@@ -1,0 +1,1 @@
+Stafræna klukkan les tímann af klukku tölvunnar og getur sýnt hann sem 12 tíma eða 24 tíma klukku.

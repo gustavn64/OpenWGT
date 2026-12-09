@@ -1,0 +1,1 @@
+Sendu hljóð í gegnum Hljóðbreytinn til að hækka það eða lækka, eða til að spila það aftur á bak. Hærri tónn gerir hljóðið líka styttra. Hann þarf tölvu sem getur spilað hljóð.

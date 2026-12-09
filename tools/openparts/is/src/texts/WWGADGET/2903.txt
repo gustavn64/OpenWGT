@@ -1,0 +1,1 @@
+Skriftuhluturinn gerir það sem skriftan hans segir. Skriftan, í JavaScript, kallar á definePart: hún gefur hlutnum nafn, inntök og úttök (allt að fjögur af hvoru) og segir hvað úttökin gefa í hverju tifi út frá því sem kemur inn á inntökin. Skrifta úr uppfinningu einhvers annars keyrir ekki fyrr en þú leyfir það; þangað til gerir hluturinn ekki neitt.

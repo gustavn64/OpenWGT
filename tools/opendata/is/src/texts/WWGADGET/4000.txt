@@ -1,0 +1,2 @@
+Smíðaráð:
+Hver væri aldur þinn á Mars? Margfaldaðu aldurinn þinn með 365, tengdu útkomuna við hliðarinntak á Deili og „Lengd árs (jarðdagar)“ úr Sólkerfinu við efra inntakið. Prófaðu svo hinar reikistjörnurnar!

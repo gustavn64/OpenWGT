@@ -1,0 +1,1 @@
+Þessi skjár sýnir tölur sem eru allt að tíu stafir á breidd, svo hann hefur pláss fyrir mjög stórar tölur og tölur með mörgum aukastöfum.

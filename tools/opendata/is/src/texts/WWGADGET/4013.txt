@@ -1,0 +1,2 @@
+Smíðaráð:
+Notaðu hann í viðvörunarljós sem logar svo lengi sem tvær tölur eru ekki eins, til dæmis á meðan gisk passar ekki enn við svarið.

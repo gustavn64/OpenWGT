@@ -1,0 +1,2 @@
+Smíðaráð:
+Á meðan þú smíðar getur þú tengt einn svona við hvaða úttak sem er til að sjá hvað hlutur sendir frá sér. Hann sýnir heilar tölur frá -99 upp í 999; fyrir aukastafi eða stærri tölur skaltu nota Tíu stafa skjáinn.

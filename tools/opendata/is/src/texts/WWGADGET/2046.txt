@@ -1,0 +1,1 @@
+Litla þriggja stafa talan sendir alltaf frá sér sömu töluna, frá 0 upp í 999. Þú stillir hana áður en uppfinningin fer í gang; það er ekki hægt að breyta henni á meðan uppfinningin er í gangi.

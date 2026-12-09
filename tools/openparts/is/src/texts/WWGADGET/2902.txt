@@ -1,0 +1,1 @@
+Sveiflusjáin teiknar það sem fer inn á A (gult) og B (blátt) sem tvær línur sem eru alltaf á hreyfingu: tölur fara upp og niður, kveikt/slökkt-merki verður að ferhyrningsbylgju. Kveikjumerki á neðsta inntakinu frystir myndina. Úttakið sendir frá sér það sem fer inn á A.

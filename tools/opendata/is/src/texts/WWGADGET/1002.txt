@@ -1,0 +1,1 @@
+Skjóttu úr Fallbyssunni til að kanna hraða, vegalengd og þyngdarafl. Kúlan þýtur beint út og fellur á fluginu. Hæð og vegalengd eru gefnar í metrum, hraði í kílómetrum á klukkustund.

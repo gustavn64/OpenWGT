@@ -1,0 +1,1 @@
+Taktmælirinn heldur jöfnum takti og sendir frá sér stuttan kveikjupúls við hvert slag. Þú velur hve mörg slög hann slær á mínútu.

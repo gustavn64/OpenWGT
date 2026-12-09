@@ -1,0 +1,1 @@
+Tölusafnarinn fylgist með hverri tölu sem hann fær. Hann getur sagt þér summu þeirra, meðaltal, þá stærstu eða þá minnstu; þú velur hvað.
