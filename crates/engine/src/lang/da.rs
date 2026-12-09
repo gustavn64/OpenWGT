@@ -62,7 +62,6 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Play &without the CD" => "Spil &uden cd'en",
         "&Language:" => "&Sprog:",
         "Language: the CD's ({})" => "Sprog: cd'ens ({})",
-        "{} (experimental)" => "{} (eksperimentel)",
         "Close" => "Luk",
         // The port's File menu, Options menu.
         "Save to Do&wnload" => "Gem til &hentning",
