@@ -635,7 +635,7 @@ keywords: toetsenbord, toetsen, sneltoetsen, sneltoets, toetscombinaties
 - **Alt** of **F10** – naar de menubalk; dan de pijltoetsen, Enter en Esc. Alt met een onderstreepte letter opent dat menu.
 
 = Het venster Instellingen {#openwgt-settings}
-keywords: instellingen, opties, schaal, schalen, zoomen, grootte, verbeteringen, volledig scherm, taal, Engels, Zweeds, Frans, Nederlands, andere cd, zonder de cd, voorkeuren
+keywords: instellingen, opties, schaal, schalen, zoomen, grootte, verbeteringen, volledig scherm, taal, Engels, Zweeds, Frans, Duits, IJslands, Deens, Noors, Bokmål, Nederlands, Vlaams, Oudnoords, Oudengels, Oudhoogduits, Middelhoogduits, andere cd, zonder de cd, voorkeuren
 
 **Opties > Instellingen...** opent het eigen venster Instellingen van OpenWGT. De schaal, de verbeteringen, volledig scherm en de taal veranderen meteen, en OpenWGT onthoudt ze allemaal voor de volgende keer.
 
@@ -656,7 +656,7 @@ In het begin staan de verbeteringen aan. Vink **Verbeteringen** uit om alles pre
 Vult het hele scherm met OpenWGT, of gaat terug naar een venster. **F11** en **Alt+Enter** doen hetzelfde.
 
 ## Taal
-Met elke klik op de taalknop schakelt OpenWGT meteen over op de volgende taal: Engels (English), Zweeds (svenska), Frans (français) of Nederlands. Je uitvinding blijft zoals hij is op het werkblad liggen; een puzzel wordt opnieuw geladen in de nieuwe taal (Bewerken > Ongedaan maken haalt terug wat je had gedaan). Met een cd is de knop grijs: dan bepaalt de cd de taal.
+Met elke klik op de taalknop schakelt OpenWGT meteen over op de volgende taal: Engels (English), Zweeds (svenska), Frans (français), Duits (Deutsch), IJslands (íslenska), Deens (dansk), Noors Bokmål (norsk bokmål), Nederlands, Oudnoords (dönsk tunga), Oudengels (Englisc), Oudhoogduits (diutisk) of Middelhoogduits (tiutsch). Je uitvinding blijft zoals hij is op het werkblad liggen; een puzzel wordt opnieuw geladen in de nieuwe taal (Bewerken > Ongedaan maken haalt terug wat je had gedaan). Met een cd is de knop grijs: dan bepaalt de cd de taal.
 
 ## Andere cd...
 Kiest een schijfkopie van de Widget Workshop-cd (een .iso-bestand) voor OpenWGT en start de werkplaats daarmee opnieuw. Eerst vraagt OpenWGT of je je uitvinding wilt bewaren. Heeft je computer geen bestandsvenster om hem mee te kiezen, dan vraagt OpenWGT je om de schijfkopie op het venster te laten vallen; in de webbrowser vraagt de pagina erom. Zie [Spelen met of zonder de cd](#cd).
@@ -671,7 +671,7 @@ Je hebt de cd van Widget Workshop niet nodig om te spelen. OpenWGT heeft alles w
 
 - **OpenWGFX** – eigen plaatjes van elk onderdeel, elke knop en elke aanwijzer;
 - **OpenWSFX** – eigen geluiden;
-- **OpenWDATA** – eigen teksten, instellingenvensters, menu's, puzzels, voorbeelduitvindingen en deze help, in het Engels, Zweeds, Frans en Nederlands.
+- **OpenWDATA** – eigen teksten, instellingenvensters, menu's, puzzels, voorbeelduitvindingen en deze help, in het Engels, Zweeds, Frans, Duits, IJslands, Deens, Noors Bokmål, Nederlands, Oudnoords, Oudengels, Oudhoogduits en Middelhoogduits.
 
 Elk onderdeel heeft dezelfde grootte, aansluitingen en taak als in het origineel. Uitvindingen die met het originele Widget Workshop zijn gemaakt, gaan dus open en werken net zo in OpenWGT, en andersom.
 
