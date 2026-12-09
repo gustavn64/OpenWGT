@@ -60,7 +60,7 @@ Den Danske Ordbog. Not reviewed by a native speaker.
 | run / halt a widget | køre, sætte i gang / standse |
 | win / lose | vinde / tabe |
 | mad scientist | gal videnskabsmand |
-| debugging tools | fejlsøgningsværktøjer (the menu: Fejlsøg); probe målepunkt, watch overvågning, watch list overvågningsliste, breakpoint stoppunkt, console konsol, timeline tidslinje, graph graf; a breakpoint *holder* the run (Holdt ved tik 12) |
+| debugging tools | fejlsøgningsværktøjer (the menu: Fejlsøg); probe målepunkt, watch overvågning, watch list overvågningsliste, breakpoint pausepunkt (Microsoft's Danish term; Break When Changes = Pause ved ændring), console konsol, timeline tidslinje, graph graf; a breakpoint *holder* the run (Holdt ved tik 12) |
 | troubleshooting (the help's tips) | fejlfinding (Gode råd og fejlfinding); not used for the debugging tools |
 | script, scripted part | script (et; scriptet), scriptdel |
 | slow motion | slowmotion |
