@@ -1,0 +1,1 @@
+Drag knapp Sleðans, eða drep á örvar hans, at senda út tölu. Þú ræðr hvert talnabil Sleðinn nær yfir.

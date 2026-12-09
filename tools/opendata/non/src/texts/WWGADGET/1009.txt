@@ -1,0 +1,1 @@
+Talnaklukkan les tímann af klukku reiknivélar þinnar ok má sýna hann sem 12 stunda eða 24 stunda tíma.

@@ -1,0 +1,1 @@
+Þriggja stafa tala sendir út hverja heila tölu frá 0 til 999. Meðan smíð þín gengr, drep á örvarnar ofan ok neðan hvern staf at breyta honum.

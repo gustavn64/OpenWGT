@@ -1,0 +1,1 @@
+Slagmælirinn heldr stöðugu slagi ok sendir út stuttan Á-kipp við hvert slag. Þú velr hversu mörg slög hann slær á mínútu.

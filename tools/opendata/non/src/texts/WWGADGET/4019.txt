@@ -1,0 +1,2 @@
+Smíðarráð:
+Röðin skiptir: hliðartölunni er deilt með inni efri tölu, svá at 12 á hlið ok 4 ofan á gefr 3. Ef deilt er með 0, bilar Deilarinn ok gefr 0.

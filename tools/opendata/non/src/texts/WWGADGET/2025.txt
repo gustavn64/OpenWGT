@@ -1,0 +1,1 @@
+Hugsa þér Skipti sem vegamót fyrir tölur: tvær brautir koma inn, ein ferr út. Jafnan kemsk in efri braut í gegnum. Send 1 eða JÁ í innganginn ofan, ok kemsk þá in neðri braut í gegnum í staðinn.

@@ -1,0 +1,1 @@
+Viðtakandinn sendir út þat er sendirinn með sama rásarnafni sendir, merki Á/AF, tölu eða mynd, ór annarri smíð, ok á annarri reiknivél. Þar til nökkut kemr sendir hann AF ok 0. Ljósit: grátt, eigi tengt; rautt, engi sendir; gult, sendirinn stendr kyrr; grænt, hann gengr.

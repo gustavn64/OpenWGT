@@ -1,0 +1,167 @@
+{
+ "2": {
+  "header": [
+   0,
+   0
+  ],
+  "items": [
+   {
+    "id": 32784,
+    "text": " ",
+    "flags": 1
+   }
+  ]
+ },
+ "3": {
+  "header": [
+   0,
+   0
+  ],
+  "items": [
+   {
+    "popup": "&Skrá",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57600,
+      "text": "&Nýtt",
+      "flags": 0
+     },
+     {
+      "id": 57601,
+      "text": "&Opna...",
+      "flags": 0
+     },
+     {
+      "id": 32771,
+      "text": "Opna gátu...",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57603,
+      "text": "&Geym",
+      "flags": 1
+     },
+     {
+      "id": 57604,
+      "text": "Geym s&em...",
+      "flags": 0
+     },
+     {
+      "id": 32772,
+      "text": "Hverf aptr",
+      "flags": 1
+     },
+     "-",
+     {
+      "id": 32773,
+      "text": "Tak inn sjálfgenga smíð...",
+      "flags": 0
+     },
+     {
+      "id": 32774,
+      "text": "Geym sem sjálfgenga smíð",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57608,
+      "text": "Sjá áðr en ritat er út",
+      "flags": 0
+     },
+     {
+      "id": 57606,
+      "text": "Skipan útritunar...",
+      "flags": 0
+     },
+     {
+      "id": 57607,
+      "text": "Rita út",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57665,
+      "text": "&Hætt",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "&Breyta",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57643,
+      "text": "&Tak aptr",
+      "flags": 1
+     },
+     "-",
+     {
+      "id": 32777,
+      "text": "Hreinsa smiðjuna",
+      "flags": 0
+     },
+     {
+      "id": 32778,
+      "text": "Tak brott alla þráðu",
+      "flags": 0
+     },
+     {
+      "id": 32779,
+      "text": "Tak brott alla liðu",
+      "flags": 0
+     },
+     {
+      "id": 32785,
+      "text": "Minnka smiðjuna ...",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "Kostir",
+    "flags": 0,
+    "items": [
+     {
+      "id": 32780,
+      "text": "Sléttr grunnr",
+      "flags": 8
+     },
+     {
+      "id": 32781,
+      "text": "Málmbylgjur",
+      "flags": 0
+     },
+     {
+      "id": 32782,
+      "text": "Gnýr",
+      "flags": 0
+     },
+     {
+      "id": 32783,
+      "text": "Stál",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "&Hjálp",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57664,
+      "text": "&Um OpenWGT...",
+      "flags": 0
+     },
+     {
+      "id": 32784,
+      "text": "Efni\tF1",
+      "flags": 0
+     }
+    ]
+   }
+  ]
+ }
+}

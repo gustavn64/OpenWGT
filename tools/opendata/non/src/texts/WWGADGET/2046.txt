@@ -1,0 +1,1 @@
+Lítil þriggja stafa tala sendir æ út sömu tölu, frá 0 til 999. Þú setr hana áðr smíðin byrjar; eigi má breyta henni meðan smíðin gengr.
