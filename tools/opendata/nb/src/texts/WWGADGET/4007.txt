@@ -1,0 +1,2 @@
+Byggetips:
+Kryss av for Skjul tallet for å lage en hemmelig kodelås: sammenlign talltastaturet med et lite tresifret tall som holder koden, med en sammenligner stilt på lik, og send resultatet til en vinn/tap-sjekker. Ingenting forlater talltastaturet før du trykker ENTER.

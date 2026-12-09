@@ -1,0 +1,1 @@
+Med pendelen kan du finne ut hva som bestemmer hvor lang tid én svingning tar. Endre lengden og tyngdekraften, så kan svingetiden endre seg mye. Prøv å endre vekten også: den gjør ingen forskjell i det hele tatt.

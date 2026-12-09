@@ -1,0 +1,2 @@
+Byggetips:
+Still utgangen på Avstand og send den til et tisifret display, og skyt så det samme skuddet på jorden og på månen. Bytt til Fart for å se hvor fort kulen går når den lander, i kilometer i timen.

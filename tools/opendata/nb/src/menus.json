@@ -1,0 +1,167 @@
+{
+ "2": {
+  "header": [
+   0,
+   0
+  ],
+  "items": [
+   {
+    "id": 32784,
+    "text": " ",
+    "flags": 1
+   }
+  ]
+ },
+ "3": {
+  "header": [
+   0,
+   0
+  ],
+  "items": [
+   {
+    "popup": "&Fil",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57600,
+      "text": "&Ny",
+      "flags": 0
+     },
+     {
+      "id": 57601,
+      "text": "&Åpne...",
+      "flags": 0
+     },
+     {
+      "id": 32771,
+      "text": "Hent oppgave...",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57603,
+      "text": "&Lagre",
+      "flags": 1
+     },
+     {
+      "id": 57604,
+      "text": "Lagre &som...",
+      "flags": 0
+     },
+     {
+      "id": 32772,
+      "text": "Gå tilbake",
+      "flags": 1
+     },
+     "-",
+     {
+      "id": 32773,
+      "text": "Importer frittstående oppfinnelse...",
+      "flags": 0
+     },
+     {
+      "id": 32774,
+      "text": "Lagre som frittstående oppfinnelse",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57608,
+      "text": "Forhåndsvisning",
+      "flags": 0
+     },
+     {
+      "id": 57606,
+      "text": "Skriveroppsett...",
+      "flags": 0
+     },
+     {
+      "id": 57607,
+      "text": "Skriv ut",
+      "flags": 0
+     },
+     "-",
+     {
+      "id": 57665,
+      "text": "&Avslutt",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "&Rediger",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57643,
+      "text": "&Angre",
+      "flags": 1
+     },
+     "-",
+     {
+      "id": 32777,
+      "text": "Tøm arbeidsflaten",
+      "flags": 0
+     },
+     {
+      "id": 32778,
+      "text": "Fjern alle ledninger",
+      "flags": 0
+     },
+     {
+      "id": 32779,
+      "text": "Fjern alle knutepunkter",
+      "flags": 0
+     },
+     {
+      "id": 32785,
+      "text": "Tilpass arbeidsflaten ...",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "Alternativer",
+    "flags": 0,
+    "items": [
+     {
+      "id": 32780,
+      "text": "Enkel bakgrunn",
+      "flags": 8
+     },
+     {
+      "id": 32781,
+      "text": "Metallbølger",
+      "flags": 0
+     },
+     {
+      "id": 32782,
+      "text": "Støy",
+      "flags": 0
+     },
+     {
+      "id": 32783,
+      "text": "Stål",
+      "flags": 0
+     }
+    ]
+   },
+   {
+    "popup": "&Hjelp",
+    "flags": 0,
+    "items": [
+     {
+      "id": 57664,
+      "text": "&Om OpenWGT...",
+      "flags": 0
+     },
+     {
+      "id": 32784,
+      "text": "Innhold\tF1",
+      "flags": 0
+     }
+    ]
+   }
+  ]
+ }
+}

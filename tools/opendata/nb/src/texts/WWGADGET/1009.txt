@@ -1,0 +1,1 @@
+Digitalklokken leser tiden fra datamaskinens egen klokke og kan vise den som 12-timers eller 24-timers tid.

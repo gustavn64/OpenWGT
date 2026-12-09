@@ -1,0 +1,2 @@
+Byggetips:
+Still metronomen på 60 / 1 sek. og koble den til en teller, så har du bygget en klokke som teller sekunder. Raskere innstillinger, koblet til delen Blandede lyder stilt på Klapp, gir en trommetakt.

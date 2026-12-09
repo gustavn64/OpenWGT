@@ -1,0 +1,2 @@
+Byggetips:
+For å legge sammen tre eller flere tall sender du svaret fra én adderer inn i den neste addereren. Hver av dem bruker omtrent et sekund på å regne ut summen, så lange kjeder trenger et øyeblikk.

@@ -1,0 +1,2 @@
+Byggetips:
+Sett en rekke lyspærer på linje og lag en måler: send en glidebryter gjennom fordelere til flere sammenlignere, som hver sjekker større enn et annet tall, og gi hver sammenligner sin egen lyspære. Jo lenger du skyver, desto flere pærer lyser.

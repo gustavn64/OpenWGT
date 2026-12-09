@@ -1,0 +1,1 @@
+Museknappen er PÅ mens en hvilken som helst museknapp holdes nede, uansett hvor du klikker – også på andre deler. Klikket på START teller ikke: delen venter til du har sluppet knappen før den begynner å lytte.

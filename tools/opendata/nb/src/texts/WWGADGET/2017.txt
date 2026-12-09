@@ -1,0 +1,1 @@
+Subtrahereren trekker tallet øverst fra tallet til venstre og sender ut differansen.

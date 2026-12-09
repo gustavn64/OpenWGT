@@ -1,0 +1,1 @@
+Denne delen holder fire meldinger som du velger selv (ord, uttrykk eller korte setninger), nummerert fra 1 til 4. Send inn nummeret på en melding for å vise den; send inn 0 (null) for ikke å vise noe.

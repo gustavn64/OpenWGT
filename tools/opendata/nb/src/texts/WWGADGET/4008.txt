@@ -1,0 +1,2 @@
+Byggetips:
+En OG-port gir en sikkerhetslås med to taster: koble to tastetrykk til den, så sier den bare JA mens begge tastene holdes nede. For mer enn to vilkår kan du sende utgangen fra én port inn i en ny OG-port.

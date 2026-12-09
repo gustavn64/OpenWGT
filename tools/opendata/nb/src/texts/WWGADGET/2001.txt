@@ -1,0 +1,1 @@
+Summereren holder øye med hvert tall den får. Den kan fortelle deg summen, gjennomsnittet, det største eller det minste; du velger hva.

@@ -1,0 +1,1 @@
+Dette displayet viser heltall fra -99 opp til 999. Tall med desimaler rundes av til nærmeste heltall, og en rød X kommer fram når et tall ikke får plass.

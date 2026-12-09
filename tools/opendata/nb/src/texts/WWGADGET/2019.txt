@@ -1,0 +1,1 @@
+Dividereren deler tallet til venstre på tallet øverst og sender ut kvotienten. Å dele på 0 gir en rød X.

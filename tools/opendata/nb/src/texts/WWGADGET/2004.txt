@@ -1,0 +1,1 @@
+Det tresifrede tallet sender ut et hvilket som helst heltall fra 0 til 999. Mens oppfinnelsen går, kan du klikke på pilene over og under hvert siffer for å endre det.

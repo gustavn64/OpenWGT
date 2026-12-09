@@ -1,0 +1,2 @@
+Byggetips:
+Slå på feilsøkingsverktøyene (Innstillinger), merk delen og slipp en .js-fil med din definePart i vinduet. Går skriptet galt, slutter delen å virke til du trykker på STOPP; konsollen sier hvorfor.

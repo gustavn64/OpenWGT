@@ -1,0 +1,2 @@
+Byggetips:
+Sin, Cos og Tan regner i grader, så Sin av 90 er 1. Heltall runder ned til et helt tall, og det er nyttig for å gjøre svaret fra en dividerer om til hele grupper.

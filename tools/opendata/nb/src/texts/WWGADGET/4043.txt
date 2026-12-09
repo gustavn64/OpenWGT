@@ -1,0 +1,2 @@
+Byggetips:
+Gi en oppgave en tidsgrense: koble en stoppeklokke stilt på Sekunder til en vinn/tap-sjekker som avslutter oppfinnelsen med taperlyden når tallet når 60. En sjekker til med vinnerlyden kan holde utkikk etter det riktige svaret.

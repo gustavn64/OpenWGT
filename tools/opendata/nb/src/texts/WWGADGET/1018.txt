@@ -1,0 +1,1 @@
+Fargeblanderen virker som én enkelt, veldig stor prikk på skjermen. Send tall fra 0 til 100 inn i den røde, grønne og blå inngangen: jo større tall, desto mer av den fargen. Bland de tre, så kan du lage nesten hvilken som helst farge.

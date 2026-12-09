@@ -1,0 +1,2 @@
+Byggetips:
+Still Fra og Til på det tallområdet tallene dine faktisk bruker, og gjør kurven litt lengre enn forsøket ditt: når den er full, slutter den å tegne. Et tastetrykk på inngangen NULL visker den ut for en ny start uten at oppfinnelsen stopper.

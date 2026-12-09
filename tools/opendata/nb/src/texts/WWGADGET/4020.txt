@@ -1,0 +1,2 @@
+Byggetips:
+Kanonen regner i meter: sett en omregner stilt på Meter til fot etter utgangen Avstand eller Høyde, så får du svaret i fot. Kilo til pund gjør det samme for vekt.

@@ -1,0 +1,1 @@
+Denne delen måler i centimeter hvor langt musen flytter seg mens du holder en museknapp nede. Koble den til det tisifrede displayet for å se desimalene også.

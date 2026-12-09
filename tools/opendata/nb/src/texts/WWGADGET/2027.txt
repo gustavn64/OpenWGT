@@ -1,0 +1,1 @@
+Oppslagstavlen viser en lang melding som du skriver, så lenge inngangen får en 1 eller SANN.
