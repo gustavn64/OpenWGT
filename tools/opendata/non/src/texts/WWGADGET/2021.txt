@@ -1,0 +1,1 @@
+Samjafnarinn berr töluna til vinstri (hina fyrri) saman við töluna ofan (hina síðari). Þú velr raunina: jafnhá, eigi jafnhá, meiri, minni, eigi minni eða eigi meiri. Þá er raunin er sönn sendir hann út SATT (1), ella ÓSATT (0).

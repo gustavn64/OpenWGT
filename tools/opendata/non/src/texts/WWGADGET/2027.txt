@@ -1,0 +1,1 @@
+Boðfjölin sýnir löng boð er þú ritar, meðan inngangr hennar fær 1 eða SATT.

@@ -1,0 +1,2 @@
+Smíðarráð:
+At leggja saman þrjár tölur eða fleiri, fæð svar eins Samleggjara inn í næsta Samleggjara. Hverr þarf nær sekúndu at reikna samtöluna, svá at langar raðir þurfa stund.

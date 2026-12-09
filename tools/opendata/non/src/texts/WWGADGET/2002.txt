@@ -1,0 +1,1 @@
+Þessi skjár sýnir heilar tölur frá -99 upp í 999. Tölur með tugabrotum eru jafnaðar til næstu heillar tölu, ok rautt X birtisk þá er tala kemsk eigi fyrir.

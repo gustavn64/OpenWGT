@@ -1,0 +1,2 @@
+Smíðarráð:
+OK-hlið gerir tveggja lykla lás: teng tvau Lykildrep við þat, ok segir þat eigi JÁ nema meðan haldit er báðum lyklum. Fyrir fleiri skilyrði en tvau, fæð útgang eins hliðs inn í annat OK-hlið.

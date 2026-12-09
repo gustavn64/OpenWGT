@@ -1,0 +1,1 @@
+EIGI-hliðit hefir einn inngang ok einn útgang, ok útgangrinn segir æ öfugt við innganginn: JÁ inn gefr NEI út, NEI inn gefr JÁ út. Hver tala önnur en 0 telsk JÁ.
