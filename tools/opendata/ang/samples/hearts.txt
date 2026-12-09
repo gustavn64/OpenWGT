@@ -9,7 +9,7 @@ radio title 0 1
 part i1 TxLb 236 100
 label i1 0 "Drep GA and wend þa wendlas"
 part i2 TxLb 236 117
-label i2 0 "þæt hie plegien oþþe swigien!"
+label i2 0 "þæt hi plegien oþþe swigien!"
 
 # Human heart: clap 70 beats a minute
 part humh hart 20 136

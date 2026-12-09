@@ -198,7 +198,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
             "Læt feallan þæs plegan disces anlicnesse (.iso) on þis eagþyrl, oþþe fætels mid his gewritum."
         }
         "There's no file dialog here to choose it with (no xdg-desktop-portal, no zenity)." => {
-            "Her nis nan gewrita eagþyrl þe þu hie mid ceosan mihte (nan xdg-desktop-portal, nan zenity)."
+            "Her nis nan gewrita eagþyrl þe þu hi mid ceosan mihte (nan xdg-desktop-portal, nan zenity)."
         }
         "Esc goes back to the game." => "Esc gæþ eft to þam plegan.",
         "OpenWGT didn't start again: {}" => "OpenWGT ne ongan eft: {}",

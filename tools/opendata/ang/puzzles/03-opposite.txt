@@ -16,7 +16,7 @@ label t3 0 "beoþ ON. Ac an þissa twegra"
 part t4 TxLb 16 186
 label t4 0 "rima biþ symle OF (0)!"
 part t5 TxLb 330 135
-label t5 0 "Feg hie and onliht þæt"
+label t5 0 "Feg hi and onliht þæt"
 part t6 TxLb 330 152
 label t6 0 "leohtfæt mid anum dæle of"
 part t7 TxLb 330 169

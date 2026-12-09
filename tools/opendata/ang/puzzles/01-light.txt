@@ -17,7 +17,7 @@ label t4 0 "Feg hine to þam Tosceade:"
 part t5 TxLb 16 219
 label t5 0 "teoh fram his cnottan to þæs"
 part t6 TxLb 16 236
-label t6 0 "Tosceades winstran cnottan."
+label t6 0 "Tosceades wynstran cnottan."
 part t7 TxLb 16 261
 label t7 0 "Drep þonne GA, siþþan þone"
 part t8 TxLb 16 278
