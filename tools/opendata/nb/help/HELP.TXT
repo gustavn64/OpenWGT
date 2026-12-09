@@ -1,6 +1,6 @@
 title: OpenWGT-hjelp
 
-= Innhold
+= Innhold {#contents}
 keywords: innhold, hjelp, emner
 
 Velkommen til verkstedet i OpenWGT! Velg et emne nedenfor, eller trykk på **Register** for å slå opp et ord.
