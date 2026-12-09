@@ -1,0 +1,1 @@
+Scriptdelen gør, hvad dens script siger. Scriptet, skrevet i JavaScript, kalder definePart: det giver delen et navn, indgange og udgange (op til fire af hver) og siger, hvad udgangene giver i hvert tik ud fra det, der kommer ind i indgangene. Et script fra en andens opfindelse kører først, når du tillader det; indtil da gør delen ingenting.

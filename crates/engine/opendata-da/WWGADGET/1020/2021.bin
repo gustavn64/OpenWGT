@@ -1,0 +1,1 @@
+Sammenligneren holder tallet til venstre (det første) op mod tallet foroven (det andet). Du vælger testen: lig med, ikke lig med, større end, mindre end, større end eller lig med eller mindre end eller lig med. Når testen passer, sender den SAND (1) ud, ellers FALSK (0).
