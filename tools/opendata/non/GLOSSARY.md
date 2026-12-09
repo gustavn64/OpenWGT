@@ -30,8 +30,13 @@ the dictionaries listed under References. Corrections are welcome.
     no length marks on consonants beyond doubling.
   - middle voice in **-sk** (*opnask*, *finnsk*, *breytisk*), not the later
     -st; **ór** (not úr), **hon** (not hún), **ok** (not og), **ek** (not
-    ég), **eigi**/**ekki**, **eptir**, **aftr**, nominative **-r** without
-    a svarabhakti vowel (*maðr*, *hlutr*, *þráðr*).
+    ég), **eigi**/**ekki**, nominative **-r** without a svarabhakti vowel
+    (*maðr*, *hlutr*, *þráðr*).
+  - **pt** for the old labial before t, as in the dictionaries' headwords
+    (*eptir*, *aptr*, *opt*/*optar*, *lopt*), and **z** where the
+    dictionaries write it (*hirzla*, *gæzla*, *neztr*, 2nd person *bazt*).
+  - **v** is dropped before **u** and **o** as in the editions
+    (*valslöngva*, but *valslöngu*, *valslöngunni*).
 - **Grammar** follows Gordon and Barnes (see References): strong and weak
   declension, case government of prepositions (*í*, *á* with dat./acc.,
   *ór*, *frá* with dat., *til* with gen.), verbs agreeing in person and

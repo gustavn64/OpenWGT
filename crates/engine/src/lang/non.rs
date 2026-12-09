@@ -10,7 +10,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         // Message boxes (Windows' buttons).
         "&Yes" => "&Já",
         "&No" => "&Nei",
-        "&Retry" => "&Reyn aftr",
+        "&Retry" => "&Reyn aptr",
         "Cancel" => "Hætt við",
         // The common file dialogs.
         "Load widget" => "Opna smíð",
@@ -38,7 +38,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Contents" => "&Efni",
         "&Index" => "&Orðaskrá",
         "I&ndex" => "O&rðaskrá",
-        "&Back" => "&Aftr",
+        "&Back" => "&Aptr",
         "&Print" => "Rita ú&t",
         "Windows Help" => "Windows-hjálp",
         "Help Topics: {}" => "Hjálparefni: {}",
@@ -91,7 +91,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Vim keys in the script editor" => "V&im-lyklar í galdraritli",
         "&External editor" => "Ytri &ritill",
         "{}: saved there, it comes back here." => "{}: geym þar, ok kemr þat hingat.",
-        "{} changed: read again." => "{} breyttisk: lesit aftr.",
+        "{} changed: read again." => "{} breyttisk: lesit aptr.",
         "on" => "á",
         "off" => "af",
         "picture {}" => "mynd {}",
@@ -132,13 +132,13 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Timeline" => "Tímalína",
         "tick {} / {}" => "slag {} / {}",
         "tick {} of {}" => "slag {} af {}",
-        "too long to go back in" => "of langr til at fara aftr í",
+        "too long to go back in" => "of langr til at fara aptr í",
         "GO to record a run" => "Ýt á GAKK til at rita gang",
         "The run is too long to go back in; the timeline stops." => {
-            "Gangrinn er of langr til at fara aftr í; tímalínan endar."
+            "Gangrinn er of langr til at fara aptr í; tímalínan endar."
         }
         "nothing is recorded yet: GO first" => "ekki er enn ritat: ýt fyrst á GAKK",
-        "the run was too long to go back in" => "gangrinn var of langr til at fara aftr í",
+        "the run was too long to go back in" => "gangrinn var of langr til at fara aptr í",
         "the widget changed since that run" => "smíðin hefir breytzk síðan sá gangr var",
         "Console" => "Annáll",
         "Stop" => "Stöðva",
@@ -147,7 +147,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "line" => "lína",
         "Scripts stopped." => "Galdrar stöðvaðir.",
         "A script is running; try again when it waits." => {
-            "Galdr gengr; reyn aftr þá er hann bíðr."
+            "Galdr gengr; reyn aptr þá er hann bíðr."
         }
         // The widget's scripts.
         "{}: there is no {} here to run it." => "{}: hér er ekki {} til at láta hann ganga.",
@@ -199,8 +199,8 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "There's no file dialog here to choose it with (no xdg-desktop-portal, no zenity)." => {
             "Hér er engi skráagluggr til at velja hana með (hvárki xdg-desktop-portal né zenity)."
         }
-        "Esc goes back to the game." => "Esc ferr aftr til leiksins.",
-        "OpenWGT didn't start again: {}" => "OpenWGT byrjaði eigi aftr: {}",
+        "Esc goes back to the game." => "Esc ferr aptr til leiksins.",
+        "OpenWGT didn't start again: {}" => "OpenWGT byrjaði eigi aptr: {}",
         "OpenWGT stopped: {}" => "OpenWGT stöðvaðisk: {}",
         // The browser's start (the widget crate's `web`).
         "Reading the CD image…" => "Les skífumyndina…",
@@ -224,14 +224,14 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
             "{}\nLeiðin finnsk eigi.\nGæt at leiðin sé rétt."
         }
         "{}\nFile not found.\nPlease verify the correct file name was given." => {
-            "{}\nSkráin finnsk eigi.\nGæt at skráarnafnit sé rétt."
+            "{}\nSkráin finnsk eigi.\nGæt at skrárnafnit sé rétt."
         }
         "Nothing to fit" => "Ekki at minnka",
         "Your widget is already fit to any Windows screen" => {
             "Smíð þín kemsk nú þegar á hvern skjá"
         }
         "Do you really want to mark all puzzles as unsolved?\nThis is a permanent change\n" => {
-            "Vilt þú víst merkja allar gátur óráðnar?\nÞat verðr eigi aftr tekit\n"
+            "Vilt þú víst merkja allar gátur óráðnar?\nÞat verðr eigi aptr tekit\n"
         }
         "Can't find file: WIDGET.SLF\nIt must be in the same directory as Widget Workshop\n" => {
             "Skráin WIDGET.SLF finnsk eigi\nHon verðr at vera í sömu hirzlu sem Widget Workshop\n"
