@@ -80,7 +80,7 @@ Drep á hólfit með skjánum á (**Sýnihlutir**). Drag **Ljósker** á smiðju
 Sé vel á rofann: á jaðri hans er lítill depill. Sá depill er *knútr*, þar er þræðir festask. Bend á hann (örin verðr at hendi er heldr á tengli), ýt á músarknappinn ok drag. Þráðr fylgir örinni. Fær hann yfir Ljóskerit: þá er hann verðr grænn hefir hann fundit knút ljóskersins. Slepp, ok þráðrinn helzk. Sé [Knútar ok þræðir](#wires) til at vita meira.
 
 ## 4. Ýt á GAKK
-Drep á **GAKK**-knappinn græna til vinstri (eða ýt á Enter). Kistan hverfr ok smíð þín gengr. Drep á rofann: ljóskerit lýsir! Drep aptr á hann ok slokknar ljóskerit.
+Drep á **GAKK**-knappinn græna til vinstri (eða ýt á Enter). Kistan hverfr ok smíð þín gengr. Drep á rofann: ljóskerit lýsir! Drep aptr á hann ok sloknar ljóskerit.
 
 ## 5. Ýt á STÖÐVA
 Drep á **STÖÐVA** (eða ýt á Esc) til at hverfa aptr til smíðar. Allt verðr sett aptr sem þat var í upphafi.
@@ -108,7 +108,7 @@ Stjórnborðit er spjaldit litla í efra vinstra horni.
 
 - **GAKK** lætr smíð þína ganga. Hlutakistan hverfr meðan smíðin gengr. Enter gerir it sama. Sé [At láta smíð ganga](#running).
 - **STÖÐVA** stöðvar hana ok setr hvern hlut aptr sem hann var áðr en þú ýttir á GAKK. Esc gerir it sama.
-- **Ljós** (knappr með ljóskeri) slekkr ok kveikir ljósin í smiðju þinni. Þá er ljósin eru slokkin verðr smiðjan myrk ok hlutirnir sýna nætrásjónu sína - rétt fyrir ljósaleik.
+- **Ljós** (knappr með ljóskeri) sløkkvir ok kveikir ljósin í smiðju þinni. Þá er ljósin eru slokin verðr smiðjan myrk ok hlutirnir sýna nætrásjónu sína - rétt fyrir ljósaleik.
 - **Hljóð** (knappr með lúðri) tekr af öll hljóð ok gefr aptr: hljóð smíðarinnar sjálfrar ok smelli ok þyt smiðjunnar.
 
 Þú mátt draga Stjórnborðit hvert er þú vilt í slána dökku efst á því.
@@ -384,7 +384,7 @@ Hólfit með rofanum á merkinu. Þetta eru hlutirnir er þú stýrir smíð þi
 - **Tvíkvísl**, **Þríkvísl**, **Fjórkvísl** - rita hvat er inn kemr (Á/AF, tölu eða hljóð) á hvern útgang. Með því at [hverr knútr heldr einum þræði](#wires), gefr einn hlutr mörgum öðrum með þessum.
 
 = Letrhlutir {#text-parts}
-keywords: letr, orðsendingar, boðfjöl, skrautmynd, orð, titill, skraut
+keywords: letr, orðsendingar, boðfjöl, skrautmynd, orð, titull, skraut
 
 Hólfit með stafnum A á merkinu.
 
@@ -604,7 +604,7 @@ keywords: valskrá, valskrár, skrá, breyta, kostir, hjálp, rita út
 - **Skipan...** - stærð, bætr, allr skjárinn, tunga ok skífa. Sé [Glugginn Skipan](#openwgt-settings).
 
 ## Hjálp
-- **Um OpenWGT...** - titill, gerð ok þeir er at unnu. Drep á eða ýt á bil-lykilinn til at loka.
+- **Um OpenWGT...** - titull, gerð ok þeir er at unnu. Drep á eða ýt á bil-lykilinn til at loka.
 - **Efni** - þessi hjálp (F1).
 
 Meðan smíð gengr eru flest atriði valskránna grá. Ýt fyrst á STÖÐVA.
