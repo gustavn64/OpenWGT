@@ -275,7 +275,7 @@ pub fn dialog_text(family: &str, lang: Lang, dialog: u32, item: u32) -> Option<S
 }
 
 /// The placeholders of a text: printf's (`%s`, `%d`, `%ld`, `%5.2f`,
-/// `%%`), FormatMessage's (`%1`) and the port's `{}`, as a multiset.
+/// `%%`), `FormatMessage`'s (`%1`) and the port's `{}`, as a multiset.
 fn placeholders(s: &str) -> BTreeMap<String, usize> {
     let mut out = BTreeMap::new();
     let b = s.as_bytes();
@@ -493,15 +493,12 @@ fn unexpected(p: &mut Problems, base: &Path, over: &Path, w: &str) {
 }
 
 fn menus(p: &mut Problems, at: &str, x: &Json, y: &Json) {
-    match (x, y) {
-        (Json::Obj(_), Json::Obj(_)) => {}
-        _ => {
-            if x != y {
-                p.add(format!("{at}: {x:?} -> {y:?}"));
-            }
-            return;
+    let (Json::Obj(_), Json::Obj(_)) = (x, y) else {
+        if x != y {
+            p.add(format!("{at}: {x:?} -> {y:?}"));
         }
-    }
+        return;
+    };
     for (k, v) in x.obj() {
         if !matches!(k.as_str(), "text" | "popup" | "items") && y.get(k) != Some(v) {
             p.add(format!("{at}: {k} differs"));
