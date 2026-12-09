@@ -635,7 +635,7 @@ keywords: lyklaborð, lyklar, flýtilyklar, hraðlyklar
 - **Alt** eða **F10** – fara á valmyndastikuna; síðan örvalyklarnir, Enter og Esc. Alt ásamt undirstrikuðum staf opnar þá valmynd.
 
 = Stillingaglugginn {#openwgt-settings}
-keywords: stillingar, valkostir, stærð, kvarði, aðdráttur, endurbætur, fylla skjáinn, allur skjárinn, tungumál, enska, sænska, franska, íslenska, skipta um disk, án disksins, kjörstillingar
+keywords: stillingar, valkostir, stærð, kvarði, aðdráttur, endurbætur, fylla skjáinn, allur skjárinn, tungumál, enska, sænska, franska, þýska, íslenska, danska, norska, bókmál, hollenska, norræna, fornnorræna, fornenska, fornháþýska, miðháþýska, skipta um disk, án disksins, kjörstillingar
 
 **Valkostir > Stillingar...** opnar stillingaglugga OpenWGT sjálfs. Stærðin, endurbæturnar, allur skjárinn og tungumálið breytast strax, og OpenWGT man það allt þangað til næst.
 
@@ -656,7 +656,7 @@ Nokkrar breytingar sem gera OpenWGT örlítið þægilegra í notkun en upprunal
 Lætur OpenWGT fylla allan skjáinn, eða fer aftur í glugga. **F11** og **Alt+Enter** gera það sama.
 
 ## Tungumál
-Hver smellur á tungumálahnappinn skiptir OpenWGT strax yfir á næsta tungumál: ensku (English), sænsku (svenska), frönsku (français) eða íslensku. Uppfinningin þín helst óbreytt á vinnusvæðinu; þraut er sótt aftur á nýja tungumálinu (Breyta > Afturkalla skilar því sem þú hafðir gert). Með diski er hnappurinn grár: þá ræður diskurinn tungumálinu.
+Hver smellur á tungumálahnappinn skiptir OpenWGT strax yfir á næsta tungumál: ensku (English), sænsku (svenska), frönsku (français), þýsku (Deutsch), íslensku (íslenska), dönsku (dansk), norskt bókmál (norsk bokmål), hollensku (Nederlands), norrænu (dönsk tunga), fornensku (Englisc), fornháþýsku (diutisk) eða miðháþýsku (tiutsch). Uppfinningin þín helst óbreytt á vinnusvæðinu; þraut er sótt aftur á nýja tungumálinu (Breyta > Afturkalla skilar því sem þú hafðir gert). Með diski er hnappurinn grár: þá ræður diskurinn tungumálinu.
 
 ## Skipta um disk...
 Velur diskmynd af Widget Workshop (.iso-skrá) sem OpenWGT á að nota og ræsir svo verkstæðið aftur með henni. Fyrst er spurt hvort þú viljir vista uppfinninguna. Ef tölvan þín hefur enga leið til að velja skrána biður OpenWGT þig um að sleppa diskmyndinni á gluggann í staðinn; í vafranum biður síðan um hana. Sjá [Að spila með eða án disksins](#cd).
@@ -671,7 +671,7 @@ keywords: diskur, geisladiskur, iso, enginn diskur, án disksins, OpenWGFX, Open
 
 - **OpenWGFX** – eigin myndir af hverjum hlut, hnappi og bendli;
 - **OpenWSFX** – eigin hljóð;
-- **OpenWDATA** – eigin textar, stillingagluggar, valmyndir, þrautir, sýnidæmi og þessi hjálp, á ensku, sænsku, frönsku og íslensku.
+- **OpenWDATA** – eigin textar, stillingagluggar, valmyndir, þrautir, sýnidæmi og þessi hjálp, á ensku, sænsku, frönsku, þýsku, íslensku, dönsku, norsku bókmáli, hollensku, norrænu, fornensku, fornháþýsku og miðháþýsku.
 
 Hver hlutur heldur stærð, tengjum og hlutverki upprunalega hlutarins, svo uppfinningar sem voru gerðar með upprunalega Widget Workshop opnast og virka eins í OpenWGT, og öfugt.
 
