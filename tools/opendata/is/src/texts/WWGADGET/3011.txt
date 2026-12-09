@@ -1,0 +1,2 @@
+Smíðaráð:
+Stilltu Taktmælinn á „60 / 1 sek.“ og tengdu hann við Teljara, og þá hefur þú smíðað klukku sem telur sekúndur. Hraðari stillingar, tengdar við hlutinn Ýmis hljóð stilltan á „Klapp“, gefa trommutakt.

@@ -1,0 +1,1 @@
+Hugsaðu þér Víxlarann sem skiptispor á járnbraut fyrir gögn: tvö spor koma inn og eitt fer út. Venjulega kemst efra sporið í gegn. Sendu 1 eða JÁ inn á inntakið efst og þá kemst neðra sporið í gegn í staðinn.

@@ -1,0 +1,1 @@
+Sláðu tölur inn í uppfinninguna með Talnaborðinu, alveg eins og á vasareikni. Skjárinn á því rúmar 10 stafi, mínusmerkið meðtalið. Stilltu fyrst upphafstölu og sláðu svo inn nýjar á meðan uppfinningin er í gangi.

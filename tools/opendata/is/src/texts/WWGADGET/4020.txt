@@ -1,0 +1,2 @@
+Smíðaráð:
+Fallbyssan reiknar í metrum: settu Breyti stilltan á „Metrar í fet“ á eftir úttakinu „Vegalengd“ eða „Hæð“ til að fá svarið í fetum. „Kílógrömm í pund“ gerir það sama fyrir þyngd.

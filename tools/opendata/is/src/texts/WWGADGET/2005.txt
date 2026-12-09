@@ -1,0 +1,1 @@
+Ein tala fer inn í þennan hlut og á henni getur hann gert sjö reikniaðgerðir: kvaðratrót, annað veldi, aðfeldi (n!), sínus, kósínus, tangens eða námundun niður að heilli tölu.

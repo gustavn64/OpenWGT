@@ -1,0 +1,2 @@
+Smíðaráð:
+Raðaðu perum í röð og búðu til mæli: sendu Sleða í gegnum Kvíslar í nokkra Sambera, sem hver athugar „stærri en“ sína tölu, og gefðu hverjum Sambera sína eigin peru. Því lengra sem þú rennir, þeim mun fleiri perur kvikna.

@@ -1,0 +1,2 @@
+Smíðaráð:
+Segðu sögu eina línu í einu: tengdu Áslátt við Teljara og Teljarann við Skilaboðalista, og í hvert sinn sem þú ýtir birtast næstu skilaboð af þeim fernum.

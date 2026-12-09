@@ -1,0 +1,2 @@
+Smíðaráð:
+EKKI-gátt breytir kveikt í slökkt: tengdu Dínamítkveikju í gegnum hana við Ljósaperu, og þá logar ljósið þangað til ýtt er á kveikjuna. Settu eina á eftir OG- eða EÐA-gátt til að fá EKKI-OG eða EKKI-EÐA.

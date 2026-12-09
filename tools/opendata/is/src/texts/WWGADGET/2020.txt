@@ -1,0 +1,1 @@
+Breytirinn breytir mælingum úr bandarískum einingum í metrakerfið og til baka: gráðum á Fahrenheit og Celsíus, fetum og metrum, pundum og kílógrömmum.

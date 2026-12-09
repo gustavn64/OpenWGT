@@ -1,0 +1,1 @@
+Þessi hlutur geymir fern skilaboð sem þú velur (orð, orðasambönd eða stuttar setningar), númeruð frá 1 til 4. Sendu inn númer skilaboða til að sýna þau; sendu inn 0 (núll) til að sýna ekkert.

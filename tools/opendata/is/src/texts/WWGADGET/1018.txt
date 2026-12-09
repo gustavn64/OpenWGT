@@ -1,0 +1,1 @@
+Litablandarinn virkar eins og einn, mjög stór díll á skjánum. Sendu tölur frá 0 upp í 100 inn á rauða, græna og bláa inntakið: því hærri sem talan er, þeim mun meira af litnum. Blandaðu þeim þremur saman og þú getur búið til nærri hvaða lit sem er.

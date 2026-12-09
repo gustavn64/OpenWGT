@@ -1,0 +1,1 @@
+Ljósaskiltið sýnir löng skilaboð sem þú skrifar, svo lengi sem inntakið fær 1 eða SATT.

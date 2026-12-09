@@ -1,0 +1,2 @@
+Smíðaráð:
+Notaðu þennan skjá þegar svörin hafa aukastafi eða verða stór, til dæmis aðfeldi úr Stærðfræðiföllum eða vegalengd Fallbyssunnar í metrum. Þriggja stafa skjárinn sýnir bara heilar tölur.

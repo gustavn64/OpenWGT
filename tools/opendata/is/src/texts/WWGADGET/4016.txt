@@ -1,0 +1,2 @@
+Smíðaráð:
+Til að leggja saman þrjár eða fleiri tölur skaltu senda svar eins Samleggjara inn í þann næsta. Hver þeirra tekur um eina sekúndu að reikna summuna, svo langar keðjur þurfa smástund.
