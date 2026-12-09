@@ -170,7 +170,7 @@ Vinnusvæðið er stóra svæðið þar sem þú smíðar. Þar er ekkert rúðu
 **Breyta > Afturkalla** (Ctrl+Z) tekur aftur það síðasta sem þú gerðir: að færa, tengja, eyða, breyta stillingu og svo framvegis. Hægt er að afturkalla eitt skref; ef þú velur Afturkalla aftur kemur breytingin til baka.
 
 ## Að taka til
-- **Breyta > Hreinsa vinnusvæðið** fjarlægir alla hluti og víra.
+- **Breyta > Tæma vinnusvæðið** fjarlægir alla hluti og víra.
 - **Breyta > Fjarlægja alla víra** fjarlægir alla víra en hlutirnir verða eftir.
 - **Breyta > Fjarlægja alla hnúta** réttir úr öllum vírum.
 - **Breyta > Aðlaga vinnusvæðið ...** færir hlutina nær hver öðrum svo að uppfinningin passi á minni skjá. Þú velur stærð skjásins.
@@ -178,7 +178,7 @@ Vinnusvæðið er stóra svæðið þar sem þú smíðar. Þar er ekkert rúðu
 Í [þraut](#puzzles) haldast læstu hlutirnir og vírarnir á sínum stað í öllu þessu.
 
 ## Bakgrunnar
-Í valmyndinni **Valkostir** eru fjórir bakgrunnar fyrir vinnusvæðið: Einfaldur, Málmbylgjur, Suð og Stál. Mynstruðu bakgrunnunum fylgir rammi úr rörum allt í kring. Bakgrunnurinn vistast með uppfinningunni.
+Í valmyndinni **Valkostir** eru fjórir bakgrunnar fyrir vinnusvæðið: Látlaus, Málmbylgjur, Suð og Stál. Mynstruðu bakgrunnunum fylgir rammi úr rörum allt í kring. Bakgrunnurinn vistast með uppfinningunni.
 
 = Tengi og vírar {#wires}
 keywords: tengi, vír, tengja, inntak, úttak, kló, tenging, kvísl
@@ -290,7 +290,7 @@ Flipinn með skjánum. Þessir hlutir sýna hvað uppfinningin þín er að gera
 - **Ljósapera** – logar þegar kveikt er á inntakinu eða það fær einhverja tölu aðra en 0.
 - **Litablandari** – einn stór litaður blettur. Sendu tölur frá 0 upp í 100 inn á rauða, græna og bláa inntakið til að blanda nánast hvaða lit sem er.
 - **Síriti** – teiknar graf af tölu eftir tíma. Þú velur talnabilið og hve langan tíma ritið nær yfir; kveikt á seinna inntakinu þurrkar það út.
-- **Myndvarpi** – sýnir myndir úr einu af sex myndasöfnum. Sendu inn númer myndar til að sýna hana.
+- **Myndvarpi** – sýnir myndir úr einni af sex myndasyrpum. Sendu inn númer myndar til að sýna hana.
 
 ## Síða 2
 - **Þriggja stafa skjár** – sýnir heilar tölur frá -99 upp í 999. Rautt X þýðir að talan kemst ekki fyrir.
@@ -597,10 +597,10 @@ keywords: valmynd, valmyndir, Skrá, Breyta, Valkostir, Hjálp, prenta
 
 ## Breyta
 - **Afturkalla** – tekur aftur síðustu breytingu; veldu það aftur til að fá breytinguna til baka.
-- **Hreinsa vinnusvæðið**, **Fjarlægja alla víra**, **Fjarlægja alla hnúta**, **Aðlaga vinnusvæðið ...** – sjá [Vinnusvæðið](#worksheet).
+- **Tæma vinnusvæðið**, **Fjarlægja alla víra**, **Fjarlægja alla hnúta**, **Aðlaga vinnusvæðið ...** – sjá [Vinnusvæðið](#worksheet).
 
 ## Valkostir
-- **Einfaldur bakgrunnur**, **Málmbylgjur**, **Suð**, **Stál** – bakgrunnur vinnusvæðisins.
+- **Látlaus bakgrunnur**, **Málmbylgjur**, **Suð**, **Stál** – bakgrunnur vinnusvæðisins.
 - **Stillingar...** – stærðin, endurbæturnar, allur skjárinn, tungumálið og diskurinn. Sjá [Stillingaglugginn](#openwgt-settings).
 
 ## Hjálp
