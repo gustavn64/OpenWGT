@@ -243,7 +243,7 @@ Drücke auf **LOS** (oder Enter), um deine Erfindung zu starten, und auf **STOPP
 - Die meisten Menüpunkte sind grau, bis du anhältst.
 
 ## Wenn sie anhält
-STOPP stellt jedes Bauteil wieder so hin, wie es vor LOS war: Zähler gehen zurück auf 0, Schalter in ihre Anfangsstellung, Streifenschreiber werden gelöscht. Deine Erfindung ist bereit für den nächsten Lauf.
+STOPP stellt jedes Bauteil wieder so hin, wie es vor LOS war: Zähler gehen zurück auf 0, Schalter in ihre Anfangsstellung, Linienschreiber werden gelöscht. Deine Erfindung ist bereit für den nächsten Lauf.
 
 Ein [Gewinnprüfer](#win-lose) kann eine Erfindung von selbst anhalten.
 
@@ -271,7 +271,7 @@ keywords: Bauteile, Teile, Liste der Bauteile
 
 Das sind die sieben Reiter des [Baukastens](#tray) und was darin steckt:
 
-- [Anzeigeteile](#display-parts): Glühbirne, Farbmischer, Streifenschreiber, Bildprojektor, Dreistellige Anzeige, Zehnstellige Anzeige und, wenn die Verbesserungen eingeschaltet sind, das [Oszilloskop](#oscilloscope).
+- [Anzeigeteile](#display-parts): Glühbirne, Farbmischer, Linienschreiber, Bildprojektor, Dreistellige Anzeige, Zehnstellige Anzeige und, wenn die Verbesserungen eingeschaltet sind, das [Oszilloskop](#oscilloscope).
 - [Zeitteile](#timer-parts): Digitaluhr, Stoppuhr, Metronom.
 - [Klangteile](#sound-parts): Geräuschschalter, Tierstimmen, Allerlei Geräusche, Lautsprecher, Stimmgabel, Rekorder, Klangverwandler.
 - [Zahlenteile](#number-parts): Zehnertastatur, Dreistellige Zahl, Zähler, Kleine dreistellige Zahl, Schieberegler, Addierer, Subtrahierer, Multiplizierer, Dividierer, Münzwurf, Zufallszahlengenerator, Summierer, Vergleicher, Mathefunktionen, Fläche/Volumen, Umrechner sowie UND-, ODER-, XOR- und NICHT-Gatter.
@@ -282,14 +282,14 @@ Das sind die sieben Reiter des [Baukastens](#tray) und was darin steckt:
 Jedes Bauteil erklärt sich übrigens selbst: Doppelklicke auf der Arbeitsfläche darauf und lies sein [Einstellungsfenster](#settings).
 
 = Anzeigeteile {#display-parts}
-keywords: Anzeige, Glühbirne, Lampe, Farbmischer, Farbe, Streifenschreiber, Diagramm, Bildprojektor, Bild, Dreistellige Anzeige, Zehnstellige Anzeige, Oszilloskop
+keywords: Anzeige, Glühbirne, Lampe, Farbmischer, Farbe, Linienschreiber, Diagramm, Bildprojektor, Bild, Dreistellige Anzeige, Zehnstellige Anzeige, Oszilloskop
 
 Der Reiter mit dem Bildschirm. Diese Bauteile zeigen, was deine Erfindung gerade tut.
 
 ## Seite 1
 - **Glühbirne** – leuchtet, wenn ihr Eingang EIN ist oder eine Zahl außer 0 bekommt.
 - **Farbmischer** – ein großer farbiger Fleck. Schicke Zahlen von 0 bis 100 in seine Eingänge für Rot, Grün und Blau, und du mischst fast jede Farbe.
-- **Streifenschreiber** – zeichnet eine Kurve, wie sich eine Zahl mit der Zeit ändert. Du wählst den Zahlenbereich und wie lange die Aufzeichnung dauert; ein EIN an seinem zweiten Eingang wischt sie weg.
+- **Linienschreiber** – zeichnet eine Kurve, wie sich eine Zahl mit der Zeit ändert. Du wählst den Zahlenbereich und wie lange die Aufzeichnung dauert; ein EIN an seinem zweiten Eingang wischt sie weg.
 - **Bildprojektor** – zeigt Bilder aus einem von sechs Bildersätzen. Schicke die Nummer eines Bildes hinein, um es zu zeigen.
 
 ## Seite 2
@@ -427,7 +427,7 @@ Ein Bauteil, das es nur in OpenWGT gibt, nicht im Original: Es zeichnet, was in 
 - **Der untere Eingang** – ein EIN hält das Bild an, damit du es dir in Ruhe ansehen kannst; AUS lässt es weiterlaufen.
 - **Der Ausgang** – schickt hinaus, was in A hineingeht. So kannst du das Oszilloskop mitten in ein Kabel setzen.
 
-Anders als der [Streifenschreiber](#display-parts) wird es nie voll: Sobald die Linie den rechten Rand erreicht, rutscht das Bild nach links, und der älteste Teil verschwindet vom Bildschirm. Drücke noch einmal auf LOS, dann ist der Bildschirm wieder leer.
+Anders als der [Linienschreiber](#display-parts) wird es nie voll: Sobald die Linie den rechten Rand erreicht, rutscht das Bild nach links, und der älteste Teil verschwindet vom Bildschirm. Drücke noch einmal auf LOS, dann ist der Bildschirm wieder leer.
 
 ## Einstellungen
 - **Wertebereich** – **Automatisch** passt den Bildschirm an die Zahlen an (der Bildschirm zeigt die oberste und die unterste Zahl in seinen Ecken). Wähle **Von** und tippe zwei Zahlen ein, damit der Bereich fest bleibt; Zahlen außerhalb bleiben am Rand.
