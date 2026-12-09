@@ -9,7 +9,7 @@
  ],
  "menu": null,
  "class": null,
- "title": "Gelîchâri",
+ "title": "Kelîchâri",
  "font": [
   8,
   "MS Sans Serif"
@@ -78,7 +78,7 @@
   {
    "id": 105,
    "class": "static",
-   "text": "Gelîchâri",
+   "text": "Kelîchâri",
    "rect": [
     2,
     -58,
@@ -102,7 +102,7 @@
   {
    "id": 113,
    "class": "static",
-   "text": "dánne díu ánderiu.",
+   "text": "tánne díu ánderiu.",
    "rect": [
     4,
     139,
@@ -138,7 +138,7 @@
   {
    "id": 108,
    "class": "button",
-   "text": "gelîh1",
+   "text": "kelîh1",
    "rect": [
     15,
     126,

@@ -8,7 +8,7 @@ part title TxLb 20 98
 label title 0 "Úmbechêrtêr tág"
 radio title 0 1
 part t1 TxLb 16 135
-label t1 0 "Dáz ÚNDE-tor zúntet dáz lîeht"
+label t1 0 "Táz ÚNDE-tor zúntet táz lîeht"
 part t2 TxLb 16 152
 label t2 0 "éino, sô sîne íngánga BÉIDE"
 part t3 TxLb 16 169
@@ -16,11 +16,11 @@ label t3 0 "ÁNA sínt. Áber éiniu dírro"
 part t4 TxLb 16 186
 label t4 0 "zwéio zálôn íst îo ÁBA (0)!"
 part t5 TxLb 330 135
-label t5 0 "Bínt sîe únde zúnte dáz lîeht"
+label t5 0 "Pínt sîe únde zúnte dáz lîeht"
 part t6 TxLb 330 152
 label t6 0 "mit éinemo teile ûzer démo"
 part t7 TxLb 330 169
-label t7 0 "chásten. Drúcche dánne LÓUF."
+label t7 0 "chásten. Trúcche dánne LÓUF."
 
 part on MiCo 30 245
 label on 0 "1"

@@ -40,12 +40,12 @@ wire bell 1 spk 0
 
 # What to do.
 part t1 TxLb 16 292
-label t1 0 "Drúcche LÓUF, sézze día zît"
+label t1 0 "Trúcche LÓUF, sézze día zît"
 part t2 TxLb 16 309
-label t2 0 "mit dên strâlôn. Drúcche dánne"
+label t2 0 "mit tên strâlôn. Trúcche dánne"
 part t3 TxLb 16 326
-label t3 0 "dén zúntâri, dáz íz begínne."
+label t3 0 "tén zúntâri, táz íz pegínne."
 part t4 TxLb 16 351
 label t4 0 "Sô díu zît ûz íst, sô brínnet"
 part t5 TxLb 16 368
-label t5 0 "dáz lîeht únde éin glócca lûtet."
+label t5 0 "táz lîeht únde éin glócca lûtet."

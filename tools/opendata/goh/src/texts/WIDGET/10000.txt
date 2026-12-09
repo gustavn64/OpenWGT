@@ -1,6 +1,6 @@
 OpenWGT – éin óffen tríbwérch fúre Widget Workshop
 
-Éin frî únde óffen wég, îo nóh giziuga ze zímberônne ûf dén réchenârin dísses táges. Hîer sínt día líute únde día teila, día íz ûf dén spîegel bríngent:
+Éin frî únde óffen wég, îo nóh kiziuga ze zímberônne ûf tén réchenârin dísses táges. Hîer sínt tía líute únde día teila, tía íz ûf tén spîegel bríngent:
 
 
 OpenWGT:
@@ -8,33 +8,33 @@ OpenWGT:
 gustavn64
 gustavn.se/openwgt
 
-Dáz wérh, dâr íz ûffe zímberôt:
+Táz wérh, târ íz ûffe zímberôt:
 
 Doridian
 github.com/Doridian/GadgetGenerator
 
-OpenWGT fûoget sîniu éigeniu frîen bínt zûo, álliu fúre dáz wérh gemáchôt:
+OpenWGT fûoget sîniu éigeniu frîen bínt zûo, álliu fúre dáz wérh kemáchôt:
 
 OpenWGFX
-díu bílde
+tíu bílde
 
 OpenWSFX
-díe scélle
+tíe scélle
 
 OpenWDATA
-díu wórt
+tíu wórt
 
-Gezímberôt in Rust, mit winit, wgpu únde cpal
+Kezímberôt in Rust, mit winit, wgpu únde cpal
 
 Frî wérh:
 
-OpenWGT wírdet gegében únder dero GNU Affero General Public License, version 3 álde (sô dû wíle) îogelîchero júngerûn. Dû máht íz lésen, wéhselôn únde téilen.
+OpenWGT wírdet kegében únder dero GNU Affero General Public License, version 3 álde (sô dû wíle) îogelîchero júngerûn. Tû máht íz lésen, wéhselôn únde téilen.
 
-Sîne bûohstába: MS Sans Serif únde Small Fonts ûzer Wine, únder GNU LGPL 2.1 álde júngerûn, únde Widget Sans, gemáchôt ûzer Liberation Sans, únder SIL Open Font License 1.1.
+Sîne bûohstába: MS Sans Serif únde Small Fonts ûzer Wine, únder GNU LGPL 2.1 álde júngerûn, únde Widget Sans, kemáchôt ûzer Liberation Sans, únder SIL Open Font License 1.1.
 
 Sundirîgen dánch állen:
 
-día íro Widget Workshop-scîbûn behíelten
+tía íro Widget Workshop-scîbûn behíelten
 únde día nóh híuto giziuga zímberônt
 
 Widget Workshop íst (c) 1995 Maxis. Widget Workshop únde Maxis sínt márchzéichen íro hêrrôn. OpenWGT íst éin únhêrlîh wérh únde ne íst níeht mit ín gebúnden nóh fóne ín gelóbôt.

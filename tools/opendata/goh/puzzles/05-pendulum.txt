@@ -9,15 +9,15 @@ part title TxLb 20 98
 label title 0 "Swéibel zwéio sécundôn"
 radio title 0 1
 part t1 TxLb 16 135
-label t1 0 "Doc bedárf ze sînemo zîtméze"
+label t1 0 "Doc pedárf ze sînemo zîtméze"
 part t2 TxLb 16 152
-label t2 0 "éines swéibeles, dér hína únde"
+label t2 0 "éines swéibeles, tér hína únde"
 part t3 TxLb 16 169
 label t3 0 "wíder fáre in 2 s: 2,0 únz 2,09."
 part t4 TxLb 16 194
-label t4 0 "Drúcche STÁNT, chlápho zwíro"
+label t4 0 "Trúcche STÁNT, chlápho zwíro"
 part t5 TxLb 16 211
-label t5 0 "dén swéibel, dáz dû ín wéhselôst."
+label t5 0 "tén swéibel, táz tû ín wéhselôst."
 part t6 TxLb 330 135
 label t6 0 "Éin chúrzera snûor swéibôt"
 part t7 TxLb 330 152

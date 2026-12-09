@@ -40,12 +40,12 @@
      "-",
      {
       "id": 57603,
-      "text": "&Behált",
+      "text": "&Pehált",
       "flags": 1
      },
      {
       "id": 57604,
-      "text": "Behált &álsô...",
+      "text": "Pehált &álsô...",
       "flags": 0
      },
      {
@@ -61,7 +61,7 @@
      },
      {
       "id": 32774,
-      "text": "Behált álsô éinluzzen giziug",
+      "text": "Pehált álsô éinluzzen giziug",
       "flags": 0
      },
      "-",
@@ -72,7 +72,7 @@
      },
      {
       "id": 57606,
-      "text": "Gáro ze ûzscrîbenne...",
+      "text": "Káro ze ûzscrîbenne...",
       "flags": 0
      },
      {
@@ -83,7 +83,7 @@
      "-",
      {
       "id": 57665,
-      "text": "Gâ &ûz",
+      "text": "Kâ &ûz",
       "flags": 0
      }
     ]
@@ -115,7 +115,7 @@
      },
      {
       "id": 32785,
-      "text": "Míz dia wérchtávela ...",
+      "text": "Míz tia wérchtávela ...",
       "flags": 0
      }
     ]
@@ -136,7 +136,7 @@
      },
      {
       "id": 32782,
-      "text": "Dôz",
+      "text": "Tôz",
       "flags": 0
      },
      {

@@ -18,9 +18,22 @@ and every one is marked as such in the glossary. Corrections are welcome.
     lóufen, gûot*);
   - *w* stands for the manuscripts' *uu*; Germanic *k-* is *ch-* (*chnóph*), and
     double *kk* is *cch* (*drúcche*);
-  - Notker's *Anlautgesetz* (p/t/k for b/d/g after a pause or a voiceless sound;
-    see Lahiri & Kraehenmann 2004) is **not** applied: the lenis spelling is kept
-    everywhere, so that a word always looks the same;
+  - Notker's *Anlautgesetz* (Braune § 103; Lahiri & Kraehenmann 2004) is
+    applied in all running text, labels and picture words: a word beginning
+    with *b, d, g* is written *p, t, k* at the start of a sentence, a label or
+    a line, after a punctuation mark, and after a word ending in a voiceless
+    consonant (*p, t, k/c, f, s, z, h* and final *b, d, g*); after a vowel,
+    *l, r, m, n* and a number it stays *b, d, g* (*Táz lîeht*, *únde dáz
+    lîeht*; *Tû máht*, *sô dû máht*; *Kíb*, *Pínt*, *Kesézzeda*). The
+    glossary, the help's keyword lines and dictionary citations keep the
+    lenis citation form (*bílde*, *dér*, *giziug*), as Sehrt & Legner and
+    Köbler do. The rule is applied to the first sound of a word only, not
+    inside compounds;
+  - Notker's forms are used where his texts have them, including the
+    numerals (*fîer, fínf, fínfto*; *zwéi, zwêne, zwô*; *dûsent*) and the
+    final *-ig* of adjectives (*mánig, éinig, chúmftîg*), which is how his
+    texts write it (*sâlig, êwig, mánig*); the final *-c* found in some other
+    Alemannic glosses is not used;
   - prefixes are written *ge-, be-, er-, fer-, ze-*.
 - Accent marking is normalized but not perfectly regular: some very frequent
   words are left unmarked (*teil*, *teila*, *dia*), as Notker's manuscripts
@@ -251,9 +264,9 @@ names and code are not listed.
 | blîben | stay, remain | ATTESTED | *biliban* (B, GB, Gl) |
 | blíc | glance | ATTESTED | *blic* (N, Gl, NGl) |
 | bótescóuwâri | Oscilloscope | COINED | from *boto* + *scouwon*: boto "messenger, signal" + agent noun of scouwon "look at": calque of "signal viewer" |
-| bóteskáft | message | ATTESTED | *botaskaf* (N, Gl, MF) |
-| bóteskáftfénster | message window | COINED | from *boto* + *fenstar*: boto "messenger" with -scaft "message" + fenstar "window" |
-| bóteskáftzála | Message List | COINED | from *botaskaf* + *zala*: botaskaf "message" + zala "number, list" |
+| bótescáft | message | ATTESTED | *botaskaf* (N, Gl, MF) |
+| bótescáftfénster | message window | COINED | from *boto* + *fenstar*: boto "messenger" with -scaft "message" + fenstar "window" |
+| bótescáftzála | Message List | COINED | from *botaskaf* + *zala*: botaskaf "message" + zala "number, list" |
 | bóto | messenger; signal | COINED | from *boto*: new sense of attested boto "messenger": a signal carries word along a wire |
 | bóuhnunga | sign, signal | ATTESTED | *bouhnunga* (Gl, I, MF) |
 | bréchen | break | ATTESTED | *brehhan* (N, B, G) |
@@ -371,15 +384,15 @@ names and code are not listed.
 | ferswínden | disappear | ATTESTED | *firswintan* (N, Gl, NGl) |
 | fertîlegôn | delete, destroy | ATTESTED | *firtiligon* (N, Gl, MNPsA) |
 | ferwísken | wipe out (clear a picture) | COINED | from *fir* + *wisken*: fir- "away" + wisken "wipe" |
-| fíer | four | ATTESTED | *fior* (N, B, GB) |
-| fíerecchi | square (power) | COINED | from *fior* + *egga*: fior "four" + egga "corner, edge": "four-cornered" for the square of a number |
-| fíerecwúrz | square root | COINED | from *fior* + *egga* + *wurz*: fíerecchi "square" + wurz "root": calque of "square root" (Lat. radix) |
-| fíerspáltâri | Four-way Splitter | COINED | from *fior* + *spaltan*: fior "four" + agent noun of spaltan "split" |
-| fíerstúnt | four times | COINED | from *fior* + *stunta*: fior "four" + -stunt "times", on the model of attested dristunt (drîstúnt) |
-| fíerteil | quarter | ATTESTED | *fiorteil* (Gl) |
+| fîer | four | ATTESTED | *fior* (N, B, GB) |
+| fîerecchi | square (power) | COINED | from *fior* + *egga*: fior "four" + egga "corner, edge": "four-cornered" for the square of a number |
+| fîerecwúrz | square root | COINED | from *fior* + *egga* + *wurz*: fîerecchi "square" + wurz "root": calque of "square root" (Lat. radix) |
+| fîerspáltâri | Four-way Splitter | COINED | from *fior* + *spaltan*: fior "four" + agent noun of spaltan "split" |
+| fîerstúnt | four times | COINED | from *fior* + *stunta*: fior "four" + -stunt "times", on the model of attested dristunt (drîstúnt) |
+| fîerteil | quarter | ATTESTED | *fiorteil* (Gl) |
 | fílo | much, very | ATTESTED | *filu* (N, B, BR) |
-| fímf | five | ATTESTED | *fimf* (N, B, Ch) |
-| fímfto | fifth | ATTESTED | *fimfto* (N, B, GB) |
+| fínf | five | ATTESTED | *fimf* (N, B, Ch) |
+| fínfto | fifth | ATTESTED | *fimfto* (N, B, GB) |
 | fîn | fine (resolution) | COINED | modern loan fîn "fine" (Latin finis via Romance), not attested in OHG |
 | fínden | find | ATTESTED | *findan* (N, APs, B) |
 | fíndespíl | puzzle game (game of discovery) | COINED | from *findan* + *spil*: findan "find" + spil "game" |
@@ -825,7 +838,7 @@ names and code are not listed.
 | tûon | do | ATTESTED | *tuon* (N, B, GB) |
 | túre | door | ATTESTED | *turi* (N, Gl) |
 | túrn | tower | ATTESTED | *turn* (Gl) |
-| tûsent | thousand | ATTESTED | *thusunt* (N, Gl) |
+| dûsent | thousand | ATTESTED | *thusunt* (N, Gl) |
 | twérh | across, sideways | ATTESTED | *dwerah* (Gl) |
 | úbel | bad, wrong | ATTESTED | *ubil* (N, Gl) |
 | úbergân | go over, exceed | ATTESTED | *ubargan* (Gl, O) |

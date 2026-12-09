@@ -9,7 +9,7 @@
  ],
  "menu": null,
  "class": null,
- "title": "Gehúgâri",
+ "title": "Kehúgâri",
  "font": [
   8,
   "MS Sans Serif"
@@ -66,7 +66,7 @@
   {
    "id": 104,
    "class": "static",
-   "text": "Dér scál, dén dû scríbe",
+   "text": "Tér scál, tén dû scríbe",
    "rect": [
     105,
     3,
@@ -78,7 +78,7 @@
   {
    "id": 105,
    "class": "static",
-   "text": "Gehúgâri",
+   "text": "Kehúgâri",
    "rect": [
     2,
     -58,

@@ -9,7 +9,7 @@
  ],
  "menu": null,
  "class": null,
- "title": "Bótescóuwâri",
+ "title": "Pótescóuwâri",
  "font": [
   8,
   "MS Sans Serif"
@@ -66,7 +66,7 @@
   {
    "id": 104,
    "class": "static",
-   "text": "Bótescóuwâri",
+   "text": "Pótescóuwâri",
    "rect": [
     2,
     -58,

@@ -9,7 +9,7 @@
  ],
  "menu": null,
  "class": null,
- "title": "Dónarzúntâri",
+ "title": "Tónarzúntâri",
  "font": [
   8,
   "MS Sans Serif"
@@ -42,7 +42,7 @@
   {
    "id": 101,
    "class": "static",
-   "text": "Dónarzúntâri",
+   "text": "Tónarzúntâri",
    "rect": [
     2,
     -58,

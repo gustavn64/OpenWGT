@@ -90,7 +90,7 @@
   {
    "id": 110,
    "class": "static",
-   "text": "Chíus, wáz dû réchenôn wéllest:",
+   "text": "Chíus, wáz tû réchenôn wéllest:",
    "rect": [
     11,
     91,
@@ -102,7 +102,7 @@
   {
    "id": 106,
    "class": "button",
-   "text": "Fíerecches wîti (ín: sîtûn léngî)1",
+   "text": "Fîerecches wîti (ín: sîtûn léngî)1",
    "rect": [
     16,
     101,
@@ -114,7 +114,7 @@
   {
    "id": 107,
    "class": "button",
-   "text": "Zírchiles wîti (ín: hálbez dúrhméz)1",
+   "text": "Zírchiles wîti (ín: hálbez túrhméz)1",
    "rect": [
     16,
     123,
@@ -138,7 +138,7 @@
   {
    "id": 109,
    "class": "button",
-   "text": "Chlíuwen mícheli (ín: hálbez dúrhméz)1",
+   "text": "Chlíuwen mícheli (ín: hálbez túrhméz)1",
    "rect": [
     16,
     134,

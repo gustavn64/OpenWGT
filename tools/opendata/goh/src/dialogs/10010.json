@@ -54,7 +54,7 @@
   {
    "id": 13,
    "class": "button",
-   "text": "&Behált dísa ántwúrti",
+   "text": "&Pehált tísa ántwúrti",
    "rect": [
     8,
     61,
@@ -66,7 +66,7 @@
   {
    "id": 65535,
    "class": "static",
-   "text": "Dísêr giziug íst mêrero, dánne",
+   "text": "Tísêr giziug íst mêrero, tánne",
    "rect": [
     8,
     10,
@@ -90,7 +90,7 @@
   {
    "id": 65535,
    "class": "static",
-   "text": "Rúcche sîne teila nâhôr zesámene, dáz",
+   "text": "Rúcche sîne teila nâhôr zesámene, táz",
    "rect": [
     8,
     32,

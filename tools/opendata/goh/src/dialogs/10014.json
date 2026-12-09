@@ -54,7 +54,7 @@
   {
    "id": 101,
    "class": "button",
-   "text": "640 x 480 - gewíssesta fúre Macintosh",
+   "text": "640 x 480 - kewíssesta fúre Macintosh",
    "rect": [
     7,
     57,
@@ -126,7 +126,7 @@
   {
    "id": 65535,
    "class": "static",
-   "text": "dáz dér gánzo giziug",
+   "text": "táz tér gánzo giziug",
    "rect": [
     7,
     17,
@@ -150,7 +150,7 @@
   {
    "id": 65535,
    "class": "static",
-   "text": "Gesézze ínnân (chíus mícheli):",
+   "text": "Kesézze ínnân (chíus mícheli):",
    "rect": [
     7,
     46,

@@ -138,7 +138,7 @@
   {
    "id": 110,
    "class": "static",
-   "text": "Bíldes léngî:",
+   "text": "Píldes léngî:",
    "rect": [
     105,
     89,
@@ -198,7 +198,7 @@
   {
    "id": 111,
    "class": "button",
-   "text": "Gáro:1",
+   "text": "Káro:1",
    "rect": [
     105,
     102,

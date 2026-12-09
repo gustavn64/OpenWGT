@@ -114,7 +114,7 @@
   {
    "id": 108,
    "class": "button",
-   "text": "Beslíuz zála",
+   "text": "Peslíuz zála",
    "rect": [
     16,
     116,
@@ -126,7 +126,7 @@
   {
    "id": 109,
    "class": "button",
-   "text": "Bírg zála",
+   "text": "Pírg zála",
    "rect": [
     16,
     128,

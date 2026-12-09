@@ -15,21 +15,21 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Retry" => "&Chóro áber",
         "Cancel" => "Ferlâz",
         // The common file dialogs.
-        "Load widget" => "Giziug íntûon",
-        "Save Widget as" => "Giziug behálten álsô",
-        "Download widget" => "Giziug hólôn",
+        "Load widget" => "Kiziug íntûon",
+        "Save Widget as" => "Kiziug pehálten álsô",
+        "Download widget" => "Kiziug hólôn",
         "Import from self-running widget" => "Ûzer éinluzzemo giziuge hólôn",
-        "Save Into Stand Alone Widget" => "Álsô éinluzzen giziug behálten",
+        "Save Into Stand Alone Widget" => "Álsô éinluzzen giziug pehálten",
         "Import from Wave format file" => "Scal ûzer Wave-scrífte hólôn",
-        "Saved widgets (*.wgt)" => "Behaltene giziuga (*.wgt)",
+        "Saved widgets (*.wgt)" => "Pehaltene giziuga (*.wgt)",
         "Self running widgets (*.exe)" => "Éinluzze giziuga (*.exe)",
         "Wave files (*.wav)" => "Wave-scrífte (*.wav)",
         "Save &in:" => "&Wâr behálten:",
         "Look &in:" => "&Wâr sûochen:",
         "File &name:" => "Scríft&námo:",
-        "Save as &type:" => "Behált álsô &slahta:",
+        "Save as &type:" => "Pehált álsô &slahta:",
         "Files of &type:" => "Scríft&slahta:",
-        "&Save" => "&Behált",
+        "&Save" => "&Pehált",
         "&Open" => "Ín&tûo",
         "Widget Workshop CD" => "Widget Workshop-scîba",
         "untitled.wgt" => "ungenámôt.wgt",
@@ -52,25 +52,25 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         }
         "&Display" => "&Zéigo",
         // The port's Settings window.
-        "Settings" => "Gesézzeda",
+        "Settings" => "Kesézzeda",
         "UI scale" => "Mâza",
-        "&Automatic (the display's)" => "&Sélbo (des spîegeles)",
-        "&Enhancements" => "&Bézzerunga",
+        "&Automatic (the display's)" => "&Sélbo (tes spîegeles)",
+        "&Enhancements" => "&Pézzerunga",
         "The parts tray shows a whole folder at once; windows drag whole." => {
             "Dér teilchasto zéigôt éin gánz fah ze éinemo mâle; fénster zíehent sih gánz."
         }
-        "&Full screen" => "&Gánzêr spîegel",
+        "&Full screen" => "&Kánzêr spîegel",
         "&Change CD..." => "&Wéhselo scîbûn...",
         "Play &without the CD" => "Spílo â&ne scîbûn",
         "&Language:" => "S&prâcha:",
-        "Language: the CD's ({})" => "Sprâcha: dero scîbûn ({})",
-        "Close" => "Beslíuz",
+        "Language: the CD's ({})" => "Sprâcha: tero scîbûn ({})",
+        "Close" => "Peslíuz",
         // The port's File menu, Options menu.
-        "Save to Do&wnload" => "Behált ze &hólônne",
+        "Save to Do&wnload" => "Pehált ze &hólônne",
         "&Download a Widget..." => "&Hólo éinen giziug...",
-        "Open Widget &Link\tCtrl+V" => "Íntûo giziuges &bánt\tCtrl+V",
-        "Copy Lin&k to Widget" => "Sc&rîb giziuges bánt ába",
-        "&Settings..." => "&Gesézzeda...",
+        "Open Widget &Link\tCtrl+V" => "Íntûo giziuges &pánt\tCtrl+V",
+        "Copy Lin&k to Widget" => "Sc&rîb kiziuges pánt ába",
+        "&Settings..." => "&Kesézzeda...",
         // The debugging tools (Settings, the Debug menu, the status, the
         // pointer's note).
         "&Debugging tools" => "&Írresûocha",
@@ -78,25 +78,25 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Pause\tF6" => "&Rásto\tF6",
         "&Step 1 Tick\tF7" => "&Fúre 1 slág\tF7",
         "Step 1 S&econd" => "Fúre 1 s&écunda",
-        "&Normal Speed" => "&Gewóniu snélli",
+        "&Normal Speed" => "&Kewóniu snélli",
         "Slow Motion &1/2" => "Lángsamo &1/2",
         "Slow Motion 1/&4" => "Lángsamo 1/&4",
         "Slow Motion 1/1&0" => "Lángsamo 1/1&0",
         "Slow Motion 1/&60" => "Lángsamo 1/&60",
-        "Stop Sc&ripts" => "Gestílle gebó&t",
+        "Stop Sc&ripts" => "Kestílle gebó&t",
         "tick {}" => "slág {}",
         "paused" => "rástôt",
-        "changed, unread" => "gewéhselôt, ungelésen",
-        "Script: {}" => "Gebót: {}",
+        "changed, unread" => "kewéhselôt, ungelésen",
+        "Script: {}" => "Kebót: {}",
         "&Apply" => "&Wírche",
-        "{}: the script is applied." => "{}: dáz gebót íst gewórht.",
+        "{}: the script is applied." => "{}: táz kebót íst kewórht.",
         "&Vim keys in the script editor" => "&Vim-chnópha in démo gebótscrîbâre",
         "&External editor" => "Ánderêr scrîbâ&ri",
-        "{}: saved there, it comes back here." => "{}: behéltest dû íz dâr, sô chúmet íz hára.",
+        "{}: saved there, it comes back here." => "{}: pehéltest tû íz târ, sô chúmet íz hára.",
         "{} changed: read again." => "{} gewéhselôt: áber gelésen.",
         "on" => "ána",
         "off" => "ába",
-        "picture {}" => "bílde {}",
+        "picture {}" => "pílde {}",
         "sound {} s" => "scal {} s",
         "no object" => "nehéin díng",
         "&Console\tF8" => "&Wórtbret\tF8",
@@ -118,12 +118,12 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Breakpoints" => "Stánt-stúpfa",
         "{} changes" => "{} wéhsela",
         "when" => "wénne",
-        "held {}" => "gestánden {}",
+        "held {}" => "kestánden {}",
         "probes" => "méz-stúpfa",
         "watches" => "wártâ",
         "breakpoints" => "stánt-stúpfa",
         "at most {} {}" => "zemêiste {} {}",
-        "Held at tick {}: {}" => "Gestánden in démo slége {}: {}",
+        "Held at tick {}: {}" => "Kestánden in démo slége {}: {}",
         "Show &Graph" => "Zéigo &zálabílde",
         "Add &Probe" => "Fûoge zûo &méz-stúpf",
         "&Watch" => "&Wárte",
@@ -135,22 +135,22 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "tick {} / {}" => "slág {} / {}",
         "tick {} of {}" => "slág {} fóne {}",
         "too long to go back in" => "ze láng ze wíderfárenne",
-        "GO to record a run" => "LÓUF, sô wírdet dér lóuf gescríben",
+        "GO to record a run" => "LÓUF, sô wírdet tér lóuf kescríben",
         "The run is too long to go back in; the timeline stops." => {
             "Dér lóuf íst ze láng ze wíderfárenne; díu zîtzîla hábet énde."
         }
-        "nothing is recorded yet: GO first" => "nóh níeht íst gescríben: êrest LÓUF",
-        "the run was too long to go back in" => "dér lóuf wás ze láng ze wíderfárenne",
-        "the widget changed since that run" => "dér giziug hábet sih gewéhselôt sîd démo lóufe",
+        "nothing is recorded yet: GO first" => "nóh níeht íst kescríben: êrest LÓUF",
+        "the run was too long to go back in" => "tér lóuf wás ze láng ze wíderfárenne",
+        "the widget changed since that run" => "tér giziug hábet sih kewéhselôt sîd témo lóufe",
         "Console" => "Wórtbret",
         "Stop" => "Stánt",
         "runs" => "lóufet",
-        "waits" => "bîtet",
+        "waits" => "pîtet",
         "line" => "zîla",
-        "Scripts stopped." => "Díu gebót sínt gestíllet.",
-        "A script is running; try again when it waits." => "Éin gebót lóufet; chóro áber, sô íz bîtet.",
+        "Scripts stopped." => "Tíu gebót sínt kestíllet.",
+        "A script is running; try again when it waits." => "Éin gebót lóufet; chóro áber, sô íz pîtet.",
         // The widget's scripts.
-        "{}: there is no {} here to run it." => "{}: hîer ne íst nehéin {}, dér íz lóufen lâze.",
+        "{}: there is no {} here to run it." => "{}: hîer ne íst nehéin {}, tér íz lóufen lâze.",
         "not in the widget" => "níeht in démo giziuge",
         "{} is no longer in the widget." => "{} ne íst níeht mêr in démo giziuge.",
         "{} is in the widget now; it is saved with it." => "{} íst nû in démo giziuge únde wírdet mit ímo behálten.",
@@ -158,12 +158,12 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
             "{} gelésen ({} zîlûn): sîn zîla óbe lâzet íz lóufen álde behéltet íz in démo giziuge."
         }
         "{}: not a text file." => "{}: nehéin wórtscríft.",
-        "Keep" => "Behált",
+        "Keep" => "Pehált",
         "There is no language here for scripted parts." => "Hîer ne íst nehéin sprâcha fúre gebóteteila.",
-        "{} is the script of part #{} now." => "{} íst nû dáz gebót des teiles #{}.",
+        "{} is the script of part #{} now." => "{} íst nû dáz kebót tes teiles #{}.",
         "part" => "teil",
         "not allowed" => "níeht erlóubet",
-        "This widget comes with scripts." => "Dísêr giziug brínget gebót mit ímo.",
+        "This widget comes with scripts." => "Tísêr giziug prínget kebót mit ímo.",
         "&Show" => "&Zéigo",
         "&Run" => "&Lâz lóufen",
         "&Don't run" => "Ne lâz &níeht lóufen",
@@ -172,14 +172,14 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         }
         // Links and downloads.
         "A link to {} is on the clipboard ({} characters)." => "Éin bánt ze {} lît in démo behaltnísse ({} bûohstába).",
-        "the widget" => "démo giziuge",
-        "The link could not be copied." => "Dáz bánt ne máhta níeht ába gescríben wérden.",
-        "The clipboard holds no link to a widget." => "Dáz behaltnísse ne hábet nehéin bánt ze éinemo giziuge.",
+        "the widget" => "témo giziuge",
+        "The link could not be copied." => "Táz pánt ne máhta níeht ába gescríben wérden.",
+        "The clipboard holds no link to a widget." => "Táz pehaltnísse ne hábet nehéin bánt ze éinemo giziuge.",
         "That link holds no widget." => "In démo bánte ne íst nehéin giziug.",
-        "The widget could not be downloaded." => "Dér giziug ne máhta níeht gehólôt wérden.",
+        "The widget could not be downloaded." => "Tér giziug ne máhta níeht kehólôt wérden.",
         // Choosing the CD natively (the widget crate's `pick`), and
         // starting again.
-        "Choose the Widget Workshop CD image" => "Chíus dero Widget Workshop-scîbûn bílde",
+        "Choose the Widget Workshop CD image" => "Chíus tero Widget Workshop-scîbûn bílde",
         "CD image" => "Scîbûn bílde",
         "All files" => "Álle scrífte",
         "That isn't Widget Workshop's CD image ({}). Choose another." => {
@@ -188,31 +188,31 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "{} isn't Widget Workshop's CD image ({}). Drop another." => {
             "{} ne íst níeht Widget Workshopes scîbûn bílde ({}). Lâz éin ánderez hára fállen."
         }
-        "no WWGADGET.DLL on it" => "dâr ne íst nehéin WWGADGET.DLL ána",
+        "no WWGADGET.DLL on it" => "târ ne íst nehéin WWGADGET.DLL ána",
         "Drop the game's CD image (.iso) on this window, or a folder with its files." => {
             "Lâz des spíles scîbûn bílde (.iso) ûf díz fénster fállen, álde éin scrîni mit sînên scríften."
         }
         "There's no file dialog here to choose it with (no xdg-desktop-portal, no zenity)." => {
             "Hîer ne íst nehéin scríftfénster, dâr mit dû íz chíesêst (nehéin xdg-desktop-portal, nehéin zenity)."
         }
-        "Esc goes back to the game." => "Esc gât wíder ze démo spíle.",
+        "Esc goes back to the game." => "Esc kât wíder ze démo spíle.",
         "OpenWGT didn't start again: {}" => "OpenWGT ne begónda níeht áber: {}",
         "OpenWGT stopped: {}" => "OpenWGT stûont: {}",
         // The browser's start (the widget crate's `web`).
         "Reading the CD image…" => "Ih líso dáz scîbûn bílde…",
-        "The CD image didn't read: {}." => "Dáz scîbûn bílde ne líez sih níeht lésen: {}.",
+        "The CD image didn't read: {}." => "Táz scîbûn bílde ne líez sih níeht lésen: {}.",
         "That CD image isn't Widget Workshop's: it has no WWGADGET.DLL." => {
             "Dáz scîbûn bílde ne íst níeht Widget Workshopes: íz ne hábet nehéin WWGADGET.DLL."
         }
-        "That file doesn't open as a CD image: {}." => "Día scríft ne mág man níeht álsô scîbûn bílde íntûon: {}.",
+        "That file doesn't open as a CD image: {}." => "Tía scríft ne mág man níeht álsô scîbûn bílde íntûon: {}.",
         // The parts' first words, the original's code's.
         "Label" => "Zéichen",
-        "Message One" => "Bóteskáft éin",
-        "Message Two" => "Bóteskáft zwô",
-        "Message Three" => "Bóteskáft drîo",
-        "Message Four" => "Bóteskáft fíer",
+        "Message One" => "Pótescáft éin",
+        "Message Two" => "Pótescáft zwô",
+        "Message Three" => "Pótescáft trîo",
+        "Message Four" => "Pótescáft fîer",
         // The game's own messages the code has (not its resources).
-        "Save changes to {}?" => "Sól ih díe wéhsela in {} behálten?",
+        "Save changes to {}?" => "Sól ih tíe wéhsela in {} behálten?",
         "{} already exists.\nDo you want to replace it?" => "{} íst jû dâr.\nWíle dû íz wéhselôn?",
         "{}\nPath not found.\nPlease verify the correct path was given." => {
             "{}\nDér wég ne wárd níeht fúnden.\nChíus, úbe dér wég réht íst."
@@ -221,15 +221,15 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
             "{}\nDíu scríft ne wárd níeht fúnden.\nChíus, úbe dér scríftnámo réht íst."
         }
         "Nothing to fit" => "Níeht ze gefûogenne",
-        "Your widget is already fit to any Windows screen" => "Dîn giziug gât jû in îogelîchen Windows-spîegel",
+        "Your widget is already fit to any Windows screen" => "Tîn giziug kât jû in îogelîchen Windows-spîegel",
         "Do you really want to mark all puzzles as unsolved?\nThis is a permanent change\n" => {
             "Wíle dû wârlîcho álle râtiscâ álsô ungelôsto zéichenen?\nDáz ne mág man níeht wíder tûon\n"
         }
         "Can't find file: WIDGET.SLF\nIt must be in the same directory as Widget Workshop\n" => {
             "Ih ne fíndo día scríft WIDGET.SLF\nSî mûoz lígen in démo sélben scrîne sô Widget Workshop\n"
         }
-        "There was an error while recording sound" => "Dô dér scal gescríben wárd, gescáh éin írretûom",
-        "Can`t open file" => "Día scríft ne mág ih níeht íntûon",
+        "There was an error while recording sound" => "Tô dér scal gescríben wárd, kescáh éin írretûom",
+        "Can`t open file" => "Tía scríft ne mág ih níeht íntûon",
         "Bad file format" => "Úbeliu scríftslahta",
         "Can't import non-8 bit sound" => "Ih ne mág níeht hólôn wán 8-bit-scal",
         // The planets' captions (the Solar System): their Latin names, as

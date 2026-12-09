@@ -8,7 +8,7 @@ radio title 0 1
 part q1 TxLb 16 135
 label q1 0 "Wîo swâr wârîst"
 part q2 TxLb 16 153
-label q2 0 "dû ûf ánderên"
+label q2 0 "tû ûf ánderên"
 part q3 TxLb 16 171
 label q3 0 "stérnôn?"
 
@@ -44,9 +44,9 @@ label jl 0 "ûf Jupiter"
 
 # What to do.
 part t1 TxLb 16 330
-label t1 0 "Drúcche LÓUF, dánne chlápho"
+label t1 0 "Trúcche LÓUF, tánne chlápho"
 part t2 TxLb 16 347
-label t2 0 "día strâlâ: sézze dîna swârî."
+label t2 0 "tía strâlâ: sézze dîna swârî."
 part t3 TxLb 16 372
 label t3 0 "Mars zíuhet mín dánne Érda,"
 part t4 TxLb 16 389

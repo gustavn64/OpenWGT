@@ -1,27 +1,27 @@
 # Puzzle 1: take a switch from the tray, wire it to the lamp's splitter,
 # press GO and switch it on. The splitter also tells the checker.
-title "Dáz êrista lîeht"
+title "Táz êrista lîeht"
 background 0
 
 part title TxLb 20 98
-label title 0 "Dáz êrista lîeht"
+label title 0 "Táz êrista lîeht"
 radio title 0 1
 part t1 TxLb 16 135
-label t1 0 "Dísez lîehtfáz ne hábet wéhsel."
+label t1 0 "Tísez lîehtfáz ne hábet wéhsel."
 part t2 TxLb 16 160
 label t2 0 "Zíuh éinen Lîehtwéhsel ûzer"
 part t3 TxLb 16 177
-label t3 0 "démo teilchásten ûf día távela."
+label t3 0 "témo teilchásten ûf tía távela."
 part t4 TxLb 16 202
-label t4 0 "Bínt ín ze démo spáltâre: zíuh"
+label t4 0 "Pínt ín ze démo spáltâre: zíuh"
 part t5 TxLb 16 219
 label t5 0 "fóne des wéhseles chnóden ze"
 part t6 TxLb 16 236
-label t6 0 "des spáltâres wínsteren chnóden."
+label t6 0 "tes spáltâres wínsteren chnóden."
 part t7 TxLb 16 261
-label t7 0 "Drúcche LÓUF únde chlápho"
+label t7 0 "Trúcche LÓUF únde chlápho"
 part t8 TxLb 16 278
-label t8 0 "dén wéhsel: sô líuhtet íz!"
+label t8 0 "tén wéhsel: sô líuhtet íz!"
 
 part s Spl2 330 250
 part lamp bulb 400 148

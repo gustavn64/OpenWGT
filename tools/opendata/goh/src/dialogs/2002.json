@@ -9,7 +9,7 @@
  ],
  "menu": null,
  "class": null,
- "title": "Drîzéichig spîegel",
+ "title": "Trîzéichig spîegel",
  "font": [
   8,
   "MS Sans Serif"
@@ -42,7 +42,7 @@
   {
    "id": 101,
    "class": "static",
-   "text": "Drîzéichig spîegel",
+   "text": "Trîzéichig spîegel",
    "rect": [
     4,
     -58,
