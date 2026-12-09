@@ -1,0 +1,1 @@
+Diese Anzeige zeigt ganze Zahlen von -99 bis 999. Zahlen mit Nachkommastellen werden auf die nächste ganze Zahl gerundet, und ein rotes X erscheint, wenn eine Zahl nicht hineinpasst.

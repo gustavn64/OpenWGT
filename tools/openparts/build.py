@@ -12,9 +12,9 @@ overrides' layout (`<MODULE>/<type>/<id>.bin`), as OpenWDATA's
     WWGADGET/1021/2902          the part's numbers (src/tables.json)
     WWGADGET/1020/2902, 4902    the Doc texts (src/texts)
 
-and the Swedish and French ones (sv/src, fr/src over src/, as OpenWDATA
-does it) into openparts-sv and openparts-fr, only what differs from the
-English. draw.py draws the pictures beside them.
+and every other language's (sv/src, fr/src, de/src ... over src/, as
+OpenWDATA does it: every folder here named by a language code) into
+openparts-<code>, only what differs from the English. draw.py draws the pictures beside them.
 
     build.py
 """
@@ -29,7 +29,7 @@ sys.path.insert(0, str(ROOT / "tools/opendata"))
 import resfmt as R  # noqa: E402
 
 OUT = ROOT / "crates/engine/openparts"
-LANGS = ["sv", "fr"]
+LANGS = R.languages(HERE)   # sv/, fr/ ...: every folder with a src/
 
 
 def load(p):

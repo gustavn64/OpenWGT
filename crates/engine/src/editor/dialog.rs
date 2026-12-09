@@ -2173,4 +2173,97 @@ mod tests {
         assert!(back.contains(" \r\n"));
         assert_eq!(back.replace("\r\n", ""), long);
     }
+
+    /// Every dialog's labels fit their controls in every language, measured
+    /// with the dialog font's own metrics as the dialog draws them: a push
+    /// button's text on one line inside its border, a check box's or radio
+    /// button's beside its box (a settings radio's group digit cut off), a
+    /// group box's in its frame, a static's word-wrapped into its rectangle
+    /// (lines apart by `\n` as they are for the multi-line kind), the title
+    /// beside the close box. The dialogs are the shared layouts: a
+    /// translation that doesn't fit must be reworded.
+    #[test]
+    fn every_label_fits_in_every_language() {
+        use crate::lang::Lang;
+        let mut bad = Vec::new();
+        for lang in Lang::ALL {
+            let data = crate::opendata::builtin_for(lang);
+            let packs = crate::assets::Packs {
+                graphics: None,
+                sounds: None,
+                data: Some(&data),
+            };
+            let mut assets = Assets::load_with(None, packs, None).unwrap();
+            assets.lang = lang;
+            let font = ui::font(&assets).expect("the dialog font");
+            let (bx, by) = base_units(&assets);
+            let h = i32::from(font.height);
+            let w = |s: &str| ui::width(font, s);
+            let plain = |s: &str| ui::strip_mnemonic(s).0;
+            let mut ids = assets.ids(Module::Exe, RT_DIALOG);
+            ids.extend(assets.extra.keys().filter(|k| k.0 == Module::Exe && k.1 == RT_DIALOG).map(|k| k.2));
+            ids.sort_unstable();
+            ids.dedup();
+            assert!(ids.len() > 50, "{lang:?}: {} dialogs", ids.len());
+            for id in ids {
+                let t = Template::parse(assets.get(Module::Exe, RT_DIALOG, id).unwrap()).unwrap();
+                let dw = mul_div(i32::from(t.cx), bx, 4);
+                if w(&t.title) > dw - 24 {
+                    bad.push(format!("{lang:?} {id} title {:?}: {} px of {}", t.title, w(&t.title), dw - 24));
+                }
+                for it in &t.items {
+                    let text = it.title.text();
+                    let pic = text.strip_prefix("Pic").is_some_and(|n| !n.is_empty() && n.bytes().all(|b| b.is_ascii_digit()));
+                    // The settings dialogs keep the part's name in a
+                    // static above the dialog (control 104 at y -58, its
+                    // bottom at 1): never seen, so never measured.
+                    let unseen = i32::from(it.y) + i32::from(it.cy) <= 1;
+                    if text.is_empty() || pic || unseen || !it.visible() {
+                        continue;
+                    }
+                    let pw = mul_div(i32::from(it.cx), bx, 4);
+                    let ph = mul_div(i32::from(it.cy), by, 8);
+                    let at = format!("{lang:?} {id}/{}", it.id);
+                    match it.class() {
+                        Class::Button => {
+                            let kind = it.style & 0xf;
+                            let (need, what) = match kind {
+                                2..=6 | 9 => {
+                                    let mut s = text.to_owned();
+                                    if matches!(kind, 4 | 9) && s.ends_with(|c: char| c.is_ascii_digit()) {
+                                        s.pop();
+                                    }
+                                    (w(&plain(&s)) + 17, "check/radio")
+                                }
+                                7 => (w(&plain(text)) + 12, "group"),
+                                _ => (w(&plain(text)) + 4, "button"),
+                            };
+                            if need > pw {
+                                bad.push(format!("{at} {what} {text:?}: {need} px of {pw}"));
+                            }
+                        }
+                        Class::Static => {
+                            let ss = it.style & 0x1f;
+                            if ss > 2 && ss != 0xb {
+                                continue;
+                            }
+                            let s = if it.style & 0x80 != 0 { text.to_owned() } else { plain(text) };
+                            let lines: Vec<String> = if ss == 0xb {
+                                s.split('\n').map(|l| l.trim_end_matches('\r').to_owned()).collect()
+                            } else {
+                                ui::wrap(font, &s, pw)
+                            };
+                            let wide = lines.iter().map(|l| w(l)).max().unwrap_or(0);
+                            let n = i32::try_from(lines.len()).unwrap_or(i32::MAX);
+                            if wide > pw || n * h > ph + 2 {
+                                bad.push(format!("{at} static {text:?}: {n} lines in {ph} px, widest {wide} px of {pw}"));
+                            }
+                        }
+                        _ => {}
+                    }
+                }
+            }
+        }
+        assert!(bad.is_empty(), "{} labels don't fit:\n{}", bad.len(), bad.join("\n"));
+    }
 }

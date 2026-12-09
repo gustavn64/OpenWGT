@@ -1,0 +1,3 @@
+Dieser Vergleicher prüft zwei Zahlen mit einer einzigen Frage:
+Ist Zahl 1 kleiner als Zahl 2?
+Wenn ja, sendet er JA (1) aus, wenn nicht, NEIN (0).

@@ -20,7 +20,7 @@ formats = { path = "../formats" }
 # `std::time` natively; the browser's clock on wasm, where `std::time`
 # panics.
 web-time = "1.1"
-wgpu = "30"
+wgpu = "31"
 winit = "0.30"
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
@@ -55,11 +55,11 @@ web-sys = { version = "0.3", features = [
     "Url",
     "Window",
 ] }
-wgpu = { version = "30", features = ["webgl"] }
+wgpu = { version = "31", features = ["webgl"] }
 
 [dev-dependencies]
 # The shader's validation, with wgpu's own WGSL front end.
-naga = { version = "30", features = ["wgsl-in"] }
+naga = { version = "31", features = ["wgsl-in"] }
 
 [lints]
 workspace = true

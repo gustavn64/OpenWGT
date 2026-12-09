@@ -1,0 +1,2 @@
+Bautipp:
+Ein Vergleicher macht aus jeder Zahl ein JA oder NEIN. Lege mit einer dreistelligen Zahl eine Grenze an seinen oberen Eingang und verbinde das Ergebnis mit einer Glühbirne oder einem Klangteil – für eine Warnlampe, einen Alarm oder eine Ziellinie.

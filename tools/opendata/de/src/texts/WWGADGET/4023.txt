@@ -1,0 +1,2 @@
+Bautipp:
+Steuere mehrere Bauteile mit einem Regler: Mit einem Dreifachverteiler stellt ein einziger Schieberegler Rot, Grün und Blau eines Farbmischers gleichzeitig ein – für jede Graustufe. Jeder Ausgang bekommt den vollen Wert.

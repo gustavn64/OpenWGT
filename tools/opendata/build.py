@@ -5,13 +5,17 @@ overrides' layout (`<MODULE>/<type>/<id>.bin`), so the engine reads them
 as it reads the CD's.
 
     build.py [SRC] [--verify EXPORT]
-    build.py --lang sv|fr
+    build.py --lang CODE
 
 `--lang sv` builds the Swedish pack (crates/engine/opendata-sv): the
 sources in src/ with sv/src/ over them (a JSON file's entries by key,
-sv's winning; a dialog or text file whole), and sv/help/HELP.TXT; `--lang
-fr` the French one (fr/, crates/engine/opendata-fr) the same way. The
-tables, the palette and the layout are the same for every language.
+sv's winning; a dialog or text file whole), and sv/help/HELP.TXT; every
+other language the same way from its own folder (`fr/`, `de/`, ...: any
+folder named by a language code, with a `src/` in it). The tables, the
+palette and the layout are the same for every language. A pack says its
+language by its word for Cancel (string 0xf221) if a CD of the game came
+out in it (English, Swedish, French), else by its code in string 0x7f00
+(engine::lang::LANG_STRING), which this writes.
 
 The sample widgets and the puzzles are built from their recipes
 (samples/, puzzles/) by the engine: `cargo run -p engine --example recipe
@@ -32,11 +36,16 @@ import resfmt as R  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE.parent.parent / "crates/engine/opendata"
-# The languages besides English: their sources over src/, their packs.
-LANGS = {
-    "sv": (HERE / "sv", HERE.parent.parent / "crates/engine/opendata-sv"),
-    "fr": (HERE / "fr", HERE.parent.parent / "crates/engine/opendata-fr"),
-}
+# engine::lang::LANG_STRING: the string a pack says its language in.
+LANG_STRING = 0x7F00
+# The languages a CD of the game came out in, whose packs say their
+# language by their word for Cancel, as the CDs do.
+EDITIONS = {"en", "sv", "fr"}
+
+
+def languages():
+    """The languages besides English: the folders here named by a code."""
+    return R.languages(HERE)
 
 
 def load(p):
@@ -68,7 +77,7 @@ class Sources:
         return [found[k] for k in sorted(found)]
 
 
-def build(src):
+def build(src, lang=None):
     if not isinstance(src, Sources):
         src = Sources(src)
     out = {}
@@ -102,6 +111,8 @@ def build(src):
         end = lay.get("combos", {}).get(str(i))
         put("WIDGET", 1022, i, R.write_combos(v, b"\0\0" if end is None else bytes.fromhex(end)))
     strings = {int(k): v for k, v in src.json("strings.json").items()}
+    if lang and lang not in EDITIONS:
+        strings[LANG_STRING] = lang
     blocks = set(lay.get("string_blocks", [])) | {k // 16 + 1 for k in strings}
     for b in sorted(blocks):
         put("WIDGET", 6, b, R.write_strings(b, strings, tail("strings", b)))
@@ -125,10 +136,12 @@ def main(argv):
     src = Path(args[0]) if args else HERE / "src"
     out_dir, help_src = OUT, src.parent / "help" / "HELP.TXT"
     if lang:
-        tree, out_dir = LANGS[lang]
+        if lang not in languages():
+            raise SystemExit(f"--lang {lang}: no tools/opendata/{lang}/src (languages: {', '.join(languages())})")
+        tree, out_dir = HERE / lang, OUT.with_name(f"opendata-{lang}")
         src = Sources(src, tree / "src")
         help_src = tree / "help" / "HELP.TXT"
-    res = build(src)
+    res = build(src, lang)
     if verify:
         bad = same = 0
         for (m, t, i), b in sorted(res.items()):

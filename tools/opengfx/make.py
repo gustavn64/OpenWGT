@@ -10,8 +10,8 @@ It needs the sizes and places the game uses, from an export of the CD:
     tools/opengfx/make.py EXPORT [SHEET...] [--preview DIR] [--compare] [--lang sv]
 
 Only the given sheets are drawn again when some are named. --lang sv draws
-the pictures' words in Swedish (wgfx.WORDS) into the overlay pack
-crates/engine/opengfx-sv: only the sheets that come out different from
+the pictures' words in Swedish (words/sv.json; any language with a
+words/<code>.json) into the overlay pack crates/engine/opengfx-sv: only the sheets that come out different from
 the English pack's, so the engine takes the rest from it. --preview also
 writes a contact sheet per drawn sheet to DIR (with --compare, the CD's
 frames beside the new ones, to check sizes and the knots' places).
@@ -157,7 +157,7 @@ def main(argv):
         lang = argv[argv.index("--lang") + 1]
         args.remove(lang)
         if lang != "en" and lang not in wgfx.WORDS:
-            raise SystemExit(f"no words for --lang {lang} (wgfx.WORDS)")
+            raise SystemExit(f"no words for --lang {lang} (tools/opengfx/words/{lang}.json)")
         wgfx.LANG = lang
         OUT = wgfx.pack_dir(lang)
     if not args:

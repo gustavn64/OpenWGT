@@ -1,6 +1,6 @@
 //! The open parts' own pictures, dialogs, texts and tables, built into
 //! the port from `crates/engine/openparts` (`tools/openparts`), with
-//! their words in Swedish and French in `openparts-sv` and `openparts-fr`:
+//! their words in each language in `openparts-<code>` (`openparts-sv` ...):
 //! the layout of OpenWGFX's pictures (`crate::opengfx`) and OpenWDATA's
 //! resources (`crate::opendata`) in one folder.
 //!
@@ -14,8 +14,7 @@ use crate::assets::{Embedded, Source};
 use crate::lang::Lang;
 
 include!(concat!(env!("OUT_DIR"), "/openparts_files.rs"));
-include!(concat!(env!("OUT_DIR"), "/openparts-sv_files.rs"));
-include!(concat!(env!("OUT_DIR"), "/openparts-fr_files.rs"));
+include!(concat!(env!("OUT_DIR"), "/openparts_langs.rs"));
 
 /// The pack built into the port, in English.
 #[must_use]
@@ -27,7 +26,7 @@ pub fn builtin() -> Embedded {
 /// dialogs and texts.
 #[must_use]
 pub fn builtin_for(lang: Lang) -> Box<dyn Source> {
-    crate::port_parts::embedded(BUILTIN, BUILTIN_SV, BUILTIN_FR, lang)
+    crate::port_parts::embedded(BUILTIN, BUILTIN_LANGS, lang)
 }
 
 #[cfg(test)]
@@ -38,20 +37,18 @@ mod tests {
     use formats::dialog::{Dialog, Field};
     use formats::tables::KnotKind;
 
-    /// The words each language's pack has.
-    fn words(lang: Lang) -> (&'static str, &'static str) {
-        match lang {
-            Lang::En => ("Oscilloscope", "Automatic"),
-            Lang::Sv => ("Oscilloskop", "Automatiskt"),
-            Lang::Fr => ("Oscilloscope", "Automatique"),
-        }
+    /// The Oscilloscope's name and its Automatic radio button's caption in
+    /// `lang`, as its sources have them.
+    fn words(lang: Lang) -> (String, String) {
+        let w = |id| crate::l10n_tests::string("openparts", lang, id).unwrap();
+        (w(2567), crate::l10n_tests::dialog_text("openparts", lang, 2902, 106).unwrap())
     }
 
     /// What the Oscilloscope needs, in `lang`, whatever the rest of `a` is.
     fn check(a: &Assets, lang: Lang) {
         let (name, auto) = words(lang);
         assert!(a.pack_problems.is_empty(), "{:?}", a.pack_problems);
-        assert_eq!(a.string(2567).as_deref(), Some(name));
+        assert_eq!(a.string(2567).as_deref(), Some(&*name));
         let k = crate::gadget::knots(a, 1903);
         let at: Vec<(i16, i16, KnotKind)> = k.iter().map(|k| (k.def.at.h, k.def.at.v, k.def.kind)).collect();
         assert_eq!(
@@ -80,7 +77,7 @@ mod tests {
         let d = Dialog::parse(a.get(Module::Exe, formats::pe::RT_DIALOG, 2902).unwrap()).unwrap();
         assert_eq!(d.title, name);
         let text = |i: u16| d.items.iter().find(|c| c.id == i).map(|c| c.title.clone());
-        assert_eq!(text(106), Some(Field::Text(format!("{auto}1"))));
+        assert_eq!(text(106), Some(Field::Text(auto)));
         assert_eq!(text(112), Some(Field::Text("1\u{d7}2".into())));
         let info = formats::tables::gadget_info(a.get(Module::Gadget, rt::INFO, 2902).unwrap()).unwrap();
         assert_eq!((info.id, info.dialog, info.doc), (2902, 2902, 4902));
@@ -94,12 +91,8 @@ mod tests {
 
     /// What the scripted part needs, in `lang`.
     fn scripted(a: &Assets, lang: Lang) {
-        let name = match lang {
-            Lang::En => "Scripted Part",
-            Lang::Sv => "Skriptdel",
-            Lang::Fr => "Pièce scriptée",
-        };
-        assert_eq!(a.string(2568).as_deref(), Some(name));
+        let name = crate::l10n_tests::string("openparts", lang, 2568).unwrap();
+        assert_eq!(a.string(2568), Some(name));
         let k = crate::gadget::knots(a, 1905);
         assert_eq!(k.len(), 8);
         let pictures = Pictures::default();

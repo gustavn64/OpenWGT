@@ -1,0 +1,2 @@
+Bautipp:
+Erzähle eine Geschichte Zeile für Zeile: Verbinde einen Tastendruck mit einem Zähler und den Zähler mit einer Meldungsliste, dann zeigt jedes Tippen die nächste der vier Meldungen.
