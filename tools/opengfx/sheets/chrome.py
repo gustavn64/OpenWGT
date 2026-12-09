@@ -340,6 +340,15 @@ TINY_FONT = {
     "S": [".##", "#..", ".#.", "..#", "##."],
     # the German pack's E (Eingang) and A (Ausgang)
     "A": [".#.", "#.#", "###", "#.#", "#.#"],
+    # Danish, Norwegian, Dutch, Old English, Old Norse, Old High German,
+    # Middle High German (UIT, ÛZ)
+    "Z": ["###", "..#", ".#.", "#..", "###"],
+    # Accented: a row taller, the accent above the others' tops and the
+    # letter a row shorter (acute right, circumflex centred)
+    "Ú": ["..#", "...", "#.#", "#.#", "#.#", "###"],
+    "Û": [".#.", "...", "#.#", "#.#", "#.#", "###"],
+    "Í": ["..#", "...", "###", ".#.", ".#.", "###"],
+    "Î": [".#.", "...", "###", ".#.", ".#.", "###"],
 }
 
 
@@ -443,12 +452,17 @@ def knot_arrow(w, h, tip, d, label, col):
     c.polygon(pts, fill=INK, outline=INK, width=1.6)
     c.polygon(pts, fill=col)
     lab = INK
+    # an accented letter's accent goes above the others' tops; down the
+    # shaft, a label with one starts a row lower, off the shaft's end
+    extra = max((len(TINY_FONT[ch]) - 5 for ch in label), default=0)
     if d == "r":
         for i, ch in enumerate(label):
-            glyph(c, int(sx0) + 2 + i * 4, ty - 2, TINY_FONT[ch], lab)
+            g = TINY_FONT[ch]
+            glyph(c, int(sx0) + 2 + i * 4, ty - 2 - (len(g) - 5), g, lab)
     else:
         for i, ch in enumerate(label):
-            glyph(c, tx - 3 + i * 4, 2, TINY_FONT[ch], lab)
+            g = TINY_FONT[ch]
+            glyph(c, tx - 3 + i * 4, 2 + extra - (len(g) - 5), g, lab)
     return c
 
 

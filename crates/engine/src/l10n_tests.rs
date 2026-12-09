@@ -292,17 +292,18 @@ fn placeholders(s: &str) -> BTreeMap<String, usize> {
             while j < b.len() && (b[j] == b'l' || b[j] == b'h') {
                 j += 1;
             }
-            let digits = b[i + 1..j].iter().all(u8::is_ascii_digit) && j > i + 1;
+            // FormatMessage's digits end where the digits do (`%1.`)
+            let digits = i + 1 + b[i + 1..].iter().take_while(|c| c.is_ascii_digit()).count();
             if j < b.len() && (b"sdiuxXcfeg%".contains(&b[j])) {
                 *out.entry(s[i..=j].to_owned()).or_default() += 1;
                 i = j + 1;
                 continue;
-            } else if digits {
-                *out.entry(s[i..j].to_owned()).or_default() += 1;
-                i = j;
+            } else if digits > i + 1 {
+                *out.entry(s[i..digits].to_owned()).or_default() += 1;
+                i = digits;
                 continue;
             }
-        } else if s[i..].starts_with("{}") {
+        } else if b[i..].starts_with(b"{}") {
             *out.entry("{}".to_owned()).or_default() += 1;
             i += 2;
             continue;
@@ -709,6 +710,7 @@ fn the_checks_find_faults() {
     assert_eq!(p.0.len(), 6, "{:?}", p.0);
     let mut q = Problems::default();
     q.text("ok", "%ld %%: &Name %1", "&Name %1: %ld %%");
+    q.text("ok", "while reading %1.", "när %1 lästes.");
     q.letters("ok", &["&a", "&a"], &["&b", "&b"]);
     assert!(q.0.is_empty(), "{:?}", q.0);
     assert_eq!(topics("= A\nx [l](#b) [m](#c)\n= B {#b}\n"), [("a".to_owned(), 2), ("b".to_owned(), 0)]);
@@ -732,20 +734,22 @@ fn characters(lang: Lang) -> std::collections::BTreeSet<char> {
 }
 
 /// Every font the port brings draws every letter of Windows-1252 (what
-/// any language of the port's can write in), and every character each
-/// language's texts use: none falls back to the font's default
-/// character, and each has ink but the spaces.
+/// any language of the port's can write in: its upper half, the letters
+/// and punctuation above it but the little-used `ƒ`), and every
+/// character each language's texts use: none falls back to the font's
+/// default character, and each has ink but the spaces.
 #[test]
 fn every_font_draws_every_language() {
     let mut need: std::collections::BTreeSet<char> = formats::cp1252::decode(&(0xa0..=0xffu8).collect::<Vec<_>>())
         .chars()
-        .chain("ŠŒŽšœžŸƒ‚„…–—‘’“”•€".chars())
+        .chain("ŠŒŽšœžŸ‚„…–—‘’“”•€".chars())
         .collect();
     for lang in Lang::ALL {
         need.extend(characters(lang).into_iter().filter(|c| !c.is_control()));
     }
     let fonts = crate::assets::bundled_fonts();
     assert!(fonts.len() >= 6);
+    let mut faults = Vec::new();
     for c in need {
         let bytes = formats::cp1252::encode(&c.to_string());
         assert!(formats::cp1252::holds(&c.to_string()), "{c:?} isn't Windows-1252");
@@ -753,15 +757,76 @@ fn every_font_draws_every_language() {
         for f in &fonts {
             let at = format!("{c:?} in {} {}", f.face, f.height);
             let i = b.checked_sub(f.first).map(usize::from);
-            let g = i.and_then(|i| f.glyphs.get(i)).unwrap_or_else(|| panic!("{at}: not in the font"));
+            let Some(g) = i.and_then(|i| f.glyphs.get(i)) else {
+                faults.push(format!("{at}: not in the font"));
+                continue;
+            };
             if matches!(b, b' ' | 0xa0 | 0xad) {
                 continue;
             }
-            assert!(g.bits.iter().any(|&x| x), "{at}: no ink");
-            assert!(
-                b == f.default_char || Some(g) != f.glyph(f.default_char),
-                "{at}: the default character"
-            );
+            if !g.bits.iter().any(|&x| x) {
+                faults.push(format!("{at}: no ink"));
+            } else if b != f.default_char && Some(g) == f.glyph(f.default_char) {
+                faults.push(format!("{at}: the default character"));
+            }
+        }
+    }
+    assert!(faults.is_empty(), "{}", faults.join("\n"));
+}
+
+/// The glyphs of the pixel font `name` (a `NAME = { "X": [rows], ... }`
+/// in a picture sheet of `tools/opengfx/sheets`): each letter's rows,
+/// all one width.
+fn pixel_font(sheet: &str, name: &str) -> BTreeMap<char, Vec<String>> {
+    let p = tools("opengfx").join("sheets").join(sheet);
+    let src = read(&p);
+    let start = format!("\n{name} = {{\n");
+    let body = src.split_once(&start).unwrap_or_else(|| panic!("{}: no {name}", p.display())).1;
+    let body = body.split_once("\n}").expect("the font's end").0;
+    let mut out = BTreeMap::new();
+    for line in body.lines().map(str::trim).filter(|l| l.starts_with('"')) {
+        let (key, rows) = line[1..].split_once("\": [").unwrap_or_else(|| panic!("{name}: {line}"));
+        let mut k = key.chars();
+        let (Some(c), None) = (k.next(), k.next()) else { panic!("{name}: {key:?} isn't one letter") };
+        let rows: Vec<String> = rows.split('"').skip(1).step_by(2).map(str::to_owned).collect();
+        assert!(!rows.is_empty() && rows.iter().all(|r| r.len() == rows[0].len()), "{name} {c:?}: ragged rows");
+        out.insert(c, rows);
+    }
+    out
+}
+
+/// Every picture word drawn in a pixel font (the knots' arrows' IN/OUT,
+/// the switches' and the clock's ON/OFF and AM/PM, the coin's
+/// HEADS/TAILS) has every letter in that font, in every language with
+/// words (`tools/opengfx/words/*.json`, registered or not) and English;
+/// else its pictures can't be drawn (`tools/opendata/README.md`,
+/// "Adding a language", step 5).
+#[test]
+fn every_picture_word_has_its_pixel_letters() {
+    let tiny = pixel_font("chrome.py", "TINY_FONT");
+    let bold = pixel_font("_numbers_kit.py", "GLYPHS");
+    let coin = pixel_font("_science_kit.py", "_G");
+    let uses = [
+        ("IN", &tiny),
+        ("OUT", &tiny),
+        ("ON", &bold),
+        ("OFF", &bold),
+        ("AM", &bold),
+        ("PM", &bold),
+        ("HEADS", &coin),
+        ("TAILS", &coin),
+    ];
+    let mut words: Vec<(String, Json)> = vec![("English".into(), Json::Obj(Vec::new()))];
+    for f in files(&tools("opengfx").join("words"), "json") {
+        words.push((f.display().to_string(), load(&f)));
+    }
+    assert!(words.len() >= 4, "the words of sv, fr and de");
+    for (what, w) in &words {
+        for (key, font) in &uses {
+            let word = w.get(key).and_then(Json::str).unwrap_or(*key);
+            for c in word.chars() {
+                assert!(font.contains_key(&c), "{what}: {key} {word:?}: no {c:?} in its pixel font");
+            }
         }
     }
 }

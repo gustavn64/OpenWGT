@@ -182,11 +182,15 @@ the tests check every language in `Lang::ALL`. For a language `xx`:
    `tools/opennet/xx/src/`, as their `sv/` (the parts' names, dialogs,
    Doc texts; `opennet` also `words.txt`, the channel names' words).
 5. **The picture words**: `tools/opengfx/words/xx.json`, the keys of
-   `words/sv.json` (a key left out stays English). The pixel fonts
-   (`TINY_FONT` in `sheets/chrome.py`, `GLYPHS` in
-   `sheets/_numbers_kit.py`, `_G` in `sheets/_science_kit.py`) need a
-   glyph for every letter of IN/OUT, ON/OFF and HEADS/TAILS: add the
-   missing ones (that doesn't change the other languages' pictures).
+   `words/sv.json` (a key left out stays English), the network parts'
+   SEND/RECEIVE among them (`tools/opennet/draw.py` reads them here).
+   Three pictures draw their words in small pixel fonts: IN/OUT in
+   `TINY_FONT` (`sheets/chrome.py`), ON/OFF and AM/PM in `GLYPHS`
+   (`sheets/_numbers_kit.py`), HEADS/TAILS in `_G`
+   (`sheets/_science_kit.py`). Each needs a glyph for every letter of
+   its words: add the missing ones (that doesn't change the other
+   languages' pictures; an accented capital follows Å's or Ú's), and
+   the test `every_picture_word_has_its_pixel_letters` checks it.
 6. **Build the packs** (in `nix develop`):
    ```sh
    python3 tools/opendata/build.py --lang xx
@@ -235,7 +239,7 @@ pack's, so a pack's texts give its numbers as `sv/` does.
 
 Texts are Windows-1252: a letter outside it (ǫ, ƿ, ȝ, macrons, ő) has to
 be written another way; every bundled font draws all of Windows-1252
-(Þ ð Ð Á Ö ...), which the tests check. The picture sheets' small pixel
+but `ƒ` (Þ ð Ð Á Ö, Œ, „ “ – ...), which the tests check. The picture sheets' small pixel
 fonts have only the letters their words need: step 5. A language without a CD edition says its code in
 string 0x7F00 of its pack (`build.py` writes it), which is how the engine
 knows a pack's language.
