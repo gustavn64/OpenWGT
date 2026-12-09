@@ -15,18 +15,16 @@
 *.WAV
 *.HLP
 
-# The port's own data (OpenWDATA) is the project's, in the game's formats.
+# The port's own data (OpenWDATA) is the project's, in the game's formats
+# (opendata-<code>: every language's).
 !/crates/engine/opendata/**
-!/crates/engine/opendata-sv/**
-!/crates/engine/opendata-fr/**
+!/crates/engine/opendata-*/**
 # The network parts' own (tools/opennet), the same.
 !/crates/engine/opennet/**
-!/crates/engine/opennet-sv/**
-!/crates/engine/opennet-fr/**
+!/crates/engine/opennet-*/**
 # The open parts' own (tools/openparts), the same.
 !/crates/engine/openparts/**
-!/crates/engine/openparts-sv/**
-!/crates/engine/openparts-fr/**
+!/crates/engine/openparts-*/**
 # The port's own example widgets (examples/net, built by the engine's tests).
 !/examples/**
 
