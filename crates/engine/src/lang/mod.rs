@@ -97,7 +97,7 @@ languages! {
 
     De => de { code: "de", name: "Deutsch", langid: Some(0x07), numbers: ('\u{a0}', ',') },
 
-    // Is => is { code: "is", name: "íslenska", langid: Some(0x0f), numbers: ('.', ',') },
+    Is => is { code: "is", name: "íslenska", langid: Some(0x0f), numbers: ('.', ',') },
 
     // Da => da { code: "da", name: "dansk", langid: Some(0x06), numbers: ('.', ',') },
 
