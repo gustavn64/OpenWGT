@@ -207,7 +207,7 @@ vëlt stn.; icon bildelîn stn.; property eigenschaft stf.; untitled namelôs.
 The port's network and oscilloscope parts (overlays): Sendære / Enphâhære;
 channel **kanâl** stm., Channel name: **Kanâlname**, Random: **Würfele**
 (imperative "throw the dice"), BUSY: **UNMÜEZEC**; the oscilloscope's Number
-Range **Der zalen kreiz**, Automatic **Sëlbe**, From/To **Von / biz**, Time
+Range **Der zalen kreiz**, Automatic **Sëlbe**, From/To **Von / unz**, Time
 scale **Mâze der zît**, Dots only **Niuwan puncte**. Picture words: GO/STOP
 LOUF/STANT, XOR EINWËDER, ENTER GIP, RESET NIUWE, HEADS/TAILS HOUBET/ZAL
 (the coin's sides), the zodiac Wider, Stier, Zwinele, Krebez, Lewe, Maget,
@@ -231,7 +231,7 @@ SENDE/ENPHÂCH.
   hantschrîn; calculator rechenbrët; number pad zalknöpfe; arrow keys
   strâleknöpfe; arrow (button on a part) strâl; quiz vrâgespil; picture set
   bildeschar; message box mærevënster; speech balloon blâse; fork (software)
-  zwîc; licence urloup; credits meister; planet stërne; gravity swære /
+  zwîc; licence urloup; credits meister; planet plânête swm.; gravity swære /
   swærekraft; sound card schalbrët; minus sign minnerzeichen; decimals zale
   mit komma; warning light warnelieht; master switch houbetkêrære; result
   daz ende; decoration zierde; begin / stop an heben / ûf hoeren; then dar
@@ -844,7 +844,7 @@ rare word may still be missing.
 - **stat** stf. 'place, area': ATTESTED: Lexer 2,1143; Lexer stat; stat -des stm. n.; stat stm.
 - **steinboc** stm. 'ibex; Capricorn': ATTESTED: Lexer 2,1163; zodiac sign
 - **stempfel** stm. 'pestle, stamp': ATTESTED: Lexer 2,1174; Donerstempfel
-- **stërne** swm. 'planet, star': ATTESTED: Lexer 2,1182; Lexer stërne swm. swm. stm. f. m.; used for planet
+- **stërne** swm. 'star': ATTESTED: Lexer 2,1182; Lexer stërne swm., stërre swm., stërn stm.
 - **stete** stswf. 'place': ATTESTED: Lexer 2,1184
 - **stiege** stswf. 'staircase': ATTESTED: Lexer 2,1189
 - **stier** stm. 'bull': ATTESTED: Lexer 2,1190; Taurus

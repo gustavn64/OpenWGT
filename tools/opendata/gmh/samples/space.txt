@@ -10,7 +10,7 @@ label q1 0 "Wie swære wærest"
 part q2 TxLb 16 153
 label q2 0 "dû ûf anderen"
 part q3 TxLb 16 171
-label q3 0 "plâneten?"
+label q3 0 "plânêten?"
 
 # Your weight, split two ways.
 part w cnst 10 230

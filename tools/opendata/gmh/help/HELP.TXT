@@ -124,7 +124,7 @@ Der schrîn hât alliu stücke, mit den dû bûwen maht, in siben vach geteilet.
 - daz 1-2-3: [Zalstücke](#number-parts)
 - der kêrære: [Kêrstücke](#switch-parts)
 - der buochstabe A: [Wortstücke](#text-parts)
-- der stërne: [Wunderstücke](#super-parts)
+- der plânête: [Wunderstücke](#super-parts)
 
 Diu meisten vach hânt mêr danne ein blat. Die strâle ze der rëhten hant an dem schrîne bringent dich ze dem vordern oder ze dem næhsten blate, unde diu zal enzwischen seit dir, ûf welhem blate dû bist.
 
@@ -399,19 +399,19 @@ Daz vach mit dem buochstaben A.
 Rætsel nützent Schrift unde Kündebrët, daz si dir sagen, waz dû tuon solt. Sich [Rætsel errâten](#puzzles).
 
 = Wunderstücke {#super-parts}
-keywords: wunderstücke, natûre, gesigen, verliesen, sigeprüevære, swenkel, swærekamer, donerbühse, hërze, sunnenrinc, stërne, versuoch
+keywords: wunderstücke, natûre, gesigen, verliesen, sigeprüevære, swenkel, swærekamer, donerbühse, hërze, sunnenrinc, plânête, versuoch
 
-Daz vach mit dem stërnen: der natûre wërcstat unde daz stücke, daz diu spil endet.
+Daz vach mit dem plânêten: der natûre wërcstat unde daz stücke, daz diu spil endet.
 
 ## Daz êrste blat
 - **Sigeprüevære** - wartet, unz sîn înganc ein zil erreichet, danne lât er sînen Sigeschal oder Verlustschal hoeren unde heltet den vunt ûf. Sich [Der Sigeprüevære](#win-lose).
 - **Swenkel** - swenket, swenne sîn înganc an gât. Wandel sîne lenge unde die swære, sô sihest dû, wie sich der swanc wandelt; er mac ûz senden, wie lange ein swanc wæret, oder AN ie, sô er durch daz mittel gât.
-- **Swærekamer** - swenne ir înganc an gât, sô lât si eine vëdern, einen hëlfant oder einen bal vallen von einer hoehe, die dû kiusest, ûf dem stërnen, den dû kiusest, unde wirt AN, swenne ez nider kumt.
+- **Swærekamer** - swenne ir înganc an gât, sô lât si eine vëdern, einen hëlfant oder einen bal vallen von einer hoehe, die dû kiusest, ûf dem plânêten, den dû kiusest, unde wirt AN, swenne ez nider kumt.
 - **Donerbühse** - schiuzet eine kugeln, swenne ir înganc an gât. Si mac die wîte, die hoehe, die snëlheit oder AN, sô diu kugele nider kumt, ûz senden. Si rechent mit m unde km/h.
 
 ## Daz ander blat
 - **Hërze** - slehet als daz hërze eines tieres, daz dû kiusest, von einer mûs unz an einen hëlfant. Ez sendet AN bî ieglîchem slage, oder wie dicke ez slehet, oder wie swære daz hërze ist.
-- **Sunnenrinc** - kius einen stërnen, sô sendet er ein dinc von im als eine zal: sîne groeze, wie lanc sîn tac oder sîn jâr ist, wie vërre er von der sunnen ist unde mêr.
+- **Sunnenrinc** - kius einen plânêten, sô sendet er ein dinc von im als eine zal: sîne groeze, wie lanc sîn tac oder sîn jâr ist, wie vërre er von der sunnen ist unde mêr.
 
 ## Daz dritte blat
 Mit der [bezzerunge](#openwgt-settings) an hât ein jungestez blat zwei stücke, diu OpenWGT sëlbe hât: den **Sendære** unde den **Enphâhære**, mit den vünde über daz wîte netze mit einander redent. Sich [Sendære unde Enphâhære](#network-parts).

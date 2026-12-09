@@ -54,7 +54,7 @@ label t1 0 "Drücke LOUF unde drücke"
 part t2 TxLb 470 128
 label t2 0 "die kêrære."
 part t3 TxLb 470 160
-label t3 0 "Ieglich kêrære ist ein zifer:"
+label t3 0 "Ieglîch kêrære ist ein zifer:"
 part t4 TxLb 470 178
 label t4 0 "ÛZ ist 0 unde AN ist 1."
 part t5 TxLb 470 210
