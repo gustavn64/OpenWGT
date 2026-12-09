@@ -59,7 +59,7 @@ keywords: velkommen, introduktion, opfindelse, hvad er
 
 OpenWGT er et værksted for opfindelser. Du tager dele fra en byggekasse – kontakter, lamper, ure, talbokse, højttalere, en kanon og meget mere – lægger dem på en stor, tom arbejdsflade og forbinder dem med ledninger. Så trykker du på **START**, og din *opfindelse* vågner til live.
 
-En opfindelse kan være så enkel som en kontakt, der tænder en lampe, eller så snedig som en quiz, et reaktionsspil eller et videnskabeligt forsøg, der taber en elefant på månen. Der er ingen forkert måde at bygge på: prøv dig frem, tryk på START, og se, hvad der sker.
+En opfindelse kan være så enkel som en kontakt, der tænder en lampe, eller så snedig som en quiz, et reaktionsspil eller et videnskabeligt forsøg, der lader en elefant falde på månen. Der er ingen forkert måde at bygge på: prøv dig frem, tryk på START, og se, hvad der sker.
 
 Når du vil have en udfordring, kan du indlæse en af [gåderne](#puzzles): hver af dem er en halvfærdig opfindelse, som du skal gøre færdig.
 
@@ -305,7 +305,7 @@ keywords: tid, timer, ur, digitalur, stopur, metronom, takt
 Fanen med stopuret.
 
 - **Digitalur** – viser tiden fra din computers ur, i 12- eller 24-timersformat. Det kan sende sekunderne, minutterne eller timerne ud.
-- **Stopur** – tager tid. Det har en indgang til at starte og en til at stoppe på siden og en indgang til at nulstille ovenpå. Det kan sende sekunder, minutter eller bare TIL ud, mens det kører.
+- **Stopur** – tager tid. Det har en indgang til at starte og en til at stoppe på siden og en indgang til at nulstille foroven. Det kan sende sekunder, minutter eller bare TIL ud, mens det kører.
 - **Metronom** – sender en kort TIL-puls ud på hvert slag, fra 1 til 120 slag i minuttet. Forbind den med en tæller for at tælle sekunder, eller med en lyddel for at få en trommerytme.
 
 Se også [Taldele](#number-parts) om tælleren, og [Lyddele](#sound-parts).
@@ -406,7 +406,7 @@ Fanen med planeten: videnskabslaboratoriet og den del, der afslutter spil.
 ## Side 1
 - **Vind/tab-tjekker** – venter på, at dens indgang når et mål, og spiller så en vinder- eller taberlyd og standser opfindelsen. Se [Vind/tab-tjekkeren](#win-lose).
 - **Pendul** – begynder at svinge, når dets indgang slår til. Lav om på længden og tyngdekraften for at se, hvordan svingningen ændrer sig; det kan sende ud, hvor lang tid én svingning tager, eller TIL, hver gang det passerer midten.
-- **Tyngdekammer** – når dets indgang slår til, taber det en fjer, en elefant eller en baseball fra en højde, du vælger, på den planet, du vælger, og slår TIL, når tingen lander.
+- **Tyngdekammer** – når dets indgang slår til, lader det en fjer, en elefant eller en baseball falde fra en højde, du vælger, på den planet, du vælger, og slår TIL, når tingen lander.
 - **Kanon** – affyrer en kugle, når dens indgang slår til. Den kan sende afstanden, højden eller farten ud, eller TIL, når kuglen lander. Den regner i meter og kilometer i timen.
 
 ## Side 2
@@ -467,7 +467,7 @@ keywords: gåde, gåder, indlæs gåde, udfordring, løst, låst
 En gåde er en opfindelse, der ikke er helt færdig. Din opgave er at gøre den færdig.
 
 ## Indlæs en gåde
-Vælg **Filer > Åbn gåde...**. Vælg en gåde på listen, og klik på **OK** (eller dobbeltklik på den). Gåder, du allerede har løst, har et **+** foran navnet. **Glem løste gåder** fjerner alle mærkerne, så du kan begynde helt forfra.
+Vælg **Filer > Indlæs gåde...**. Vælg en gåde på listen, og klik på **OK** (eller dobbeltklik på den). Gåder, du allerede har løst, har et **+** foran navnet. **Glem løste gåder** fjerner alle mærkerne, så du kan begynde helt forfra.
 
 ## Sådan fungerer en gåde
 - **Instruktionerne står på arbejdsfladen**, skrevet på etiketter og opslagstavler. Læs dem først!
@@ -488,8 +488,8 @@ Vind/tab-tjekkeren på fanen [Superdele](#super-parts) lader en opfindelse slutt
 
 I dens indstillinger vælger du, hvad den venter på:
 
-- **Vind når den er: Sand eller Falsk** – den venter på, at dens indgang bliver TIL (eller FRA).
-- **Vind/tab når den er:** lig med, ikke lig med, større end, mindre end, større end eller lig med eller mindre end eller lig med **tallet**, du skriver,
+- **Vind når det er: Sand eller Falsk** – den venter på, at dens indgang bliver TIL (eller FRA).
+- **Vind/tab når det er:** lig med, ikke lig med, større end, mindre end, større end eller lig med eller mindre end eller lig med **tallet**, du skriver,
 
 og hvad den spiller:
 
@@ -588,7 +588,7 @@ keywords: menu, menuer, Filer-menuen, Rediger-menuen, Valg-menuen, Hjælp-menuen
 
 ## Filer
 - **Ny**, **Åbn...**, **Gem**, **Gem som...**, **Gendan** – se [Gem og åbn opfindelser](#files).
-- **Åbn gåde...** – se [Løs gåder](#puzzles).
+- **Indlæs gåde...** – se [Løs gåder](#puzzles).
 - **Importér selvstændig opfindelse...**, **Gem som selvstændig opfindelse** – se [Selvstændige opfindelser](#standalone).
 - **Gem til hentning**, **Hent en opfindelse...** – kun i webbrowseren.
 - **Åbn link til opfindelse**, **Kopiér link til opfindelsen** – se [Links til opfindelser](#links).
