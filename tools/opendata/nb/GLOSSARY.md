@@ -21,9 +21,9 @@ and tone. The translation has **not** been reviewed by a native speaker.
   - feminine nouns take the **-en** form (boken, siden, hånden, klokken,
     lampen, kassen); no -a forms;
   - weak verbs take **-et** in the past (lagret, koblet, åpnet, endret);
-  - *etter* is not shortened, *fram* (not *frem*) only in fixed words
-    like *framviser*; otherwise *frem* is avoided by choosing other words;
-  - *mens*, *nå*, *sånn* only in the everyday sense; no dialect forms.
+  - *fram* (not *frem*): *fram og tilbake*, *Fram 1 tikk*, *Bildeframviser*;
+  - *sju* (not *syv*), *ennå*, *høyst*; no dialect or Riksmål forms
+    (no *efter*, *sne*, *nu*), and nothing Danish (*hvad*, *kun*, *blive*).
 - The player is called **du** (du, deg, din/ditt/dine), lowercase.
   Instructions are imperatives in the singular: Klikk, Dra, Trykk, Velg,
   Koble, Prøv, Lag, Skriv, Legg, Åpne, Lagre. Short buttons and menu items
@@ -37,10 +37,12 @@ and tone. The translation has **not** been reviewed by a native speaker.
 - Decimal comma (0,17 g; 1,8 m; 2,36 g), thousands grouped by a no-break
   space (U+00A0, 0xA0 in Windows-1252) in numbers of five digits or more,
   and in four-digit numbers next to bigger ones in the same list
-  (8 848 m, 1 280 m, 27 200 km/h). Years and plain numbers like 1000 in
+  (8 848 m, 1 280 m, 27 200 km/t). Years and plain numbers like 1000 in
   a range stay ungrouped.
 - Units are metric, as in the Swedish pack (the parts reckon in meters,
-  km/h and kilograms there): m, km, km/h, kg, g, cm, °C, s.
+  km/t and kilograms there): m, km, km/t (*kilometer i timen*, the usual
+  Norwegian abbreviation, not km/h), kg, g, cm, °C, s. Pounds are *pund*
+  (*lb* on the Converter's picture), feet *fot*.
 - Times: 12:30; 12 and 24 hours (*12-timers*, *24-timers*); AM/PM as
   *fm*/*em*.
 - Quotation marks: «...» (0xAB, 0xBB); inner '...'.
@@ -118,7 +120,20 @@ and tone. The translation has **not** been reviewed by a native speaker.
 | probe (debugging) | målepunkt |
 | watch (debugging) | overvåking |
 | sender / receiver (network parts) | Sender / Mottaker |
-| channel | kanal |
+| channel, channel name | kanal, kanalnavn |
+| Random (the network parts' button) | Tilfeldig |
+| BUSY (a taken channel) | OPPTATT |
+| Scripted Part | Skriptdel |
+| editor (the script editor, an external one) | editor (skripteditoren, Ekstern editor) |
+| debugging tools, Debug menu | feilsøkingsverktøy, Feilsøk |
+| slow motion | sakte film |
+| step (one tick on) | Fram 1 tikk |
+| timeline | tidslinje |
+| record a run | ta opp en kjøring |
+| apply (a script) | bruk (Windows' Bruk); *tatt i bruk* |
+| reset (to zero) | nullstille; the Strip Chart's picture says NULL |
+| math part (puzzle 4) | regnedel |
+| number pad (the keyboard's) | det numeriske tastaturet (not *talltastatur*, the part) |
 
 ### The parts' names
 
@@ -174,6 +189,19 @@ and tone. The translation has **not** been reviewed by a native speaker.
 The tray's folders: Visningsdeler, Tidsdeler, Lyddeler, Talldeler,
 Bryterdeler, Tekstdeler, Superdeler.
 
+## The pictures' words
+
+`tools/opengfx/words/nb.json` and `tools/opennet/words/nb.json` keep to the
+Swedish lengths. The knots' arrows have room for two tiny letters, so IN /
+OUT are **I** / **U** (*inn* / *ut*; like the German pack's E / A), as
+*INN* does not fit. RESET is **NULL** (the Swedish NOLLA; *NULLSTILL* is
+too long for the Strip Chart's side). AVERAGE is **SNITT** (short for
+*gjennomsnitt*), TOTAL **SUM**, ENTER stays **ENTER** (the key's name on
+Norwegian keyboards). HEADS / TAILS are **KRONE** / **MYNT**. A few are a
+letter or two longer than the Swedish and could not be shorter without
+another word: STEMME (VOICE), GÅ INN / HER, Vekten, Steinbukken, Kanskje.
+OpenNet's SEND / RECEIVE are **SEND** / **MOTTA**.
+
 ## Intentionally untranslated
 
 - *Widget Workshop*, *Widget Workshop: A Mad Scientist's Laboratory*,
@@ -210,5 +238,15 @@ Bryterdeler, Tekstdeler, Superdeler.
   Plunger are descriptive choices, not established product names.
 - *Liste* / *Egen* for Preset / Custom are short to fit the radio buttons;
   *Forhåndsvalg* / *Egendefinert* would be more formal and too long.
+- *Tilfeldig* for the network parts' Random button is an adjective, not a
+  verb like the Swedish *Slumpa*; Bokmål has no short everyday verb for
+  it. It fits the button.
+- *editor* for the script editor: Bokmålsordboka gives *editor* for a
+  text-editing program; Norwegian Windows says *redigeringsprogram*, which
+  is too long for the button.
+- *Gå tilbake* for Revert (back to the saved widget) is longer than the
+  English; menu items have the room.
+- The Help window's Index is *Register* (as a book's index), not
+  Windows' longer *Stikkordregister*.
 - *display* is used for the digit displays as in everyday Norwegian
   (Bokmålsordboka has it); *skjerm* would suggest a screen.
