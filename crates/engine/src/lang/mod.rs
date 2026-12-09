@@ -105,7 +105,7 @@ languages! {
 
     // Nl => nl { code: "nl", name: "Nederlands", langid: Some(0x13), numbers: ('.', ',') },
 
-    // Non => non { code: "non", name: "dönsk tunga" },
+    Non => non { code: "non", name: "dönsk tunga", numbers: ('.', ',') },
 
     // Ang => ang { code: "ang", name: "Englisc" },
 
