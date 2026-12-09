@@ -28,8 +28,10 @@ are welcome.
   - Joseph Bosworth and T. Northcote Toller, *An Anglo-Saxon Dictionary*
     (Oxford: Clarendon Press, 1898); T. Northcote Toller, *Supplement* (1921);
     online edition at bosworthtoller.com (Charles University, Prague). Every
-    "ATTESTED" mark below was checked against the headwords of this online
-    edition; the number after "BT #" is the entry number there.
+    "ATTESTED" mark below was checked against this online edition, including
+    its Supplement entries: headword, spelling, class or gender and sense.
+    The number after "BT #" is the entry number of the homograph meant.
+    Clark Hall's *Concise Anglo-Saxon Dictionary* was not consulted.
   - *Dictionary of Old English: A to Le online*, ed. Angus Cameron, Ashley
     Crandell Amos, Antonette diPaolo Healey et al. (Toronto: Dictionary of Old
     English Project, 2024). **Not** checked systematically for this
@@ -171,11 +173,15 @@ Lytel rim þreora stafa, Writ. OpenWGT's own parts: Yðsceawere
   (disc 'CD', mus 'mouse', nett 'the Internet', hlenca 'link', cnæp
   'button', slege 'tick', gesetnessa 'settings', fandung 'probe'). The
   status column marks these as "sense COINED".
-- **Imperatives and inflection** were written by hand from the grammars;
-  errors in strong/weak adjective forms and in rare inflections are likely.
+- **Imperatives and inflection** follow the grammars named above; a sample
+  of the dialogs, help and texts was reviewed, not every inflected form.
+  Strong/weak adjective forms and rare inflections are the places to check
+  first.
 - **feowerscyte** 'square' is an adjective used as a noun in the Math Functions
   list; **Scyldtosca** 'tortoise' is a calque; **twifealde** is shortened
   from attested twifealdlice.
+- **hwyrfel** 'circuit': the online Bosworth-Toller entry shows no
+  definition text, so its sense was not confirmed there.
 - **Sy swa** ('so be it') for OK is three to four characters wider than OK; the
   buttons in the original dialogs are wide enough in the layouts checked so far,
   but the integration build should look at the smallest dialogs (10012).
@@ -190,8 +196,7 @@ Every content word used in the files, with its status. **ATTESTED**: the lemma
 is a headword of Bosworth-Toller (entry numbers of the online edition).
 **ATTESTED (word); sense COINED**: the word exists, the meaning here is new.
 **COINED**: not a headword; the formation from attested elements is given.
-**COINED?**: a slice believed the word attested, but it was not found as a
-headword (spelling variant or compound); treat as coined until checked.
+**NAME**: a proper name kept from English.
 
 | Lemma | Class | Gloss (as used here) | Status | Reference / formation |
 |---|---|---|---|---|
@@ -205,29 +210,29 @@ headword (spelling variant or compound); treat as coined until checked.
 | adwæscan | v. wk1 | put out, extinguish | ATTESTED | BT #37534 |
 | æfre | adv. | ever, always | ATTESTED | BT #37662 |
 | æftemest | adj. | last | ATTESTED | BT #448 |
-| æfter | prep. | after | ATTESTED | BT #37673 |
+| æfter | prep. | after | ATTESTED | BT #450 |
 | æftera | adj. | previous / next | ATTESTED | BT #452 |
 | æmtig | adj. | empty | ATTESTED | BT #670 |
 | ænig | pron./adj. | any | ATTESTED | BT #692 |
 | ærende | n. | message | ATTESTED | BT #37920 |
-| ærendgewrit | n. | e-mail | ATTESTED (word); sense COINED | BT #37922; 'letter'; sense C |
+| ærendgewrit | n. | e-mail | ATTESTED (word); sense COINED | BT #755; 'letter'; sense C |
 | ærendraca | m. weak | relay (server) | ATTESTED (word); sense COINED | BT #757; 'messenger'; sense C |
 | ærendtalu | f. | Message List | COINED | ærende + talu |
-| ærest | adv. | first | ATTESTED | BT #768 |
-| ærra | adj. | former, previous | ATTESTED | BT #37957 |
+| ærest | adv. | first | ATTESTED | BT #769 |
+| ærra | adj. | former, previous | ATTESTED | BT #812 |
 | ærre | adj. | previous / next | ATTESTED | BT, spelling variant of ǽrra #812 |
 | ætgædere | adv. | together | ATTESTED | BT #919 |
 | æþm | m. | breath | ATTESTED | BT #38064 |
 | ætsomne | adv. | together | ATTESTED | BT #1001 |
 | ætstandan | v. st.6 | stop (intr.) | ATTESTED | BT #1008 |
-| Ætyw | imp. | Display (help button) | ATTESTED (word); sense COINED | BT #38128; ætywan; label guess |
+| Ætyw | imp. | Display (help button) | ATTESTED (word); sense COINED | BT #1036; ætywan; label guess |
 | ætywan | v. wk 1 | show | ATTESTED | BT #1036 |
 | ætywdælas | m. pl. | Display Parts | COINED | ætywan + dæl |
 | ætywend | m. nd | (here) display (part) | COINED | ætywan + -end |
 | ætywnes | f. | display (of a part) | ATTESTED | BT, spelling variant of æt-ýwnys #1037 |
 | afandian | v. wk2 | to test, find out, check | ATTESTED | BT #1089 |
 | afyrran | v. w1 | remove | ATTESTED | BT #1167 |
-| agan | v. anom. (a-gan) | to pass, elapse | ATTESTED | BT #1183 |
+| agan | v. anom. (a-gan) | to pass, elapse | ATTESTED | BT #1182 |
 | agen | adj. | own; custom | ATTESTED | BT #1203 |
 | agnung | f. | copyright (keyword) | ATTESTED (word); sense COINED | BT #1261; 'ownership'; sense C |
 | ahwær | adv. | anywhere | ATTESTED | BT #1376 |
@@ -238,31 +243,31 @@ headword (spelling variant or compound); treat as coined until checked.
 | andswaru | f. | answer | ATTESTED | BT #1742 |
 | anfeald | adj. | simple, single | ATTESTED | BT #1786 |
 | angin | n. | beginning, start | ATTESTED | BT #1826; dat. anginne as in Ælfric 'on anginne' |
-| anlice | adv. | only, solely | ATTESTED | BT #1893 |
+| anlice | adv. | only, solely | ATTESTED | BT #1894 |
 | anlicnes | f. | likeness, image | ATTESTED | BT #1895 |
 | anstandende | adj. | standing alone | ATTESTED | BT #1942 |
 | ansund | adj. | whole, sound (integer) | ATTESTED (word); sense COINED | BT #1950; sense 'whole number' C |
-| arædan | v. weak 1 | read, read out; pp. arædd 'solved' (riddles) | ATTESTED (word); sense COINED | BT #2052; sense 'solved' C, from 'read (a riddle)' |
+| arædan | v. weak 1 | read, read out; pp. arædd 'solved' (riddles) | ATTESTED (word); sense COINED | BT #38876; sense 'solved' C, from 'read (a riddle)' |
 | ariman | v. weak 1 | count, reckon up | ATTESTED | BT #2126 |
 | ascufan | v. st.2 | push away/off | ATTESTED | BT #2246 |
 | ascungplega | n. m. weak | quiz | COINED | ascung 'asking' + plega 'game' |
 | ateorian | v. wk2 | be used up (greyed-out part) | ATTESTED | BT #39173 |
 | aweg | adv. | away | ATTESTED | BT #2652 |
 | awendan | v. wk 1 | change, translate | ATTESTED | BT #39309 |
-| Awrit searwes hlencan | phrase | Copy Link to Widget (menu) | COINED | my label; not in menus.json |
+| Awrit hlencan to searwe | phrase | Copy Link to Widget (menu) | COINED | label in the engine strings (ang.rs) |
 | awritan | v. st 1 | write down, copy | ATTESTED | BT #39373 |
 | awþer | pron./conj. | either (AWÞER 'XOR') | ATTESTED (word); sense COINED | BT #2758; sense C |
 | axian | v. wk 2 | ask | ATTESTED | BT #2800 |
 | axung | n. f. | question | ATTESTED | BT #2805 |
-| bæc | n. | back (on bæc 'back') | ATTESTED | BT #39397 |
-| bearhtm | m. | instant; (here) second | ATTESTED (word); sense COINED | BT #3160; sense C |
+| bæc | n. | back (on bæc 'back') | ATTESTED | BT #2834 |
+| bearhtm | m. | instant; (here) second | ATTESTED (word); sense COINED | BT #39570; sense C |
 | beatan | v. st.7 | beat | ATTESTED | BT #3192 |
-| bebod | n. | command; menu item | ATTESTED | BT #39605 |
+| bebod | n. | command; menu item | ATTESTED | BT #3210 |
 | bebodbred | n. n. | menu bar | COINED | bebod 'command' + bred, like weorcbred |
 | bebodgewrit | n. | script | COINED | bebod 'command' + gewrit |
 | bebodgewritdæl | m. | Script Part | COINED | bebodgewrit + dæl |
 | bebodtalu | n. f. | menu | COINED | bebod + talu 'list'; menus = bebodtala |
-| becuman | v. st.4 | reach, arrive | ATTESTED | BT #3274 |
+| becuman | v. st.4 | reach, arrive | ATTESTED | BT #39665 |
 | befon | v. st7 | to cover, comprise | ATTESTED | BT #3395 |
 | begen | num./adj. | both | ATTESTED | BT #3427 |
 | behealdan | v. st.7 | watch | ATTESTED | BT #3482 |
@@ -276,7 +281,7 @@ headword (spelling variant or compound); treat as coined until checked.
 | beodan | v. st.2 | offer | ATTESTED | BT #3688 |
 | beorcan | v. st3 / st7 | to bark / to low | ATTESTED | BT #3724 |
 | beran | v. st.4 | carry | ATTESTED | BT #40025 |
-| berstan | v. st3 | to burst, go off | ATTESTED | BT #40079; 3sg birst |
+| berstan | v. st3 | to burst, go off | ATTESTED | BT #3872; 3sg birst |
 | betan | v. wk 1 | improve, mend | ATTESTED | BT #4034 |
 | betend | m. nd | improver; (here) editor | COINED | betan (BT #4034) + agent suffix -end; sense editor |
 | betung | f. | improvement; (here) edit, enhancement | ATTESTED (word); sense COINED | BT #40246; sense C |
@@ -288,13 +293,13 @@ headword (spelling variant or compound); treat as coined until checked.
 | biddan | v. st.5 | ask for | ATTESTED | BT #40314 |
 | biliþ | n. | image; picture | ATTESTED | BT #4354 |
 | binnan | prep. | within | ATTESTED | BT #4378 |
-| bita | m. | bite, bit; (here) bit | ATTESTED (word); sense COINED | BT #40450; sense C (8-bit) |
-| blæd | n. f. / m. | trumpet / blast | ATTESTED | BT #4581; byman blæd for 'drum roll' (fanfare) |
+| bita | m. | bite, bit; (here) bit | ATTESTED (word); sense COINED | BT #4509; sense C (8-bit) |
+| blæd | m. | blast | ATTESTED | BT #4583; byman blæd for 'drum roll' (fanfare) |
 | bleo | n. | colour | ATTESTED | BT #4641 |
 | bleomengung | f. | Color Mixer (mixing of colours) | COINED | bleo + mengung |
 | blicettan | v. wk1 | to flicker | ATTESTED | BT #4670 |
-| blician | v. wk 2 | shine (blicþ) | ATTESTED | BT #61564 |
-| bliþe | adj. | happy | ATTESTED | BT #40588 |
+| blician | v. wk 2 | shine (blicþ) | ATTESTED | BT #40572 |
+| bliþe | adj. | happy | ATTESTED | BT #40587 |
 | bodungbred | n. | Billboard | COINED | bodung 'proclamation' + bred 'board' |
 | bot | f. | fix, remedy | ATTESTED | BT #4887 |
 | brad | adj. | wide | ATTESTED | BT #40770 |
@@ -303,7 +308,7 @@ headword (spelling variant or compound); treat as coined until checked.
 | brecan | v. st 4 | break | ATTESTED | BT #40838 |
 | bred | n. | board | ATTESTED | BT #40842 |
 | bregdan | v. st 3 | change, move | ATTESTED | BT #5022 |
-| bringan | v. | bring | ATTESTED | BT #40933 |
+| bringan | v. | bring | ATTESTED | BT #5165 |
 | brucan | v. st.2 | use (the parts while running) | ATTESTED | BT #5244 |
 | brycestow | f. | (here) breakpoint | COINED | bryce 'breaking' + stow 'place' |
 | bucca | m. | he-goat (Capricorn) | ATTESTED (word); sense COINED | BT #5366; sense C |
@@ -325,7 +330,7 @@ headword (spelling variant or compound); treat as coined until checked.
 | ceorl | n. m. / m. | farmer / farmstead | ATTESTED | BT #6049; ceorles tun = farmyard |
 | ceosan | v. st 2 | choose | ATTESTED | BT #6060 |
 | cild | n. | child | ATTESTED | BT #6138 |
-| clæne | adj. | clean, tidy | ATTESTED | BT #6270 |
+| clæne | adj. | clean, tidy | ATTESTED | BT #6269 |
 | clænsian | v. wk 2 | cleanse; (here) clear | ATTESTED | BT #6278 |
 | clæp | interj. | thump (heart sound) | COINED | onomatopoeia, after clæppettan 'to palpitate' |
 | clæppan | v. w1 | clap | ATTESTED (word); sense COINED | BT #41808; BT 'throb'; sense C |
@@ -337,10 +342,9 @@ headword (spelling variant or compound); treat as coined until checked.
 | cnotta | m. | knot | ATTESTED | BT #6477 |
 | cnucian | v. wk 2 | to knock | ATTESTED | BT #41972 |
 | cnyll | n. m. | knell, ring | ATTESTED | BT #6484 |
-| cofa | m. | chamber | ATTESTED | BT #61806 |
-| cost | m. | challenge (keyword) | ATTESTED | BT #6606; 'trial' |
+| cofa | m. | chamber | ATTESTED | BT #6504 |
 | crabba | m. | crab (Cancer) | ATTESTED | BT #6633 |
-| cræft | n. m. | engine (credits) | ATTESTED (word); sense COINED | BT #6643; sense 'engine, machine' C |
+| cræft | n. m. | engine (credits) | ATTESTED | BT #42100; sense 'engine, machine' (Suppl.) |
 | cræftgewrit | n. | program | COINED | cræft 'skill, craft' + gewrit |
 | cu | f. | cow | ATTESTED | BT #6771 |
 | cucu | adj. | alive | ATTESTED | BT #42208 |
@@ -356,24 +360,24 @@ headword (spelling variant or compound); treat as coined until checked.
 | Cycentidgemet | n. | kitchen timer | COINED | cycene + part name Tidgemet |
 | cynn | n. | kind, sort; (here) file type | ATTESTED | BT #7159 |
 | cyre | m. | choice (Cyras 'Options') | ATTESTED | BT #7194 |
-| cyst | f. | chest, box; parts tray | ATTESTED | BT #7274 |
+| cyst | f. | chest, box; parts tray | ATTESTED | BT #7273 |
 | dæd | f. | deed | ATTESTED | BT #7309 |
 | dæg | m. | day | ATTESTED | BT #7328 |
-| dægmæl | n. | sundial, clock | ATTESTED | BT #42546 |
-| dæl | m. | part | ATTESTED | BT #7369 |
+| dægmæl | n. | sundial, clock | ATTESTED | BT #7345 |
+| dæl | m. | part | ATTESTED | BT #7370 |
 | dælan | v. wk 1 | divide, share | ATTESTED | BT #7371 |
 | dælere | m. | divider; (here) Divider part | ATTESTED | BT #7374 |
 | deman | v. w1 | decide | ATTESTED | BT #7554 |
-| deop | adj. | deep, lower (pitch) | ATTESTED | BT #7598 |
+| deop | adj. | deep, lower (pitch) | ATTESTED | BT #7597 |
 | deor | n. | animal | ATTESTED | BT #7606 |
 | deorc | adj. | dark | ATTESTED | BT #7614 |
 | digol | adj. | secret (codes) | ATTESTED | BT #7688 |
 | digolnes | f. | secret, privacy | ATTESTED | BT #7690 |
 | disc | m. | dish, plate; CD, disk | ATTESTED (word); sense COINED | BT #7733; sense C |
-| doc | - | Doc (name) | ATTESTED | BT #42840; proper name, declined as Doces |
+| doc | - | Doc (name) | NAME (English, untranslated) | proper name kept from English; not an Old English word |
 | don | v. anom. | do | ATTESTED | BT #7821 |
 | dream | m. | joy, mirth | ATTESTED | BT #7866 |
-| drepan | v. st 5 | strike; click, press | ATTESTED (word); sense COINED | BT #62012; sense C |
+| drepan | v. st 5 | strike; click, press | ATTESTED (word); sense COINED | BT #7922; sense C |
 | drepcnæp | n. m. | push button (part) | COINED | drepan 'strike/press' + cnæp 'button' |
 | drepe | m. | click | ATTESTED (word); sense COINED | BT #7923; 'stroke'; sense C |
 | drifan | v. st 1 | drive; (here) run a script | ATTESTED (word); sense COINED | BT #7934; sense C |
@@ -382,62 +386,62 @@ headword (spelling variant or compound); treat as coined until checked.
 | dyne | m. | din, noise | ATTESTED | BT #8205 |
 | dynian | v. wk2 | to din, resound | ATTESTED | BT #8209 |
 | dynt | n. m. | blow, bump; 'hit, collision' | ATTESTED | BT #8211 |
-| dyrne | adj. | secret | ATTESTED | BT #8224 |
-| eac | adv. | also | ATTESTED | BT #8269 |
+| dyrne | adj. | secret | ATTESTED | BT #8225 |
+| eac | adv. | also | ATTESTED | BT #8270 |
 | eaca | n. m. weak | addition; pl. eacan = the enhancements setting | ATTESTED (word); sense COINED | BT #8271; sense C (UI term for 'enhancements') |
-| eagþyrl | n. | eye-hole, window | ATTESTED | BT #43240 |
+| eagþyrl | n. | eye-hole, window | ATTESTED | BT #8362 |
 | eahta | num. | eight | ATTESTED | BT #8369 |
-| eahtoða | num. | eighth; (here) octave | ATTESTED (word); sense COINED | BT #43259; sense C |
-| eala | interj. | oops | ATTESTED | BT #8382 |
+| eahtoða | num. | eighth; (here) octave | ATTESTED (word); sense COINED | BT #8377; sense C |
+| eala | interj. | oops | ATTESTED (word); sense COINED | BT #8383; 'alas, oh'; sense C |
 | eald | adj. | old (ealda, ealdan, ealdesta) | ATTESTED | BT #8395 |
 | eall | adj. | all | ATTESTED | BT #8490 |
 | eallrimere | m. | Totaler | COINED | eall 'all' + rimere 'reckoner' |
 | eallunga | adv. | quite, entirely | ATTESTED | BT #8519 |
 | ealneg | adv. | always | ATTESTED | BT #8528 |
 | eare | n. n. | ear | ATTESTED | BT #8603 |
-| earfoþe | n. | problem | ATTESTED | BT #43406 |
+| earfoþe | n. | problem | ATTESTED | BT #43405 |
 | eaþe | adv. | easily (eaþre) | ATTESTED | BT #62104 |
-| ec | v. wk 1 | add, increase (ec! 'add') | ATTESTED | BT #8824 |
+| ec | v. wk 1 (ecan) | add, increase (ec! 'add') | ATTESTED | BT #8825; imperative ec |
 | ecan | v. wk 1 | increase, add | ATTESTED | BT #8825 |
 | ecere | m. | Adder | COINED | ecan + -ere |
 | ecg | n. f. | edge | ATTESTED | BT #8837 |
-| edniwian | v. weak 2 | renew; 'reset (limits)' | ATTESTED | BT #43661 |
-| efne | adv. | even, just | ATTESTED | BT #9038 |
+| edniwian | v. weak 2 | renew; 'reset (limits)' | ATTESTED | BT #8896 |
+| efne | adv. | even, just | ATTESTED | BT #9037 |
 | Eft | adv. | Back (help button) | ATTESTED | BT #9063; label guess |
-| elles | adv. | else | ATTESTED | BT #43994 |
+| elles | adv. | else | ATTESTED | BT #9254 |
 | emne | adv. | exactly, just | ATTESTED | BT #9348 |
-| ende | m. | end | ATTESTED | BT #44039 |
+| ende | m. | end | ATTESTED | BT #9385 |
 | endebyrdnes | f. | order, sequence | ATTESTED | BT #44047 |
 | endemearc | n. f. | finish line | COINED | ende + mearc |
 | endian | v. wk2 | to end | ATTESTED | BT #9410 |
-| Englisc | adj. | English | ATTESTED | BT #44080 |
+| Englisc | adj. | English | ATTESTED | BT #9433 |
 | ent | n. m. | giant | ATTESTED | BT #9445 |
 | eorþdæg | m. | (here) Earth day | COINED | eorþe + dæg |
 | eorþe | f. weak | Earth | ATTESTED | BT #9587 |
 | eorþtid | f. | (here) Earth hour | COINED | eorþe + tid |
 | fadung | n. f. | version (licence) | ATTESTED (word); sense COINED | BT #9872; 'arrangement'; sense C |
 | fæc | n. | space, division; tray folder | ATTESTED (word); sense COINED | BT #9873; sense 'compartment' C |
-| fægrian | v. w2 | make look good | ATTESTED | BT #9924 |
+| fægrian | v. w2 | make look good | ATTESTED | BT #44350 |
 | fær | n. | journey, motion | ATTESTED | BT #9954 |
 | fæst | adj. | fast, fixed (fæstum) | ATTESTED | BT #10005 |
 | fætels | m. | vessel, bag; disk folder | ATTESTED (word); sense COINED | BT #44464; sense C |
-| fag | adj. | patterned, coloured (fancy backgrounds) | ATTESTED | BT #44481 |
+| fag | adj. | patterned, coloured (fancy backgrounds) | ATTESTED | BT #10067 |
 | fandian | v. wk 2 | try, test | ATTESTED | BT #10106 |
 | fandung | f. | trial, test; (here) probe | ATTESTED (word); sense COINED | BT #10108; sense C |
 | faran | v. st 6 | go, travel | ATTESTED | BT #10118 |
 | feallan | v. st 7 | fall (læt feallan 'drop') | ATTESTED | BT #44568 |
-| fearr | m. | bull (Taurus) | ATTESTED | BT #44588 |
+| fearr | m. | bull (Taurus) | ATTESTED | BT #10186 |
 | feawa | adj. pl. | few | ATTESTED | BT #10191 |
 | fedan | v. wk1 | to feed | ATTESTED | BT #44611 |
 | fegan | v. wk 1 | join; to wire | ATTESTED | BT #44624 |
 | feging | n. f. | joining (a wiring action) | ATTESTED | BT #10231; BT feging |
 | fela | n./adj. | many | ATTESTED | BT #10235 |
-| feld | m. | tick box; text box | ATTESTED (word); sense COINED | BT #44649; 'field'; sense C |
+| feld | m. | tick box; text box | ATTESTED (word); sense COINED | BT #10253; sense C |
 | feor | adv. | far | ATTESTED | BT #10380 |
 | feorr | adj. | far away (keyword) | ATTESTED | BT #10447 |
 | feorsprecend | m. nd | phone | COINED | feor 'far' + sprecend 'speaker' |
-| feorþa dæl | phrase | quarter | ATTESTED | BT #44798, #7369 |
-| feorþe healf | num. phr. | three and a half | ATTESTED | BT, spelling variant of phrase: feorþa + healf, the usual idiom for 3.5 |
+| feorþa dæl | phrase | quarter | ATTESTED | BT #10456, #7370 |
+| feorþe healf | num. phr. | three and a half | ATTESTED | BT #10456, #51974 |
 | feower | num. | four | ATTESTED | BT #10472 |
 | feowerscyte | adj. | four-cornered; feowerscytes (gen.) 'of a square' | ATTESTED | BT #10478; used substantivally 'square' |
 | feþer | n. f. | feather | ATTESTED | BT #44897 |
@@ -446,47 +450,46 @@ headword (spelling variant or compound); treat as coined until checked.
 | findan | v. st 3 | find | ATTESTED | BT #44982 |
 | finger | n. m. | finger | ATTESTED | BT #10721 |
 | fisc | m. | fish (Pisces) | ATTESTED | BT #45083 |
-| flan | n. m./f. | arrow (on a part) | ATTESTED | BT #45167 |
+| flan | n. m./f. | arrow (on a part) | ATTESTED | BT #10876 |
 | fleon | v. st 2 | flee (flyhþ) | ATTESTED | BT #10921 |
 | fleotan | v. st.2 | float | ATTESTED | BT #45206 |
 | flitan | v. st1 | to contend, race | ATTESTED | BT #45242 |
-| flocc | n. m. | group | ATTESTED | BT #45259 |
+| flocc | n. m. | group | ATTESTED | BT #10987 |
 | flor | n. f./m. | floor | ATTESTED | BT #11007 |
 | folgian | v. wk 2 | follow | ATTESTED | BT #11152 |
 | forca | m. | fork | ATTESTED | BT #11239 |
 | forceorfan | v. st.3 | cut short | ATTESTED | BT #11240 |
 | foresceawung | f. | providence, foresight; (here) print preview | ATTESTED (word); sense COINED | BT #11355; sense C |
-| forespræc | n. f. | preface, introduction | ATTESTED | BT #11375 |
+| forespræc | n. f. | preface, introduction | ATTESTED | BT #11376 |
 | foreweard | adv. | to the front | ATTESTED | BT #11424 |
 | forgitan | v. st. 5 | forget | ATTESTED | BT #11480 |
 | forlætan | v. st 7 | leave, abandon; (here) Cancel | ATTESTED | BT #45795; forlætan |
-| forleosan | v. st 7 | leave, abandon; (here) Cancel | ATTESTED | BT #11580; forlætan |
-| forma | adj. | first | ATTESTED | BT #45846 |
+| forma | adj. | first | ATTESTED | BT #11605 |
 | forþ | adv. | forth, on | ATTESTED | BT #11801 |
 | forðgewrit | n. | (here) progress record | COINED | forþ + gewrit |
 | fot | m. | foot (pl. fet) | ATTESTED | BT #12072 |
 | frætwe | n. f. pl. / v. wk2 | decoration / to adorn | ATTESTED | BT #12160 |
 | frætwian | n. f. pl. / v. wk2 | decoration / to adorn | ATTESTED | BT #46282 |
 | frætwung | f. | decoration | ATTESTED | BT #12162 |
-| fremde | adj. | strange, stranger | ATTESTED | BT #12245 |
+| fremde | adj. | strange, stranger | ATTESTED | BT #12246 |
 | fremman | v. wk 1 | do, perform; (here) apply | ATTESTED (word); sense COINED | BT #46375; sense C |
 | Frencisc | adj. | French | ATTESTED | BT #46385 |
-| freo | adj. | free | ATTESTED | BT #12272 |
+| freo | adj. | free | ATTESTED | BT #12271 |
 | freond | m. | friend | ATTESTED | BT #12316 |
 | fruma | n. m. weak | beginning; æt fruman 'at start' | ATTESTED | BT #46520 |
 | frymð | f. | beginning | ATTESTED | BT #12580 |
 | fulfremman | v. wk 1 | accomplish | ATTESTED | BT #12664 |
-| full | adj. | full | ATTESTED | BT #12692 |
+| full | adj. | full | ATTESTED | BT #12690 |
 | fulneah | adv. | almost | ATTESTED | BT #12756 |
 | fultum | m. | help | ATTESTED | BT #12780 |
 | fultumian | v. w2 | support | ATTESTED | BT, spelling variant of fultomian #12777 |
 | fylgan | v. weak 1 | follow; hwæt fylþ 'what follows' | ATTESTED | BT, spelling variant of fylgean #12841 |
-| fyllan | v. wk 1 | fill | ATTESTED | BT #12852 |
-| fyr | n. | fire | ATTESTED | BT #12876 |
+| fyllan | v. wk 1 | fill | ATTESTED | BT #12851 |
+| fyr | n. | fire | ATTESTED | BT #12877 |
 | fyrbeorg | m. | (here) volcano | COINED | fyr 'fire' + beorg 'mountain' |
-| fyrlen | n. | distance | ATTESTED | BT #12976 |
+| fyrlen | n. | distance | ATTESTED | BT #12977 |
 | gan | v. anom. | go (GA 'GO') | ATTESTED | BT #46934 |
-| gastlic | adj. | ghostly, spooky | ATTESTED | BT #13336 |
+| gastlic | adj. | ghostly, spooky | ATTESTED (word); sense COINED | BT #13337; 'ghostly, spiritual'; sense 'spooky' C |
 | gea | interj. | yes | ATTESTED | BT #13355 |
 | geac | m. | cuckoo | ATTESTED | BT #13356 |
 | gear | n. | year | ATTESTED | BT #13470 |
@@ -501,7 +504,7 @@ headword (spelling variant or compound); treat as coined until checked.
 | gedeman | v. wk1 | to decide | ATTESTED | BT #14055 |
 | gedwola | m. | error | ATTESTED | BT #14135 |
 | geendian | v. w2 | finish, end | ATTESTED | BT #14228 |
-| gefeg | n. | joining; connection | ATTESTED | BT #47908 |
+| gefeg | n. | joining; connection | ATTESTED | BT #14304 |
 | gehlyd | n. | noise | ATTESTED | BT #14724 |
 | gehyran | v. weak 1 | hear | ATTESTED | BT #14839 |
 | gelic | adj. | like, equal | ATTESTED | BT #14982 |
@@ -513,20 +516,20 @@ headword (spelling variant or compound); treat as coined until checked.
 | gemænsumung | n. f. | communication (network parts) | ATTESTED | BT #15125 |
 | gemære | n. n. | boundary, limit | ATTESTED | BT #15129 |
 | gemearc | n. | goal, limit | ATTESTED | BT #15169 |
-| gemet | n. | measure | ATTESTED | BT #15219 |
+| gemet | n. | measure | ATTESTED | BT #15217 |
 | gemetgian | v. wk2 | to fit, moderate | ATTESTED | BT #15235 |
 | gemunan | v. pret.-pres. | remember | ATTESTED | BT #15297 |
 | gemynd | f./n. | memory | ATTESTED | BT #15306 |
 | gemyndgian | v. wk2 | to remind | ATTESTED | BT #48971 |
-| genoh | adv. | enough | ATTESTED | BT #15411 |
+| genoh | adv. | enough | ATTESTED | BT #15412 |
 | geolo | adj. | grey / yellow | ATTESTED | BT #15482 |
-| geond | prep. | throughout | ATTESTED | BT #15511 |
+| geond | prep. | throughout | ATTESTED | BT #15510 |
 | georne | adv. | eagerly, closely | ATTESTED | BT #15577 |
 | gereord | n. | language | ATTESTED | BT #15686 |
 | gerestan | v. wk 1 | rest; (here) pause | ATTESTED | BT #15697 |
 | gerihtan | v. wk1 | straighten; tune (harp) | ATTESTED | BT #15712 |
 | gesælig | adj. | lucky, happy | ATTESTED | BT #15793 |
-| gesamnung | n. f. | collection, pack | ATTESTED | BT #15815 |
+| gesamnung | n. f. | collection, pack | ATTESTED | BT #49477 |
 | geseon | v. st 5 | see (geseo, geseonne) | ATTESTED | BT #15974 |
 | gesetnes | f. | setting, institution; settings | ATTESTED (word); sense COINED | BT #15983; sense C |
 | gesihþ | f. | view | ATTESTED | BT, spelling variant of ge-siht #16014 |
@@ -548,7 +551,7 @@ headword (spelling variant or compound); treat as coined until checked.
 | gewiht | n. | weight | ATTESTED | BT #16815 |
 | gewiss | adj. | certain | ATTESTED | BT #16848 |
 | gewissian | v. wk2 | to guide, determine | ATTESTED | BT #16851 |
-| gewitan | v. st1 | to leave | ATTESTED | BT #16860 |
+| gewitan | v. st1 | to leave | ATTESTED | BT #50537 |
 | gewrit | n. | writing, document; file | ATTESTED (word); sense COINED | BT #16905; sense C |
 | gewritceosend | m. nd | file chooser | COINED | gewrit + ceosend 'chooser' |
 | gewunelic | adj. | usual | ATTESTED | BT #16920 |
@@ -558,38 +561,38 @@ headword (spelling variant or compound); treat as coined until checked.
 | gleoman | m. | gleeman, minstrel | ATTESTED | BT #17222 |
 | glidan | v. st.1 | slide | ATTESTED | BT #17235 |
 | glof | n. f. | glove (Pointer's picture) | ATTESTED | BT #17260 |
-| god | adj. | good (godne, selest) | ATTESTED | BT #17297 |
+| god | adj. | good (godne, selest) | ATTESTED | BT #17296 |
 | græg | adj. | grey / yellow | ATTESTED | BT #17432 |
-| grene | adj. | green | ATTESTED | BT #51187 |
-| grund | m. | ground, background | ATTESTED | BT #51281 |
+| grene | adj. | green | ATTESTED | BT #17490 |
+| grund | m. | ground, background | ATTESTED | BT #17570 |
 | gyman | v. wk1 (+gen.) | to heed | ATTESTED | BT #17734 |
 | gyrd | f. | bar | ATTESTED | BT #17754; 'rod' |
 | habban | v. weak 3 | have | ATTESTED | BT #17802 |
 | hæft | n. n./m. | knob (of the Slider) | ATTESTED | BT #17853; 'haft, handle' |
 | hæwen | adj. | blue | ATTESTED | BT #17996 |
 | hana | m. | cock | ATTESTED | BT #18108 |
-| hand | f. | hand | ATTESTED | BT #18111 |
+| hand | f. | hand | ATTESTED | BT #18110 |
 | handslege | m. | handclap | COINED | hand + slege |
 | hangian | v. wk2 | hang | ATTESTED | BT #18185 |
 | hara | m. | hare | ATTESTED | BT #18188 |
 | hatan | v. st 7 | be called | ATTESTED | BT #18214 |
 | heafod | n. | head | ATTESTED | BT #18245 |
 | heafodwendel | n. m. | master switch | COINED | heafod + wendel |
-| heah | adj. | high, tall | ATTESTED | BT #18312 |
+| heah | adj. | high, tall | ATTESTED | BT #18311 |
 | heahþu | n. f. | height | ATTESTED | BT #18383 |
-| Heald to niþerhlade | phrase | Save to Download (menu, web) | COINED | my label; not in menus.json |
+| Heald and læd ut | phrase | Save to Download (menu, web) | COINED | label in the engine strings (ang.rs) |
 | healdan | v. st 7 | keep; save | ATTESTED (word); sense COINED | BT #18398; sense C |
-| healf | f. | side | ATTESTED | BT #51974 |
-| heap | n. m. | set (biliþheap = picture set) | ATTESTED | BT #52045; biliþheap C: biliþ + heap |
+| healf | f. | side | ATTESTED | BT #51971 |
+| heap | n. m. | set (biliþheap = picture set) | ATTESTED | BT #18466; biliþheap C: biliþ + heap |
 | hearpe | n. f. wk | harp | ATTESTED | BT #18524 |
-| hefig | adj. | heavy | ATTESTED | BT #52142 |
-| hefignes | f. | heaviness, gravity | ATTESTED | BT #52148 |
+| hefig | adj. | heavy | ATTESTED | BT #18588 |
+| hefignes | f. | heaviness, gravity | ATTESTED | BT #18594 |
 | hefignescofa | m. | Gravity Chamber | COINED | hefignes + cofa 'chamber' |
 | Heofonwæge | f./n. | space scale (title) | COINED | heofon + wæge 'weight, balance'; title calque |
 | heorte | f. | heart | ATTESTED | BT #52352 |
 | heortslege | n. m. | heartbeat | COINED | heorte + slege 'beat' |
 | hider | adv. | hither | ATTESTED | BT #18977 |
-| hiw | n. | form, appearance; (here) format, phase | ATTESTED | BT #52596 |
+| hiw | n. | form, appearance; (here) format, phase | ATTESTED | BT #19127 |
 | hladan | v. st 6 | load | ATTESTED | BT #52634 |
 | hlæhter | m. | laughter | ATTESTED | BT, spelling variant of hleahtor #19195 |
 | hleahtor | m. | laughter | ATTESTED | BT #19195 |
@@ -598,27 +601,27 @@ headword (spelling variant or compound); treat as coined until checked.
 | hlot | n. | lot | ATTESTED | BT #19292 |
 | hlotrimwyrhta | m. | Random Number Generator | COINED | hlot 'lot' + rim + wyrhta 'maker' |
 | hlotword | n. | random word | COINED | hlot 'lot' + word |
-| hlowan | v. st3 / st7 | to bark / to low | ATTESTED | BT #52793 |
-| hlud | adj. | loud | ATTESTED | BT #52795 |
+| hlowan | v. st7 | to low, bellow | ATTESTED | BT #19299 |
+| hlud | adj. | loud | ATTESTED | BT #19301 |
 | hlutor | adj. | clear, pure (note) | ATTESTED | BT #52801 |
 | hlyn | n. m. | hum, sound | ATTESTED | BT #19320 |
 | hlynnan | v. wk1 | sound, resound | ATTESTED | BT #19323 |
 | hlystan | v. wk1 (+dat./gen.) | to listen | ATTESTED | BT #19332 |
-| hlystend | n. m. nd | microphone | ATTESTED (word); sense COINED | BT #52826; 'hearer'; sense C |
+| hlystend | n. m. nd | microphone | ATTESTED (word); sense COINED | BT #19333; 'hearer'; sense C |
 | hord | n. | storage | ATTESTED | BT #19504 |
 | hordbred | n. | clipboard | COINED | hord 'store, treasure' + bred 'board' |
 | hrædbebod | n. | shortcut | COINED | hræd 'quick' + bebod |
 | hrædnes | n. f. | speed | ATTESTED | BT #19606 |
-| hraþe | adv. (comp. hraþor) | quickly | ATTESTED | BT #53117 |
+| hraþe | adv. (comp. hraþor) | quickly | ATTESTED | BT #19649 |
 | hream | n. m. | shout | ATTESTED | BT #19656 |
-| hreman | v. w1 | shout | ATTESTED | BT #53136 |
+| hreman | v. w1 | shout | ATTESTED | BT #53137 |
 | hrinan | v. st.1 | touch (hrinende sceawbred = touch screen) | ATTESTED | BT #19775 |
 | hrine | m. | tap | ATTESTED | BT #19778; 'touch' |
 | hring | n. m. | ring, circle | ATTESTED | BT #19781 |
-| hringan | v. wk 1 | to ring | ATTESTED | BT #53235 |
+| hringan | v. wk 1 | to ring | ATTESTED | BT #19782 |
 | hrinsceawbred | n. | touch screen | COINED | hrine 'touch' + sceawbred |
 | hryman | v. wk 1 | cry out (hrymst) | ATTESTED | BT #19878 |
-| hund | m. | dog | ATTESTED | BT #19926 |
+| hund | m. | dog | ATTESTED | BT #19917 |
 | huru | adv. | at least | ATTESTED | BT #19994 |
 | hus | n. | house | ATTESTED | BT #19996 |
 | husfleoge | f. | housefly | COINED | hus + fleoge (both attested) |
@@ -638,27 +641,27 @@ headword (spelling variant or compound); treat as coined until checked.
 | ilca | pron./adj. weak | same | ATTESTED | BT #20463 |
 | ingang | m. | entrance; input | ATTESTED (word); sense COINED | BT #20575; sense C |
 | inlædan | v. wk 1 | lead in; (here) import | ATTESTED | BT #20616 |
-| innung | f. | contents | ATTESTED | BT #20661 |
+| innung | f. | contents | ATTESTED | BT #53971 |
 | intinga | n. m. weak | topic (keyword for contents) | ATTESTED | BT #20697 |
-| isen | adj. | of iron | ATTESTED | BT #20805 |
+| isen | adj. | of iron | ATTESTED | BT #20806 |
 | isenmann | n. m. | robot | COINED | isen + mann ('robot tune' = isenmannes leoþ) |
 | kilogram | n. n. indecl. | kilogram | COINED | loan, as in the main slice |
 | kilometer | n. m. | kilometre | COINED | loan as meter; 'on kilometrum on tide' = km/h |
 | lædan | v. wk 1 | lead | ATTESTED | BT #20929 |
 | læppa | m. weak | flap, lappet; folder tab | ATTESTED | BT #20975 |
-| læs | adv. | less | ATTESTED | BT #20989 |
+| læs | adv. | less | ATTESTED | BT #20990 |
 | læssa | adj. comp./sup. | less / least; 'min' | ATTESTED | BT #20995 |
-| læst | adj. comp./sup. | less / least; 'min' | ATTESTED | BT #54201 |
+| læst | adj. comp./sup. | less / least; 'min' | ATTESTED | BT #20996 |
 | læstan | v. wk1 | last | ATTESTED | BT #21000 |
-| læt | adj. | late, slow (lator, lætran) | ATTESTED | BT #21006 |
+| læt | adj. | late, slow (lator, lætran) | ATTESTED | BT #21007 |
 | lætan | v. st 7 | let (læt, lætaþ) | ATTESTED | BT #21009 |
 | laf | f. | remainder (to lafe 'left') | ATTESTED | BT #21034 |
 | lang | adj. | long (lange, langum) | ATTESTED | BT #21145 |
 | lar | n. f. | instructions | ATTESTED | BT #21175 |
 | leaf | n. | leaf (of a book); page | ATTESTED | BT #21246 |
-| leas | adj. | false | ATTESTED | BT #21280 |
+| leas | adj. | false | ATTESTED | BT #21279 |
 | lecgan | v. wk 1 | lay | ATTESTED | BT #21326 |
-| leng | adv. | longer | ATTESTED | BT #21381 |
+| leng | adv. | longer | ATTESTED | BT #21380 |
 | lengþ | f. | length | ATTESTED | BT #21389 |
 | lengu | f. | length | ATTESTED | BT #21390 |
 | leo | m. | lion (Leo) | ATTESTED | BT #21392 |
@@ -675,10 +678,10 @@ headword (spelling variant or compound); treat as coined until checked.
 | ligliðere | m. | Cannon | COINED | lig 'flame' + liðere 'sling' |
 | lihtan | v. wk1 | shine, light up | ATTESTED | BT #54666 |
 | line | f. | line | ATTESTED | BT #21725 |
-| lið | n. | joint | ATTESTED | BT #21760 |
-| liðere | m. | sling | ATTESTED | BT #54747 |
-| loc | n. n. | lock | ATTESTED | BT #21801 |
-| Loca on | phrase | Look in (file dialog) | ATTESTED (word); sense COINED | BT #21803, #62803; my guess; label not found in the ang sources |
+| lið | n. | joint | ATTESTED | BT #21758 |
+| liðere | m. | sling | ATTESTED | BT #21774 |
+| loc | n. n. | lock | ATTESTED | BT #21800 |
+| Loca on | phrase | Look in (file dialog) | ATTESTED (word); sense COINED | BT #24432 (on); imperative of locian |
 | lyfan | v. wk 1 | allow (lyfþ) | ATTESTED | BT #21926 |
 | lyfnes | f. | licence | ATTESTED | BT #21931; 'permission' |
 | lyft | n. f./m. | air | ATTESTED | BT #21932 |
@@ -688,7 +691,7 @@ headword (spelling variant or compound); treat as coined until checked.
 | lytel | adj. | little | ATTESTED | BT #21980 |
 | lytlian | v. weak 2 | make smaller; button 'Shrink' | ATTESTED | BT #21999 |
 | mæden | n. | maiden (Virgo) | ATTESTED | BT #22025 |
-| mæl | n. | scale (keyword) | ATTESTED | BT #22139; 'measure' |
+| mæl | n. | scale (keyword) | ATTESTED | BT #22137; 'measure' |
 | mæst | adj. comp./sup. | more / most; 'max' | ATTESTED | BT #22227 |
 | magan | pret.-pres. | can, may | ATTESTED | BT #55059 |
 | manig | adj. | many (manige, manegum) | ATTESTED | BT #22338 |
@@ -696,21 +699,21 @@ headword (spelling variant or compound); treat as coined until checked.
 | manigfealdian | v. wk2 | to multiply | ATTESTED | BT #55102 |
 | mann | m. | man, person | ATTESTED | BT #22348 |
 | mara | adj. comp./sup. | more / most; 'max' | ATTESTED | BT #22406 |
-| mare | adj./adv. | more | ATTESTED | BT #22409 |
-| mearc | f. | mark | ATTESTED | BT #22482 |
+| mare | adj./adv. | more | ATTESTED | BT #22406 |
+| mearc | f. | mark | ATTESTED | BT #22481 |
 | mearcian | v. wk 2 | mark | ATTESTED | BT #22490 |
 | medeme | adj. | moderate, middling | ATTESTED | BT #22532 |
 | mengan | v. wk1 | to mix | ATTESTED | BT #22613 |
 | mengung | f. | mixing | ATTESTED | BT #22614 |
-| metan | v. st 5 | measure | ATTESTED | BT #22708 |
-| meter | n. m. | metre | ATTESTED (word); sense COINED | BT #55330; loan (Lat. metrum); pl. metras, dat. metrum, as in the main slice |
+| metan | v. st 5 | measure | ATTESTED | BT #22707 |
+| meter | n. m. | metre | ATTESTED (word); sense COINED | BT #22730; loan (Lat. metrum); pl. metras, dat. metrum, as in the main slice |
 | metrisc | adj. | metric | COINED | metrum + -isc |
 | micel | adj. | big | ATTESTED | BT #22770 |
-| micelian | v. weak 2 | enlarge; button 'Zoom in' | ATTESTED | BT #55366 |
-| micelnes | f. | size | ATTESTED | BT #55367 |
+| micelian | v. weak 2 | enlarge; button 'Zoom in' | ATTESTED | BT #22774 |
+| micelnes | f. | size | ATTESTED | BT #22778 |
 | micle | adv. | much | ATTESTED | BT #22787 |
 | middæg | m. | midday (ÆM/ÆFM 'ær/æfter middæge') | ATTESTED | BT #22790 |
-| middel | n. n. | middle; average | ATTESTED (word); sense COINED | BT #22801; sense C |
+| middel | n. m. | middle; average | ATTESTED (word); sense COINED | BT #22801; sense C |
 | midniht | n. f. | midnight | ATTESTED | BT #22839 |
 | midrim | n. | (here) average | COINED | mid 'middle' + rim |
 | minute | f. weak | minute | COINED | loan from Latin minuta (no OE word for the minute of time) |
@@ -742,8 +745,8 @@ headword (spelling variant or compound); treat as coined until checked.
 | niþemest | adj. sup. | bottom | ATTESTED | BT #23780 |
 | niþera | adj. comp. | lower | ATTESTED | BT #23782 |
 | niþerhlad | n. | download | COINED | niþer 'down' + hlad 'load'; for terms' 'of nette hladan' |
-| Niþerhlad searu... | phrase | Download a Widget... (menu, web) | COINED | my label; not in menus.json |
-| niwe | adj. | new | ATTESTED | BT #23833 |
+| Hlad searu of nette... | phrase | Download a Widget... (menu, web) | COINED | label in the engine strings (ang.rs) |
+| niwe | adj. | new | ATTESTED | BT #23832 |
 | nudæges | adj. | today's | COINED | nu + dæges, after nu to dæg |
 | nyþer | adv. | down | ATTESTED | BT, spelling variant of niþer #23781 |
 | ofdune | adv. | down (hold a key down) | ATTESTED | BT #23993 |
@@ -762,10 +765,10 @@ headword (spelling variant or compound); treat as coined until checked.
 | ontendan | v. wk 1 | kindle | ATTESTED | BT #24787 |
 | ontendere | m. | Dynamite Plunger (igniter) | COINED | ontendan 'kindle' + -ere |
 | open | adj. | open (source) | ATTESTED | BT #24874 |
-| Opena searwes hlencan | phrase | Open Widget Link (menu) | COINED | my label; not in menus.json |
+| Opena searwes hlencan | phrase | Open Widget Link (menu) | COINED | label in the engine strings (ang.rs) |
 | openian | v. wk 2 | open | ATTESTED | BT #24877 |
 | oþer | adj./pron. | other, second (oþerne, oþrum, oþre) | ATTESTED | BT #56822 |
-| oþþe | conj. | or (OÐÞE gate) | ATTESTED | BT #56833 |
+| oþþe | conj. | or (OÐÞE gate) | ATTESTED | BT #25083 |
 | pening | m. | penny | ATTESTED | BT #25160 |
 | peninghlot | n. | Coin Toss | COINED | pening + hlot 'lot' |
 | pinn | n. m. | pin (cursor) | ATTESTED | BT #25219 |
@@ -778,15 +781,15 @@ headword (spelling variant or compound); treat as coined until checked.
 | Pricas ana | phrase | Dots only (label) | COINED | prica + ana |
 | pund | n. m. / n. | foot / pound | ATTESTED | BT #25390 |
 | raceteah | n. f. | chain | ATTESTED | BT #25434 |
-| ræd | n. m. | advice, tip | ATTESTED | BT #57052 |
+| ræd | n. m. | advice, tip | ATTESTED | BT #25462 |
 | rædan | v. st 7 | read | ATTESTED | BT #57053 |
 | rædels | m. | riddle; puzzle | ATTESTED | BT #25475 |
 | rædelsgewrit | n. | (here) puzzle file | COINED | rædels + gewrit |
-| ræw | f. | row | ATTESTED | BT #57095 |
+| ræw | f. | row | ATTESTED | BT #25552 |
 | ramm | m. | ram (Aries) | ATTESTED | BT #25564 |
 | rand | m. | border, rim | ATTESTED | BT #25570 |
 | read | adj. | red | ATTESTED | BT #25591 |
-| riht | adj. | right, correct | ATTESTED | BT #25806 |
+| riht | adj. | right, correct | ATTESTED | BT #25807 |
 | rim | n. | number | ATTESTED | BT #25879 |
 | riman | v. wk 1 | count | ATTESTED | BT #25881 |
 | rimbred | n. n. | calculator | COINED | rim + bred (BT rimere 'computer' avoided: Counter part) |
@@ -800,11 +803,11 @@ headword (spelling variant or compound); treat as coined until checked.
 | rimsearu | n. | computer | COINED | rim 'number' + searu |
 | rimstæf | m. | digit | COINED | rim + stæf |
 | rimung | n. f. | count(down) | COINED | riman (BT #25881) + -ung |
-| rum | n. | space, room; (here) volume | ATTESTED | BT #26015 |
-| ryne | m. | run, course | ATTESTED | BT #26077 |
+| rum | n. | space, room; (here) volume | ATTESTED | BT #26015, #57405 |
+| ryne | m. | run, course | ATTESTED | BT #26075 |
 | rynenama | m. weak | channel name | COINED | ryne + nama |
 | samsweg | m. | (here) chord | COINED | sam- 'together' + sweg |
-| sceara | f. pl. | shears | ATTESTED | BT #26594 |
+| sceara | f. (pl.) | shears | ATTESTED | BT #26593 |
 | scearp | adj. | sharp; 'sensitive' | ATTESTED | BT #26607 |
 | sceawbred | n. | screen | COINED | sceawian 'look' + bred 'board' |
 | sceawere | m. | watcher, viewer | ATTESTED | BT #26644 |
@@ -812,7 +815,7 @@ headword (spelling variant or compound); treat as coined until checked.
 | sceort | adj. | short | ATTESTED | BT #26716 |
 | sceotan | v. st2 | to shoot, fire | ATTESTED | BT #26720 |
 | scinan | v. st 1 | shine | ATTESTED | BT #26813 |
-| scinlic | adj. | ghostly | ATTESTED | BT #57766 |
+| scinlic | adj. | ghostly | ATTESTED | BT #26830 |
 | scort | adj. | short | ATTESTED | BT #26980 |
 | scot | n. n. | shot, shooting | ATTESTED | BT #26986 |
 | scotlead | n. | (here) bullet | COINED | scot 'shot' + lead 'lead' |
@@ -826,20 +829,20 @@ headword (spelling variant or compound); treat as coined until checked.
 | searuplega | m. weak | invention toy | COINED | searu + plega |
 | secan | v. wk 1 | seek, find | ATTESTED | BT #27299 |
 | secgan | v. wk 3 | say (segþ, secgþ, gesæd) | ATTESTED | BT #27305 |
-| sellan | v. wk 1 | give (sylþ, syleþ, sele) | ATTESTED | BT #57977 |
+| sellan | v. wk 1 | give (sylþ, syleþ, sele) | ATTESTED | BT #27410 |
 | sendan | v. wk1 | send | ATTESTED | BT #27430 |
 | sendend | m. nd | sender | COINED | sendan + -end |
 | seofon | num. | seven | ATTESTED | BT #27456 |
 | settan | v. wk 1 | set | ATTESTED | BT #27563 |
-| sid | n. f. | side; sidan lengu 'side length' | ATTESTED | BT #27613 |
-| side | n. f. weak | side | ATTESTED | BT #27616 |
-| sige | m. | victory | ATTESTED | BT #27664 |
+| sid | f. weak | side; sidan lengu 'side length' | ATTESTED | BT #27617 |
+| side | n. f. weak | side | ATTESTED | BT #27617 |
+| sige | m. | victory | ATTESTED | BT #27665 |
 | sigesceawere | m. | Win / Lose Checker | COINED | sige + sceawere |
 | singallice | adv. | continually | ATTESTED | BT #27807 |
 | singan | v. st.3 | sing | ATTESTED | BT #27810 |
 | sinus, cosinus, tangens | n. | sine, cosine, tangent | COINED | Latin terms as loans |
-| sið | n. m. | journey, trip; time (ælce siþe) | ATTESTED | BT #27866 |
-| siþþan | conj. | after, once | ATTESTED | BT #58137 |
+| sið | n. m. | journey, trip; time (ælce siþe) | ATTESTED | BT #27864 |
+| siþþan | conj. | after, once | ATTESTED | BT #27885 |
 | sittan | v. st 5 | sit (sittaþ, sit) | ATTESTED | BT #27890 |
 | six | num. | six | ATTESTED | BT #27895 |
 | slæpan | v. st 7 | sleep (slæpanne) | ATTESTED | BT #27933 |
@@ -853,7 +856,7 @@ headword (spelling variant or compound); treat as coined until checked.
 | smeagendlic | adj. | contemplative; (here) for debugging | ATTESTED (word); sense COINED | BT #28087; sense C |
 | smeagung | f. | inquiry; (here) debugging | ATTESTED (word); sense COINED | BT #28088; sense C |
 | sona | adv. | soon, at once | ATTESTED | BT #28308 |
-| soð | adj./n. | true; truth | ATTESTED | BT #28342 |
+| soð | adj./n. | true; truth | ATTESTED | BT #28341, #28340 |
 | soðlice | adv. | truly | ATTESTED | BT #28359 |
 | spaca | n. m. weak | spoke; 'radius' | ATTESTED (word); sense COINED | BT #28371; sense C |
 | spell | n. n. / f. wk | story / line | ATTESTED | BT #28445 |
@@ -866,12 +869,12 @@ headword (spelling variant or compound); treat as coined until checked.
 | stæger | n. f. | staircase | ATTESTED | BT #28642 |
 | stæpe | n. m. | degree (of temperature, angle) | ATTESTED | BT #28663; 'step, degree' |
 | stæpmælum | adv. | step by step | ATTESTED | BT #28665 |
-| stæppan | v. st.6 | step | ATTESTED | BT #58447 |
+| stæppan | v. st.6 | step | ATTESTED | BT #28667 |
 | stæprim | n. | (here) step count | COINED | stæpe 'step' + rim |
 | stafhiw | n. | font | COINED | stæf + hiw 'form' |
 | standan | v. st 6 | stand (STAND 'STOP') | ATTESTED | BT #28736 |
-| stede | n. m. | place, position | ATTESTED | BT #58508 |
-| stefn | f. | voice | ATTESTED | BT #28846 |
+| stede | n. m. | place, position | ATTESTED | BT #28830 |
+| stefn | f. | voice | ATTESTED | BT #28845 |
 | stefnforca | m. | Tuning Fork | COINED | stefn + forca 'fork' |
 | steorbox | n. m. | Control Box | COINED | steor 'steering' + box (A 'box'); check vs main's UI name |
 | stigan | v. st.1 | go up | ATTESTED | BT #28966 |
@@ -908,13 +911,13 @@ headword (spelling variant or compound); treat as coined until checked.
 | swiftnes | f. | speed | ATTESTED | BT #29788 |
 | swige | adj. | silent | ATTESTED | BT #29794 |
 | swigian | v. wk 2 | to be silent | ATTESTED | BT #29797 |
-| swiþe | adv. (comp. swiþor) | strongly, more | ATTESTED | BT #58908 |
+| swiþe | adv. (comp. swiþor) | strongly, more | ATTESTED | BT #29853 |
 | swiðra | adj. | right (hand) | ATTESTED | BT #29874 |
 | sylf | pron./adj. | self (sylfum, sylfne) | ATTESTED | BT #29972 |
 | sylfgangende | adj. | (here) self-running | COINED | sylf + gangende |
 | sylfwilles | adv. | voluntarily; (here) automatic | ATTESTED (word); sense COINED | BT, spelling variant of self-willes #27406 |
 | symle | adv. | always | ATTESTED | BT #30018 |
-| synderlic | adj. | special | ATTESTED | BT #58947 |
+| synderlic | adj. | special | ATTESTED | BT #30033 |
 | tacen | n. n. | signal, sign | ATTESTED | BT, spelling variant of tácn #30108 |
 | tacn | n. | sign | ATTESTED | BT #30108 |
 | tacnian | v. wk2 | to mean, signify | ATTESTED | BT #30112 |
@@ -924,29 +927,29 @@ headword (spelling variant or compound); treat as coined until checked.
 | tægl | m. | tail | ATTESTED | BT #30133 |
 | talu | f. | tale, account; list | ATTESTED | BT #30197 |
 | tellan | v. wk 1 | count, tell (telþ, tellaþ) | ATTESTED | BT #59030 |
-| tengan | v. wk1 | to join, chain | ATTESTED | BT #30331 |
+| tengan | v. wk1 | to join, chain | ATTESTED (word); sense COINED | BT #30331 |
 | teohfeld | m. | Drag Bar | COINED | teon + feld |
-| teon | v. st 2 | draw, pull; drag | ATTESTED | BT #30347 |
+| teon | v. st 2 | draw, pull; drag | ATTESTED | BT #30345 |
 | teosol | n. m. | die, cube; 'cube volume' | ATTESTED (word); sense COINED | BT #30373; sense C |
-| teoþa dæl | phr. | decimal (place) | ATTESTED (word); sense COINED | BT #30377, #7369; 'tenth part'; rim mid teoþan dælum = number with decimals |
+| teoþa dæl | phr. | decimal (place) | ATTESTED (word); sense COINED | BT #30377, #7370; 'tenth part'; rim mid teoþan dælum = number with decimals |
 | þanc | m. | thanks; credits | ATTESTED | BT #31517 |
-| þencan | v. wk 1 | think (þenc) | ATTESTED | BT #31655 |
+| þencan | v. wk 1 | think (þenc) | ATTESTED | BT #31654 |
 | þeotan | v. st 2 | howl (þyt) | ATTESTED | BT #31772 |
-| þicce | adj. | thick (þiccra) | ATTESTED | BT #31821 |
+| þicce | adj. | thick (þiccra) | ATTESTED | BT #31820 |
 | þicnes | f. | thickness; (here) density | ATTESTED | BT #31830 |
 | þider | adv. | thither | ATTESTED | BT #31833 |
 | þing | n. | thing | ATTESTED | BT #31866 |
 | þoðer | m. | ball | ATTESTED | BT #31966 |
 | þridda | num. | third | ATTESTED | BT #32049 |
 | þrowend | m. nd | scorpion (Scorpio) | ATTESTED | BT #32143 |
-| þry | num. | three (þreo, þrim) | ATTESTED | BT #32158 |
+| þry | num. | three (þreo, þrim) | ATTESTED | BT #32157 |
 | þrycc | m. | pressure | COINED | from þryccan (BT #32160) |
 | þryccan | v. w1 | print | ATTESTED (word); sense COINED | BT #32160; 'press'; sense C |
 | þrycing | f. | (here) printing | COINED | þryccan 'press' + -ing |
 | þurfan | v. pret.-pres. | need | ATTESTED | BT #32251 |
 | þusend | num. | thousand | ATTESTED | BT #32337 |
 | þyddan | v. wk 1 | push, thrust | ATTESTED | BT #32392 |
-| tid | f. | time, hour | ATTESTED | BT #59056 |
+| tid | f. | time, hour | ATTESTED | BT #30411 |
 | tidgemet | n. | Stopwatch | COINED | tid + gemet 'measure' |
 | tidline | f. | timeline | COINED | tid + line |
 | Tidmæl | n. | Time scale (label) | COINED | tid + mæl 'measure'; mæl A |
@@ -972,12 +975,12 @@ headword (spelling variant or compound); treat as coined until checked.
 | tungol | n. | star, planet | ATTESTED | BT #31142 |
 | twa | num. | two | ATTESTED | BT #31185 |
 | twegen | num. | two | ATTESTED | BT #31196 |
-| twifeald | num. | two | ATTESTED | BT #59321 |
+| twifeald | num. | two | ATTESTED | BT #31254 |
 | twifealde | adv. | in binary | COINED | regular -e adverb of twifeald (BT has twifealdlice 'doubly'); shorter form for line length |
 | twig | n. | fork | ATTESTED (word); sense COINED | BT #31269; 'branch'; sense C |
 | twisla | n. m. wk | fork (of ways) | ATTESTED | BT #31326; wegtwisla 'railway switch' = weg + twisla, C compound |
 | twiwa | adv. | twice | ATTESTED | BT #31342 |
-| tyn | num. | ten | ATTESTED | BT #31404 |
+| tyn | num. | ten | ATTESTED | BT #31403 |
 | ufan | adv. | on top | ATTESTED | BT #32464 |
 | ufemest | adj. | upper / top / topmost | ATTESTED | BT #32468 |
 | ufera | adj. | upper / top / topmost | ATTESTED | BT #32471 |
@@ -989,16 +992,16 @@ headword (spelling variant or compound); treat as coined until checked.
 | undon | v. anom. | undo | ATTESTED | BT #32880 |
 | uneaþe | adv. | barely | ATTESTED | BT #32890 |
 | ungelic | adj. | unlike, not equal | ATTESTED | BT #33137 |
-| ungemetgod | adj. (pp.) | unlimited | ATTESTED | BT #33178; un- + pp. of gemetgian |
-| ungeræd | adj. | unread | ATTESTED (word); sense COINED | BT #33209; un- + geræd |
+| ungemetgod | adj. (pp.) | unlimited | ATTESTED (word); sense COINED | BT #33178; 'immoderate'; sense C |
+| ungerædd | adj. | unread | COINED | un- + gerædd, pp. of rædan (BT un-gerǽd #33209 means 'stupid', hence the new spelling) |
 | unrot | adj. | sad | ATTESTED | BT #33664 |
 | uteweard | adj. | outward, external | ATTESTED | BT #34124 |
 | utgang | m. | exit; output | ATTESTED (word); sense COINED | BT #34130; sense C |
 | utgifan | v. st5 | to release, publish | COINED | ut + gifan (BT #17017), for "release" |
 | uðwita | m. | philosopher, scholar | ATTESTED | BT #34141 |
-| uðwitigung | n. f. | science, philosophy | ATTESTED | BT #60117 |
-| wac | adj. | weak (wacre) | ATTESTED | BT #34181 |
-| wæge | f. | balance, scales (Libra) | ATTESTED | BT #34261 |
+| uðwitigung | n. f. | science, philosophy | ATTESTED | BT #34143 |
+| wac | adj. | weak (wacre) | ATTESTED | BT #34180 |
+| wæge | f. | balance, scales (Libra) | ATTESTED | BT #34260 |
 | wæter | n. | water | ATTESTED | BT #34482 |
 | wætergyte | m. | (here) Aquarius | ATTESTED (word); sense COINED | BT #34515; sense C |
 | wagian | v. w2 | swing | ATTESTED | BT #34579 |
@@ -1007,12 +1010,12 @@ headword (spelling variant or compound); treat as coined until checked.
 | wana | m. | lack; minus (wana-tacen) | ATTESTED | BT #34625 |
 | wana-tacen | n. n. | minus sign | COINED | wana 'lack' + tacen |
 | wanere | m. | Subtractor | COINED | wanian 'lessen' + -ere |
-| wanian | v. wk 2 | lessen | ATTESTED | BT #34668 |
+| wanian | v. wk 2 | lessen | ATTESTED | BT #34667 |
 | warnian | v. wk 2 | warn (warnianne) | ATTESTED | BT #34703 |
 | warnung | f. | warning | ATTESTED | BT #34704 |
 | warnungleoht | n. n. | warning light | COINED | warnung + leoht |
-| wealdan | v. st.7 | control | ATTESTED | BT #60257 |
-| weard | f. | watch, guard | ATTESTED | BT #34830 |
+| wealdan | v. st.7 | control | ATTESTED | BT #34752 |
+| weard | f. | watch, guard | ATTESTED | BT #34829 |
 | weardian | v. wk 2 | watch, guard | ATTESTED | BT #34836 |
 | weardtalu | f. | Watch List | COINED | weard + talu |
 | weaxan | v. | to wax / to wane | ATTESTED | BT #34889 |
@@ -1025,7 +1028,7 @@ headword (spelling variant or compound); treat as coined until checked.
 | wendel | m. | (here) switch | COINED | wendan 'turn' + -el |
 | wendere | m. | (here) Switcher | ATTESTED (word); sense COINED | BT #35081; wendan + -ere |
 | wending | f. | turning; (here) change | ATTESTED | BT #35082 |
-| weninga | adv. | perhaps | ATTESTED | BT #60364 |
+| weninga | adv. | perhaps | ATTESTED | BT #35087 |
 | wenunga | adv. | perhaps | ATTESTED | BT #35097 |
 | weorc | n. | work | ATTESTED | BT #35136 |
 | weorcbred | n. | worksheet | COINED | weorc 'work' + bred 'board' |
@@ -1040,18 +1043,18 @@ headword (spelling variant or compound); treat as coined until checked.
 | wilcume | interj. | welcome | ATTESTED | BT #35722 |
 | willan | v. anom. | will, want | ATTESTED | BT #35772 |
 | winestra | adj. (comp.) | left (hand side) | ATTESTED | BT #35895; used as winstran (weak dat.) |
-| wir | m. | wire | ATTESTED | BT #35982 |
-| wis | n. f. | manner, way | ATTESTED | BT #36032 |
+| wir | m. | wire | ATTESTED | BT #35983 |
+| wis | f. | manner, way | ATTESTED | BT #36031 |
 | wissian | v. w2 | guide, steer | ATTESTED | BT #36063 |
-| witan | v. pret.-pres. | know (wite, witanne) | ATTESTED | BT #36092 |
+| witan | v. pret.-pres. | know (wite, witanne) | ATTESTED | BT #36091 |
 | Wiþerdæg | m. | Opposite Day | COINED | wiþer- 'against, contrary' (as in wiþerweard) + dæg; calque of the English title |
 | wiðerweard | adj. | opposite | ATTESTED | BT #36192 |
 | wiðmetan | v. st 5 | compare | ATTESTED | BT #36245 |
 | wiðmetere | m. | Comparer | COINED | wiðmetan 'compare' + -ere |
 | wiðmeting | n. f. | comparison | ATTESTED | BT #36251 |
 | wlitig | adj. | beautiful | ATTESTED | BT #36363 |
-| wod | adj. | mad | ATTESTED | BT #36379 |
-| woh | adj./n. | wrong | ATTESTED | BT #36410 |
+| wod | adj. | mad | ATTESTED | BT #36378 |
+| woh | adj./n. | wrong | ATTESTED | BT #36410, #36409 |
 | wordgewrit | n. | (here) text file | COINED | word + gewrit |
 | writ | n. | a writing; Label | ATTESTED | BT #36659 |
 | writan | v. st 1 | write | ATTESTED | BT #36660 |
@@ -1061,14 +1064,14 @@ headword (spelling variant or compound); treat as coined until checked.
 | wundorlic | adj. | wonderful, strange | ATTESTED | BT #36860 |
 | wynstra | adj. | left / right | ATTESTED | BT #36938 |
 | wynstre | adj. | left | ATTESTED | BT, spelling variant of wynstra #36938, winestra #35895 |
-| wynsum | adj. | pleasant, fun | ATTESTED | BT #36940 |
+| wynsum | adj. | pleasant, fun | ATTESTED | BT #36939 |
 | wyrcan | v. wk 1 | make | ATTESTED | BT #36947 |
 | wyrhta | m. | maker | ATTESTED | BT #36972 |
 | wyrttruma | m. | root (square root) | ATTESTED | BT #37042 |
 | yfel | adj. | bad | ATTESTED | BT #37058 |
 | ylca | adj./pron. | same (ylce, ilce, ylcan) | ATTESTED | BT, spelling variant of ilca #20463 |
 | ylp | n. m. | elephant | ATTESTED | BT #37092 |
-| ylpend | m. | elephant | ATTESTED | BT #37095 |
+| ylpend | m. | elephant | ATTESTED | BT #37095, #9285 |
 | ymbhwyrft | m. | outline | ATTESTED (word); sense COINED | BT #37161; 'circle'; sense C |
 | yrnan | v. st 3 | run | ATTESTED | BT, spelling variant of irnan #20786 |
 | yð | f. | wave | ATTESTED | BT #37278 |
