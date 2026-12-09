@@ -111,7 +111,7 @@ languages! {
 
     Goh => goh { code: "goh", name: "diutisk" },
 
-    // Gmh => gmh { code: "gmh", name: "tiutsch" },
+    Gmh => gmh { code: "gmh", name: "tiutsch" },
 }
 
 impl Lang {
