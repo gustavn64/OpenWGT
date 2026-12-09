@@ -57,7 +57,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "The parts tray shows a whole folder at once; windows drag whole." => {
             "Der schrîn zeiget ein ganzez vach ze mâle; vënster ziuhet man ganz."
         }
-        "&Full screen" => "G&anzer spiegel",
+        "&Full screen" => "Gan&zer spiegel",
         "&Change CD..." => "&Ander schîbe...",
         "Play &without the CD" => "Spil &âne die schîbe",
         "&Language:" => "S&prâche:",
