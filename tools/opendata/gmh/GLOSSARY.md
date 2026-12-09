@@ -402,7 +402,7 @@ rare word may still be missing.
 - **brûchen** swv. 'use': ATTESTED: Lexer 1,362
 - **brummen** stn. 'buzz': ATTESTED: Lexer 1,365; Lexer brummen swv.; brummen stn.
 - **bû** stmn. 'building, construction': ATTESTED: Lexer 1,375; tip heading Rât ze dem bûwe
-- **Büchsenkugel** swf. 'cannonball': COINED; bühse + kugele; Lexer has bühse and kugele separately
+- **Bühsenkugel** swf. 'cannonball': COINED; bühse + kugele; Lexer has bühse and kugele separately; spelled -hs- as in Lexer
 - **bühse** swf. 'box; gun': ATTESTED: Lexer 1,379; Donerbühse
 - **buochstabe** swm. 'letter, character': ATTESTED: Lexer 1,387; Lexer buoch-stabe -bes stswm.
 - **bûwen** swv. 'build': ATTESTED: Lexer 1,404; bû stm. building; Rât ze dem bûwe
