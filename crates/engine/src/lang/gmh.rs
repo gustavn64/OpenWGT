@@ -72,8 +72,8 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Settings..." => "&Ordenunge...",
         // The debugging tools (Settings, the Debug menu, the status, the
         // pointer's note).
-        "&Debugging tools" => "&Gebresten-geziuc",
-        "&Debug" => "&Gebresten",
+        "&Debugging tools" => "&Gebrësten-geziuc",
+        "&Debug" => "&Gebrësten",
         "&Pause\tF6" => "&Ruowe\tF6",
         "&Step 1 Tick\tF7" => "&Trit 1 slac\tF7",
         "Step 1 S&econd" => "Trit 1 sëcun&de",

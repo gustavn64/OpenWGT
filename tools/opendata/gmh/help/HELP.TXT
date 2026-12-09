@@ -132,7 +132,7 @@ Diu meisten vach hânt mêr danne ein blat. Die strâle ze der rëhten hant an d
 Drücke den mûsknopf ûf ein stücke in dem schrîne, halt in gedrücket unde ziuch daz stücke ûf die tavel. Lâ lôs, dâ dû ez wilt hân. Riuwet ez dich, sô lâ ez wider in den schrîn vallen.
 
 ## Zal unde grâwiu stücke
-In einem gewonlichen vunde maht dû von ieglîchem stücke nëmen, als vil dû wilt. In einem [rætsel](#puzzles) gît der schrîn lîhte niht wan etelîchiu: ein kleiniu zal ûf einem stücke seit dir, wie manigiu noch dâ sint, unde ein grâwez stücke ist niht mêr dâ. Tilgest dû ein stücke ûf der tavel, sô kumt ez wider in den schrîn.
+In einem gewonlichen vunde maht dû von ieglîchem stücke nëmen, als vil dû wilt. In einem [rætsel](#puzzles) gît der schrîn lîhte niht wan ëtelîchiu: ein kleiniu zal ûf einem stücke seit dir, wie manigiu noch dâ sint, unde ein grâwez stücke ist niht mêr dâ. Tilgest dû ein stücke ûf der tavel, sô kumt ez wider in den schrîn.
 
 ## Daz ganze vach mit einander
 Ist **Bezzerunge** an gekêret in [Wal > Ordenunge](#openwgt-settings), sô zeiget der schrîn alliu blat eines vaches mit einander, einez under dem andern, unde dâ sint keine strâle.
@@ -228,7 +228,7 @@ Zalstücke, rigel, zîtmëzzære unde wunderstücke sendent **zal**, ouch zal un
 Schalstücke als die Tierstimmen oder der Merkære sendent einen **schal**. Einen schal hoeret man niht, ê er ze einem [Schallære](#sound-parts) kumt. Ûf dem wëge mac er durch eine gabel, einen Wëhselære oder einen Schalwandelære varn.
 
 ## Wenne ez geschiht
-Diu stücke prüevent ir îngenge alle zît, die wîle der vunt loufet; dar umbe gât ein wandel vil nâch zehant durch den vunt. Etelîchiu stücke, als der Zuolegære, bedürfen einer wîle, unz si ir zal vindent.
+Diu stücke prüevent ir îngenge alle zît, die wîle der vunt loufet; dar umbe gât ein wandel vil nâch zehant durch den vunt. Ëtelîchiu stücke, als der Zuolegære, bedürfen einer wîle, unz si ir zal vindent.
 
 = Einen vunt loufen lâzen {#running}
 keywords: loufen, LOUF, STANT, beginnen, stân, spiln
@@ -419,11 +419,11 @@ Mit der [bezzerunge](#openwgt-settings) an hât ein jungestez blat zwei stücke,
 Rât: ein [Wandelære](#number-parts) machet ûz der Donerbühsen m vuoz.
 
 = Der Swancschouwære {#oscilloscope}
-keywords: swancschouwære, schouwære, zîle, welle, zeichen, stille, ûf halten, zîtmâze, zalwîte
+keywords: swancschouwære, schouwære, zîle, wëlle, zeichen, stille, ûf halten, zîtmâze, zalwîte
 
 Ein stücke, daz OpenWGT eigen ist unde niht dem alten Widget Workshop: der Swancschouwære zeichent, waz in sîne zwêne îngenge gât, als zwô zîlen, die alle zît vür sich gânt, die wîle der vunt loufet, als der spiegel eines rëhten swancschouwæres. Er ist daz jungeste der [Zeigestücke](#display-parts), die wîle diu [bezzerunge](#openwgt-settings) an ist.
 
-- **A** (gël) unde **B** (blâ) - bint zal oder zeichen AN/ÛZ dar an. Zal gânt ûf unde nider; ein zeichen AN/ÛZ wirt als ein welle mit ecken gezeichent, A ob B.
+- **A** (gël) unde **B** (blâ) - bint zal oder zeichen AN/ÛZ dar an. Zal gânt ûf unde nider; ein zeichen AN/ÛZ wirt als ein wëlle mit ecken gezeichent, A ob B.
 - **Der under înganc** - ein AN heltet daz bilde stille, daz dû ez beschouwen maht; ÛZ lât ez vürbaz gân.
 - **Der ûzganc** - sendet, waz in A gât; sô maht dû den Swancschouwære enmitten in einen drât setzen.
 
@@ -471,9 +471,9 @@ Kius **Brief > Hol ein rætsel...**. Kius ein rætsel ûz der zëdel unde drück
 
 ## Wie ein rætsel gât
 - **Waz dû tuon solt, stêt ûf der tavel**, geschriben ûf Schrift unde Kündebrët. Lis ez ze êrste!
-- **Etelîchiu stücke unde dræte sint beslozzen.** Si liuhtent niht under dem zeiger, unde dû maht si niht rücken, snîden noch anders binden. Si hoerent ze dem rætsel.
+- **Ëtelîchiu stücke unde dræte sint beslozzen.** Si liuhtent niht under dem zeiger, unde dû maht si niht rücken, snîden noch anders binden. Si hoerent ze dem rætsel.
 - **Der schrîn ist lîhte karc.** Ein kleiniu zal ûf einem stücke in dem schrîne seit, wie manigiu dû noch nëmen maht; grâwiu stücke maht dû niht nützen. Tilgest dû ein stücke, sô gîst dû ez wider.
-- **Ein Sigeprüevære scheidet ez.** Swenne dîn vunt tuot, des daz rætsel gert, sô lât der [Sigeprüevære](#win-lose) sînen Sigeschal hoeren, heltet den vunt ûf unde zeichent daz rætsel als errâten.
+- **Ein Sigeprüevære scheidet ez.** Swenne dîn vunt tuot, des daz rætsel gërt, sô lât der [Sigeprüevære](#win-lose) sînen Sigeschal hoeren, heltet den vunt ûf unde zeichent daz rætsel als errâten.
 
 ## Von êrste beginnen
 **Brief > Kêre wider** setzet daz rætsel wider, als ez was, dô dû ez holtest.
@@ -551,7 +551,7 @@ Ein vunt gât in ein bant in dem netze; sô maht dû in mit einem mære oder ein
 - **Brief > Schrîp daz vuntbant abe** leget ein bant ze dînem vunde in den hort. Lege ez în, swâ dû wilt. Swer ez ûf tuot, der hât dînen vunt in OpenWGT in sînem netzeschouwære.
 - **Brief > Tuo daz vuntbant ûf** (Ctrl+V) tuot den vunt ûf, des bant in dem horte ist.
 
-Bant ze vünden mit vil stücken sint lenger, unde ieglîch Merkære machet ein bant vil lenger, wan er treit allez, daz er gemerket hât. Etelîchiu wërc, dâ man mit einander redet, snîdent lange mære abe.
+Bant ze vünden mit vil stücken sint lenger, unde ieglîch Merkære machet ein bant vil lenger, wan er treit allez, daz er gemerket hât. Ëtelîchiu wërc, dâ man mit einander redet, snîdent lange mære abe.
 
 Ein bant ist niht ein behalten brief: nütze ouch [Brief > Behalt](#files), sô behaltest dû dînen vunt. Schrîp daz vuntbant abe ist niht dâ, die wîle ein rætsel geladen ist.
 
@@ -643,7 +643,7 @@ keywords: ordenunge, wal, groeze, grôz, klein, bezzerunge, ganzer spiegel, spr�
 Wie grôz allez gezeichent wirt. **Sëlbe** volget dînes spiegels eigener ordenunge; ûf einem spiegel, den man mit dem vinger rüeret, werdent diu brët mit den knöpfen sô wît als der spiegel. Nim daz zeichen abe unde nütze **-** unde **+**, sô kiusest dû eine groeze von 1x unz 4x, ie umbe ein vierteil.
 
 ## Bezzerunge
-Etelîche wandel, die OpenWGT ein lützel lîhter ze nützen machent danne daz alte:
+Ëtelîche wandel, die OpenWGT ein lützel lîhter ze nützen machent danne daz alte:
 
 - der schrîn zeiget ein ganzez vach mit einander, sîniu blat einez under dem andern, âne strâle;
 - diu brët, diu vënster Ordenunge unde diu mærevënster rückent sich ganz, swenne dû si ziuhest, niht als ein blôzer rant;
@@ -696,7 +696,7 @@ keywords: ræte, misselingen, nôt, hëlfe, niht geschiht, kein schal, rôtez X,
 Ieglîch knode heltet niht wan einen drât, unde dræte gânt niht wan von einem ûzgange ze einem îngange. Ist der knode, den dû wilt, unmüezec, sô rücke oder tilge ê den alten drât, oder nim eine [gabel](#switch-parts).
 
 ## Ich hoere niht
-Ist ein **Schallære** an daz ende dîner schalstücke gebunden? Ist der knopf Schal an dem [Rihtebrëte](#control-box) an? Etelîchiu stücke, als die Tierstimmen, lâzent niht wan schal hoeren, swenne ir înganc an gât.
+Ist ein **Schallære** an daz ende dîner schalstücke gebunden? Ist der knopf Schal an dem [Rihtebrëte](#control-box) an? Ëtelîchiu stücke, als die Tierstimmen, lâzent niht wan schal hoeren, swenne ir înganc an gât.
 
 ## Niht geschiht, swenne ich ûf ein stücke drücke
 Diu stücke tuont niht wan, die wîle der vunt loufet: drücke ê LOUF. Wil ein stücke sich niht rücken noch liuhten, die wîle dû bûwest, sô ist ez lîhte von einem [rætsel](#puzzles) beslozzen.
