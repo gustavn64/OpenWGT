@@ -223,7 +223,7 @@ Geluidsschakelaar, Lichtschakelaar, and the tray's tooltips
   or *iso-bestand*.
 - The sender texts say “vriend of vriendin” and “vriend”; a gender-neutral
   word (*maatje*) could replace them.
-- “Omgekeerde wereld” (a puzzle title), the clipped timer message “Druk
-  STOP, dan START”, and the reworded Mars/Jupiter line of a sample.
+- “Omgekeerde wereld” (a puzzle title) and the reworded Mars/Jupiter line
+  of a sample.
 - Not reviewed by a native speaker; every text should be read by one
   before it is called final.
