@@ -40,7 +40,7 @@ wire ws 2 jm 0
 part jd disp 510 315
 wire jm 2 jd 0
 part jl TxLb 515 362
-label jl 0 "on Jupiter"
+label jl 0 "on Iupiter"
 
 # What to do.
 part t1 TxLb 16 330
@@ -50,4 +50,4 @@ label t2 0 "þa flanas: sete þin gewiht."
 part t3 TxLb 16 372
 label t3 0 "Mars tihþ læs þonne eorþe,"
 part t4 TxLb 16 389
-label t4 0 "Jupiter micle swiþor!"
+label t4 0 "Iupiter micle swiþor!"
