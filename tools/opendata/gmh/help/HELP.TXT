@@ -419,7 +419,7 @@ Mit der [bezzerunge](#openwgt-settings) an hât ein jungestez blat zwei stücke,
 Rât: ein [Wandelære](#number-parts) machet ûz der Donerbühsen m vuoz.
 
 = Der Swancschouwære {#oscilloscope}
-keywords: swancschouwære, schouwære, zîle, wëlle, zeichen, stille, ûf halten, zîtmâze, zalwîte
+keywords: swancschouwære, schouwære, zîle, wëlle, zeichen, stille, ûf halten, mâze, kreiz
 
 Ein stücke, daz OpenWGT eigen ist unde niht dem alten Widget Workshop: der Swancschouwære zeichent, waz in sîne zwêne îngenge gât, als zwô zîlen, die alle zît vür sich gânt, die wîle der vunt loufet, als der spiegel eines rëhten swancschouwæres. Er ist daz jungeste der [Zeigestücke](#display-parts), die wîle diu [bezzerunge](#openwgt-settings) an ist.
 

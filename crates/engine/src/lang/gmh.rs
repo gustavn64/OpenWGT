@@ -24,7 +24,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Wave files (*.wav)" => "Schalbrieve (*.wav)",
         "Save &in:" => "Behalt &in:",
         "Look &in:" => "Suoche &in:",
-        "File &name:" => "Des briefes &name:",
+        "File &name:" => "&Name:",
         "Save as &type:" => "Behalt als &art:",
         "Files of &type:" => "Brieve der &art:",
         "&Save" => "&Behalt",
@@ -38,7 +38,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Contents" => "&Wëgewîser",
         "&Index" => "&Register",
         "I&ndex" => "Re&gister",
-        "&Back" => "&Wider",
+        "&Back" => "Wi&der",
         "&Print" => "&Schrîp ûz",
         "Windows Help" => "Windows-hëlfe",
         "Help Topics: {}" => "Hëlfe: {}",
@@ -60,7 +60,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Full screen" => "&Ganzer spiegel",
         "&Change CD..." => "&Wëhsel die schîbe...",
         "Play &without the CD" => "Spil &âne die schîbe",
-        "&Language:" => "&Sprâche:",
+        "&Language:" => "S&prâche:",
         "Language: the CD's ({})" => "Sprâche: der schîben ({})",
         "{} (experimental)" => "{} (ein versuoch)",
         "Close" => "Tuo zuo",
@@ -90,7 +90,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "&Apply" => "&Nim an",
         "{}: the script is applied." => "{}: diu schrift ist an genomen.",
         "&Vim keys in the script editor" => "&Vim-knöpfe in der schrift",
-        "&External editor" => "&Vremder schrîbære",
+        "&External editor" => "V&remder schrîbære",
         "{}: saved there, it comes back here." => "{}: behalt ez dort, sô kumt ez her wider.",
         "{} changed: read again." => "{} wandelte sich: aber gelësen.",
         "on" => "an",
@@ -146,7 +146,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "runs" => "loufet",
         "waits" => "bîtet",
         "line" => "zîle",
-        "Scripts stopped." => "Die schrifte stânt stille.",
+        "Scripts stopped." => "Die schrifte ruowent.",
         "A script is running; try again when it waits." => {
             "Ein schrift loufet; versuoche ez aber, sô si bîtet."
         }
@@ -221,7 +221,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Message Three" => "Mære driu",
         "Message Four" => "Mære vier",
         // The game's own messages the code has (not its resources).
-        "Save changes to {}?" => "Wilt dû den wandel an {} behalten?",
+        "Save changes to {}?" => "Behalt den wandel an {}?",
         "{} already exists.\nDo you want to replace it?" => {
             "{} ist ê dâ.\nWilt dû dar über schrîben?"
         }
@@ -243,7 +243,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         }
         "There was an error while recording sound" => "Dô ich den schal merkte, misselanc ez",
         "Can`t open file" => "Der brief tuot sich niht ûf",
-        "Bad file format" => "Des briefes gestalt ist unrëht",
+        "Bad file format" => "Unrëhter brief",
         "Can't import non-8 bit sound" => "Ich nime niuwan schal mit 8 bit",
         // The planets' captions (the Solar System; the Swedish edition's,
         // with the pack's Jorden for its Tellus).
