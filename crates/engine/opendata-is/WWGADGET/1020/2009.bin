@@ -1,0 +1,1 @@
+EÐA-gáttin hefur tvö inntök og eitt úttak. Ef að minnsta kosti annað inntakið er JÁ segir úttakið JÁ (1); aðeins þegar bæði inntökin eru NEI segir það NEI (0). Allar tölur aðrar en 0 teljast JÁ.

@@ -1,0 +1,733 @@
+title: Hjálp fyrir OpenWGT
+
+= Efnisyfirlit {#contents}
+keywords: efnisyfirlit, hjálp, efni
+
+Velkomin á verkstæði OpenWGT! Veldu efni hér fyrir neðan, eða ýttu á **Atriðaskrá** til að fletta upp orði.
+
+## Til að byrja
+- [Velkomin í OpenWGT](#welcome)
+- [Fyrsta uppfinningin þín: rofi og ljós](#first-widget)
+- [Svona notarðu hjálpina](#using-help)
+
+## Að smíða uppfinningar
+- [Verkstæðið í hnotskurn](#editor)
+- [Stjórnborðið: RÆSA, STOPP, ljós og hljóð](#control-box)
+- [Verkfærakassinn](#tray)
+- [Verkfærin þrjú: Bendillinn, Skærin og Höndin](#tools)
+- [Vinnusvæðið](#worksheet)
+- [Tengi og vírar](#wires)
+- [Hnútar á vírum](#joints)
+- [Það sem fer eftir vírunum](#values)
+- [Að keyra uppfinningu](#running)
+- [Að breyta stillingum hlutar](#settings)
+
+## Hlutirnir
+- [Allir hlutirnir](#parts)
+- [Skjáhlutir](#display-parts)
+- [Tímahlutir](#timer-parts)
+- [Hljóðhlutir](#sound-parts)
+- [Talnahlutir](#number-parts)
+- [Rofahlutir](#switch-parts)
+- [Textahlutir](#text-parts)
+- [Ofurhlutir](#super-parts)
+- [Sveiflusjáin](#oscilloscope)
+- [Sendir og Viðtæki](#network-parts)
+
+## Þrautir
+- [Að leysa þrautir](#puzzles)
+- [Dómarinn](#win-lose)
+- [Að búa til eigin þrautir](#make-puzzles)
+
+## Skrár og deiling
+- [Að vista og opna uppfinningar](#files)
+- [Sýnidæmin](#samples)
+- [Tenglar á uppfinningar](#links)
+- [Sjálfstæðar uppfinningar](#standalone)
+- [Að taka upp eigin hljóð](#recording)
+
+## Valmyndir, lyklar og stillingar
+- [Valmyndirnar](#menus)
+- [Flýtilyklar](#keys)
+- [Stillingaglugginn](#openwgt-settings)
+- [Að spila með eða án disksins](#cd)
+- [Góð ráð og lausnir á vanda](#tips)
+- [Um OpenWGT](#about)
+
+= Velkomin í OpenWGT {#welcome}
+keywords: velkomin, kynning, uppfinning, hvað er
+
+OpenWGT er verkstæði fyrir uppfinningar. Þú tekur hluti úr verkfærakassa – rofa, ljós, klukkur, talnakassa, hátalara, fallbyssu og margt fleira – setur þá á stórt, autt vinnusvæði og tengir þá saman með vírum. Svo ýtirðu á **RÆSA** og *uppfinningin* þín lifnar við.
+
+Uppfinning getur verið jafneinföld og rofi sem kveikir ljós, eða jafnsnjöll og spurningaleikur, viðbragðsleikur eða vísindatilraun sem lætur fíl detta á tunglinu. Það er engin röng leið til að smíða hana: prófaðu þig áfram, ýttu á RÆSA og sjáðu hvað gerist.
+
+Þegar þig langar í áskorun skaltu opna eina af [þrautunum](#puzzles): hver þeirra er hálfkláruð uppfinning sem þú átt að ljúka við.
+
+Í fyrsta sinn hér? Byrjaðu á [fyrstu uppfinningunni þinni](#first-widget).
+
+= Fyrsta uppfinningin þín {#first-widget}
+keywords: fyrsta uppfinningin, kennsla, til að byrja, lampi, ljós, rofi, byrjandi
+
+Smíðum ljós sem þú getur kveikt og slökkt á. Það tekur um eina mínútu.
+
+## 1. Náðu í rofa
+Í [verkfærakassanum](#tray) efst smellirðu á flipann með litla rofanum (**Rofahlutir**). Ýttu á músarhnappinn yfir **Ljósrofanum**, haltu hnappnum niðri og dragðu rofann niður á hvíta vinnusvæðið. Slepptu honum hvar sem þú vilt.
+
+## 2. Náðu í ljós
+Smelltu á flipann með skjánum (**Skjáhlutir**). Dragðu **Ljósaperuna** á vinnusvæðið, aðeins hægra megin við rofann.
+
+## 3. Tengdu þau saman
+Skoðaðu rofann vel: á brúninni á honum er lítill punktur. Sá punktur er *tengi*, þar sem vírum er stungið í. Bentu á hann (bendillinn verður að hönd sem heldur á kló), ýttu á músarhnappinn og dragðu. Vír eltir bendilinn. Færðu hann yfir Ljósaperuna: þegar hann verður grænn hefur hann fundið tengi perunnar. Slepptu, og vírinn situr kyrr. Sjá nánar í [Tengi og vírar](#wires).
+
+## 4. Ýttu á RÆSA
+Smelltu á græna **RÆSA**-hnappinn vinstra megin (eða ýttu á Enter). Verkfærakassinn hverfur og uppfinningin þín er komin í gang. Smelltu á rofann: það kviknar á perunni! Smelltu aftur og það slokknar á henni.
+
+## 5. Ýttu á STOPP
+Smelltu á **STOPP** (eða ýttu á Esc) til að fara aftur að smíða. Allt fer aftur í sama horf og í byrjun.
+
+Prófaðu nú að breyta einhverju: settu [EKKI-gátt](#number-parts) á milli rofans og perunnar, eða tengdu rofann við [hljóðhlut](#sound-parts) og Hátalara. Þegar þú hefur búið til eitthvað sem þér líkar skaltu [vista það](#files).
+
+= Verkstæðið í hnotskurn {#editor}
+keywords: verkstæði, skjár, gluggi, uppsetning, tækjastika
+
+Glugginn í OpenWGT skiptist í fernt:
+
+- **Valmyndastikan** efst, með Skrá, Breyta, Valkostir og Hjálp. Sjá [Valmyndirnar](#menus).
+- **Stjórnborðið**, litla spjaldið efst til vinstri, með RÆSA, STOPP og hnöppunum fyrir ljós og hljóð. Sjá [Stjórnborðið](#control-box).
+- **Verkfærakassinn**, breiða spjaldið við hliðina á því, með verkfærunum, flipunum og sjálfum hlutunum. Sjá [Verkfærakassinn](#tray) og [Verkfærin þrjú](#tools).
+- **Vinnusvæðið**, stóra svæðið sem fyllir restina af glugganum, þar sem þú smíðar. Sjá [Vinnusvæðið](#worksheet).
+
+Stjórnborðið og verkfærakassinn fljóta yfir vinnusvæðinu. Ef annað þeirra er fyrir dregurðu það í dökku stikunni efst á því.
+
+Þegar þú bendir á hnapp eða hlut í verkfærakassanum birtist nafnið á honum í ræmunni efst í kassanum.
+
+= Stjórnborðið {#control-box}
+keywords: stjórnborð, RÆSA, STOPP, ljós, hljóð, þagga, myrkur
+
+Stjórnborðið er litla spjaldið efst í vinstra horninu.
+
+- **RÆSA** setur uppfinninguna þína í gang. Verkfærakassinn hverfur á meðan hún keyrir. Enter gerir það sama. Sjá [Að keyra uppfinningu](#running).
+- **STOPP** stöðvar hana og setur alla hluti aftur eins og þeir voru áður en þú ýttir á RÆSA. Esc gerir það sama.
+- **Ljós** (hnappurinn með perunni) slekkur og kveikir ljósin á verkstæðinu þínu. Þegar ljósin eru slökkt verður vinnusvæðið dimmt og hlutirnir sýna næturútlitið sitt – alveg tilvalið fyrir ljósasýningu.
+- **Hljóð** (hnappurinn með hátalaranum) slekkur og kveikir á öllu hljóði: bæði hljóðum uppfinningarinnar og smellum og hvissi verkstæðisins.
+
+Þú getur dregið Stjórnborðið hvert sem er í dökku stikunni efst á því.
+
+= Verkfærakassinn {#tray}
+keywords: verkfærakassi, kassi, flipi, síða, örvar, taka hluti
+
+Í verkfærakassanum eru allir hlutirnir sem þú getur smíðað úr, flokkaðir í sjö flipa. Smelltu á flipa efst í kassanum til að opna hann:
+
+- skjárinn: [Skjáhlutir](#display-parts)
+- skeiðklukkan: [Tímahlutir](#timer-parts)
+- eyrað: [Hljóðhlutir](#sound-parts)
+- 1-2-3: [Talnahlutir](#number-parts)
+- rofinn: [Rofahlutir](#switch-parts)
+- bókstafurinn A: [Textahlutir](#text-parts)
+- reikistjarnan: [Ofurhlutir](#super-parts)
+
+Flestir flipar eru með fleiri en eina síðu. Örvarnar lengst til hægri í kassanum fletta á fyrri eða næstu síðu, og talan á milli þeirra segir þér á hvaða síðu þú ert.
+
+## Að taka hlut
+Ýttu á músarhnappinn yfir hlut í kassanum og dragðu hlutinn á vinnusvæðið með hnappinn enn niðri. Slepptu honum þar sem þú vilt hafa hann. Ef þú skiptir um skoðun sleppirðu honum aftur á kassann.
+
+## Tölur og gráir hlutir
+Í venjulegri uppfinningu máttu taka eins marga af hverjum hlut og þú vilt. Í [þraut](#puzzles) getur verið að kassinn láti aðeins fáa af hendi: lítil tala á hlut segir hve margir eru eftir, og grár hlutur er uppurinn. Ef þú eyðir hlut af vinnusvæðinu fer hann aftur í kassann.
+
+## Allur flipinn í einu
+Þegar kveikt er á **Endurbætur** í [Valkostir > Stillingar](#openwgt-settings) sýnir kassinn allar síður flipans í einu, hverja undir annarri, svo þar eru engar síðuörvar.
+
+= Verkfærin þrjú {#tools}
+keywords: verkfæri, bendill, hanski, skæri, klippa, færa, hönd, renna
+
+Hnapparnir þrír lengst til vinstri í [verkfærakassanum](#tray) ráða því hvað músin gerir á vinnusvæðinu.
+
+## Bendillinn (hanskinn)
+Stóri hnappurinn. Þetta er verkfærið sem þú notar mest. Með honum geturðu:
+
+- dregið hluti til á vinnusvæðinu,
+- dregið frá tengi til að búa til vír (sjá [Tengi og vírar](#wires)),
+- smellt á vír til að setja hnút á hann (sjá [Hnútar á vírum](#joints)),
+- tvísmellt á hlut til að opna [stillingarnar](#settings) hans.
+
+## Skærin
+Smelltu á hlut, vír eða hnút með skærunum til að fjarlægja hann. Hlutur fer aftur í kassann og vírarnir sem stungið er í hann fara líka. Haltu **Shift** niðri til að nota skærin í smástund; slepptu og þá ertu aftur með verkfærið þitt.
+
+## Höndin (opin hönd)
+Dragðu hvar sem er með hendinni til að renna *allri* uppfinningunni yfir vinnusvæðið – allir hlutir, vírar og hnútar færast saman. Hún getur ekki ýtt uppfinningunni alveg út af skjánum. Haltu **Ctrl** niðri til að nota höndina í smástund; það virkar líka á meðan uppfinningin keyrir.
+
+Þegar þú tekur hlut úr kassanum, ýtir á RÆSA eða opnar skrá færðu Bendilinn aftur.
+
+= Vinnusvæðið {#worksheet}
+keywords: vinnusvæði, bakgrunnur, velja, auðkenna, eyða, afturkalla
+
+Vinnusvæðið er stóra svæðið þar sem þú smíðar. Þar er ekkert rúðunet: hlutirnir lenda nákvæmlega þar sem þú sleppir þeim og mega skarast. Hlutur sem þú smellir á fer fremst.
+
+## Það sem er undir bendlinum
+Þú þarft ekki að smella til að velja eitthvað. Það sem er undir bendlinum – hlutur, vír eða hnútur – er auðkennt, og á það virka **Delete**-lykillinn og skærin. Hlutur fær grænan ramma, vír verður þykkari.
+
+## Afturkalla
+**Breyta > Afturkalla** (Ctrl+Z) tekur aftur það síðasta sem þú gerðir: að færa, tengja, eyða, breyta stillingu og svo framvegis. Hægt er að afturkalla eitt skref; ef þú velur Afturkalla aftur kemur breytingin til baka.
+
+## Að taka til
+- **Breyta > Tæma vinnusvæðið** fjarlægir alla hluti og víra.
+- **Breyta > Fjarlægja alla víra** fjarlægir alla víra en hlutirnir verða eftir.
+- **Breyta > Fjarlægja alla hnúta** réttir úr öllum vírum.
+- **Breyta > Aðlaga vinnusvæðið ...** færir hlutina nær hver öðrum svo að uppfinningin passi á minni skjá. Þú velur stærð skjásins.
+
+Í [þraut](#puzzles) haldast læstu hlutirnir og vírarnir á sínum stað í öllu þessu.
+
+## Bakgrunnar
+Í valmyndinni **Valkostir** eru fjórir bakgrunnar fyrir vinnusvæðið: Látlaus, Málmbylgjur, Suð og Stál. Mynstruðu bakgrunnunum fylgir rammi úr rörum allt í kring. Bakgrunnurinn vistast með uppfinningunni.
+
+= Tengi og vírar {#wires}
+keywords: tengi, vír, tengja, inntak, úttak, kló, tenging, kvísl
+
+Hlutirnir tala saman í gegnum víra. Hver vír liggur á milli tveggja *tengja*, litlu punktanna á brúnum hlutanna.
+
+## Inntök og úttök
+Hvert tengi er annaðhvort **úttak**, þar sem hlutur sendir eitthvað frá sér, eða **inntak**, þar sem hlutur tekur eitthvað inn. Vír liggur alltaf frá úttaki að inntaki. Rofi hefur til dæmis eitt úttak; ljósapera hefur eitt inntak. Í [stillingaglugga](#settings) hlutar sérðu mynd af honum með tengin merkt.
+
+## Að búa til vír
+Bentu með Bendlinum á laust tengi: bendillinn verður að hönd sem heldur á kló. Ýttu á músarhnappinn og dragðu. Nýi vírinn er rauður á meðan lausi endinn hangir í lausu lofti. Færðu bendilinn yfir annan hlut: vírinn stekkur að næsta lausa tengi af réttri gerð á þeim hlut og verður grænn. Slepptu til að tengja hann. Ef þú sleppir yfir auðu svæði verður ekkert úr vírnum.
+
+## Einn vír í hvert tengi
+Hvert tengi tekur aðeins einn vír. Til að senda eitt úttak á tvo eða fleiri staði notarðu [kvísl](#switch-parts): hún afritar það sem kemur inn á hvert úttakið sitt.
+
+## Að færa vír
+Ýttu á tengi sem er þegar með vír, og þá tekurðu upp þann enda vírsins. Slepptu honum á annað laust tengi til að stinga honum í það. Ef þú sleppir honum annars staðar skýst hann aftur á sinn stað.
+
+## Að fjarlægja vír
+Smelltu á hann með skærunum, eða bentu á hann og ýttu á **Delete**. **Breyta > Fjarlægja alla víra** fjarlægir þá alla. Ef þú eyðir hlut hverfa vírarnir sem stungið er í hann.
+
+Þú getur líka sett [hnúta](#joints) á vír til að hafa uppfinninguna snyrtilega. Hvað vír flytur er útskýrt í [Það sem fer eftir vírunum](#values).
+
+= Hnútar á vírum {#joints}
+keywords: hnútur, beygja, horn, rétta úr
+
+Vír þarf ekki að vera bein lína. Smelltu hvar sem er á vír með Bendlinum og þá birtist *hnútur* (lítill dökkur ferningur) þar; haltu hnappnum niðri og dragðu hann þangað sem þú vilt hafa hornið. Hver smellur á vír bætir við nýjum hnút.
+
+- Til að færa hnút dregurðu hann.
+- Til að fjarlægja hnút smellirðu á hann með skærunum, eða bendir á hann og ýtir á **Delete**.
+- Til að rétta úr öllum vírum í einu velurðu **Breyta > Fjarlægja alla hnúta**.
+
+Hnútarnir haldast þar sem þú settir þá þegar þú færir hlut, svo þegar þú hefur fært hluti til gætirðu viljað laga hnútana líka. Höndin og Aðlaga vinnusvæðið færa þá með öllu hinu.
+
+= Það sem fer eftir vírunum {#values}
+keywords: gildi, merki, kveikt, slökkt, á, af, já, nei, satt, ósatt, tala, hljóð
+
+Þrennt getur farið eftir vírunum.
+
+## Kveikt og slökkt
+Rofar, lyklar, gáttir og margir aðrir hlutir senda frá sér einfalt **kveikt eða slökkt**. Það er líka kallað JÁ og NEI, eða SATT og ÓSATT: það er sami hluturinn. Þegar þörf er á tölu telst kveikt sem 1 og slökkt sem 0.
+
+## Tölur
+Talnahlutir, sleðar, klukkur og vísindahlutir senda frá sér **tölur**, líka neikvæðar tölur og tugabrot. Þegar hlutur vill fá kveikt eða slökkt telst hver tala önnur en 0 sem kveikt og 0 sem slökkt. Þess vegna geturðu tengt tölu beint í Ljósaperu: hún logar fyrir allt nema 0.
+
+## Hljóð
+Hljóðhlutir eins og Dýrahljóð eða Upptökutækið senda frá sér **hljóð**. Hljóð heyrist aðeins þegar það kemst að [Hátalara](#sound-parts). Á leiðinni getur það farið í gegnum kvísl, Víxlara eða Hljóðbreyti.
+
+## Hvenær gerist hvað
+Hlutirnir athuga inntökin sín í sífellu á meðan uppfinningin keyrir, svo breyting berst um uppfinninguna nánast samstundis. Nokkrir hlutir, eins og Samleggjarinn, þurfa smástund til að reikna út svarið.
+
+= Að keyra uppfinningu {#running}
+keywords: keyra, RÆSA, STOPP, ræsa, stöðva, spila
+
+Ýttu á **RÆSA** (eða Enter) til að setja uppfinninguna í gang og á **STOPP** (eða Esc) til að stöðva hana.
+
+## Á meðan hún keyrir
+- Verkfærakassinn er falinn og þú getur hvorki fært, tengt né eytt hlutum.
+- Þú getur *notað* hlutina: smellt á rofa, lykla og hnappa, dregið hnúðinn á Sleðanum, skrifað á Talnaborðið, smellt á örvarnar á Þriggja stafa tölunni og svo framvegis.
+- Klukkur tifa, taktmælar slá, hljóð spilast og vísindahlutirnir gera tilraunirnar sínar.
+- Haltu **Ctrl** niðri og dragðu til að renna allri uppfinningunni til.
+- Flest atriði í valmyndunum eru grá þangað til þú stöðvar.
+
+## Þegar hún stöðvast
+Þegar þú ýtir á STOPP fer hver hlutur aftur í sama horf og fyrir RÆSA: teljarar fara aftur á 0, rofar í upphafsstöðuna sína og ritin eru þurrkuð út. Uppfinningin er tilbúin að keyra aftur.
+
+[Dómari](#win-lose) getur stöðvað uppfinningu af sjálfsdáðum.
+
+= Að breyta stillingum hlutar {#settings}
+keywords: stillingar, gluggi, tvísmella, valkostir, Doc, smíðaráð, eiginleikar
+
+Flesta hluti er hægt að stilla þannig að þeir hagi sér á ólíka vegu: hraða Taktmælis, dýrið í Dýrahljóðum, orðin á Ljósaskilti.
+
+## Að opna stillingarnar
+Á meðan uppfinningin keyrir ekki skaltu **tvísmella** á hlutinn með Bendlinum. Stillingagluggi hans opnast. (Tvísmelltu á sjálfan hlutinn, ekki á vír sem liggur yfir hann.) Á snertiskjá heldurðu í staðinn fingrinum kyrrum á hlutnum í smástund.
+
+Í glugganum sérðu:
+
+- mynd af hlutnum, með tengjunum, og hvað hann sendir frá sér,
+- talblöðru sem segir hvað hluturinn gerir,
+- valkosti hlutarins sjálfs: hnappa, lista og reiti til að skrifa í.
+
+Smelltu á **Í lagi** til að halda breytingunum, eða á **Hætta við** til að skilja hlutinn eftir eins og hann var.
+
+## Doc-hnappurinn
+Í horni blöðrunnar situr vísindamaður verkstæðisins, Doc. Smelltu á hann til að sjá *smíðaráð*: hugmynd að einhverju sem hægt er að smíða með hlutnum. Smelltu aftur á hann til að lesa lýsinguna aftur.
+
+= Allir hlutirnir {#parts}
+keywords: hlutir, tæki, listi yfir hluti
+
+Hér eru sjö flipar [verkfærakassans](#tray) og það sem í þeim er:
+
+- [Skjáhlutir](#display-parts): Ljósapera, Litablandari, Síriti, Myndvarpi, Þriggja stafa skjár, Tíu stafa skjár og, þegar kveikt er á endurbótunum, [Sveiflusjá](#oscilloscope).
+- [Tímahlutir](#timer-parts): Stafræn klukka, Skeiðklukka, Taktmælir.
+- [Hljóðhlutir](#sound-parts): Hljóðrofi, Dýrahljóð, Ýmis hljóð, Hátalari, Tónkvísl, Upptökutæki, Hljóðbreytir.
+- [Talnahlutir](#number-parts): Talnaborð, Þriggja stafa tala, Teljari, Lítil þriggja stafa tala, Sleði, Samleggjari, Frádragari, Margfaldari, Deilir, Krónukast, Slembitalnagjafi, Tölusafnari, Samberi, Stærðfræðiföll, Flatarmál/rúmmál, Breytir og OG-, EÐA-, XEÐA- og EKKI-gáttin.
+- [Rofahlutir](#switch-parts): Ljósrofi, Ásláttur, Músarhnappur, Músarfjarlægðarmælir, Dínamítkveikja, Víxlari og Tvíkvísl, Þríkvísl og Fjórkvísl.
+- [Textahlutir](#text-parts): Miði, Skilaboðalisti, Ljósaskilti og tíu Límmiðar.
+- [Ofurhlutir](#super-parts): Dómari, Pendúll, Þyngdarklefi, Fallbyssa, Hjarta, Sólkerfið og, þegar kveikt er á endurbótunum, [Sendir og Viðtæki](#network-parts).
+
+Hver hlutur útskýrir sig líka sjálfur: tvísmelltu á hann á vinnusvæðinu og lestu [stillingagluggann](#settings) hans.
+
+= Skjáhlutir {#display-parts}
+keywords: skjár, ljósapera, lampi, ljós, litablandari, litur, síriti, graf, myndvarpi, mynd, þriggja stafa skjár, tíu stafa skjár, sveiflusjá
+
+Flipinn með skjánum. Þessir hlutir sýna hvað uppfinningin þín er að gera.
+
+## Síða 1
+- **Ljósapera** – logar þegar kveikt er á inntakinu eða það fær einhverja tölu aðra en 0.
+- **Litablandari** – einn stór litaður blettur. Sendu tölur frá 0 upp í 100 inn á rauða, græna og bláa inntakið til að blanda nánast hvaða lit sem er.
+- **Síriti** – teiknar graf af tölu eftir tíma. Þú velur talnabilið og hve langan tíma ritið nær yfir; kveikt á seinna inntakinu þurrkar það út.
+- **Myndvarpi** – sýnir myndir úr einni af sex myndasyrpum. Sendu inn númer myndar til að sýna hana.
+
+## Síða 2
+- **Þriggja stafa skjár** – sýnir heilar tölur frá -99 upp í 999. Rautt X þýðir að talan kemst ekki fyrir.
+- **Tíu stafa skjár** – sýnir stórar tölur og tugabrot, allt að tíu stafi.
+- **Sveiflusjá** – þegar kveikt er á [endurbótunum](#openwgt-settings): teiknar tvö inntök sem línur sem eru á sífelldri hreyfingu. Sjá [Sveiflusjáin](#oscilloscope).
+
+Ráð: á meðan þú smíðar geturðu tengt skjá við hvaða úttak sem er til að sjá hvað sá hlutur sendir. Sjá líka [Talnahlutir](#number-parts) og [Textahlutir](#text-parts).
+
+= Tímahlutir {#timer-parts}
+keywords: tími, klukka, stafræn klukka, skeiðklukka, taktmælir, taktur
+
+Flipinn með skeiðklukkunni.
+
+- **Stafræn klukka** – sýnir tímann eftir klukku tölvunnar, sem 12 eða 24 stunda klukku. Hún getur sent frá sér sekúndurnar, mínúturnar eða klukkustundirnar.
+- **Skeiðklukka** – tekur tímann. Á hliðinni er hún með inntak til að ræsa og inntak til að stöðva, og ofan á inntak til að núllstilla. Hún getur sent frá sér sekúndur, mínútur eða einfaldlega kveikt á meðan hún gengur.
+- **Taktmælir** – sendir frá sér stuttan púls (kveikt) í hverju slagi, frá 1 upp í 120 slög á mínútu. Tengdu hann við Teljara til að telja sekúndur, eða við hljóðhlut til að fá trommutakt.
+
+Sjá líka [Talnahlutir](#number-parts) um Teljarann, og [Hljóðhlutir](#sound-parts).
+
+= Hljóðhlutir {#sound-parts}
+keywords: hljóð, hátalari, hávaði, dýrahljóð, ýmis hljóð, tónkvísl, upptökutæki, hljóðbreytir, hljóðrofi, hljóðnemi, klapp
+
+Flipinn með eyranu. Mundu: hljóð heyrast aðeins þegar þau komast að **Hátalara**.
+
+## Síða 1
+- **Hljóðrofi** – kveikir á sér þegar hann heyrir hátt hljóð í hljóðnemanum, til dæmis klapp, og helst kveiktur þar til uppfinningin stöðvast. Þú getur stillt hve næmur hann er.
+- **Dýrahljóð** – þegar kveikt er á inntakinu sendir hluturinn frá sér hund, kött, hana eða kú.
+- **Ýmis hljóð** – það sama, með tíu hljóðum að velja úr, til dæmis suðara, bjölluhljóm, klapp eða gauk.
+- **Hátalari** – spilar hvert það hljóð sem berst til hans. Sendu honum tölu í staðinn, og þá spilar hann tón með þeirri tíðni í hertsum (440 er A-ið sem tónlistarfólk stillir hljóðfærin eftir).
+
+## Síða 2
+- **Tónkvísl** – sendir frá sér stuttan, hreinan tón í hvert sinn sem kveikt er á inntakinu. Þú velur tóninn.
+- **Upptökutæki** – spilar hljóð sem þú hefur tekið upp eða sótt úr .WAV-skrá. Sjá [Að taka upp eigin hljóð](#recording).
+- **Hljóðbreytir** – breytir hljóði sem fer í gegnum hann: hærra, dýpra eða aftur á bak.
+
+Hægt er að þagga hljóð Hátalarans og hljóð verkstæðisins sjálfs með Hljóð-hnappnum á [Stjórnborðinu](#control-box). Sjá líka [Það sem fer eftir vírunum](#values).
+
+= Talnahlutir {#number-parts}
+keywords: tala, stærðfræði, reikningur, talnaborð, þriggja stafa tala, teljari, sleði, samleggjari, frádragari, margfaldari, deilir, krónukast, slembitala, tölusafnari, samberi, stærðfræðiföll, flatarmál, rúmmál, umreikningur, breytir, rökhlið, OG-gátt, EÐA-gátt, XEÐA-gátt, aðeins-eða-gátt, EKKI-gátt
+
+Flipinn með 1-2-3. Þetta er stærsti flipinn, með fimm síðum.
+
+## Síða 1: tölur inn
+- **Talnaborð** – skrifaðu inn tölu á meðan uppfinningin keyrir, eins og á vasareikni. Það getur falið töluna, fyrir leynikóða.
+- **Þriggja stafa tala** – sendir frá sér tölu frá 0 upp í 999. Smelltu á örvarnar fyrir ofan og neðan tölustafina til að breyta henni, líka á meðan uppfinningin keyrir.
+- **Teljari** – telur einn í hvert sinn sem inntakið breytist og sendir frá sér útkomuna.
+- **Lítil þriggja stafa tala** – lítill hlutur sem sendir alltaf sömu töluna, frá 0 upp í 999. Þú velur hana í stillingunum.
+- **Sleði** – dragðu hnúðinn eða smelltu á örvarnar til að senda út tölu á bili sem þú velur.
+
+## Síða 2: reikningur
+- **Samleggjari** – leggur saman inntökin sín tvö.
+- **Frádragari** – dregur töluna að ofan frá tölunni á hliðinni.
+- **Margfaldari** – margfaldar saman inntökin sín tvö.
+- **Deilir** – deilir tölunni á hliðinni með tölunni að ofan. Ef deilt er með 0 gengur dæmið ekki upp.
+
+## Síða 3: tilviljun og samanburður
+- **Krónukast** – kastar krónu þegar kveikt er á inntakinu: 1 fyrir LAND (hliðina með landvættunum), 0 fyrir SJÓR (hliðina með fiskinum).
+- **Slembitalnagjafi** – velur tölur sem enginn getur giskað á, á bili sem þú velur.
+- **Tölusafnari** – fylgist með hverri tölu sem honum er send og gefur summu þeirra, meðaltal, þá stærstu eða þá minnstu.
+- **Samberi** – ber töluna á hliðinni saman við töluna að ofan (jafnt, ekki jafnt, stærra, minna...) og sendir frá sér JÁ eða NEI.
+
+## Síða 4: stærðfræði og vísindi
+- **Stærðfræðiföll** – kvaðratrót, annað veldi, aðfeldi (n!), sínus, kósínus, tangens, eða námundun niður í heila tölu.
+- **Flatarmál/rúmmál** – flatarmál fernings eða hrings, eða rúmmál tenings eða kúlu, út frá hlið eða geisla.
+- **Breytir** – breytir Fahrenheit-gráðum í Celsíus, fetum í metra, pundum í kílógrömm, og til baka.
+
+## Síða 5: rökhlið
+Gáttirnar vinna með JÁ og NEI (kveikt og slökkt). Hver tala önnur en 0 telst JÁ.
+
+- **OG-gátt** – JÁ aðeins þegar bæði inntökin eru JÁ.
+- **EÐA-gátt** – JÁ þegar að minnsta kosti annað inntakið er JÁ.
+- **XEÐA-gátt** – JÁ þegar nákvæmlega annað inntakið er JÁ.
+- **EKKI-gátt** – breytir JÁ í NEI og NEI í JÁ.
+
+Sjá líka [Skjáhlutir](#display-parts) til að sýna svörin, og [Rofahlutir](#switch-parts).
+
+= Rofahlutir {#switch-parts}
+keywords: rofi, ljósrofi, ásláttur, lykill, lyklaborð, músarhnappur, músarfjarlægð, dínamítkveikja, víxlari, kvísl
+
+Flipinn með rofanum. Þetta eru hlutirnir sem þú stjórnar uppfinningunni með, og hlutirnir sem beina vírunum.
+
+## Síða 1: stjórntæki
+- **Ljósrofi** – smelltu á hann til að skipta á milli kveikt og slökkt. Þú velur hvort kveikt eða slökkt er á honum í byrjun.
+- **Ásláttur** – kveikt á meðan lyklinum hans á lyklaborðinu er haldið niðri. Þú velur bókstafinn eða tölustafinn; það virkar líka að smella á hann með músinni.
+- **Músarhnappur** – kveikt á meðan músarhnappi er haldið niðri, hvar sem er í glugganum.
+- **Músarfjarlægðarmælir** – mælir í sentímetrum hve langt músin fer á meðan þú heldur hnappi niðri.
+- **Dínamítkveikja** – ýttu einu sinni á hana og þá kviknar á henni, og það helst kveikt þar til uppfinningin stöðvast.
+
+## Síða 2: að beina
+- **Víxlari** – tvö gagnainntök, eitt úttak. Venjulega kemst efra inntakið í gegn; sendu kveikt á inntakið ofan á og þá kemst neðra inntakið í gegn í staðinn.
+- **Tvíkvísl**, **Þríkvísl**, **Fjórkvísl** – afrita það sem kemur inn (kveikt/slökkt, tölu eða hljóð) á hvert úttak. Þar sem hvert [tengi tekur aðeins einn vír](#wires) eru þær leiðin til að láta einn hlut senda til margra annarra.
+
+= Textahlutir {#text-parts}
+keywords: texti, miði, skilaboðalisti, ljósaskilti, límmiði, orð, titill, skraut
+
+Flipinn með bókstafnum A.
+
+## Síða 1
+- **Miði** – nafn eða athugasemd á uppfinningunni þinni, með litlum eða stórum stöfum. Hann hefur engin tengi.
+- **Skilaboðalisti** – geymir fern skilaboð. Sendu inn 1, 2, 3 eða 4 til að sýna þau skilaboð, 0 til að sýna engin.
+- **Ljósaskilti** – sýnir lengri skilaboð að eigin vali á meðan kveikt er á inntakinu.
+
+## Síður 2 til 4
+- **Límmiðar** – tíu myndir sem gera uppfinninguna þína bara flottari. Þeir tengjast engu.
+
+Þrautir nota Miða og Ljósaskilti til að gefa þér fyrirmæli. Sjá [Að leysa þrautir](#puzzles).
+
+= Ofurhlutir {#super-parts}
+keywords: ofurhlutir, vísindi, vinna, tapa, dómari, pendúll, þyngdarklefi, fallbyssa, hjarta, sólkerfið, reikistjarna, tilraun
+
+Flipinn með reikistjörnunni: vísindastofan, og hluturinn sem bindur enda á leiki.
+
+## Síða 1
+- **Dómari** – bíður þess að inntakið nái markmiði, spilar svo sigur- eða taphljóð og stöðvar uppfinninguna. Sjá [Dómarinn](#win-lose).
+- **Pendúll** – byrjar að sveiflast þegar kveikt er á inntakinu. Breyttu lengdinni og þyngdaraflinu til að sjá hvernig sveiflan breytist; hann getur sent frá sér hve langan tíma ein sveifla tekur, eða kveikt í hvert sinn sem hann fer fram hjá miðjunni.
+- **Þyngdarklefi** – þegar kveikt er á inntakinu lætur hann fjöður, fíl eða hafnabolta detta úr hæð sem þú velur, á reikistjörnunni sem þú velur, og sendir kveikt þegar hluturinn lendir.
+- **Fallbyssa** – skýtur kúlu þegar kveikt er á inntakinu. Hún getur sent frá sér vegalengdina, hæðina, hraðann, eða kveikt þegar kúlan lendir. Hún reiknar í metrum og kílómetrum á klukkustund.
+
+## Síða 2
+- **Hjarta** – slær eins og hjartað í dýri sem þú velur, allt frá stökkmús upp í fíl. Það sendir kveikt í hverju slagi, eða púlsinn eða þyngd hjartans.
+- **Sólkerfið** – veldu reikistjörnu og hluturinn sendir frá sér staðreynd um hana sem tölu: stærð hennar, lengd sólarhrings eða árs á henni, fjarlægð hennar frá sólinni og fleira.
+
+## Síða 3
+Þegar kveikt er á [endurbótunum](#openwgt-settings) bætist við síðasta síða með tveimur hlutum sem aðeins OpenWGT hefur: **Sendinum** og **Viðtækinu**, sem láta uppfinningar tala saman yfir netið. Sjá [Sendir og Viðtæki](#network-parts).
+
+Ráð: með [Breyti](#number-parts) geturðu breytt metrum Fallbyssunnar í fet.
+
+= Sveiflusjáin {#oscilloscope}
+keywords: sveiflusjá, graf, ferill, lína, bylgja, ferhyrningsbylgja, merki, frysta, halda, tímakvarði, talnabil
+
+Sveiflusjáin er hlutur sem OpenWGT hefur bætt við, ekki úr upprunalega leiknum: hún teiknar það sem fer inn á inntökin tvö sem tvær línur sem eru á sífelldri hreyfingu á meðan uppfinningin keyrir, eins og skjárinn á alvöru sveiflusjá. Hún er aftast í [Skjáhlutunum](#display-parts) á meðan kveikt er á [endurbótunum](#openwgt-settings).
+
+- **A** (gult) og **B** (blátt) – tengdu tölur eða kveikt/slökkt-merki í þau. Tölur fara upp og niður; kveikt/slökkt-merki er teiknað sem ferhyrningsbylgja, merki A fyrir ofan merki B.
+- **Neðsta inntakið** – kveikt heldur myndinni kyrri svo að þú getir skoðað hana; slökkt lætur hana halda áfram.
+- **Úttakið** – sendir frá sér það sem fer inn á A, svo þú getur sett Sveiflusjána á miðjan vír.
+
+Ólíkt [Síritanum](#display-parts) fyllist hún aldrei: þegar línan nær hægri brúninni rennur myndin til vinstri og elsti hlutinn hverfur af skjánum. Ýttu aftur á RÆSA til að fá auðan skjá.
+
+## Stillingar
+- **Talnabil** – **Sjálfvirkt** lagar talnabil skjásins að tölunum (skjárinn sýnir efstu og neðstu töluna í hornunum). Veldu **Frá** og skrifaðu tvær tölur til að halda bilinu föstu; tölur utan þess haldast við brúnina.
+- **Tímakvarði** – hve hratt línurnar færast: við **1×** færist myndin um einn díl í hverju tifi (60 á sekúndu), við **8×** um einn díl á átta tifa fresti, svo hún sýnir áttfalt lengri tíma.
+- **Aðeins punktar** – teiknar punkt fyrir hvert augnablik í stað samfelldra lína.
+
+Ráð: tengdu Taktmæli í B og Slembitalnagjafa í A, og fylgstu með tölunum breytast í hverju slagi.
+
+= Sendir og Viðtæki {#network-parts}
+keywords: sendir, viðtæki, net, Internetið, nettengdur, rás, rásarnafn, vinur, langt í burtu, miðlari, á tali, ljós, persónuvernd
+
+Tveir hlutir sem OpenWGT hefur bætt við, ekki úr upprunalega leiknum: þeir láta uppfinningar tala saman yfir netið, frá einni tölvu til annarrar. Þeir eru á síðustu síðu [Ofurhlutanna](#super-parts) á meðan kveikt er á [endurbótunum](#openwgt-settings).
+
+- **Sendir** – sendir það sem er tengt í hann, kveikt/slökkt-merki, tölu eða mynd, til allra Viðtækja með sama rásarnafni. Hann sendir þegar þú ýtir á RÆSA og síðan í hvert sinn sem inntakið breytist. Hljóð er ekki sent.
+- **Viðtæki** – sendir frá sér það sem Sendirinn þess sendir. Þar til eitthvað berst, og eftir að Sendirinn fer, sendir það slökkt og 0.
+
+## Rásarnafn
+Hver nýr Sendir og hvert nýtt Viðtæki fær rásarnafn úr þremur orðum völdum af handahófi, til dæmis *cat-sun-oak*, sem birtist á skjá hlutarins. Tvísmelltu á hlutinn til að sjá nafnið eða breyta því, eða smelltu á **Af handahófi** til að fá nýtt. Segðu vini þínum nafnið: Viðtæki með því nafni í uppfinningu vinarins fær það sem Sendirinn þinn sendir. Nafnið hefur allt að 20 bókstafi (a til z), tölustafi og bandstrik; hástafir verða að lágstöfum og bil verða að bandstrikum.
+
+## Ljósið
+- grátt: ekki tengt (ekkert net, eða reynir aftur);
+- rautt: tengt, en enginn hinum megin;
+- gult: hinn endinn er til staðar, en uppfinningin þar er stöðvuð;
+- grænt: uppfinningin hinum megin er í gangi.
+
+Ljósið á Sendi sýnir Viðtækin hans: grænt um leið og eitt þeirra er í gangi. Einn Sendir getur talað við mörg Viðtæki, en á hverri rás er aðeins einn Sendir í einu: annar Sendir sýnir **Á TALI** og tekur við þegar sá fyrri fer.
+
+## Gott að vita
+- Hlutirnir tengjast um leið og uppfinningin er opin og sleppa tengingunni þegar henni er lokað, hlutnum er eytt eða rásarnafninu er breytt.
+- Það sem fer yfir netið: rásarnafnið, hvort hver uppfinning er í gangi, og gildi Sendisins. Ekkert annað um þig eða uppfinninguna þína, og miðlarinn á milli geymir ekkert.
+- Hver sem þekkir rásarnafn getur sent á það eða hlustað, svo ekki senda leyndarmál, og veldu nýtt nafn með **Af handahófi** ef ókunnugir bætast í hópinn.
+- Upprunalega Widget Workshop þekkir ekki þessa hluti: það opnar uppfinningu sem hefur þá, en án þeirra.
+
+= Að leysa þrautir {#puzzles}
+keywords: þraut, þrautir, opna þraut, áskorun, leyst, læst
+
+Þraut er uppfinning sem er ekki alveg tilbúin. Þitt verkefni er að klára hana.
+
+## Að opna þraut
+Veldu **Skrá > Opna þraut...**. Veldu þraut af listanum og smelltu á **Í lagi** (eða tvísmelltu á hana). Þrautir sem þú hefur þegar leyst eru með **+** fyrir framan nafnið. **Gleyma leystum þrautum** tekur öll merkin burt svo þú getir byrjað upp á nýtt.
+
+## Hvernig þraut virkar
+- **Fyrirmælin eru á vinnusvæðinu**, skrifuð á Miða og Ljósaskilti. Lestu þau fyrst!
+- **Sumir hlutir og vírar eru læstir.** Þeir lýsast ekki upp undir bendlinum og þú getur hvorki fært þá, klippt né tengt upp á nýtt. Þeir eru hluti af þrautinni.
+- **Verkfærakassinn getur verið takmarkaður.** Lítil tala á hlut í kassanum segir hve marga þú mátt enn taka; gráa hluti er alls ekki hægt að nota. Ef þú eyðir hlut færðu hann aftur.
+- **Dómarinn sker úr.** Þegar uppfinningin þín gerir það sem þrautin biður um spilar [Dómarinn](#win-lose) sigurhljóðið sitt, stöðvar uppfinninguna og merkir þrautina sem leysta.
+
+## Að byrja upp á nýtt
+**Skrá > Snúa aftur** setur þrautina aftur í sama horf og þegar þú opnaðir hana.
+
+## Að halda vinnunni
+**Skrá > Vista sem...** vistar lausnina þína sem venjulega uppfinningu: lásarnir og takmarkanir kassans eru teknar af, og hún er ekki lengur þraut. Langar þig að búa til þínar eigin þrautir? Sjá [Að búa til eigin þrautir](#make-puzzles).
+
+= Dómarinn {#win-lose}
+keywords: vinna, tapa, dómari, sigur, tap, leik lokið, endir, markmið
+
+Dómarinn, í flipanum [Ofurhlutir](#super-parts), lætur uppfinningu enda af sjálfu sér. Hann hefur eitt inntak.
+
+Í stillingunum hans velurðu eftir hverju hann bíður:
+
+- **Sigur ef hún er: Satt eða Ósatt** – hann bíður þess að kveikt (eða slökkt) sé á inntakinu.
+- **Sigur/tap ef hún er:** sú sama og, ekki sú sama og, stærri en, minni en, ekki minni en eða ekki stærri en **talan** sem þú skrifar.
+
+og hvað hann spilar:
+
+- **Sigurhljóð** – farsæll endir. Í þraut merkir þetta þrautina sem leysta.
+- **Taphljóð** – dapur endir, þegar tíminn eða tilraunirnar eru búnar.
+
+Um leið og inntakið passar spilar Dómarinn hreyfimyndina sína og hljóðið og stöðvar uppfinninguna.
+
+Þú getur haft fleiri en einn í uppfinningu: einn með Sigurhljóði sem bíður eftir rétta svarinu, og einn með Taphljóði sem fylgist með Skeiðklukku, í kapphlaupi við klukkuna.
+
+= Að búa til eigin þrautir {#make-puzzles}
+keywords: búa til þraut, höfundur, læsa, takmarka, fjöldi í kassanum, talnalyklaborð
+
+Hvaða uppfinning sem er getur orðið að þraut fyrir vin. Smíðaðu þá hluta uppfinningarinnar sem eiga að vera gefnir, skrifaðu fyrirmælin á Miða eða Ljósaskilti, og bættu við [Dómara](#win-lose) sem segir til um hvenær hún er leyst. Síðan:
+
+- **Læstu hlutum og vírum.** Bentu á hlut eða vír og ýttu á **L**. Hann er læstur: það er ekki lengur hægt að færa hann, klippa eða tengja upp á nýtt. (Breyta > Afturkalla tekur læsinguna aftur.)
+- **Takmarkaðu kassann.** Bentu á hlut í kassanum, eða á hlut af sömu gerð á vinnusvæðinu, og ýttu á **+** eða **-** á talnalyklaborðinu. Fyrsta + á ótakmarkaðan hlut setur hann á 0 (enginn til að taka); hvert + eftir það bætir einum við. Ef ýtt er á - fyrir neðan 0 verður hann aftur ótakmarkaður.
+- **Vistaðu hana** með Skrá > Vista sem... Lásarnir og takmarkanirnar vistast með henni og koma aftur þegar vinur þinn opnar skrána.
+
+Uppfinning sem er opnuð úr skrá telst ekki ein af innbyggðu þrautunum, svo sigurhljóðið hennar setur ekki + á þrautalistann – en Dómarinn bindur samt enda á leikinn.
+
+= Að vista og opna uppfinningar {#files}
+keywords: vista, opna, nýtt, snúa aftur, skrá, wgt, sækja, sleppa
+
+Uppfinningar eru vistaðar sem **.wgt**-skrár, sömu gerðar og upprunalega Widget Workshop býr til, svo uppfinningar ganga á milli í báðar áttir.
+
+- **Skrá > Nýtt** gefur þér autt vinnusvæði.
+- **Skrá > Opna...** opnar vistaða uppfinningu.
+- **Skrá > Vista** vistar uppfinninguna aftur undir nafninu hennar. Í fyrsta sinn er spurt um nafn.
+- **Skrá > Vista sem...** vistar hana undir nýju nafni.
+- **Skrá > Snúa aftur** fer aftur í útgáfuna sem þú vistaðir síðast.
+
+Ef uppfinningin þín er of dreifð fyrir lítinn skjá getur verið að við vistun sé boðið að færa hlutina nær hver öðrum, svo að vinir með Macintosh-útgáfu Widget Workshop geti líka opnað hana. Þú getur hakað í reitinn til að svarið gildi áfram.
+
+## Að sleppa skrá
+Þú getur líka dregið .wgt-skrá úr tölvunni þinni á OpenWGT-gluggann til að opna hana.
+
+## Í vafra
+Í vafranum nota Opna og Vista geymslu vafrans sjálfs. **Skrá > Vista til niðurhals** gefur þér uppfinninguna sem skrá til að geyma, og með **Skrá > Sækja uppfinningu...** velurðu uppfinningu sem er vistuð í vafranum og færð hana sem niðurhal. Til að koma með skrá inn sleppirðu henni á síðuna.
+
+Áður en OpenWGT skiptir út uppfinningu sem þú hefur breytt spyr það hvort þú viljir vista hana fyrst. Sjá líka [Sýnidæmin](#samples) og [Tenglar á uppfinningar](#links).
+
+= Sýnidæmin {#samples}
+keywords: sýnidæmi, dæmi, funwidge, tilbúnar uppfinningar, hugmyndir
+
+OpenWGT fylgja tilbúnar uppfinningar til að leika sér með, taka í sundur og læra af.
+
+Veldu **Skrá > Opna...** og opnaðu listann **Leita í** efst í glugganum. Undir **OpenWGT-sýnidæmi** finnurðu möppuna **FUNWIDGE** með sýnidæmunum. Opnaðu eitt, ýttu á RÆSA og sjáðu hvað það gerir; ýttu svo á STOPP og skoðaðu hvernig það er tengt. Ef þú tvísmellir á hlut sérðu hvernig hann er stilltur.
+
+Þú mátt breyta sýnidæmi eins mikið og þú vilt. Til að halda breytingunum vistarðu það með **Vista sem...** í eigin möppu.
+
+Án disksins eru sýnidæmin frá OpenWGT sjálfu; með disknum eru þau úr upprunalega leiknum, undir **Widget Workshop-diskurinn**.
+
+= Tenglar á uppfinningar {#links}
+keywords: tengill, deila, klippiborð, afrita tengil, opna uppfinningartengil, vefslóð, vefur
+
+Uppfinning kemst fyrir í vefslóð, svo þú getur deilt henni í skilaboðum eða tölvupósti.
+
+- **Skrá > Afrita tengil á uppfinninguna** setur tengil á uppfinninguna þína á klippiborðið. Límdu hann hvar sem er. Hver sem opnar hann fær uppfinninguna þína í OpenWGT í vafranum sínum.
+- **Skrá > Opna uppfinningartengil** (Ctrl+V) opnar uppfinninguna sem tengillinn á klippiborðinu vísar á.
+
+Tenglar á uppfinningar með mörgum hlutum eru lengri, og hvert Upptökutæki lengir tengilinn mikið, því það ber alla upptökuna sína með sér. Sum spjallforrit stytta löng skilaboð.
+
+Tengill er ekki vistuð skrá: notaðu líka [Skrá > Vista](#files) til að geyma uppfinninguna. Afrita tengil er ekki í boði á meðan þraut er opin.
+
+= Sjálfstæðar uppfinningar {#standalone}
+keywords: sjálfstæð uppfinning, sjálfstæð, exe, keyrir sjálf, flytja inn
+
+Upprunalega Widget Workshop gat vistað uppfinningu sem sérstakt forrit, *sjálfstæða uppfinningu*, sem keyrir án verkstæðisins.
+
+- **Skrá > Flytja inn sjálfstæða uppfinningu...** opnar slíkt forrit og tekur uppfinninguna út úr því, svo þú getir skoðað hana og breytt henni.
+- **Skrá > Vista sem sjálfstæða uppfinningu** er ekki í boði í OpenWGT; atriðið er áfram grátt. Deildu frekar uppfinningunum þínum sem [.wgt-skrám](#files) eða [tenglum](#links).
+
+= Að taka upp eigin hljóð {#recording}
+keywords: taka upp, upptökutæki, hljóðnemi, wav, hljóðskrá, rödd
+
+**Upptökutækið**, í flipanum [Hljóðhlutir](#sound-parts), geymir eigið hljóð sem er allt að um það bil þrjár og hálf sekúnda að lengd.
+
+## Að taka upp
+- Settu Upptökutæki á vinnusvæðið og tvísmelltu á það.
+- Smelltu á **Taka upp hljóð** og talaðu (eða syngdu, eða klappaðu) í hljóðnemann. Stikan sýnir hve mikill tími er eftir.
+- Smelltu á Í lagi.
+
+## Að sækja .WAV-skrá
+Smelltu í staðinn á **Sækja .WAV-skrá** og veldu hljóðskrá úr tölvunni þinni. Stutt og einföld hljóð virka best.
+
+## Að spila það
+Tengdu eitthvað í inntak Upptökutækisins, til dæmis Áslátt eða Ljósrofa, og tengdu úttakið á því í **Hátalara**. Á meðan kveikt er á inntakinu spilar Upptökutækið. Þú getur líka sent hljóðið fyrst í gegnum Hljóðbreyti til að gera það hærra, dýpra eða aftur á bak.
+
+Upptakan vistast inni í uppfinningunni. Ný upptaka fer strax í hlutinn, svo ef þú smellir á Hætta við eftir á kemur gamla hljóðið ekki aftur.
+
+**Hljóðrofinn** hlustar líka á hljóðnemann, til að kveikja á sér við klapp eða hróp. Báðir þurfa hljóðnema, og tölvan eða vafrinn spyr þig kannski hvort OpenWGT megi nota hann.
+
+= Valmyndirnar {#menus}
+keywords: valmynd, valmyndir, Skrá, Breyta, Valkostir, Hjálp, prenta
+
+## Skrá
+- **Nýtt**, **Opna...**, **Vista**, **Vista sem...**, **Snúa aftur** – sjá [Að vista og opna uppfinningar](#files).
+- **Opna þraut...** – sjá [Að leysa þrautir](#puzzles).
+- **Flytja inn sjálfstæða uppfinningu...**, **Vista sem sjálfstæða uppfinningu** – sjá [Sjálfstæðar uppfinningar](#standalone).
+- **Vista til niðurhals**, **Sækja uppfinningu...** – aðeins í vafranum.
+- **Opna uppfinningartengil**, **Afrita tengil á uppfinninguna** – sjá [Tenglar á uppfinningar](#links).
+- **Prentforskoðun**, **Prentuppsetning...**, **Prenta** – haldið eftir úr upprunalega leiknum, en OpenWGT prentar ekki.
+- **Hætta** – lokar OpenWGT og spyr fyrst hvort þú viljir vista uppfinninguna.
+
+## Breyta
+- **Afturkalla** – tekur aftur síðustu breytingu; veldu það aftur til að fá breytinguna til baka.
+- **Tæma vinnusvæðið**, **Fjarlægja alla víra**, **Fjarlægja alla hnúta**, **Aðlaga vinnusvæðið ...** – sjá [Vinnusvæðið](#worksheet).
+
+## Valkostir
+- **Látlaus bakgrunnur**, **Málmbylgjur**, **Suð**, **Stál** – bakgrunnur vinnusvæðisins.
+- **Stillingar...** – stærðin, endurbæturnar, allur skjárinn, tungumálið og diskurinn. Sjá [Stillingaglugginn](#openwgt-settings).
+
+## Hjálp
+- **Um OpenWGT...** – titillinn, útgáfan og þakkirnar. Smelltu eða ýttu á Space til að loka glugganum.
+- **Efnisyfirlit** – þessi hjálp (F1).
+
+Á meðan uppfinning keyrir eru flest atriði í valmyndunum grá. Ýttu fyrst á STOPP.
+
+= Flýtilyklar {#keys}
+keywords: lyklaborð, lyklar, flýtilyklar, hraðlyklar
+
+## Á meðan þú smíðar
+- **Enter** – RÆSA: setja uppfinninguna í gang.
+- **Delete** – fjarlægja hlutinn, vírinn eða hnútinn undir bendlinum.
+- **Shift** (haldið niðri) – Skærin, þar til þú sleppir.
+- **Ctrl** (haldið niðri) – Höndin, þar til þú sleppir.
+- **L** – læsa hlutnum eða vírnum undir bendlinum (sjá [Að búa til eigin þrautir](#make-puzzles)).
+- **+** og **-** á talnalyklaborðinu – breyta því hve marga af hlut kassinn lætur af hendi.
+
+## Á meðan uppfinningin keyrir
+- **Esc** – STOPP.
+- **Ctrl** (haldið niðri) – dragðu til að renna allri uppfinningunni.
+- Allir lyklar sem [Ásláttur](#switch-parts) hlustar eftir.
+
+## Valmyndir
+- **Ctrl+N** – Nýtt
+- **Ctrl+O** – Opna
+- **Ctrl+S** – Vista
+- **Ctrl+Z** eða **Alt+Backspace** – Afturkalla
+- **Ctrl+V** eða **Shift+Insert** – Opna uppfinningartengil
+- **F1** – Efnisyfirlit hjálparinnar
+- **Alt** eða **F10** – fara á valmyndastikuna; síðan örvalyklarnir, Enter og Esc. Alt ásamt undirstrikuðum staf opnar þá valmynd.
+
+= Stillingaglugginn {#openwgt-settings}
+keywords: stillingar, valkostir, stærð, kvarði, aðdráttur, endurbætur, fylla skjáinn, allur skjárinn, tungumál, enska, sænska, franska, þýska, íslenska, danska, norska, bókmál, hollenska, norræna, fornnorræna, fornenska, fornháþýska, miðháþýska, skipta um disk, án disksins, kjörstillingar
+
+**Valkostir > Stillingar...** opnar stillingaglugga OpenWGT sjálfs. Stærðin, endurbæturnar, allur skjárinn og tungumálið breytast strax, og OpenWGT man það allt þangað til næst.
+
+## Stærð
+Hve stórt allt er teiknað. **Sjálfvirkt** fylgir stillingu skjásins sjálfs; á snertiskjá verða tækjastikurnar jafnbreiðar skjánum. Taktu hakið úr og notaðu **-** og **+** til að velja stærð frá 1x upp í 4x, í fjórðungsskrefum.
+
+## Endurbætur
+Nokkrar breytingar sem gera OpenWGT örlítið þægilegra í notkun en upprunalega leikinn:
+
+- verkfærakassinn sýnir heilan flipa í einu, síðurnar hverja undir annarri, án síðuörva;
+- tækjastikurnar, stillingagluggarnir og skilaboðagluggarnir færast í heilu lagi þegar þú dregur þá, ekki sem útlínur;
+- Skjáhlutirnir fá [Sveiflusjána](#oscilloscope) aftast;
+- Ofurhlutirnir fá síðustu síðu með [Sendinum og Viðtækinu](#network-parts).
+
+Í byrjun er kveikt á endurbótunum. Taktu hakið af **Endurbætur** til að hafa allt nákvæmlega eins og í upprunalega leiknum.
+
+## Fylla skjáinn
+Lætur OpenWGT fylla allan skjáinn, eða fer aftur í glugga. **F11** og **Alt+Enter** gera það sama.
+
+## Tungumál
+Hver smellur á tungumálahnappinn skiptir OpenWGT strax yfir á næsta tungumál: ensku (English), sænsku (svenska), frönsku (français), þýsku (Deutsch), íslensku (íslenska), dönsku (dansk), norskt bókmál (norsk bokmål), hollensku (Nederlands), norrænu (dönsk tunga), fornensku (Englisc), fornháþýsku (diutisk) eða miðháþýsku (tiutsch). Uppfinningin þín helst óbreytt á vinnusvæðinu; þraut er sótt aftur á nýja tungumálinu (Breyta > Afturkalla skilar því sem þú hafðir gert). Með diski er hnappurinn grár: þá ræður diskurinn tungumálinu.
+
+## Skipta um disk...
+Velur diskmynd af Widget Workshop (.iso-skrá) sem OpenWGT á að nota og ræsir svo verkstæðið aftur með henni. Fyrst er spurt hvort þú viljir vista uppfinninguna. Ef tölvan þín hefur enga leið til að velja skrána biður OpenWGT þig um að sleppa diskmyndinni á gluggann í staðinn; í vafranum biður síðan um hana. Sjá [Að spila með eða án disksins](#cd).
+
+## Spila án disksins
+Ef diskur er í notkun ræsir þetta OpenWGT aftur með eigin myndum, hljóðum og textum í staðinn, eftir að hafa spurt hvort þú viljir vista uppfinninguna. Það helst án disksins, líka næst þegar það ræsist, þar til diskur er valinn með **Skipta um disk...**. Textarnir koma á tungumálinu sem tungumálahnappurinn valdi síðast, annars á tungumáli tölvunnar, og hnappurinn velur það aftur.
+
+= Að spila með eða án disksins {#cd}
+keywords: diskur, geisladiskur, iso, enginn diskur, án disksins, OpenWGFX, OpenWSFX, OpenWDATA, gögn, upprunalegur, tungumál, Uppfinnarverkstan, Eurêka
+
+Þú þarft ekki Widget Workshop-diskinn til að spila. OpenWGT er með allt sem það þarf sjálft:
+
+- **OpenWGFX** – eigin myndir af hverjum hlut, hnappi og bendli;
+- **OpenWSFX** – eigin hljóð;
+- **OpenWDATA** – eigin textar, stillingagluggar, valmyndir, þrautir, sýnidæmi og þessi hjálp, á ensku, sænsku, frönsku, þýsku, íslensku, dönsku, norsku bókmáli, hollensku, norrænu, fornensku, fornháþýsku og miðháþýsku.
+
+Hver hlutur heldur stærð, tengjum og hlutverki upprunalega hlutarins, svo uppfinningar sem voru gerðar með upprunalega Widget Workshop opnast og virka eins í OpenWGT, og öfugt.
+
+## Að nota diskinn þinn
+Ef þú átt upprunalega diskinn (PC/Mac-diskinn, sænsku útgáfuna Uppfinnarverkstan, frönsku útgáfuna Eurêka, le Laboratoire du savant fou, eða OS/2 Warp-diskinn) getur OpenWGT notað myndirnar, hljóðin, þrautirnar, sýnidæmin og hjálpina af honum í staðinn, og talar þá tungumál disksins. Veldu hann með **Skipta um disk...** í [Valkostir > Stillingar](#openwgt-settings). OpenWGT man valið þitt. Ef .iso-skrá er í möppunni sem OpenWGT ræsist í finnur það hana líka sjálft. **Spila án disksins**, í sama glugga, fer aftur í það sem OpenWGT á sjálft þar til þú velur disk aftur.
+
+= Svona notarðu hjálpina {#using-help}
+keywords: hjálp, atriðaskrá, til baka, efnisyfirlit, F1, leita
+
+Þú getur opnað hjálpina hvenær sem er með **Hjálp > Efnisyfirlit** eða **F1**. Hjálparglugginn flýtur yfir verkstæðinu; þú getur haldið áfram að smíða á meðan hann er opinn.
+
+- Smelltu á undirstrikað orð til að hoppa á það efni.
+- **Efnisyfirlit** fer með þig aftur á listann yfir efnin.
+- **Atriðaskrá** sýnir orðin sem þú getur flett upp. Skrifaðu fyrstu stafina í orði, veldu það af listanum og smelltu á **Sýna**.
+- **Til baka** fer aftur á efnið sem þú last á undan.
+- **<<** og **>>** fletta í gegnum efnin í réttri röð.
+
+= Góð ráð og lausnir á vanda {#tips}
+keywords: ráð, vandamál, lausnir, hjálp, ekkert gerist, ekkert hljóð, rautt X, sími, spjaldtölva, snertiskjár
+
+## Vírinn minn vill ekki tengjast
+Hvert tengi tekur aðeins einn vír, og vírar liggja aðeins frá úttaki að inntaki. Ef tengið sem þú vilt er upptekið skaltu fyrst færa eða fjarlægja gamla vírinn, eða nota [kvísl](#switch-parts).
+
+## Ég heyri ekkert
+Er **Hátalari** tengdur aftast við hljóðhlutina þína? Er kveikt á Hljóð-hnappnum á [Stjórnborðinu](#control-box)? Sumir hlutir, eins og Dýrahljóð, spila aðeins þegar kveikt er á inntakinu.
+
+## Ekkert gerist þegar ég smelli á hlut
+Hlutir bregðast aðeins við á meðan uppfinningin keyrir: ýttu fyrst á RÆSA. Ef hlutur vill hvorki hreyfast né lýsast upp á meðan þú smíðar getur verið að hann sé læstur í [þraut](#puzzles).
+
+## Skjár sýnir rautt X
+Talan kemst ekki fyrir, eða hlutur gat ekki reiknað út svar (til dæmis þegar deilt er með 0). Prófaðu Tíu stafa skjáinn fyrir stórar tölur.
+
+## Ég sé uppfinninguna mína ekki lengur
+Notaðu Höndina (eða haltu Ctrl niðri) til að renna henni aftur inn á skjáinn, eða veldu **Breyta > Aðlaga vinnusvæðið ...**.
+
+## Úps!
+**Breyta > Afturkalla** (Ctrl+Z) tekur aftur síðustu breytingu.
+
+## Smíðaðu skref fyrir skref
+Bættu við einum eða tveimur hlutum í einu, ýttu á RÆSA, athugaðu hvort þeir virka og bættu svo fleirum við. Tengdu Þriggja stafa skjá við úttak til að sjá hvað hlutur sendir.
+
+## Í síma eða spjaldtölvu
+Snerting er smellur, og fingur sem haldið er kyrrum á hlut opnar stillingarnar hans, eins og tvísmellur. Í vafranum kemur lyklaborðið upp þegar þú snertir reit sem á að skrifa í. Snúðu símanum á hliðina til að fá stærra verkstæði, og kveiktu á **Fylla skjáinn** í [Valkostir > Stillingar](#openwgt-settings).
+
+= Um OpenWGT {#about}
+keywords: um, þakkir, leyfi, notkunarleyfi, AGPL, Maxis, Doridian, höfundarréttur, útgáfa, LGPL, OFL, letur
+
+**OpenWGT** er leikjavél með opnum frumkóða fyrir **Widget Workshop: A Mad Scientist's Laboratory**, uppfinningaleikfangið sem Maxis gaf út árið 1995 (á sænsku Uppfinnarverkstan, á frönsku Eurêka, le Laboratoire du savant fou). Hún endurskapar verkstæðið frá grunni fyrir tölvur nútímans – Linux, Windows, macOS og vafrann – svo að uppfinningar og þrautir upprunalega leiksins haldi áfram að virka.
+
+## Þakkir
+OpenWGT er afleiða (fork) af endurgerð Doridian á Widget Workshop (github.com/Doridian/GadgetGenerator), sem endurskapaði gangverk leiksins. Þessi afleiða bætir við eigin myndum (OpenWGFX), hljóðum (OpenWSFX) og gögnum (OpenWDATA: textunum, stillingagluggunum, þrautunum, sýnidæmunum og þessari hjálp), svo að hún keyrir án upprunalega disksins, ásamt lagfæringum og nýjungum á borð við tengla á uppfinningar og Stillingagluggann.
+
+## Notkunarleyfi
+OpenWGT er frjáls hugbúnaður samkvæmt GNU Affero General Public License, útgáfu 3 eða síðari (AGPL-3.0-or-later). Eigin myndir, hljóð og gögn þess falla undir sama leyfi. Þú mátt nota, rannsaka, deila og breyta því samkvæmt skilmálum leyfisins. Letrin sem því fylgja hafa sín eigin leyfi: MS Sans Serif og Small Fonts, úr Wine, falla undir GNU Lesser General Public License, útgáfu 2.1 eða síðari, og Widget Sans, sem er gert úr Liberation Sans, undir SIL Open Font License 1.1.
+
+## Widget Workshop
+Widget Workshop er (c) Maxis, og nafnið er vörumerki eigenda þess. OpenWGT er óopinbert verkefni, hvorki gert, samþykkt né stutt af Maxis eða Electronic Arts, og það inniheldur engin gögn úr upprunalega leiknum. Til að nota myndir og hljóð upprunalega leiksins þarftu þitt eigið eintak af disknum.
+
+Takk til allra sem bjuggu til upprunalega leikfangið, og til allra sem halda því á lífi.

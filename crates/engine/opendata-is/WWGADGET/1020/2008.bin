@@ -1,0 +1,1 @@
+OG-gáttin hefur tvö inntök og eitt úttak. Aðeins þegar fyrra inntakið OG seinna inntakið eru bæði JÁ segir úttakið JÁ (1); í öllum öðrum tilvikum segir það NEI (0). Allar tölur aðrar en 0 teljast JÁ.
