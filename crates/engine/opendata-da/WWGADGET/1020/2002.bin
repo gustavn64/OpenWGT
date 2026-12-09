@@ -1,0 +1,1 @@
+Dette display viser hele tal fra -99 op til 999. Tal med decimaler rundes af til nærmeste hele tal, og der kommer et rødt X frem, når et tal ikke kan være der.
