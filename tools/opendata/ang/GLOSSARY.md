@@ -65,10 +65,11 @@ never on þ, ð or æ, so that Alt+letter works on any keyboard.
 
 ## Numbers and units
 
-- Arabic digits. **Decimal point** (1.8 m), **space** as thousands separator
-  (8 848 m, 1 000 000). Old English has no convention of its own for written
-  decimals; the point follows the English original and avoids the clash of a
-  decimal comma with list commas in running text.
+- Arabic digits. **Decimal point** (1.8 m), a **no-break space** (U+00A0,
+  0xA0 in Windows-1252) as thousands separator (8 848 m, 1 000 000).
+  Old English has no convention of its own for written decimals; the
+  point follows the English original and avoids the clash of a decimal
+  comma with list commas in running text.
 - **Metric units**, taking the metric values of the Swedish edition (m, km,
   km/h, kg, cm, °C): Anglo-Saxon units (fot, mil) exist but would make the
   science parts confusing. "s" for seconds in lists; in prose bearhtm
@@ -100,6 +101,7 @@ as in English. Quotation marks in help and texts are plain ASCII.
 | connection / to wire | gefeg (n.) / fegan | |
 | Pointer, Scissors, Hand tools | Tæcnend, Sceara, Hand | |
 | GO / STOP | GA / STAND | imperatives of gan, standan |
+| SEND / RECEIVE (network parts' pictures) | ONSEND / ONFOH | imperatives of onsendan, onfon |
 | ON / OFF | ON / OF | |
 | YES / NO | Gea / Nese | |
 | TRUE / FALSE | Soð / Leas | |
@@ -761,6 +763,7 @@ is a headword of Bosworth-Toller (entry numbers of the online edition).
 | onginn | n. n. | start, trigger | ATTESTED | BT, spelling variant of on-gin #24584 |
 | onginnan | v. st 3 | begin | ATTESTED | BT #24585 |
 | onlihtan | v. wk 1 | to light up, illuminate | ATTESTED | BT #24664 |
+| onsendan | v. wk 1 | send forth; picture word ONSEND (SEND) | ATTESTED | BT #24733 |
 | onstyrian | v. wk1 | move, stir | ATTESTED | BT #24772 |
 | ontendan | v. wk 1 | kindle | ATTESTED | BT #24787 |
 | ontendere | m. | Dynamite Plunger (igniter) | COINED | ontendan 'kindle' + -ere |

@@ -87,7 +87,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Script: {}" => "Bebodgewrit: {}",
         "&Apply" => "&Freme",
         "{}: the script is applied." => "{}: þæt bebodgewrit is gefremed.",
-        "&Vim keys in the script editor" => "&Vim-cæga þæs bebodgewrites betendes",
+        "&Vim keys in the script editor" => "&Vim-cæga on bebodgewrite",
         "&External editor" => "&Uteweard betend",
         "{}: saved there, it comes back here." => "{}: gehealden þær, hit cymþ hider eft.",
         "{} changed: read again." => "{} wæs awended: eft geræd.",
@@ -145,38 +145,30 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "waits" => "bidaþ",
         "line" => "line",
         "Scripts stopped." => "Þa bebodgewritu stodon.",
-        "A script is running; try again when it waits." => {
-            "Bebodgewrit yrnþ; cunna eft þonne hit bidaþ."
-        }
+        "A script is running; try again when it waits." => "Bebodgewrit yrnþ; cunna eft þonne hit bidaþ.",
         // The widget's scripts.
         "{}: there is no {} here to run it." => "{}: her nis nan {} þe hit drifan mæge.",
         "not in the widget" => "na on þam searwe",
         "{} is no longer in the widget." => "{} nis na leng on þam searwe.",
-        "{} is in the widget now; it is saved with it." => {
-            "{} is nu on þam searwe; hit biþ mid him gehealden."
-        }
+        "{} is in the widget now; it is saved with it." => "{} is nu on þam searwe; hit biþ mid him gehealden.",
         "{} loaded ({} lines): its row above runs it, or keeps it in the widget." => {
             "{} gehladen ({} linan): his ræw her bufan drifþ hit oþþe hylt hit on þam searwe."
         }
         "{}: not a text file." => "{}: nis na wordgewrit.",
         "Keep" => "Hafa",
-        "There is no language here for scripted parts." => {
-            "Her nis nan gereord for bebodgewritdælum."
-        }
+        "There is no language here for scripted parts." => "Her nis nan gereord for bebodgewritdælum.",
         "{} is the script of part #{} now." => "{} is nu þæt bebodgewrit þæs dæles #{}.",
         "part" => "dæl",
         "not allowed" => "ne alyfed",
         "This widget comes with scripts." => "Þis searu hæfþ bebodgewritu mid him.",
-        "&Show" => "Æt&yw",
+        "&Show" => "Æ&tyw",
         "&Run" => "&Drif",
         "&Don't run" => "&Ne drif",
         "The widget's scripts are listed above; none of them runs until you start it." => {
             "Þæs searwes bebodgewritu standaþ her bufan; nan of him ne yrnþ ær þu hit onginne."
         }
         // Links and downloads.
-        "A link to {} is on the clipboard ({} characters)." => {
-            "Hlenca to {} liþ on þam hordbrede ({} stafa)."
-        }
+        "A link to {} is on the clipboard ({} characters)." => "Hlenca to {} liþ on þam hordbrede ({} stafa).",
         "the widget" => "þam searwe",
         "The link could not be copied." => "Man ne meahte þone hlencan awritan.",
         "The clipboard holds no link to a widget." => "Þæt hordbred hæfþ nænne hlencan to searwe.",
@@ -209,9 +201,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "That CD image isn't Widget Workshop's: it has no WWGADGET.DLL." => {
             "Seo disces anlicnes nis na Widget Workshopes: heo næfþ WWGADGET.DLL."
         }
-        "That file doesn't open as a CD image: {}." => {
-            "Þæt gewrit ne openaþ swa disces anlicnes: {}."
-        }
+        "That file doesn't open as a CD image: {}." => "Þæt gewrit ne openaþ swa disces anlicnes: {}.",
         // The parts' first words, the original's code's.
         "Label" => "Writ",
         "Message One" => "Forme ærende",
@@ -220,9 +210,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
         "Message Four" => "Feorðe ærende",
         // The game's own messages the code has (not its resources).
         "Save changes to {}?" => "Wilt þu healdan þa wendinga on {}?",
-        "{} already exists.\nDo you want to replace it?" => {
-            "{} is ær gewriten.\nWilt þu hit wrixlan?"
-        }
+        "{} already exists.\nDo you want to replace it?" => "{} is ær gewriten.\nWilt þu hit wrixlan?",
         "{}\nPath not found.\nPlease verify the correct path was given." => {
             "{}\nMan ne fand þone weg.\nSceawa þæt se weg riht sy."
         }
@@ -230,9 +218,7 @@ pub(super) fn words(en: &str) -> Option<&'static str> {
             "{}\nMan ne fand þæt gewrit.\nSceawa þæt þæs gewrites nama riht sy."
         }
         "Nothing to fit" => "Naht to gefegenne",
-        "Your widget is already fit to any Windows screen" => {
-            "Þin searu is ær gefeged to ælcum Windows-sceawbrede"
-        }
+        "Your widget is already fit to any Windows screen" => "Þin searu is ær gefeged to ælcum Windows-sceawbrede",
         "Do you really want to mark all puzzles as unsolved?\nThis is a permanent change\n" => {
             "Wilt þu soðlice mearcian ealle rædelsas swa unarædde?\nNe mæg man þis undon\n"
         }

@@ -107,7 +107,7 @@ languages! {
 
     Non => non { code: "non", name: "dönsk tunga", numbers: ('.', ',') },
 
-    // Ang => ang { code: "ang", name: "Englisc" },
+    Ang => ang { code: "ang", name: "Englisc", numbers: ('\u{a0}', '.') },
 
     Goh => goh { code: "goh", name: "diutisk" },
 

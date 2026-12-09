@@ -635,7 +635,7 @@ keywords: cægbred, cæga, bebodu, hrædbebodu
 - **Alt** oþþe **F10** - ga to þære bebodtala ræwe; þonne þa strælcæga, Enter and Esc. Alt mid þam stæfe þe strica under stent openaþ þa bebodtalu.
 
 = Þæt eagþyrl Gesetnessa {#openwgt-settings}
-keywords: gesetnessa, cyras, micelnes, mæl, eacan, eall sceawbred, geþeode, Englisc, Sweona gereord, Frencisc, wrixl disc, butan disce, cyre
+keywords: gesetnessa, cyras, micelnes, mæl, eacan, eall sceawbred, geþeode, English, svenska, français, Deutsch, íslenska, dansk, norsk bokmål, Nederlands, dönsk tunga, Englisc, diutisk, tiutsch, Sweona gereord, Frencisc, wrixl disc, butan disce, cyre
 
 **Cyras > Gesetnessa...** openaþ OpenWGTes agen eagþyrl Gesetnessa. Seo micelnes, þa eacan, eall sceawbred and þæt geþeode wendaþ sona, and OpenWGT gemon hi ealle oþ þone æfteran siþ.
 
@@ -656,7 +656,7 @@ Feawa wendinga þe doþ OpenWGT hwæthwega leohtran to brucenne þonne þone eal
 Fylþ eall þæt sceawbred mid OpenWGT, oþþe gæþ eft to eagþyrle. **F11** and **Alt+Enter** doþ þæt ylce.
 
 ## Geþeode
-Ælce siþe þe þu þone geþeodes cnæp drepst, wendeþ OpenWGT sona to þam æfteran geþeode: Englisc (English), Sweona gereord (svenska) oþþe Frencisc (français). Þin searu stent on þam weorcbrede swa hit is; rædels bið eft hladen on þam niwan geþeode (Betung > Undo bringþ eft þæt þu ær dydest). Mid disce is se cnæp græg: se disc demþ þæt geþeode.
+Ælce siþe þe þu þone geþeodes cnæp drepst, wendeþ OpenWGT sona to þam æfteran geþeode: English, svenska, français, Deutsch, íslenska, dansk, norsk bokmål, Nederlands, dönsk tunga, Englisc, diutisk oþþe tiutsch. Þin searu stent on þam weorcbrede swa hit is; rædels bið eft hladen on þam niwan geþeode (Betung > Undo bringþ eft þæt þu ær dydest). Mid disce is se cnæp græg: se disc demþ þæt geþeode.
 
 ## Wrixl disc...
 Cyst disces anlicnesse (.iso-gewrit) þe OpenWGT brucan sceal, and ongynþ þonne þæt weorchus eft mid hire. Hit acsaþ ærest þæt þu þin searu healde. Þær þin rimsearu nafaþ nænne gewritceosend, biddeþ OpenWGT þæt þu lecge þa disces anlicnesse on his eagþyrl; on nettsceawere biddeþ þæt leaf hire. Loca on [Plegian mid þam disce oþþe butan him](#cd).
@@ -671,7 +671,7 @@ keywords: CD, disc, iso, nan disc, butan disce, OpenWGFX, OpenWSFX, OpenWDATA, g
 
 - **OpenWGFX** - his agene biliþ ælces dæles, cnæpes and Tæcnendes;
 - **OpenWSFX** - his agene swegas;
-- **OpenWDATA** - his agene word, gesetnessa eagþyrl, bebodtala, rædelsas, bysnsearu and þes fultum, on Englisc, on Sweona gereorde and on Frencisc.
+- **OpenWDATA** - his agene word, gesetnessa eagþyrl, bebodtala, rædelsas, bysnsearu and þes fultum, on þisum geþeodum: English, svenska, français, Deutsch, íslenska, dansk, norsk bokmål, Nederlands, dönsk tunga, Englisc, diutisk and tiutsch.
 
 Ælc dæl hylt þæs ealdan micelnesse, cnottan and weorc, forþy openiaþ and gaþ searu þe mid þam ealdan Widget Workshop geworht wæron on OpenWGT swa ilce, and eft on oþerne weg.
 
