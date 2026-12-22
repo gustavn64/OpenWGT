@@ -1850,7 +1850,7 @@ dependencies = [
  "web-sys",
  "web-time",
  "winresource",
- "zbus 6.6.0",
+ "zbus 6.8.0",
 ]
 
 [[package]]
