@@ -8,8 +8,8 @@ around it take. None of it carries the CD's data.
 |---|---|---|
 | The release | `openwgt-x86_64.AppImage`, `openwgt-aarch64.AppImage` | CI (linuxdeploy) |
 | The release | `openwgt-x86_64.deb`, `openwgt-aarch64.deb`, `.rpm`s | CI (cargo-deb, cargo-generate-rpm; `crates/openwgt/Cargo.toml`) |
-| The release | `openwgt-linux-x86_64.tar.gz`, `-aarch64` | CI: the bare program |
-| The release | `openwgt-windows-x86_64.exe`, `openwgt-windows-arm64.exe` | CI |
+| The release | `openwgt-linux-x86_64.tar.gz`, `-aarch64` | CI: the program, its menu entry and icons, `install.sh` (`packaging/tarball/`) |
+| The release | `openwgt-windows-x86_64.exe`, `openwgt-windows-arm64.exe`, and their installers `openwgt-windows-*-setup.exe` | CI (Inno Setup; `packaging/windows/openwgt.iss`) |
 | The release | `openwgt-macos.dmg` (Apple silicon and Intel) | CI |
 | The release | `openwgt-web.zip`: the site, the front page with the game in `play/` | CI (`docs/web.md`) |
 | ghcr.io | `ghcr.io/gustavn64/openwgt` (`:latest`, `:X.Y.Z`, `:X.Y`): the site served by nginx, linked to this repository | CI (`docker/Dockerfile`) |

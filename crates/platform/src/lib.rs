@@ -376,6 +376,21 @@ pub struct WindowOptions {
     /// The settings file the window's state is read from and written back
     /// to when the game ends; none to remember nothing.
     pub settings_file: Option<PathBuf>,
+    /// The name the desktop knows the program by: on Linux the Wayland
+    /// app id and the X11 class, which a desktop matches to the program's
+    /// `.desktop` file (and so finds its icon) by.
+    pub app_id: Option<String>,
+    /// The window's own icon (its title bar and task bar on Windows and
+    /// X11), as raw RGBA.
+    pub icon: Option<WindowIcon>,
+}
+
+/// A window icon: `width` by `height` pixels, RGBA, row by row.
+#[derive(Debug, Clone, Copy)]
+pub struct WindowIcon {
+    pub rgba: &'static [u8],
+    pub width: u32,
+    pub height: u32,
 }
 
 /// `scale` to the nearest quarter, 1 to [`MAX_UI_SCALE`].
@@ -1018,6 +1033,24 @@ impl<A: App> Runner<A> {
             .with_fullscreen(fullscreen.then_some(Fullscreen::Borderless(None)));
         if let Some((x, y)) = saved.position {
             attrs = attrs.with_position(PhysicalPosition::new(x, y));
+        }
+        if let Some(i) = self.options.icon {
+            match winit::window::Icon::from_rgba(i.rgba.to_vec(), i.width, i.height) {
+                Ok(icon) => attrs = attrs.with_window_icon(Some(icon)),
+                Err(e) => eprintln!("the window icon: {e}"),
+            }
+        }
+        #[cfg(any(
+            target_os = "linux",
+            target_os = "freebsd",
+            target_os = "dragonfly",
+            target_os = "netbsd",
+            target_os = "openbsd"
+        ))]
+        if let Some(id) = &self.options.app_id {
+            // (the X11 and the Wayland extension set the same name)
+            use winit::platform::wayland::WindowAttributesExtWayland;
+            attrs = attrs.with_name(id.clone(), id.clone());
         }
         let result = event_loop
             .create_window(attrs)

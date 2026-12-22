@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Draws the port's icon (crates/openwgt/res/icon.png and icon.ico): a
+"""Draws the port's icon (crates/openwgt/res/icon.png, icon.ico, the
+smaller sizes in hicolor/ and the window's icon-64.rgba): a
 bubbling flask in front of a gear, with a spark. It's the port's own, not
 the game's. Needs Pillow.
 
@@ -70,6 +71,17 @@ def main() -> None:
     big.resize((256, 256), Image.LANCZOS).save(
         OUT / "icon.ico", sizes=[(16, 16), (24, 24), (32, 32), (48, 48), (64, 64), (128, 128), (256, 256)]
     )
+    small_sizes(big)
+
+
+def small_sizes(big: Image.Image) -> None:
+    """The sizes the Linux desktops look for (res/hicolor/NxN.png, put in
+    the icon theme by the packages) and the window's own icon
+    (res/icon-64.rgba, 64x64 raw RGBA, built into the program)."""
+    (OUT / "hicolor").mkdir(exist_ok=True)
+    for n in (16, 32, 48, 64, 128, 256):
+        big.resize((n, n), Image.LANCZOS).save(OUT / "hicolor" / f"{n}x{n}.png")
+    (OUT / "icon-64.rgba").write_bytes(big.convert("RGBA").resize((64, 64), Image.LANCZOS).tobytes())
 
 
 if __name__ == "__main__":
