@@ -1133,7 +1133,7 @@ impl Code {
         let Some(rest) = rest.strip_prefix('s') else {
             return false;
         };
-        let Some(delim) = rest.chars().next().filter(|c| c.is_ascii_punctuation()) else {
+        let Some(delim) = rest.chars().next().filter(char::is_ascii_punctuation) else {
             return false;
         };
         // The parts apart by an unescaped delimiter.
@@ -1886,7 +1886,7 @@ impl Code {
             escaped = c == '\\' && !escaped;
         }
         let col = self.caret.col;
-        let pairs = || quotes.chunks_exact(2).map(|p| (p[0], p[1]));
+        let pairs = || (0..quotes.len() / 2).map(|i| (quotes[2 * i], quotes[2 * i + 1]));
         let (a, b) = pairs()
             .find(|&(a, b)| a <= col && col <= b)
             .or_else(|| pairs().find(|&(a, _)| a > col))?;
