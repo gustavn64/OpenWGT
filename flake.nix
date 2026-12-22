@@ -119,6 +119,8 @@
             common
             // {
               inherit cargoArtifacts;
+              # (--all-targets: the tests too, with what they read)
+              src = testSrc;
               cargoClippyExtraArgs = "--workspace --all-targets -- -D warnings";
             }
           );
