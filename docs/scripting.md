@@ -107,11 +107,18 @@ applied part's script back.
 
 **Vim keys**: Settings ▸ Vim keys in the script editor (under Debugging
 tools) gives the editor vim's keys instead: normal, insert and visual
-(`v`, `V`) modes; counts (`3dd`, `d2w`); the motions `h j k l w b e 0 ^
-$ gg G { }`; `i a I A o O`; `x X D C s S Y J ~ r`; the operators `d c y
-> <` with a motion or doubled (`dd`, `cw`, `>>`); `p P u` and Ctrl+R;
-`/text` with `n N`; and `:w` (apply), `:q` (close, refused with changes
-not applied), `:q!` (close and drop them), `:wq` or `:x`, `:N` (line N).
+(`v`, `V`) modes; counts (`3dd`, `d2w`) and `.` (the last change again);
+the motions `h j k l w b e W B E 0 ^ $ gg G { } % H M L`, `f F t T` with
+`;` and `,`; `i a I A o O`; `x X D C s S Y J ~ r`; the operators `d c y
+> < gu gU g~` with a motion, doubled (`dd`, `>>`, `gUU`) or over a text
+object (`iw aw i" a" i( a( i{ a{ i[ a[ i< a<`, also `ib iB`); `p P u` and
+Ctrl+R; Ctrl+D, U, F, B, E and Y to scroll; in insert mode Ctrl+W, Ctrl+U
+and Ctrl+H; `/text` and `?text` (plain text, not patterns) with `n N`, and
+`*` `#` for the word under the caret; and `:w` (apply), `:q` (close,
+refused with changes not applied), `:q!` (close and drop them), `:wq`,
+`:x` or `ZZ`, `ZQ`, `:N` (line N), `:$`, and `:s/a/b/` (also `:%s/a/b/g`
+and `:N,Ms/a/b/`, plain text). Ctrl+C and Ctrl+[ work as Esc; to copy,
+yank with `y`. No registers, marks or macros.
 
 ### In your own editor
 
