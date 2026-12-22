@@ -1914,7 +1914,10 @@ impl Code {
         let start = self.next(a);
         // A block with the brackets on lines of their own: the lines
         // between (not the bracket's, for `c`, `>` and `<`).
-        if start.row > a.row && z.row > a.row && self.lines[z.row][..z.col].trim().is_empty() {
+        if z.row > a.row
+            && self.lines[a.row][start.col..].trim().is_empty()
+            && self.lines[z.row][..z.col].trim().is_empty()
+        {
             let s = Pos::new(a.row + 1, 0);
             if matches!(op, Some('c' | '>' | '<')) {
                 if z.row == s.row {
