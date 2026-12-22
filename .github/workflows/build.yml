@@ -259,6 +259,19 @@ jobs:
       - name: clang and llvm-ar
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends clang llvm
 
+      # The page's glue is TypeScript (docs/web.md): the compiler of
+      # package.json, which the crates' build.rs and the script run.
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+
+      - name: Install the TypeScript compiler
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run check
+
       - name: Build
         run: tools/build-web.sh --out web
 
@@ -270,7 +283,7 @@ jobs:
           fi
           d=openwgt-web
           mkdir -p $d/play
-          cp -r web/index.html web/widget.js web/widget_bg.wasm web/snippets web/icon.png web/manifest.webmanifest $d/play/
+          cp -r web/index.html web/main.js web/widget.js web/widget_bg.wasm web/snippets web/icon.png web/manifest.webmanifest $d/play/
           cp crates/openwgt/web/front.html $d/index.html
           cp crates/openwgt/res/icon.png $d/
           cp LICENSE README.md $d/

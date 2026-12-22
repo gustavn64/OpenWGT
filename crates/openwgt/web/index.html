@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- The browser build's page (docs/web.md). tools/build-web.sh copies it
-     into web/ beside widget.js and widget_bg.wasm. -->
+     into web/ beside main.js, widget.js and widget_bg.wasm. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -104,17 +104,7 @@
 </div>
 <div id="turn" onclick="this.hidden = true">Turn the phone sideways for a bigger workshop.</div>
 <div id="status" style="display:none"></div>
-<script type="module">
-  import init from "./widget.js";
-  // Keeps the page's options and the widget link in its address.
-  const q = location.search;
-  document.getElementById("play-open").href = (q && q !== "?" ? q + "&open" : "?open") + location.hash;
-  init().catch((e) => {
-    const s = document.getElementById("status");
-    s.textContent = String(e);
-    s.className = "error";
-    s.style.display = "";
-  });
-</script>
+<!-- main.ts, compiled by tools/build-web.sh: loads widget.js. -->
+<script type="module" src="main.js"></script>
 </body>
 </html>

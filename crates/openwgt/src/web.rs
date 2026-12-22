@@ -9,8 +9,9 @@
 //! and one put there later ([`take_links`]) too.
 //!
 //! The page (`web/index.html`, written by `tools/build-web.sh`) has the
-//! form that picks the CD image and the canvas; `web.js` beside this
-//! keeps the files in the browser's `IndexedDB`.
+//! form that picks the CD image and the canvas; `web.ts` beside this
+//! (compiled to `web.js` by `build.rs`) keeps the files in the browser's
+//! `IndexedDB`.
 
 use std::cell::RefCell;
 use std::ffi::OsString;

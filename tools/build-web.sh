@@ -2,11 +2,14 @@
 # Builds the browser version (docs/web.md) into web/: the page, the
 # wasm-bindgen glue and the module. Needs the wasm32-unknown-unknown
 # target, the wasm-bindgen CLI of the version the crates pin
-# (crates/openwgt/Cargo.toml), and clang and llvm-ar for QuickJS:
+# (crates/openwgt/Cargo.toml), clang and llvm-ar for QuickJS, and the
+# TypeScript compiler of package.json (the page's glue is TypeScript;
+# node and npm):
 #
 #   rustup target add wasm32-unknown-unknown
 #   cargo install wasm-bindgen-cli --version 0.2.130
 #   apt install clang llvm   (or the flake's shell: nix develop)
+#   npm ci
 #
 #   tools/build-web.sh            # release build into web/
 #   tools/build-web.sh --debug    # debug build (slow editor, quick build)
@@ -54,6 +57,15 @@ if [ -z "${AR_wasm32_unknown_unknown:-}" ]; then
     fi
 fi
 
+# The TypeScript compiler: the crates' build.rs run it too (src/web.ts,
+# src/web_text.ts), finding it in the same place.
+tsc=${TSC:-$root/node_modules/.bin/tsc}
+if ! [ -x "$tsc" ] && ! command -v "$tsc" >/dev/null 2>&1; then
+    echo "no TypeScript compiler ($tsc): run npm ci in $root" >&2
+    exit 1
+fi
+export TSC="$tsc"
+
 flag=
 [ "$profile" = release ] && flag=--release
 cargo build --manifest-path "$root/Cargo.toml" -p openwgt --target wasm32-unknown-unknown $flag
@@ -63,6 +75,7 @@ rm -rf "$out/snippets"
 "$bindgen" --target web --no-typescript --out-dir "$out" --out-name widget \
     "${CARGO_TARGET_DIR:-$root/target}/wasm32-unknown-unknown/$profile/openwgt.wasm"
 cp "$root/crates/openwgt/web/index.html" "$out/index.html"
+"$tsc" -p "$root/crates/openwgt/web" --outDir "$out"
 cp "$root/crates/openwgt/web/manifest.webmanifest" "$out/manifest.webmanifest"
 cp "$root/crates/openwgt/res/icon.png" "$out/icon.png"
 echo "built $out: serve it over HTTP (python3 -m http.server -d $out 8000)"

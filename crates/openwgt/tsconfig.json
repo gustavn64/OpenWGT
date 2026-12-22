@@ -1,0 +1,8 @@
+{
+  // The storage and start form of the browser build (docs/web.md):
+  // src/web.ts compiles to src/web.js beside it, which src/web.rs binds
+  // (#[wasm_bindgen(module = "/src/web.js")]). build.rs runs this for the
+  // wasm32 target; the .js is not committed.
+  "extends": "../../tsconfig.base.json",
+  "files": ["src/web.ts"]
+}

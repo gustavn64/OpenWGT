@@ -1,0 +1,16 @@
+{
+  // The compiler options of the browser build's TypeScript (docs/web.md),
+  // which each tsconfig.json extends.
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "useUnknownInCatchVariables": true,
+    "noEmitOnError": true,
+    "useDefineForClassFields": false
+  }
+}

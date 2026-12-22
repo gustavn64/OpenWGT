@@ -1,0 +1,11 @@
+{
+  // The page's start (main.ts, which index.html loads as main.js):
+  // tools/build-web.sh compiles it into the output folder (--outDir),
+  // beside widget.js, which widget.d.ts describes.
+  "extends": "../../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "../../../target/web-ts"
+  },
+  "files": ["widget.d.ts", "main.ts"]
+}

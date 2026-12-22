@@ -129,6 +129,8 @@
             # the browser build (tools/build-web.sh): the CLI must be the
             # version crates/openwgt/Cargo.toml pins
             wasm-bindgen-cli_0_2_130
+            # its TypeScript glue (npm ci, then tsc)
+            nodejs
             lld
             # the CD image's files, the comparison VM
             fontconfig

@@ -1,0 +1,11 @@
+{
+  "name": "openwgt-web",
+  "private": true,
+  "description": "Build tools for the TypeScript glue of the browser build (docs/web.md)",
+  "scripts": {
+    "check": "tsc -p crates/openwgt --noEmit && tsc -p crates/platform --noEmit && tsc -p crates/openwgt/web --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

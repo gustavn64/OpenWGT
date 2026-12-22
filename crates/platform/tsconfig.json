@@ -1,0 +1,8 @@
+{
+  // The touch screen's keyboard field and text box (src/web.rs):
+  // src/web_text.ts compiles to src/web_text.js beside it, which src/web.rs
+  // binds (#[wasm_bindgen(module = "/src/web_text.js")]). build.rs runs
+  // this for the wasm32 target; the .js is not committed.
+  "extends": "../../tsconfig.base.json",
+  "files": ["src/web_text.ts"]
+}

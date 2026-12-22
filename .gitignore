@@ -34,6 +34,12 @@
 /dist/
 /web/
 
+# The TypeScript compiler (npm ci) and what it writes beside the sources
+# (build.rs, docs/web.md)
+/node_modules/
+/crates/openwgt/src/web.js
+/crates/platform/src/web_text.js
+
 # Ghidra project (contains the original binaries). What it shows is written
 # up in docs/ instead. pzl_dump.py, beside it, is the project's own.
 /ghidra/*

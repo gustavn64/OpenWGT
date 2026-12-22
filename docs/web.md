@@ -8,25 +8,39 @@ the files and the clock differ.
 
 ## Building
 
-Needs the `wasm32-unknown-unknown` target and the `wasm-bindgen` CLI in
+Needs the `wasm32-unknown-unknown` target, the `wasm-bindgen` CLI in
 the version the crates pin (`wasm-bindgen = "=0.2.130"` in
 `crates/openwgt/Cargo.toml` and `crates/platform/Cargo.toml`; the CLI
-refuses a module from another version):
+refuses a module from another version), clang and `llvm-ar` for QuickJS
+(scripts in JavaScript, which is C, built for wasm32), and node with npm,
+for the TypeScript compiler of `package.json` (`npm ci` installs it in
+`node_modules/`):
 
 ```sh
 rustup target add wasm32-unknown-unknown
 cargo install wasm-bindgen-cli --version 0.2.130
+npm ci
 tools/build-web.sh            # release build into web/
 tools/build-web.sh --debug    # quicker to build, slow to run
 ```
 
 The script runs `cargo build -p openwgt --target wasm32-unknown-unknown`
-and `wasm-bindgen --target web`, and copies the page
+and `wasm-bindgen --target web`, copies the page
 (`crates/openwgt/web/index.html`), its web manifest and the icon next to
-the output: `web/` holds `index.html`, `manifest.webmanifest`,
+the output, and compiles the page's start (`crates/openwgt/web/main.ts`)
+into it: `web/` holds `index.html`, `main.js`, `manifest.webmanifest`,
 `icon.png`, `widget.js`, `widget_bg.wasm` and `snippets/` (the storage
-code, `crates/openwgt/src/web.js`, and the touch keyboard's field,
-`platform::web`). `web/` is ignored by git.
+code, `crates/openwgt/src/web.ts`, and the touch keyboard's field,
+`crates/platform/src/web_text.ts`, for `platform::web`). `web/` is ignored by git.
+
+The page's own code is TypeScript (strict). The two crates' `build.rs`
+compile theirs with `tsc` when building for wasm32 (`cargo build` and
+`cargo check --target wasm32-unknown-unknown` alike), into a `.js` beside
+the `.ts` (`src/web.js`, `src/web_text.js`: ignored by git) that
+`#[wasm_bindgen(module = ...)]` binds; they take `$TSC`, else
+`node_modules/.bin/tsc`, else `tsc` on the PATH. Native builds don't run
+it and don't need node. `npm run check` typechecks all three
+(`tsconfig.json` beside each, sharing `tsconfig.base.json`).
 
 Upgrading wasm-bindgen means changing the pin in both crates and
 installing the matching CLI.
@@ -42,7 +56,7 @@ glue and the module is in the build):
 openwgt-web/index.html     the front page (crates/openwgt/web/front.html):
                            playing, the CD, the downloads, the source
 openwgt-web/icon.png
-openwgt-web/play/          the game: the build's index.html, widget.js,
+openwgt-web/play/          the game: the build's index.html, main.js, widget.js,
                            widget_bg.wasm, snippets/, the manifest
 ```
 
@@ -115,7 +129,7 @@ Settings ▸ **Full screen** does the same in the browser.
 
 ## Storage
 
-`web.js` keeps the files in the browser's IndexedDB (database
+`web.ts` keeps the files in the browser's IndexedDB (database
 `openwgt`): the CD image as the `Blob` the file input gave
 (IndexedDB keeps it without reading it into memory), and the port's own
 files, mounted at `/storage` (`platform::storage::WEB_STORAGE`): the
