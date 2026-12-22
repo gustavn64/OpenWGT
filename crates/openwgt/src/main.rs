@@ -239,6 +239,14 @@ fn args(mut it: impl Iterator<Item = std::ffi::OsString>) -> Args {
         no_audio: false,
         window: WindowOptions {
             settings_file: platform::settings::settings_file(),
+            // the name of the .desktop file (res/openwgt.desktop); in a
+            // Flatpak, the app's id it's installed under
+            app_id: Some(std::env::var("FLATPAK_ID").unwrap_or_else(|_| "openwgt".to_owned())),
+            icon: Some(platform::WindowIcon {
+                rgba: include_bytes!("../res/icon-64.rgba"),
+                width: 64,
+                height: 64,
+            }),
             ..WindowOptions::default()
         },
         #[cfg(not(target_arch = "wasm32"))]

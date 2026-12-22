@@ -8,3 +8,4 @@ Exec=openwgt %f
 Icon=openwgt
 Categories=Game;Education;Science;
 Terminal=false
+StartupWMClass=openwgt

@@ -125,6 +125,12 @@ jobs:
           mkdir $t
           cp target/release/openwgt LICENSE README.md $t/
           mkdir $t/fonts && cp crates/engine/fonts/README.md crates/engine/fonts/LICENSE-*.txt $t/fonts/
+          # the menu entry and the icon, which install.sh puts in place
+          mkdir -p $t/share/icons
+          cp crates/openwgt/res/openwgt.desktop $t/share/
+          cp crates/openwgt/res/hicolor/*.png $t/share/icons/
+          cp crates/openwgt/res/icon.png $t/share/icons/512x512.png
+          install -m755 packaging/tarball/install.sh $t/
           tar czf $t.tar.gz $t
 
       - uses: actions/upload-artifact@v7
@@ -169,12 +175,27 @@ jobs:
           # (it starts; the arm64 one can't on this runner)
           { ./openwgt-windows-x86_64.exe --help 2>&1 || true; } | grep "usage:"
 
+      # An installer for each, with a Start menu entry, a desktop icon and
+      # an uninstaller (packaging/windows/openwgt.iss); the bare .exe stays
+      # for anyone who'd rather just run it.
+      - name: Package (installers)
+        run: |
+          v=$(sed -n 's/^version = "\(.*\)"$/\1/p' crates/openwgt/Cargo.toml)
+          case "$GITHUB_REF" in refs/tags/v*) v=${GITHUB_REF_NAME#v} ;; esac
+          iscc="/c/Program Files (x86)/Inno Setup 6/ISCC.exe"
+          [ -x "$iscc" ] || choco install innosetup -y --no-progress
+          "$iscc" -Q "-DVersion=$v" -DArch=x64compatible -DExe=openwgt-windows-x86_64.exe -DOut=openwgt-windows-x86_64-setup packaging/windows/openwgt.iss
+          "$iscc" -Q "-DVersion=$v" -DArch=arm64 -DExe=openwgt-windows-arm64.exe -DOut=openwgt-windows-arm64-setup packaging/windows/openwgt.iss
+          ls -l openwgt-windows-*-setup.exe
+
       - uses: actions/upload-artifact@v7
         with:
           name: openwgt-windows
           path: |
             openwgt-windows-x86_64.exe
             openwgt-windows-arm64.exe
+            openwgt-windows-x86_64-setup.exe
+            openwgt-windows-arm64-setup.exe
 
   macos:
     # Intel: GitHub's Apple silicon runners are often queued for long (the

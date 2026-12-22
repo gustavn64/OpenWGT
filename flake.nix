@@ -86,6 +86,14 @@
               # (the tests are a check of their own)
               doCheck = false;
               nativeBuildInputs = common.nativeBuildInputs ++ [ pkgs.makeWrapper ];
+              # the desktop's menu entry and icon, as the .deb has them
+              postInstall = ''
+                install -Dm644 crates/openwgt/res/openwgt.desktop $out/share/applications/openwgt.desktop
+                install -Dm644 crates/openwgt/res/icon.png $out/share/icons/hicolor/512x512/apps/openwgt.png
+                for n in 16 32 48 64 128 256; do
+                  install -Dm644 crates/openwgt/res/hicolor/''${n}x''${n}.png $out/share/icons/hicolor/''${n}x''${n}/apps/openwgt.png
+                done
+              '';
               postFixup = ''
                 wrapProgram $out/bin/openwgt \
                   --prefix LD_LIBRARY_PATH : ${pkgs.lib.makeLibraryPath (runtimeLibs pkgs)}

@@ -30,12 +30,12 @@ own copy of the CD it can use the original's instead.
 
 | System | File |
 |---|---|
-| Windows | `openwgt-windows-x86_64.exe` (`-arm64.exe` on Arm): just run it |
+| Windows | `openwgt-windows-x86_64-setup.exe` (`-arm64-setup.exe` on Arm): installs it with a Start menu entry and a desktop icon; or `openwgt-windows-x86_64.exe` (`-arm64.exe`), the bare program: just run it |
 | macOS | `openwgt-macos.dmg`, for Apple silicon and Intel: drag `OpenWGT.app` to Applications. It's signed ad hoc only, so macOS blocks the first start; then System Settings ▸ Privacy & Security ▸ Open Anyway lets it run |
-| Linux, any | `openwgt-x86_64.AppImage` (`-aarch64` on Arm): make it executable and run it |
+| Linux, any | `openwgt-x86_64.AppImage` (`-aarch64` on Arm): make it executable and run it (a menu entry only with a tool like AppImageLauncher) |
 | Debian, Ubuntu | `openwgt-x86_64.deb`: `sudo apt install ./openwgt-x86_64.deb` |
 | Fedora | `openwgt-x86_64.rpm`: `sudo dnf install ./openwgt-x86_64.rpm` |
-| Linux, by hand | `openwgt-linux-x86_64.tar.gz`: the bare program |
+| Linux, by hand | `openwgt-linux-x86_64.tar.gz`: the program; its `./install.sh` puts it in `~/.local` with a menu entry and an icon (`--uninstall` takes them away) |
 
 The Linux builds want glibc 2.35 or newer (Ubuntu 22.04 and later).
 
@@ -50,7 +50,7 @@ and open <http://localhost:8080/>. Without Docker, the release's
 `openwgt-web.zip` is the same site for any static web server
 ([docs/web.md](docs/web.md)).
 
-**With Nix:** `nix run github:gustavn64/OpenWGT`.
+**With Nix:** `nix run github:gustavn64/OpenWGT`; installed (`nix profile install github:gustavn64/OpenWGT`, or the flake's package in a NixOS configuration) it has its menu entry and icon too.
 
 The AUR, winget, Homebrew and Flathub packages, and how a release reaches
 them: [packaging/README.md](packaging/README.md).
