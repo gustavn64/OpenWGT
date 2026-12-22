@@ -50,6 +50,22 @@
               ./crates
             ];
           };
+          # The tests read the docs, the example scripts and the tools'
+          # data too (the API's list in docs/scripting.md, tools/compare's
+          # scripts, the packs' sources).
+          testSrc = pkgs.lib.fileset.toSource {
+            root = ./.;
+            fileset = pkgs.lib.fileset.unions [
+              ./Cargo.toml
+              ./Cargo.lock
+              ./clippy.toml
+              ./rustfmt.toml
+              ./crates
+              ./docs
+              ./examples
+              ./tools
+            ];
+          };
           common = {
             inherit src;
             inherit (craneLib.crateNameFromCargoToml { cargoToml = ./crates/openwgt/Cargo.toml; }) pname version;
@@ -87,6 +103,7 @@
             common
             // {
               inherit cargoArtifacts;
+              src = testSrc;
               cargoTestExtraArgs = "--workspace";
             }
           );
