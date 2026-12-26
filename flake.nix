@@ -155,7 +155,19 @@
             ]))
             # the browser build (tools/build-web.sh): the CLI must be the
             # version crates/openwgt/Cargo.toml pins
-            wasm-bindgen-cli_0_2_130
+            # (nixpkgs doesn't have it as a package yet)
+            (buildWasmBindgenCli rec {
+              src = fetchCrate {
+                pname = "wasm-bindgen-cli";
+                version = "0.2.131";
+                hash = "sha256-Yd6yWYGO9K0GapVloCYjBDmGPNhjQ4GjwfguNRld5pI=";
+              };
+              cargoDeps = rustPlatform.fetchCargoVendor {
+                inherit src;
+                inherit (src) pname version;
+                hash = "sha256-Loul5MW8UXz7aZ9CMRUAqIhjeqxedHDc4tMFcZFhZME=";
+              };
+            })
             # its TypeScript glue (npm ci, then tsc)
             nodejs
             lld

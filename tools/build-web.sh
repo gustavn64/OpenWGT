@@ -7,7 +7,7 @@
 # node and npm):
 #
 #   rustup target add wasm32-unknown-unknown
-#   cargo install wasm-bindgen-cli --version 0.2.130
+#   cargo install wasm-bindgen-cli --version 0.2.131
 #   apt install clang llvm   (or the flake's shell: nix develop)
 #   npm ci
 #
