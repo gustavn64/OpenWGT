@@ -159,13 +159,13 @@
             (buildWasmBindgenCli rec {
               src = fetchCrate {
                 pname = "wasm-bindgen-cli";
-                version = "0.2.131";
-                hash = "sha256-Yd6yWYGO9K0GapVloCYjBDmGPNhjQ4GjwfguNRld5pI=";
+                version = "0.2.132";
+                hash = "sha256-0pbTFWToqP5jwtI3gB4b22w3nOTHJX79sV8hlV+4Vr4=";
               };
               cargoDeps = rustPlatform.fetchCargoVendor {
                 inherit src;
                 inherit (src) pname version;
-                hash = "sha256-Loul5MW8UXz7aZ9CMRUAqIhjeqxedHDc4tMFcZFhZME=";
+                hash = "sha256-yvbjaXTk8Mk0ETP4NJAzbS8hJffCgxFDoMsVeE25YH0=";
               };
             })
             # its TypeScript glue (npm ci, then tsc)
